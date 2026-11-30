@@ -1,0 +1,70 @@
+{
+  "claims": [
+    {
+      "excerpt": "Who Counts in the Unemployment Rate?",
+      "sourceQuote": "",
+      "narrativeQuote": "Who counts in the unemployment rate?",
+      "label": "F0",
+      "category": "title/topic",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The title frames the same topic as the Narrative's selected story; the source has no title.",
+      "materiality": "nonmaterial"
+    },
+    {
+      "excerpt": "Under the Current Population Survey, a person is classified as unemployed if they were not employed during the survey reference week, were available for work (except for temporary illness), and either actively searched for a job during the four-week period ending with that week or were temporarily laid off and expected to be recalled.",
+      "sourceQuote": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall.",
+      "narrativeQuote": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall.",
+      "label": "F0",
+      "category": "unemployment classification criteria",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the survey week, availability exception, four-week search window, and alternative temporary-layoff-and-recall condition.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "A passive-only job search does not count as active search.",
+      "sourceQuote": "Passive-only job search does not count as active search.",
+      "narrativeQuote": "Passive-only job search does not count as active search.",
+      "label": "F0",
+      "category": "job-search classification",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Same rule and scope.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "Someone waiting to start a new job generally also needs to have actively searched.",
+      "sourceQuote": "Someone waiting to start a new job generally needs active search as well.",
+      "narrativeQuote": "Someone waiting to start a new job generally needs active search as well.",
+      "label": "F0",
+      "category": "job-search qualification",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Preserves both the general qualification and active-search requirement.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "Receiving unemployment insurance does not affect the classification.",
+      "sourceQuote": "Receipt of unemployment insurance is irrelevant to the classification.",
+      "narrativeQuote": "Receipt of unemployment insurance is irrelevant to the classification.",
+      "label": "F0",
+      "category": "unemployment insurance",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Equivalent statement that receipt does not change the classification.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "The unemployment rate is the number of unemployed people divided by the combined number of employed and unemployed people.",
+      "sourceQuote": "The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "narrativeQuote": "The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "label": "F0",
+      "category": "rate calculation",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the numerator and denominator.",
+      "materiality": "material"
+    }
+  ]
+}

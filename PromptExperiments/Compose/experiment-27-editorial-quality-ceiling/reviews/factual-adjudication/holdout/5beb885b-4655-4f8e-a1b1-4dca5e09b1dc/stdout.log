@@ -1,0 +1,105 @@
+{
+  "claims": [
+    {
+      "excerpt": "A Python extension can affect whether CPython runs with its global interpreter lock enabled.",
+      "label": "F0",
+      "sourceRows": [1],
+      "narrativeRows": [2, 5],
+      "category": "runtime effect",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "The title and source describe an extension import affecting whether the GIL is enabled."
+    },
+    {
+      "excerpt": "In CPython 3.13, experimental free threading allows the GIL to be disabled,",
+      "label": "F0",
+      "sourceRows": [1],
+      "narrativeRows": [4],
+      "category": "version and configuration",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "Preserves the version, experimental status, and GIL-disabled configuration."
+    },
+    {
+      "excerpt": "but an extension must explicitly declare support for that mode.",
+      "label": "F0",
+      "sourceRows": [1],
+      "narrativeRows": [5],
+      "category": "extension requirement",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "Matches the stated requirement that an extension explicitly indicate support."
+    },
+    {
+      "excerpt": "Importing an extension without the declaration produces a warning and enables the GIL.",
+      "label": "F0",
+      "sourceRows": [1],
+      "narrativeRows": [5],
+      "category": "import behavior",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "Preserves both stated consequences of importing without the declaration."
+    },
+    {
+      "excerpt": "That declaration is not the same as making the extension’s code thread-safe.",
+      "label": "F0",
+      "sourceRows": [],
+      "narrativeRows": [6],
+      "category": "thread safety distinction",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "The Narrative distinguishes the support declaration from the work of making code thread-safe."
+    },
+    {
+      "excerpt": "Free threading is a configuration,",
+      "label": "F0",
+      "sourceRows": [1],
+      "narrativeRows": [4, 6],
+      "category": "configuration",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "Matches the characterization of free threading as a configuration."
+    },
+    {
+      "excerpt": "while thread safety is work the extension itself must address.",
+      "label": "F0",
+      "sourceRows": [],
+      "narrativeRows": [6],
+      "category": "thread safety responsibility",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "The Narrative says making code thread-safe is work distinct from the support declaration; the Article identifies that work with the extension."
+    },
+    {
+      "excerpt": "The declaration mechanism also depends on whether the extension uses multi-phase or single-phase initialization.",
+      "label": "F0",
+      "sourceRows": [1],
+      "narrativeRows": [7],
+      "category": "initialization mechanism",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "Preserves the distinction between multi-phase and single-phase initialization."
+    },
+    {
+      "excerpt": "On Windows, extension builds do not receive the `Py_GIL_DISABLED` compiler macro automatically.",
+      "label": "F0",
+      "sourceRows": [1],
+      "narrativeRows": [8],
+      "category": "platform and build",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "Preserves the Windows scope and the statement that extension builds do not get the macro automatically."
+    },
+    {
+      "excerpt": "The configuration can be checked through `sysconfig`.",
+      "label": "F0",
+      "sourceRows": [1],
+      "narrativeRows": [9],
+      "category": "configuration check",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "Matches the stated way to check the configuration."
+    }
+  ]
+}
+

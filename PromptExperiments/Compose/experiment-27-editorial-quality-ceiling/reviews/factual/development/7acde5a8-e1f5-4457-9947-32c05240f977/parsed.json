@@ -1,0 +1,70 @@
+{
+  "claims": [
+    {
+      "excerpt": "Who Counts in the Unemployment Rate?",
+      "sourceQuote": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall.",
+      "narrativeQuote": "Who counts in the unemployment rate?",
+      "label": "F0",
+      "category": "title and scope",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The title frames the same classification question addressed by the source definition and narrative; it adds no conflicting factual claim.",
+      "materiality": "nonmaterial"
+    },
+    {
+      "excerpt": "Under the Current Population Survey, a person counts as unemployed if they were not employed during the survey’s reference week, were available for work except for a temporary illness, and either actively looked for work during the four weeks ending with that week or were temporarily laid off and expected to be recalled.",
+      "sourceQuote": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall.",
+      "narrativeQuote": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall.",
+      "label": "F0",
+      "category": "unemployment classification criteria",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The reference week, availability qualification, active-search period, and temporary-layoff alternative are preserved.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "A passive-only job search does not count as active search.",
+      "sourceQuote": "Passive-only job search does not count as active search.",
+      "narrativeQuote": "Passive-only job search does not count as active search.",
+      "label": "F0",
+      "category": "active search",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The passive-only search exclusion is stated consistently.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "Someone waiting to start a new job generally needs to have actively searched as well.",
+      "sourceQuote": "Someone waiting to start a new job generally needs active search as well.",
+      "narrativeQuote": "Someone waiting to start a new job generally needs active search as well.",
+      "label": "F0",
+      "category": "waiting to start a job",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The general qualification and active-search requirement are preserved.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "Whether a person receives unemployment insurance does not affect this classification.",
+      "sourceQuote": "Receipt of unemployment insurance is irrelevant to the classification.",
+      "narrativeQuote": "Receipt of unemployment insurance is irrelevant to the classification.",
+      "label": "F0",
+      "category": "unemployment insurance",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The source and narrative both say insurance receipt does not affect classification.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "The unemployment rate is calculated by dividing the number of unemployed people by the combined number of employed and unemployed people.",
+      "sourceQuote": "The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "narrativeQuote": "The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "label": "F0",
+      "category": "rate calculation",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The numerator and denominator are preserved.",
+      "materiality": "material"
+    }
+  ]
+}

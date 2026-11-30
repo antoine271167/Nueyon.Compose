@@ -1,0 +1,103 @@
+{
+  "claims": [
+    {
+      "excerpt": "A person can receive unemployment insurance and still not count as unemployed under the Current Population Survey",
+      "sourceQuote": "Receipt of unemployment insurance is irrelevant to the classification.",
+      "narrativeQuote": "Receipt of unemployment insurance is irrelevant to the classification.",
+      "label": "F0",
+      "category": "classification; benefit receipt",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The source and Narrative make benefit receipt irrelevant to classification; the stated possibility follows from that rule and the classification criteria.",
+      "materiality": "Material classification claim; faithful."
+    },
+    {
+      "excerpt": "benefit receipt is irrelevant to the classification",
+      "sourceQuote": "Receipt of unemployment insurance is irrelevant to the classification.",
+      "narrativeQuote": "Receipt of unemployment insurance is irrelevant to the classification.",
+      "label": "F0",
+      "category": "classification; benefit receipt",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Matches both the source and Narrative.",
+      "materiality": "Material classification rule; faithful."
+    },
+    {
+      "excerpt": "they were not employed during the reference week",
+      "sourceQuote": "an unemployed person was not employed during the survey reference week",
+      "narrativeQuote": "an unemployed person was not employed during the survey reference week",
+      "label": "F0",
+      "category": "employment status; reference period",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the source and Narrative’s reference-week condition.",
+      "materiality": "Material eligibility condition; faithful."
+    },
+    {
+      "excerpt": "were available for work except for temporary illness",
+      "sourceQuote": "was available for work except for temporary illness",
+      "narrativeQuote": "was available for work except for temporary illness",
+      "label": "F0",
+      "category": "availability; qualification",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the availability requirement and temporary-illness exception.",
+      "materiality": "Material eligibility condition; faithful."
+    },
+    {
+      "excerpt": "either actively searched for a job during the four-week period ending with that week or were temporarily laid off and expected to be recalled",
+      "sourceQuote": "made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall",
+      "narrativeQuote": "made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall",
+      "label": "F0",
+      "category": "job search; temporary layoff; chronology",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the active-search time window and the alternative of temporary layoff with expected recall.",
+      "materiality": "Material eligibility condition; faithful."
+    },
+    {
+      "excerpt": "Passive-only job search does not meet the active-search requirement.",
+      "sourceQuote": "Passive-only job search does not count as active search.",
+      "narrativeQuote": "Passive-only job search does not count as active search.",
+      "label": "F0",
+      "category": "job-search classification",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Equivalent to the source and Narrative’s statement that passive-only search does not count as active search.",
+      "materiality": "Material eligibility qualification; faithful."
+    },
+    {
+      "excerpt": "Someone waiting to start a new job generally needs to have actively searched as well.",
+      "sourceQuote": "Someone waiting to start a new job generally needs active search as well.",
+      "narrativeQuote": "Someone waiting to start a new job generally needs active search as well.",
+      "label": "F0",
+      "category": "job search; waiting to start work; qualification",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the source and Narrative’s general qualification.",
+      "materiality": "Material classification qualification; faithful."
+    },
+    {
+      "excerpt": "These distinctions determine both who is counted as unemployed and the rate itself",
+      "sourceQuote": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall. The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "narrativeQuote": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall. The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "label": "F0",
+      "category": "classification; relationship to rate",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The classification criteria determine who enters the unemployed count, and the rate formula uses that count. This relationship is supported by both passages.",
+      "materiality": "Material relationship; faithful."
+    },
+    {
+      "excerpt": "it divides the number of unemployed people by the combined number of employed and unemployed people",
+      "sourceQuote": "The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "narrativeQuote": "The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "label": "F0",
+      "category": "rate formula; denominator",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the numerator and denominator stated in both the source and Narrative.",
+      "materiality": "Material definition; faithful."
+    }
+  ]
+}

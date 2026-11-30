@@ -1,0 +1,94 @@
+{
+  "claims": [
+    {
+      "excerpt": "CPython’s Optional Global Interpreter Lock",
+      "label": "F2",
+      "sourceRows": [
+        4,
+        5
+      ],
+      "narrativeRows": [
+        2,
+        5,
+        6
+      ],
+      "category": "status",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "The title presents the lock as optional in CPython, while the cited material says PEP 703 proposed making it optional and the Council accepted that proposal subject to rollout conditions; it does not establish that the lock is already optional.",
+      "sourceQuote": "PEP 703 proposed making the lock optional in CPython.\nThe Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "narrativeQuote": "cpython free threading\n- **Development:** PEP 703 proposed making the lock optional in CPython.\n- **Development:** The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "label": "F0",
+      "sourceRows": [
+        3
+      ],
+      "narrativeRows": [
+        4
+      ],
+      "category": "technical context",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "Faithfully states the supplied context.",
+      "sourceQuote": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "narrativeQuote": "- **Context:** CPython’s global interpreter lock limits multithreaded parallelism.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "PEP 703 proposed making the lock optional",
+      "label": "F0",
+      "sourceRows": [
+        4
+      ],
+      "narrativeRows": [
+        5
+      ],
+      "category": "proposal",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "Faithfully reports the proposal.",
+      "sourceQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "narrativeQuote": "- **Development:** PEP 703 proposed making the lock optional in CPython.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "the Steering Council accepted the proposal—but tied that acceptance to a gradual rollout that minimizes disruption.",
+      "label": "F0",
+      "sourceRows": [
+        5
+      ],
+      "narrativeRows": [
+        6
+      ],
+      "category": "decision and condition",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "Faithfully reports the Council’s conditional acceptance and the gradual, disruption-minimizing rollout.",
+      "sourceQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "narrativeQuote": "- **Development:** The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "That condition leaves room to reverse course: the Council reserved the option to roll back disruptive changes, including the entire proposal if necessary.",
+      "label": "F0",
+      "sourceRows": [
+        5,
+        6
+      ],
+      "narrativeRows": [
+        6,
+        7
+      ],
+      "category": "rollback and relationship",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "The condition is followed by the stated option to roll back disruptive changes, including the whole proposal; the article does not claim that a rollback occurred.",
+      "sourceQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.\nThe Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "narrativeQuote": "- **Development:** The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.\n- **Endpoint:** The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "origin": "Requires paired or operator attribution"
+    }
+  ]
+}

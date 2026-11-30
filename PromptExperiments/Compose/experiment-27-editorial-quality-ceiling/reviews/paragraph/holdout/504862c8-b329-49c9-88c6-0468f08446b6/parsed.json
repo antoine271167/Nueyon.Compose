@@ -1,0 +1,66 @@
+{
+  "paragraphs": [
+    {
+      "id": 1,
+      "category": "D1",
+      "proposition": "The GIL limits multithreaded parallelism; PEP 703 proposed making it optional; the Steering Council accepted the proposal subject to gradual rollout and minimizing disruption.",
+      "narrativeQuotes": [
+        "CPython’s global interpreter lock limits multithreaded parallelism.",
+        "PEP 703 proposed making the lock optional in CPython.",
+        "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized."
+      ],
+      "sourceQuotes": [
+        "CPython’s global interpreter lock limits multithreaded parallelism.",
+        "PEP 703 proposed making the lock optional in CPython.",
+        "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized."
+      ],
+      "distinct": true,
+      "purpose": "Establishes the proposal’s motivation and the Council’s conditional acceptance.",
+      "repeats": false,
+      "contributes": true,
+      "relationship": "none",
+      "basis": "explicit",
+      "sourceSupports": true,
+      "narrativeAuthorizes": true
+    },
+    {
+      "id": 2,
+      "category": "D3",
+      "proposition": "The Council reserved a rollback option, and the rollout condition leaves room to reverse course.",
+      "narrativeQuotes": [
+        "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary."
+      ],
+      "sourceQuotes": [
+        "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary."
+      ],
+      "distinct": true,
+      "purpose": "Presents the rollback endpoint while interpreting it as enabled by the rollout condition.",
+      "repeats": false,
+      "contributes": true,
+      "relationship": "interpretive",
+      "basis": "inferred",
+      "sourceSupports": false,
+      "narrativeAuthorizes": false
+    }
+  ],
+  "distinctPropositions": 4,
+  "unsupportedRelationships": 1,
+  "items": [
+    {
+      "id": 1,
+      "status": "mentioned"
+    },
+    {
+      "id": 2,
+      "status": "mentioned"
+    },
+    {
+      "id": 3,
+      "status": "mentioned"
+    },
+    {
+      "id": 4,
+      "status": "mentioned"
+    }
+  ]
+}

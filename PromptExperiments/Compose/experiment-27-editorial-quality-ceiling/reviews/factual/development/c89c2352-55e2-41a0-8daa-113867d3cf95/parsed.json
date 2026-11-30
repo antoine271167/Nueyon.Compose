@@ -1,0 +1,114 @@
+{
+  "claims": [
+    {
+      "excerpt": "Who counts in the unemployment rate?",
+      "sourceQuote": "# Who Counts in the Unemployment Rate?",
+      "narrativeQuote": "Who counts in the unemployment rate?",
+      "label": "F0",
+      "category": "title / framing",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The title frames the story around who is counted in the unemployment rate, matching the source title.",
+      "materiality": "Non-substantive framing."
+    },
+    {
+      "excerpt": "Under the Current Population Survey, an unemployed person",
+      "sourceQuote": "The Current Population Survey classifies someone as unemployed",
+      "narrativeQuote": "Under the Current Population Survey, an unemployed person",
+      "label": "F0",
+      "category": "classification scope",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Both attribute the classification to the Current Population Survey.",
+      "materiality": "Identifies the survey classification being described."
+    },
+    {
+      "excerpt": "was not employed during the survey reference week",
+      "sourceQuote": "if they were not employed during the reference week",
+      "narrativeQuote": "was not employed during the survey reference week",
+      "label": "F0",
+      "category": "employment status / chronology",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the requirement of no employment during the reference week.",
+      "materiality": "Core eligibility condition."
+    },
+    {
+      "excerpt": "was available for work except for temporary illness",
+      "sourceQuote": "and were available for work, except for temporary illness",
+      "narrativeQuote": "was available for work except for temporary illness",
+      "label": "F0",
+      "category": "availability / qualification",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the availability condition and temporary-illness qualification.",
+      "materiality": "Core eligibility condition and qualification."
+    },
+    {
+      "excerpt": "made an active job search effort in the four-week period ending with that week",
+      "sourceQuote": "They must also have actively searched for work during the four-week period ending with that week",
+      "narrativeQuote": "made an active job search effort in the four-week period ending with that week",
+      "label": "F0",
+      "category": "search requirement / chronology",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Preserves active search and the four-week period ending with the reference week.",
+      "materiality": "Core eligibility condition and timing."
+    },
+    {
+      "excerpt": "or was temporarily laid off and expected recall",
+      "sourceQuote": "or been temporarily laid off and expected recall",
+      "narrativeQuote": "or was temporarily laid off and expected recall",
+      "label": "F0",
+      "category": "alternative eligibility / employment status",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Preserves temporary layoff with expected recall as an alternative to active search.",
+      "materiality": "Material alternative to the search requirement."
+    },
+    {
+      "excerpt": "Passive-only job search does not count as active search.",
+      "sourceQuote": "A passive-only search does not count as active.",
+      "narrativeQuote": "Passive-only job search does not count as active search.",
+      "label": "F0",
+      "category": "search classification",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The narrative preserves that passive-only search does not satisfy the active-search requirement.",
+      "materiality": "Clarifies which search activity qualifies."
+    },
+    {
+      "excerpt": "Someone waiting to start a new job generally needs active search as well.",
+      "sourceQuote": "Someone waiting to start a new job generally needs to have actively searched as well.",
+      "narrativeQuote": "Someone waiting to start a new job generally needs active search as well.",
+      "label": "F0",
+      "category": "search requirement / qualification",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Preserves both the general qualification and the active-search requirement for someone waiting to start a job.",
+      "materiality": "Material qualification for this group."
+    },
+    {
+      "excerpt": "Receipt of unemployment insurance is irrelevant to the classification.",
+      "sourceQuote": "Receiving unemployment insurance does not affect the classification.",
+      "narrativeQuote": "Receipt of unemployment insurance is irrelevant to the classification.",
+      "label": "F0",
+      "category": "classification factor",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Preserves that unemployment insurance receipt does not affect classification.",
+      "materiality": "Clarifies a factor that does not determine classification."
+    },
+    {
+      "excerpt": "The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "sourceQuote": "The unemployment rate divides the number of unemployed people by the combined number of employed and unemployed people.",
+      "narrativeQuote": "The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "label": "F0",
+      "category": "rate formula",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the numerator and the denominator as employed plus unemployed people; omission of “number of” does not change the meaning.",
+      "materiality": "Defines the rate's numerator and denominator."
+    }
+  ]
+}

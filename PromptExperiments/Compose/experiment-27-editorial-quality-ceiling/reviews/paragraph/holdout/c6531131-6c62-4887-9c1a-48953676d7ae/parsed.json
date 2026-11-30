@@ -1,0 +1,60 @@
+{
+  "paragraphs": [
+    {
+      "id": 1,
+      "category": "D2",
+      "proposition": "The global interpreter lock limits multithreaded parallelism; PEP 703 proposed making it optional.",
+      "narrativeQuotes": [
+        "**Context:** CPython’s global interpreter lock limits multithreaded parallelism.",
+        "**Development:** PEP 703 proposed making the lock optional in CPython."
+      ],
+      "sourceQuotes": [],
+      "distinct": true,
+      "purpose": "Establishes the problem and the proposed change.",
+      "repeats": false,
+      "contributes": true,
+      "relationship": "none",
+      "basis": "explicit",
+      "sourceSupports": true,
+      "narrativeAuthorizes": true
+    },
+    {
+      "id": 2,
+      "category": "D2",
+      "proposition": "The Steering Council accepted the proposal subject to gradual rollout and minimized disruption, while retaining the option to roll back disruptive changes or the entire proposal.",
+      "narrativeQuotes": [
+        "**Development:** The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+        "**Endpoint:** The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary."
+      ],
+      "sourceQuotes": [],
+      "distinct": true,
+      "purpose": "Explains the acceptance condition and the Council’s rollback safeguard.",
+      "repeats": false,
+      "contributes": true,
+      "relationship": "none",
+      "basis": "explicit",
+      "sourceSupports": true,
+      "narrativeAuthorizes": true
+    }
+  ],
+  "distinctPropositions": 4,
+  "unsupportedRelationships": 0,
+  "items": [
+    {
+      "id": 1,
+      "status": "developed"
+    },
+    {
+      "id": 2,
+      "status": "developed"
+    },
+    {
+      "id": 3,
+      "status": "developed"
+    },
+    {
+      "id": 4,
+      "status": "developed"
+    }
+  ]
+}

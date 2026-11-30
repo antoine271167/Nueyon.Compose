@@ -1,0 +1,103 @@
+{
+  "claims": [
+    {
+      "excerpt": "A job search counts only if it is active—or the person is temporarily laid off and expects to be recalled.",
+      "sourceQuote": "an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall.",
+      "narrativeQuote": "made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall.",
+      "label": "F0",
+      "category": "active-search requirement and layoff exception",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the active-search condition and temporary-layoff-with-expected-recall exception.",
+      "materiality": "Material eligibility condition; no discrepancy."
+    },
+    {
+      "excerpt": "Under the Current Population Survey, someone who was not employed during the reference week generally had to be available for work, except for temporary illness",
+      "sourceQuote": "an unemployed person was not employed during the survey reference week, was available for work except for temporary illness",
+      "narrativeQuote": "an unemployed person was not employed during the survey reference week, was available for work except for temporary illness",
+      "label": "F0",
+      "category": "reference week and availability",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Faithfully states the reference-week employment and availability conditions, including the temporary-illness qualification.",
+      "materiality": "Material classification conditions; no discrepancy."
+    },
+    {
+      "excerpt": "and to have actively searched for a job during the four weeks ending with that week.",
+      "sourceQuote": "made an active job search effort in the four-week period ending with that week",
+      "narrativeQuote": "made an active job search effort in the four-week period ending with that week",
+      "label": "F0",
+      "category": "active-search period",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the active-search requirement and its four-week period; the layoff exception is stated separately in the content.",
+      "materiality": "Material classification condition; no discrepancy."
+    },
+    {
+      "excerpt": "Passive-only search does not meet that test.",
+      "sourceQuote": "Passive-only job search does not count as active search.",
+      "narrativeQuote": "Passive-only job search does not count as active search.",
+      "label": "F0",
+      "category": "passive search",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "“That test” refers to the immediately preceding active-search requirement, consistent with the source and Narrative.",
+      "materiality": "Material qualification; no discrepancy."
+    },
+    {
+      "excerpt": "There is a related qualification for people waiting to start a new job: they generally need to have actively searched as well.",
+      "sourceQuote": "Someone waiting to start a new job generally needs active search as well.",
+      "narrativeQuote": "Someone waiting to start a new job generally needs active search as well.",
+      "label": "F0",
+      "category": "waiting to start a job",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the qualification and its general, rather than absolute, scope.",
+      "materiality": "Material qualification; no discrepancy."
+    },
+    {
+      "excerpt": "Temporary layoff with an expected recall is the stated exception to the active-search requirement.",
+      "sourceQuote": "or was temporarily laid off and expected recall.",
+      "narrativeQuote": "or was temporarily laid off and expected recall.",
+      "label": "F0",
+      "category": "active-search exception",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Faithfully identifies the temporary-layoff and expected-recall exception.",
+      "materiality": "Material exception; no discrepancy."
+    },
+    {
+      "excerpt": "Receiving unemployment insurance, by contrast, does not determine whether someone is classified as unemployed.",
+      "sourceQuote": "Receipt of unemployment insurance is irrelevant to the classification.",
+      "narrativeQuote": "Receipt of unemployment insurance is irrelevant to the classification.",
+      "label": "F0",
+      "category": "unemployment insurance",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "“Does not determine” accurately conveys that receipt is irrelevant to the classification.",
+      "materiality": "Material classification relationship; no discrepancy."
+    },
+    {
+      "excerpt": "The unemployment rate uses that classification: it divides the number of unemployed people by the combined number of employed and unemployed people.",
+      "sourceQuote": "The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "narrativeQuote": "The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "label": "F0",
+      "category": "rate formula and classification relationship",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The numerator and denominator match; “uses that classification” accurately links the preceding definition to the rate formula.",
+      "materiality": "Material formula and relationship; no discrepancy."
+    },
+    {
+      "excerpt": "Who counts in the unemployment rate?",
+      "sourceQuote": "The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "narrativeQuote": "Who counts in the unemployment rate?",
+      "label": "F0",
+      "category": "title framing",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The title frames the classification criteria covered by the content and does not add a conflicting factual claim.",
+      "materiality": "Framing only; no discrepancy."
+    }
+  ]
+}

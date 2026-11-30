@@ -1,0 +1,114 @@
+{
+  "claims": [
+    {
+      "excerpt": "Why a Python Extension Can Change the Runtime Mode",
+      "sourceQuote": "importing one without that declaration warns and enables the GIL.",
+      "narrativeQuote": "Why a Python extension can change the runtime mode",
+      "label": "F0",
+      "category": "title; causal relationship",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The title’s implication that an extension can change runtime mode is supported by the described import enabling the GIL.",
+      "materiality": "Material framing of the story."
+    },
+    {
+      "excerpt": "CPython 3.13 introduced experimental free threading: a configuration that can run with the global interpreter lock (GIL) disabled.",
+      "sourceQuote": "CPython 3.13 introduced experimental free threading, a configuration that can run with the global interpreter lock disabled.",
+      "narrativeQuote": "CPython 3.13 introduced experimental free threading, a configuration that can run with the global interpreter lock disabled.",
+      "label": "F0",
+      "category": "chronology; configuration",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the version, experimental status, and qualified description of free threading.",
+      "materiality": "Material context."
+    },
+    {
+      "excerpt": "importing an extension that has not explicitly declared support for this mode warns",
+      "sourceQuote": "importing one without that declaration warns",
+      "narrativeQuote": "importing one without that declaration warns",
+      "label": "F0",
+      "category": "actor; condition; behavior",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Preserves that the warning occurs on import when the extension lacks the support declaration.",
+      "materiality": "Material behavior and condition."
+    },
+    {
+      "excerpt": "and enables the GIL.",
+      "sourceQuote": "and enables the GIL.",
+      "narrativeQuote": "and enables the GIL.",
+      "label": "F0",
+      "category": "causality; runtime behavior",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the stated effect of importing an extension without the declaration.",
+      "materiality": "Material runtime effect."
+    },
+    {
+      "excerpt": "That declaration is not the same as making the extension’s code thread-safe.",
+      "sourceQuote": "",
+      "narrativeQuote": "a support declaration is distinct from the work of making code thread-safe.",
+      "label": "U",
+      "category": "scope; thread safety",
+      "origin": "unresolved",
+      "boundaryDeviation": false,
+      "explanation": "The Narrative makes this distinction, but the original evidence contains no matching passage to verify it.",
+      "materiality": "Material distinction about what the declaration establishes."
+    },
+    {
+      "excerpt": "It indicates support for the configuration;",
+      "sourceQuote": "An extension must explicitly indicate that it supports this mode;",
+      "narrativeQuote": "An extension must explicitly indicate that it supports this mode",
+      "label": "F0",
+      "category": "meaning of declaration",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Restates the declaration as indicating support for the mode.",
+      "materiality": "Material clarification."
+    },
+    {
+      "excerpt": "thread safety is separate work.",
+      "sourceQuote": "",
+      "narrativeQuote": "the work of making code thread-safe.",
+      "label": "U",
+      "category": "thread safety",
+      "origin": "unresolved",
+      "boundaryDeviation": false,
+      "explanation": "The Narrative characterizes thread safety as separate work, but the original evidence contains no matching passage to verify this claim.",
+      "materiality": "Material qualification of the declaration’s scope."
+    },
+    {
+      "excerpt": "The declaration mechanism depends on whether an extension uses multi-phase or single-phase initialization.",
+      "sourceQuote": "The mechanism differs between extensions using multi-phase and single-phase initialization.",
+      "narrativeQuote": "The mechanism differs between extensions using multi-phase and single-phase initialization.",
+      "label": "F0",
+      "category": "initialization mechanism",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "“Depends on whether” preserves the stated difference between the two initialization types.",
+      "materiality": "Material implementation detail."
+    },
+    {
+      "excerpt": "On Windows, the compiler does not automatically receive the `Py_GIL_DISABLED` macro for extension builds.",
+      "sourceQuote": "On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds;",
+      "narrativeQuote": "On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds;",
+      "label": "F0",
+      "category": "platform; build configuration",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the Windows scope, macro, and extension-build qualification.",
+      "materiality": "Material platform-specific detail."
+    },
+    {
+      "excerpt": "To check the configuration, use `sysconfig`.",
+      "sourceQuote": "the configuration can be checked via sysconfig.",
+      "narrativeQuote": "the configuration can be checked via sysconfig.",
+      "label": "F0",
+      "category": "verification method",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the stated method for checking the configuration.",
+      "materiality": "Material practical detail."
+    }
+  ]
+}

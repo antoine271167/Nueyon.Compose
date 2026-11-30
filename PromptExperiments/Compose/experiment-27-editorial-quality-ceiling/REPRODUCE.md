@@ -1,0 +1,3 @@
+# Reproduce
+
+Build and test `src/Nueyon.Compose.slnx` at the recorded production commit. Use Node 22, .NET SDK 10.0.404, production OpenAI configuration, and authenticated GitHub Copilot tooling with `gpt-6-luna`. `EXP27_COPILOT_LOADER` can locate the Copilot npm loader. Preserve frozen file bytes. Run `node run.cjs verify` from this experiment directory. In an isolated checkout with empty outputs and reviews, invoke `node run.cjs generate development`, `node run.cjs review development`, then the corresponding `holdout` commands after checking development. Each invocation may consume model capacity. Review and adjudicate re-sampled outputs independently. Archived attempts are never overwritten.

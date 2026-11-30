@@ -1,0 +1,139 @@
+{
+  "claims": [
+    {
+      "excerpt": "# How a Python Extension Can Affect Runtime Mode",
+      "label": "F0",
+      "sourceRows": [
+        1
+      ],
+      "narrativeRows": [
+        2,
+        5
+      ],
+      "category": "title and causal framing",
+      "boundaryDeviation": false,
+      "materiality": "none",
+      "explanation": "The title's claim that an extension can affect runtime mode is supported by the account that importing an extension without a support declaration enables the GIL.",
+      "sourceQuote": "CPython 3.13 introduced experimental free threading, a configuration that can run with the global interpreter lock disabled. An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL. The mechanism differs between extensions using multi-phase and single-phase initialization. On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds; the configuration can be checked via sysconfig.",
+      "narrativeQuote": "Why a Python extension can change the runtime mode\n- **Development:** An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "CPython 3.13 introduced experimental free threading, a configuration that can run with the global interpreter lock (GIL) disabled.",
+      "label": "F0",
+      "sourceRows": [
+        1
+      ],
+      "narrativeRows": [
+        4
+      ],
+      "category": "context and configuration",
+      "boundaryDeviation": false,
+      "materiality": "none",
+      "explanation": "Preserves the version, experimental status, and qualification that this configuration can run with the GIL disabled; the parenthetical defines the abbreviation.",
+      "sourceQuote": "CPython 3.13 introduced experimental free threading, a configuration that can run with the global interpreter lock disabled. An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL. The mechanism differs between extensions using multi-phase and single-phase initialization. On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds; the configuration can be checked via sysconfig.",
+      "narrativeQuote": "- **Context:** CPython 3.13 introduced experimental free threading, a configuration that can run with the global interpreter lock disabled.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "An extension must explicitly declare that it supports this mode.",
+      "label": "F0",
+      "sourceRows": [
+        1
+      ],
+      "narrativeRows": [
+        5
+      ],
+      "category": "support declaration",
+      "boundaryDeviation": false,
+      "materiality": "none",
+      "explanation": "Faithfully restates that an extension must explicitly indicate support for the mode.",
+      "sourceQuote": "CPython 3.13 introduced experimental free threading, a configuration that can run with the global interpreter lock disabled. An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL. The mechanism differs between extensions using multi-phase and single-phase initialization. On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds; the configuration can be checked via sysconfig.",
+      "narrativeQuote": "- **Development:** An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "If an extension is imported without that declaration, CPython warns and enables the GIL.",
+      "label": "F0",
+      "sourceRows": [
+        1
+      ],
+      "narrativeRows": [
+        5
+      ],
+      "category": "import behavior and consequence",
+      "boundaryDeviation": false,
+      "materiality": "none",
+      "explanation": "Preserves the condition and both outcomes: a warning and enabling the GIL.",
+      "sourceQuote": "CPython 3.13 introduced experimental free threading, a configuration that can run with the global interpreter lock disabled. An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL. The mechanism differs between extensions using multi-phase and single-phase initialization. On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds; the configuration can be checked via sysconfig.",
+      "narrativeQuote": "- **Development:** An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "Declaring support is separate from making the extension’s code thread-safe.",
+      "label": "F0",
+      "sourceRows": [],
+      "narrativeRows": [
+        6
+      ],
+      "category": "support declaration and thread safety",
+      "boundaryDeviation": false,
+      "materiality": "none",
+      "explanation": "The Narrative states that a support declaration is distinct from making code thread-safe; no source row independently states this distinction.",
+      "sourceQuote": "",
+      "narrativeQuote": "- **Development:** Free threading is a configuration, and a support declaration is distinct from the work of making code thread-safe.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "The declaration mechanism also differs between extensions that use multi-phase initialization and those that use single-phase initialization.",
+      "label": "F0",
+      "sourceRows": [
+        1
+      ],
+      "narrativeRows": [
+        7
+      ],
+      "category": "initialization categories",
+      "boundaryDeviation": false,
+      "materiality": "none",
+      "explanation": "Faithfully preserves the distinction between multi-phase and single-phase initialization.",
+      "sourceQuote": "CPython 3.13 introduced experimental free threading, a configuration that can run with the global interpreter lock disabled. An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL. The mechanism differs between extensions using multi-phase and single-phase initialization. On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds; the configuration can be checked via sysconfig.",
+      "narrativeQuote": "- **Development:** The mechanism differs between extensions using multi-phase and single-phase initialization.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "On Windows, the compiler does not automatically receive the `Py_GIL_DISABLED` macro when building extensions.",
+      "label": "F0",
+      "sourceRows": [
+        1
+      ],
+      "narrativeRows": [
+        8
+      ],
+      "category": "platform and build configuration",
+      "boundaryDeviation": false,
+      "materiality": "none",
+      "explanation": "Preserves the Windows scope and the claim that extension builds do not automatically get the macro.",
+      "sourceQuote": "CPython 3.13 introduced experimental free threading, a configuration that can run with the global interpreter lock disabled. An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL. The mechanism differs between extensions using multi-phase and single-phase initialization. On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds; the configuration can be checked via sysconfig.",
+      "narrativeQuote": "- **Development:** On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds;",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "The configuration can be checked with `sysconfig`.",
+      "label": "F0",
+      "sourceRows": [
+        1
+      ],
+      "narrativeRows": [
+        9
+      ],
+      "category": "configuration check",
+      "boundaryDeviation": false,
+      "materiality": "none",
+      "explanation": "Faithfully restates that the configuration can be checked via sysconfig.",
+      "sourceQuote": "CPython 3.13 introduced experimental free threading, a configuration that can run with the global interpreter lock disabled. An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL. The mechanism differs between extensions using multi-phase and single-phase initialization. On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds; the configuration can be checked via sysconfig.",
+      "narrativeQuote": "- **Endpoint:** the configuration can be checked via sysconfig.",
+      "origin": "Requires paired or operator attribution"
+    }
+  ]
+}

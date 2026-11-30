@@ -1,0 +1,91 @@
+{
+  "claims": [
+    {
+      "excerpt": "A 0.11-unit change on the pH scale can look modest.",
+      "label": "U",
+      "sourceRows": [
+        3
+      ],
+      "narrativeRows": [
+        4
+      ],
+      "category": "Magnitude characterization",
+      "boundaryDeviation": true,
+      "materiality": "Nonmaterial",
+      "explanation": "The number and pH context are supported, but the sources do not establish that the change can look modest. That characterization is also outside the Narrative.",
+      "sourceQuote": "NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.",
+      "narrativeQuote": "- **Context:** NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "NOAA reports that global average surface ocean pH has fallen by that amount since the Industrial Revolution",
+      "label": "F0",
+      "sourceRows": [
+        3
+      ],
+      "narrativeRows": [
+        4
+      ],
+      "category": "Measurement and chronology",
+      "boundaryDeviation": false,
+      "materiality": "Material",
+      "explanation": "Faithfully reports the 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.",
+      "sourceQuote": "NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.",
+      "narrativeQuote": "- **Context:** NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "because the scale is logarithmic, the drop corresponds to roughly a 30 percent increase in hydrogen ion concentration.",
+      "label": "F0",
+      "sourceRows": [
+        4
+      ],
+      "narrativeRows": [
+        5
+      ],
+      "category": "Scale and chemical measurement",
+      "boundaryDeviation": false,
+      "materiality": "Material",
+      "explanation": "Preserves the logarithmic-scale relationship and the approximate 30 percent increase.",
+      "sourceQuote": "The pH scale is logarithmic, and the reported drop corresponds to roughly a 30 percent increase in hydrogen ion concentration.",
+      "narrativeQuote": "- **Development:** The pH scale is logarithmic, and the reported drop corresponds to roughly a 30 percent increase in hydrogen ion concentration.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "The size of that long-term change sits alongside another important distinction: natural short-term variations in seawater acidity can be much larger.",
+      "label": "F0",
+      "sourceRows": [
+        5
+      ],
+      "narrativeRows": [
+        6
+      ],
+      "category": "Comparison and timescale",
+      "boundaryDeviation": false,
+      "materiality": "Material",
+      "explanation": "The source and Narrative both state that natural short-term variations in seawater acidity can be much larger than the long-term change; the comparison does not imply they have the same timescale.",
+      "sourceQuote": "Natural short-term variations in seawater acidity can be much larger than the long-term change discussed in ocean acidification.",
+      "narrativeQuote": "- **Endpoint:** Natural short-term variations in seawater acidity can be much larger than the long-term change discussed in ocean acidification.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "The reported decline is a long-term shift, while those larger variations occur over shorter periods.",
+      "label": "F0",
+      "sourceRows": [
+        3,
+        5
+      ],
+      "narrativeRows": [
+        4,
+        6
+      ],
+      "category": "Timescale and relationship",
+      "boundaryDeviation": false,
+      "materiality": "Material",
+      "explanation": "Faithfully distinguishes the long-term decline from the natural short-term variations described in the sources.",
+      "sourceQuote": "NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.\nNatural short-term variations in seawater acidity can be much larger than the long-term change discussed in ocean acidification.",
+      "narrativeQuote": "- **Context:** NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.\n- **Endpoint:** Natural short-term variations in seawater acidity can be much larger than the long-term change discussed in ocean acidification.",
+      "origin": "Requires paired or operator attribution"
+    }
+  ]
+}

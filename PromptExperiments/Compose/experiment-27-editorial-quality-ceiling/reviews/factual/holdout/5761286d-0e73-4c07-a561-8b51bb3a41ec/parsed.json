@@ -1,0 +1,59 @@
+{
+  "claims": [
+    {
+      "excerpt": "CPython’s Optional Global Interpreter Lock",
+      "sourceQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "narrativeQuote": "- **Development:** PEP 703 proposed making the lock optional in CPython.",
+      "label": "F2",
+      "category": "title/status",
+      "origin": "independent Compose error",
+      "boundaryDeviation": true,
+      "explanation": "The title presents an optional CPython lock as an established state, while both source and Narrative describe optionality as a proposal.",
+      "materiality": "Materially drops the proposal status and overstates what had been established."
+    },
+    {
+      "excerpt": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "sourceQuote": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "narrativeQuote": "- **Context:** CPython’s global interpreter lock limits multithreaded parallelism.",
+      "label": "F0",
+      "category": "technical context",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The claim matches both the source and Narrative.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "PEP 703 proposed making the lock optional in CPython.",
+      "sourceQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "narrativeQuote": "- **Development:** PEP 703 proposed making the lock optional in CPython.",
+      "label": "F0",
+      "category": "proposal",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The proposal and its scope are preserved.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "The Steering Council accepted the proposal on the condition that its rollout be gradual and disruption minimized.",
+      "sourceQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "narrativeQuote": "- **Development:** The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "label": "F0",
+      "category": "decision and condition",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "Acceptance and both parts of the condition are preserved.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "The Council also reserved the option to roll back disruptive changes, including the entire proposal if necessary.",
+      "sourceQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "narrativeQuote": "- **Endpoint:** The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "label": "F0",
+      "category": "rollback authority",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The rollback option, its scope, and the contingency are preserved.",
+      "materiality": "None."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "claims": [
+    {
+      "excerpt": "cpython free threading",
+      "sourceQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "narrativeQuote": "cpython free threading",
+      "label": "F0",
+      "category": "title/topic",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The title accurately characterizes the story about making CPython’s lock optional.",
+      "materiality": "Nonmaterial framing."
+    },
+    {
+      "excerpt": "CPython’s global interpreter lock limits parallelism in multithreaded programs.",
+      "sourceQuote": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "narrativeQuote": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "label": "F0",
+      "category": "technical context",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The wording preserves the stated limitation.",
+      "materiality": "Material context, faithfully represented."
+    },
+    {
+      "excerpt": "PEP 703 proposed making that lock optional",
+      "sourceQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "narrativeQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "label": "F0",
+      "category": "proposal",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Accurately states the proposal; “that lock” refers to the global interpreter lock.",
+      "materiality": "Material development, faithfully represented."
+    },
+    {
+      "excerpt": "the Steering Council’s acceptance came with a condition: rollout should be gradual and disruption minimized.",
+      "sourceQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "narrativeQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "label": "F0",
+      "category": "decision and condition",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the actor, acceptance, and condition.",
+      "materiality": "Material development, faithfully represented."
+    },
+    {
+      "excerpt": "That condition leaves room to reverse course.",
+      "sourceQuote": "",
+      "narrativeQuote": "",
+      "label": "F2",
+      "category": "causality/relationship",
+      "origin": "unsupported Compose relationship",
+      "boundaryDeviation": true,
+      "explanation": "The sources state the rollout condition and separately state that rollback was reserved; neither says the condition itself leaves room for reversal. Empty quotes because no passage establishes this link.",
+      "materiality": "Adds an unsupported relationship between the rollout condition and the rollback option."
+    },
+    {
+      "excerpt": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "sourceQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "narrativeQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "label": "F0",
+      "category": "rollback option",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Accurately preserves the Council’s reserved option and its stated scope.",
+      "materiality": "Material endpoint, faithfully represented."
+    },
+    {
+      "excerpt": "The plan, then, pairs an optional lock with a cautious rollout",
+      "sourceQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "narrativeQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "label": "F0",
+      "category": "synthesis/relationship",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The accepted proposal is the one to make the lock optional, and its acceptance carries the stated rollout condition; “cautious” summarizes that condition.",
+      "materiality": "Faithful synthesis of the proposal and its condition."
+    },
+    {
+      "excerpt": "keeps rollback on the table.",
+      "sourceQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "narrativeQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "label": "F0",
+      "category": "rollback option",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "“Keeps rollback on the table” faithfully paraphrases the reserved option.",
+      "materiality": "Material endpoint, faithfully represented."
+    }
+  ]
+}

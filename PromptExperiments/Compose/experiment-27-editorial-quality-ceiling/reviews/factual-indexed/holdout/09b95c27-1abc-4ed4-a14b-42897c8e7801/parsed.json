@@ -1,0 +1,98 @@
+{
+  "claims": [
+    {
+      "articleRow": 1,
+      "label": "F0",
+      "sourceRows": [
+        4
+      ],
+      "narrativeRows": [
+        5
+      ],
+      "category": "event/title",
+      "boundaryDeviation": false,
+      "materiality": "Nonmaterial",
+      "explanation": "The title's claim that Eagle separates from Columbia is supported by the narrative.",
+      "excerpt": "## Apollo 11: Eagle Separates from Columbia",
+      "sourceQuote": "On July 20 Neil Armstrong and Buzz Aldrin entered the lunar module Eagle and checked it before separating from Columbia.",
+      "narrativeQuote": "- **Development:** On July 20 Neil Armstrong and Buzz Aldrin entered the lunar module Eagle and checked it before separating from Columbia.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "articleRow": 2,
+      "label": "F0",
+      "sourceRows": [
+        3
+      ],
+      "narrativeRows": [
+        4
+      ],
+      "category": "chronology",
+      "boundaryDeviation": false,
+      "materiality": "Nonmaterial",
+      "explanation": "The lunar-orbit entry date matches both the source and narrative.",
+      "excerpt": "Apollo 11 entered lunar orbit on July 19, 1969.",
+      "sourceQuote": "Apollo 11 entered lunar orbit on July 19, 1969.",
+      "narrativeQuote": "- **Context:** Apollo 11 entered lunar orbit on July 19, 1969.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "articleRow": 3,
+      "label": "F0",
+      "sourceRows": [
+        3,
+        4
+      ],
+      "narrativeRows": [
+        4,
+        5
+      ],
+      "category": "chronology, actors, actions",
+      "boundaryDeviation": false,
+      "materiality": "Nonmaterial",
+      "explanation": "“The next day” follows from July 19 and July 20; the named astronauts, Eagle inspection, and separation match the supplied rows.",
+      "excerpt": "The next day, Neil Armstrong and Buzz Aldrin entered the lunar module Eagle and checked it before separating from Columbia.",
+      "sourceQuote": "Apollo 11 entered lunar orbit on July 19, 1969.\nOn July 20 Neil Armstrong and Buzz Aldrin entered the lunar module Eagle and checked it before separating from Columbia.",
+      "narrativeQuote": "- **Context:** Apollo 11 entered lunar orbit on July 19, 1969.\n- **Development:** On July 20 Neil Armstrong and Buzz Aldrin entered the lunar module Eagle and checked it before separating from Columbia.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "articleRow": 4,
+      "label": "U",
+      "sourceRows": [
+        5,
+        6
+      ],
+      "narrativeRows": [
+        6,
+        7
+      ],
+      "category": "actor, chronology, implied relationship",
+      "boundaryDeviation": true,
+      "materiality": "Potentially material",
+      "explanation": "Collins remaining in Columbia as Eagle descended and Eagle landing are each stated, but the article links Collins's remaining to both descent and landing. The supplied rows do not establish that he remained through the landing.",
+      "excerpt": "Michael Collins remained aboard Columbia in lunar orbit as Eagle descended and landed in the Sea of Tranquility.",
+      "sourceQuote": "Michael Collins remained in Columbia in lunar orbit as Eagle descended.\nEagle landed in the Sea of Tranquility.",
+      "narrativeQuote": "- **Development:** Michael Collins remained in Columbia in lunar orbit as Eagle descended.\n- **Development:** Eagle landed in the Sea of Tranquility.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "articleRow": 5,
+      "label": "F0",
+      "sourceRows": [
+        7
+      ],
+      "narrativeRows": [
+        8
+      ],
+      "category": "actors, actions, chronology",
+      "boundaryDeviation": false,
+      "materiality": "Nonmaterial",
+      "explanation": "The surface work, ascent-stage liftoff, and rendezvous with Columbia in lunar orbit match the supplied rows.",
+      "excerpt": "After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "sourceQuote": "After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "narrativeQuote": "- **Endpoint:** After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "origin": "Requires paired or operator attribution"
+    }
+  ]
+}

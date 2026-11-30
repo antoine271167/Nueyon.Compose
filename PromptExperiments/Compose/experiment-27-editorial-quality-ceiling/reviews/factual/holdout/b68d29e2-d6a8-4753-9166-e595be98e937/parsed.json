@@ -1,0 +1,92 @@
+{
+  "claims": [
+    {
+      "excerpt": "The CPython Steering Council accepted a proposal to make the global interpreter lock optional",
+      "sourceQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "narrativeQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "label": "F0",
+      "category": "proposal acceptance and optional lock",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Both sources support acceptance of the proposal to make the lock optional; the narrative gives the rollout condition separately.",
+      "materiality": "Core development"
+    },
+    {
+      "excerpt": "kept open the possibility of rolling back the entire proposal if its rollout proved disruptive",
+      "sourceQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "narrativeQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "label": "F1",
+      "category": "rollback option and condition",
+      "origin": "upstream ambiguity amplification",
+      "boundaryDeviation": false,
+      "explanation": "The rollback option and possibility of reversing the entire proposal are supported. “If its rollout proved disruptive” makes the trigger more specific than the sources’ “disruptive changes” and “if necessary.”",
+      "materiality": "Trigger specificity"
+    },
+    {
+      "excerpt": "cpython free threading",
+      "sourceQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "narrativeQuote": "cpython free threading",
+      "label": "F1",
+      "category": "title and topic framing",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The title frames the story as CPython free threading, while the evidence describes making the global interpreter lock optional; this is a related shorthand, not the source’s explicit terminology.",
+      "materiality": "Nonmaterial topic framing"
+    },
+    {
+      "excerpt": "The lock limits multithreaded parallelism in CPython",
+      "sourceQuote": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "narrativeQuote": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "label": "F0",
+      "category": "technical context",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The claim matches the source and narrative.",
+      "materiality": "Core context"
+    },
+    {
+      "excerpt": "PEP 703 proposed making it optional",
+      "sourceQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "narrativeQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "label": "F0",
+      "category": "proposal",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The claim matches the source and narrative.",
+      "materiality": "Core development"
+    },
+    {
+      "excerpt": "rollout should be gradual and disruption minimized",
+      "sourceQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "narrativeQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "label": "F0",
+      "category": "acceptance condition",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The condition is stated in both the source and narrative.",
+      "materiality": "Core condition"
+    },
+    {
+      "excerpt": "That condition leaves the proposal’s path deliberately cautious",
+      "sourceQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "narrativeQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "label": "F1",
+      "category": "evaluation and implication",
+      "origin": "unsupported Compose relationship",
+      "boundaryDeviation": true,
+      "explanation": "“Deliberately cautious” is a characterization not stated in the narrative or source; it is a reasonable but added inference from the rollout condition.",
+      "materiality": "Nonmaterial characterization"
+    },
+    {
+      "excerpt": "acceptance does not rule out reversing changes, up to and including the whole proposal",
+      "sourceQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "narrativeQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "label": "F0",
+      "category": "rollback implication",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The possibility of reversing changes, including the entire proposal, is explicitly supported by both sources.",
+      "materiality": "Core endpoint"
+    }
+  ]
+}

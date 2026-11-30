@@ -1,0 +1,72 @@
+[
+  [
+    "cpython-free-threading",
+    "moderate",
+    "https://peps.python.org/pep-0703/",
+    "Implementation vs rollout; avoid claims about current defaults.",
+    [
+      "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "PEP 703 proposed making the lock optional in CPython.",
+      "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary."
+    ]
+  ],
+  [
+    "nist-ai-rmf",
+    "constrained",
+    "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10",
+    "Voluntary framework; avoid implying impact or legal force.",
+    [
+      "NIST’s AI Risk Management Framework is a voluntary resource for organizations that design, develop, deploy or use AI systems.",
+      "Its purpose is to help manage AI risk and promote trustworthy and responsible development and use.",
+      "It is designed for different sectors and use cases rather than a single industry."
+    ]
+  ],
+  [
+    "apollo-11-separation",
+    "rich",
+    "https://www.nasa.gov/history/apollo-11-mission-overview/",
+    "Crew and spacecraft assignment; avoid inventing motives or times.",
+    [
+      "Apollo 11 entered lunar orbit on July 19, 1969.",
+      "On July 20 Neil Armstrong and Buzz Aldrin entered the lunar module Eagle and checked it before separating from Columbia.",
+      "Michael Collins remained in Columbia in lunar orbit as Eagle descended.",
+      "Eagle landed in the Sea of Tranquility.",
+      "After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit."
+    ]
+  ],
+  [
+    "ocean-ph",
+    "moderate",
+    "https://pmel.noaa.gov/co2/story/A%2Bprimer%2Bon%2BpH",
+    "Global long-term mean vs short-term local variability.",
+    [
+      "NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.",
+      "The pH scale is logarithmic, and the reported drop corresponds to roughly a 30 percent increase in hydrogen ion concentration.",
+      "Natural short-term variations in seawater acidity can be much larger than the long-term change discussed in ocean acidification."
+    ]
+  ],
+  [
+    "earthquake-magnitude",
+    "constrained",
+    "https://earthquake.usgs.gov/education/how_much_bigger.php",
+    "Measured amplitude vs radiated energy; avoid extrapolating damage.",
+    [
+      "A one-unit difference in earthquake magnitude corresponds to ten times the amplitude on a seismogram.",
+      "The same one-unit difference corresponds to approximately 32 times the energy according to a longstanding empirical relationship.",
+      "Amplitude and energy are different quantities even though both can be compared using the same change in magnitude."
+    ]
+  ],
+  [
+    "cern-web-release",
+    "rich",
+    "https://home.cern/science/computing/the-birth-of-the-web/",
+    "Distinguish public-domain decision from later license.",
+    [
+      "Tim Berners-Lee invented the World Wide Web at CERN in 1989 to meet a need for automated information sharing among scientists.",
+      "The first website was about the Web project and ran on Berners-Lee’s NeXT computer.",
+      "CERN placed the Web software in the public domain on April 30, 1993.",
+      "CERN later made a release available under an open license to improve dissemination."
+    ]
+  ]
+]

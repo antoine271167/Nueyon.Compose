@@ -1,0 +1,81 @@
+{
+  "claims": [
+    {
+      "excerpt": "NIST’s AI Risk Management Framework is voluntary",
+      "sourceQuote": "NIST’s AI Risk Management Framework is a voluntary resource",
+      "narrativeQuote": "NIST’s AI Risk Management Framework is a voluntary resource",
+      "label": "F0",
+      "category": "voluntary status",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Faithfully preserves the framework’s voluntary status.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "its intended audience spans the AI lifecycle: organizations that design, develop, deploy or use AI systems",
+      "sourceQuote": "organizations that design, develop, deploy or use AI systems",
+      "narrativeQuote": "organizations that design, develop, deploy or use AI systems",
+      "label": "F0",
+      "category": "intended audience and lifecycle roles",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The listed organizational roles support the lifecycle-spanning audience description.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "It offers a resource for managing AI risk",
+      "sourceQuote": "Its purpose is to help manage AI risk",
+      "narrativeQuote": "Its purpose is to help manage AI risk",
+      "label": "F0",
+      "category": "purpose",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "“Offers a resource” faithfully conveys the stated purpose of helping manage risk.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "promoting trustworthy, responsible development and use",
+      "sourceQuote": "promote trustworthy and responsible development and use",
+      "narrativeQuote": "promote trustworthy and responsible development and use",
+      "label": "F0",
+      "category": "purpose",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the stated aim; the changed conjunction does not alter meaning.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "The framework is not aimed at a single industry",
+      "sourceQuote": "It is designed for different sectors and use cases rather than a single industry",
+      "narrativeQuote": "rather than a single industry",
+      "label": "F0",
+      "category": "industry scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Faithfully states that the framework is not limited to one industry.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "It is designed to apply across different sectors and use cases",
+      "sourceQuote": "It is designed for different sectors and use cases",
+      "narrativeQuote": "It is designed for different sectors and use cases",
+      "label": "F0",
+      "category": "sector and use-case scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Faithfully preserves the stated cross-sector and cross-use-case scope.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "giving organizations in varied settings a shared resource for thinking about AI risk",
+      "sourceQuote": "It is designed to apply across different sectors and use cases",
+      "narrativeQuote": "It is designed for different sectors and use cases rather than a single industry",
+      "label": "F1",
+      "category": "shared-resource relationship",
+      "origin": "unsupported Compose relationship",
+      "boundaryDeviation": true,
+      "explanation": "The text adds that cross-sector applicability gives organizations a shared resource for thinking about risk; the Narrative states the scope but not this relationship. The added framing is consistent with the broader description but is not explicitly established there.",
+      "materiality": "Minor; it adds an implied characterization without changing the stated scope or purpose."
+    }
+  ]
+}

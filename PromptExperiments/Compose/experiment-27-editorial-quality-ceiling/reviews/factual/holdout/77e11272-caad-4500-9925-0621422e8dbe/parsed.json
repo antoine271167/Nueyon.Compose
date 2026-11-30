@@ -1,0 +1,70 @@
+{
+  "claims": [
+    {
+      "excerpt": "A Gradual Path to Optional Free Threading",
+      "sourceQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "narrativeQuote": "- **Development:** PEP 703 proposed making the lock optional in CPython.",
+      "label": "F0",
+      "category": "title and implied progression",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The title combines the optional-lock proposal with the stated gradual rollout condition; the narrative gives both in its development sequence.",
+      "materiality": "Frames the proposal’s gradual rollout as a path toward optional free threading."
+    },
+    {
+      "excerpt": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "sourceQuote": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "narrativeQuote": "- **Context:** CPython’s global interpreter lock limits multithreaded parallelism.",
+      "label": "F0",
+      "category": "background",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The claim matches the supplied evidence and narrative.",
+      "materiality": "Establishes the motivation for the proposal."
+    },
+    {
+      "excerpt": "PEP 703 proposed making the lock optional",
+      "sourceQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "narrativeQuote": "- **Development:** PEP 703 proposed making the lock optional in CPython.",
+      "label": "F0",
+      "category": "proposal",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The claim preserves the proposal’s substance; “the lock” refers to the global interpreter lock established in the preceding sentence.",
+      "materiality": "Identifies the proposal’s central change."
+    },
+    {
+      "excerpt": "the Steering Council accepted the proposal with a condition: rollout should be gradual and disruption minimized.",
+      "sourceQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "narrativeQuote": "- **Development:** The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "label": "F0",
+      "category": "decision and condition",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The decision and its condition match the supplied evidence and narrative.",
+      "materiality": "Reports the acceptance and the constraint on rollout."
+    },
+    {
+      "excerpt": "Acceptance did not rule out reversal.",
+      "sourceQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "narrativeQuote": "- **Endpoint:** The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "label": "F0",
+      "category": "implication",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "This is a supported inference from the Council’s expressly reserved rollback option.",
+      "materiality": "Clarifies that acceptance was not irrevocable."
+    },
+    {
+      "excerpt": "The Council reserved the option to roll back disruptive changes, including the entire proposal if necessary.",
+      "sourceQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "narrativeQuote": "- **Endpoint:** The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "label": "F0",
+      "category": "rollback authority",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The claim matches the supplied evidence and narrative, including the possibility of rolling back the entire proposal.",
+      "materiality": "States the scope of the reserved rollback option."
+    }
+  ]
+}

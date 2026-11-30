@@ -1,0 +1,92 @@
+{
+  "claims": [
+    {
+      "excerpt": "The energy boundary behind fusion ignition",
+      "sourceQuote": "",
+      "narrativeQuote": "The energy boundary behind fusion ignition",
+      "label": "F0",
+      "category": "title/framing",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The title matches the Narrative; the source has no title.",
+      "materiality": "Non-factual framing."
+    },
+    {
+      "excerpt": "On December 5, 2022, an experiment at Lawrence Livermore National Laboratory’s National Ignition Facility achieved fusion ignition.",
+      "sourceQuote": "On December 5, 2022, a Lawrence Livermore National Laboratory experiment at the National Ignition Facility achieved fusion ignition.",
+      "narrativeQuote": "On December 5, 2022, a Lawrence Livermore National Laboratory experiment at the National Ignition Facility achieved fusion ignition.",
+      "label": "F1",
+      "category": "actor/location relationship",
+      "origin": "unsupported Compose relationship",
+      "boundaryDeviation": true,
+      "explanation": "The source and Narrative place an LLNL experiment at NIF, but do not state that NIF is LLNL’s; the possessive adds an affiliation relationship.",
+      "materiality": "Minor relationship addition; the experiment, place, date, and result remain supported."
+    },
+    {
+      "excerpt": "On December 5, 2022, an experiment at Lawrence Livermore National Laboratory’s National Ignition Facility achieved fusion ignition.",
+      "sourceQuote": "On December 5, 2022, a Lawrence Livermore National Laboratory experiment at the National Ignition Facility achieved fusion ignition.",
+      "narrativeQuote": "On December 5, 2022, a Lawrence Livermore National Laboratory experiment at the National Ignition Facility achieved fusion ignition.",
+      "label": "F0",
+      "category": "chronology/achievement",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The date and achievement of fusion ignition are stated in both references.",
+      "materiality": "Material event claim; faithful."
+    },
+    {
+      "excerpt": "It delivered 2.05 megajoules of energy to its target",
+      "sourceQuote": "The experiment delivered 2.05 megajoules to the target",
+      "narrativeQuote": "The experiment delivered 2.05 megajoules to the target.",
+      "label": "F0",
+      "category": "quantity/unit/target",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The amount, unit, and target match; “of energy” makes explicit what megajoules measure.",
+      "materiality": "Material measurement; faithful."
+    },
+    {
+      "excerpt": "and generated 3.15 megajoules of fusion energy.",
+      "sourceQuote": "The experiment delivered 2.05 megajoules to the target and generated 3.15 megajoules of fusion energy.",
+      "narrativeQuote": "The experiment delivered 2.05 megajoules to the target and generated 3.15 megajoules of fusion energy.",
+      "label": "F0",
+      "category": "quantity/unit/energy type",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The amount, unit, and identification as fusion energy match.",
+      "materiality": "Material measurement; faithful."
+    },
+    {
+      "excerpt": "The result was presented as progress toward inertial fusion energy, not as the completion of practical energy production",
+      "sourceQuote": "The announcement treats the experiment as progress toward inertial fusion energy and notes the many scientific and technological developments still needed for practical energy production.",
+      "narrativeQuote": "The announcement treats the experiment as progress toward inertial fusion energy and notes the many scientific and technological developments still needed for practical energy production.",
+      "label": "F0",
+      "category": "scope/qualification",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "“Not as the completion” restates the stated progress and remaining requirements, rather than adding a separate claim.",
+      "materiality": "Material qualification; faithful."
+    },
+    {
+      "excerpt": "many scientific and technological developments are still needed.",
+      "sourceQuote": "The announcement treats the experiment as progress toward inertial fusion energy and notes the many scientific and technological developments still needed for practical energy production.",
+      "narrativeQuote": "The announcement treats the experiment as progress toward inertial fusion energy and notes the many scientific and technological developments still needed for practical energy production.",
+      "label": "F0",
+      "category": "qualification/future requirements",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The remaining scientific and technological developments are stated in both references.",
+      "materiality": "Material qualification; faithful."
+    },
+    {
+      "excerpt": "The U.S. Department of Energy announced the achievement on December 13.",
+      "sourceQuote": "DOE announced the achievement on December 13.",
+      "narrativeQuote": "DOE announced the achievement on December 13.",
+      "label": "F0",
+      "category": "actor/chronology",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The agency and announcement date match; expanding DOE to its full name does not change the claim.",
+      "materiality": "Material chronology; faithful."
+    }
+  ]
+}

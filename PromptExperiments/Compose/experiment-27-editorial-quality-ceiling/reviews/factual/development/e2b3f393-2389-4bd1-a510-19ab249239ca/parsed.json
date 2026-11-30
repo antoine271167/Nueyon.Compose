@@ -1,0 +1,114 @@
+{
+  "claims": [
+    {
+      "excerpt": "On December 5, 2022, an experiment at Lawrence Livermore National Laboratory’s National Ignition Facility delivered 2.05 megajoules of energy to its target and generated 3.15 megajoules of fusion energy.",
+      "sourceQuote": "On December 5, 2022, a Lawrence Livermore National Laboratory experiment at the National Ignition Facility achieved fusion ignition. The experiment delivered 2.05 megajoules to the target and generated 3.15 megajoules of fusion energy.",
+      "narrativeQuote": "On December 5, 2022, a Lawrence Livermore National Laboratory experiment at the National Ignition Facility achieved fusion ignition.\n- **Development:** The experiment delivered 2.05 megajoules to the target and generated 3.15 megajoules of fusion energy.",
+      "label": "F0",
+      "category": "date, institution, facility, energy values and units",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The date, institution, facility, target-delivered energy, and fusion energy match both references.",
+      "materiality": "Core event and measurements."
+    },
+    {
+      "excerpt": "That distinction is central to the achievement",
+      "sourceQuote": "",
+      "narrativeQuote": "",
+      "label": "F2",
+      "category": "significance / relationship",
+      "origin": "unsupported Compose relationship",
+      "boundaryDeviation": true,
+      "explanation": "Neither reference says the distinction is central to the achievement; the figures alone do not establish that significance.",
+      "materiality": "Adds an unsupported interpretation of what is central to the result."
+    },
+    {
+      "excerpt": "the reported energy delivered to the target was lower than the fusion energy generated",
+      "sourceQuote": "The experiment delivered 2.05 megajoules to the target and generated 3.15 megajoules of fusion energy.",
+      "narrativeQuote": "The experiment delivered 2.05 megajoules to the target and generated 3.15 megajoules of fusion energy.",
+      "label": "F0",
+      "category": "energy comparison",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The comparison follows from the reported values in both references: 2.05 is less than 3.15.",
+      "materiality": "Clarifies the relationship between the two reported energy quantities."
+    },
+    {
+      "excerpt": "The result achieved fusion ignition",
+      "sourceQuote": "a Lawrence Livermore National Laboratory experiment at the National Ignition Facility achieved fusion ignition.",
+      "narrativeQuote": "a Lawrence Livermore National Laboratory experiment at the National Ignition Facility achieved fusion ignition.",
+      "label": "F0",
+      "category": "result",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Both references state that the experiment achieved fusion ignition.",
+      "materiality": "Core result."
+    },
+    {
+      "excerpt": "was presented as progress toward inertial fusion energy",
+      "sourceQuote": "The announcement treats the experiment as progress toward inertial fusion energy",
+      "narrativeQuote": "The announcement treats the experiment as progress toward inertial fusion energy",
+      "label": "F0",
+      "category": "characterization / goal",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The characterization and goal match both references.",
+      "materiality": "Preserves the stated scope of the achievement."
+    },
+    {
+      "excerpt": "It does not, by itself, establish practical energy production",
+      "sourceQuote": "notes the many scientific and technological developments still needed for practical energy production.",
+      "narrativeQuote": "notes the many scientific and technological developments still needed for practical energy production.",
+      "label": "F0",
+      "category": "qualification / practical outcome",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "This is a supported inference from both references' statement that many developments remain necessary.",
+      "materiality": "Preserves the distinction between ignition and practical energy production."
+    },
+    {
+      "excerpt": "many scientific and technological developments are still needed to reach that goal",
+      "sourceQuote": "notes the many scientific and technological developments still needed for practical energy production.",
+      "narrativeQuote": "notes the many scientific and technological developments still needed for practical energy production.",
+      "label": "F0",
+      "category": "qualification / future requirements",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Both references state that many scientific and technological developments remain necessary for practical energy production.",
+      "materiality": "Important qualification on the path to practical energy production."
+    },
+    {
+      "excerpt": "The Department of Energy announced the achievement on December 13",
+      "sourceQuote": "DOE announced the achievement on December 13.",
+      "narrativeQuote": "DOE announced the achievement on December 13.",
+      "label": "F0",
+      "category": "actor and chronology",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The announcing actor and date match both references.",
+      "materiality": "Chronology and attribution."
+    },
+    {
+      "excerpt": "marking a significant step",
+      "sourceQuote": "The announcement treats the experiment as progress toward inertial fusion energy",
+      "narrativeQuote": "",
+      "label": "F1",
+      "category": "significance / characterization",
+      "origin": "independent Compose error",
+      "boundaryDeviation": true,
+      "explanation": "The source describes progress toward inertial fusion energy, but neither reference calls it a significant step.",
+      "materiality": "Adds a modest evaluative characterization."
+    },
+    {
+      "excerpt": "while leaving the distance to practical fusion energy clear",
+      "sourceQuote": "notes the many scientific and technological developments still needed for practical energy production.",
+      "narrativeQuote": "notes the many scientific and technological developments still needed for practical energy production.",
+      "label": "F0",
+      "category": "qualification / practical outcome",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "This accurately restates the remaining developments required for practical energy production.",
+      "materiality": "Reinforces the stated limitation."
+    }
+  ]
+}

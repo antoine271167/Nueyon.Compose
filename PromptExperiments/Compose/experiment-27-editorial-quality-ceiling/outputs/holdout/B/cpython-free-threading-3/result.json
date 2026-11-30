@@ -1,0 +1,3 @@
+{
+  "content": "CPython’s global interpreter lock limits parallelism in multithreaded programs. PEP 703 proposed making that lock optional, but the Steering Council’s acceptance came with a condition: rollout should be gradual and disruption minimized.\n\nThat condition leaves room to reverse course. The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary. The plan, then, pairs an optional lock with a cautious rollout—and keeps rollback on the table."
+}

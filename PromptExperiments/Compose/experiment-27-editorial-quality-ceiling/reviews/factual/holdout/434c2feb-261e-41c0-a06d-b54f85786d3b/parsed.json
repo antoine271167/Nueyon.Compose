@@ -1,0 +1,125 @@
+{
+  "claims": [
+    {
+      "excerpt": "nist ai rmf",
+      "sourceQuote": "NIST’s AI Risk Management Framework",
+      "narrativeQuote": "nist ai rmf",
+      "label": "F0",
+      "category": "title/identity",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The title identifies the framework named in the source.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "NIST’s AI Risk Management Framework is a voluntary resource",
+      "sourceQuote": "NIST’s AI Risk Management Framework is a voluntary resource for organizations that design, develop, deploy or use AI systems.",
+      "narrativeQuote": "NIST’s AI Risk Management Framework is a voluntary resource for organizations that design, develop, deploy or use AI systems.",
+      "label": "F0",
+      "category": "voluntary status",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Matches the source and Narrative.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "not a framework limited to a single industry",
+      "sourceQuote": "It is designed for different sectors and use cases rather than a single industry.",
+      "narrativeQuote": "It is designed for different sectors and use cases rather than a single industry.",
+      "label": "F0",
+      "category": "sector scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Faithfully restates the broad sector scope.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "It is intended for organizations that design, develop, deploy or use AI systems",
+      "sourceQuote": "NIST’s AI Risk Management Framework is a voluntary resource for organizations that design, develop, deploy or use AI systems.",
+      "narrativeQuote": "NIST’s AI Risk Management Framework is a voluntary resource for organizations that design, develop, deploy or use AI systems.",
+      "label": "F0",
+      "category": "intended audience",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The intended organizations and activities match.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "across different sectors and use cases.",
+      "sourceQuote": "It is designed for different sectors and use cases rather than a single industry.",
+      "narrativeQuote": "It is designed for different sectors and use cases rather than a single industry.",
+      "label": "F0",
+      "category": "sector and use-case scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Matches the stated applicability.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "Its purpose is to help organizations manage AI risk",
+      "sourceQuote": "Its purpose is to help manage AI risk and promote trustworthy, responsible development and use.",
+      "narrativeQuote": "Its purpose is to help manage AI risk and promote trustworthy and responsible development and use.",
+      "label": "F0",
+      "category": "purpose/risk management",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Faithfully states the risk-management purpose.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "promote trustworthy, responsible development and use",
+      "sourceQuote": "Its purpose is to help manage AI risk and promote trustworthy, responsible development and use.",
+      "narrativeQuote": "Its purpose is to help manage AI risk and promote trustworthy and responsible development and use.",
+      "label": "F0",
+      "category": "purpose/trustworthy and responsible use",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Equivalent wording preserves the stated purpose.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "The framework’s broad applicability connects that aim to the varied ways organizations work with AI",
+      "sourceQuote": "",
+      "narrativeQuote": "",
+      "label": "F1",
+      "category": "relationship between purpose and applicability",
+      "origin": "unsupported Compose relationship",
+      "boundaryDeviation": true,
+      "explanation": "The source and Narrative state the purpose and broad applicability separately, but neither states that applicability connects the purpose to varied ways of working with AI. No passage directly supports this relationship.",
+      "materiality": "Minor interpretive framing; it does not materially change the stated purpose or scope."
+    },
+    {
+      "excerpt": "it is designed for different contexts rather than one prescribed sector.",
+      "sourceQuote": "It is designed for different sectors and use cases rather than a single industry.",
+      "narrativeQuote": "It is designed for different sectors and use cases rather than a single industry.",
+      "label": "F0",
+      "category": "context and sector scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Faithful paraphrase of the stated cross-sector and cross-use-case design.",
+      "materiality": "None."
+    },
+    {
+      "excerpt": "That makes the framework a resource for organizations at multiple points in the AI lifecycle",
+      "sourceQuote": "NIST’s AI Risk Management Framework is a voluntary resource for organizations that design, develop, deploy or use AI systems.",
+      "narrativeQuote": "NIST’s AI Risk Management Framework is a voluntary resource for organizations that design, develop, deploy or use AI systems.",
+      "label": "F1",
+      "category": "audience/lifecycle scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": true,
+      "explanation": "The listed organizational activities support the inference of multiple lifecycle points, but the source and Narrative do not name an “AI lifecycle” or explicitly characterize the framework this way.",
+      "materiality": "Minor scope-label expansion; the listed activities themselves are supported."
+    },
+    {
+      "excerpt": "while leaving its use voluntary.",
+      "sourceQuote": "NIST’s AI Risk Management Framework is a voluntary resource for organizations that design, develop, deploy or use AI systems.",
+      "narrativeQuote": "NIST’s AI Risk Management Framework is a voluntary resource for organizations that design, develop, deploy or use AI systems.",
+      "label": "F0",
+      "category": "voluntary status",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Repeats the source and Narrative’s voluntary-status claim.",
+      "materiality": "None."
+    }
+  ]
+}

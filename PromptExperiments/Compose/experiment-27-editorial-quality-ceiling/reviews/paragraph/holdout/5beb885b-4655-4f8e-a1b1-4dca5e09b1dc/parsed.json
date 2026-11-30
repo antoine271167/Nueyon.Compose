@@ -1,0 +1,91 @@
+{
+  "paragraphs": [
+    {
+      "id": 1,
+      "category": "D2",
+      "proposition": "An extension's support declaration can affect whether CPython runs with the GIL enabled.",
+      "narrativeQuotes": [
+        "Why a Python extension can change the runtime mode",
+        "An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL."
+      ],
+      "sourceQuotes": [
+        "An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL."
+      ],
+      "distinct": true,
+      "purpose": "Connects an extension's declaration to the runtime mode.",
+      "repeats": false,
+      "contributes": true,
+      "relationship": "causal",
+      "basis": "inferred",
+      "sourceSupports": true,
+      "narrativeAuthorizes": true
+    },
+    {
+      "id": 2,
+      "category": "D2",
+      "proposition": "Declaring free-threading support does not make extension code thread-safe, and the declaration mechanism depends on initialization type.",
+      "narrativeQuotes": [
+        "Free threading is a configuration, and a support declaration is distinct from the work of making code thread-safe.",
+        "The mechanism differs between extensions using multi-phase and single-phase initialization."
+      ],
+      "sourceQuotes": [
+        "The mechanism differs between extensions using multi-phase and single-phase initialization."
+      ],
+      "distinct": true,
+      "purpose": "Clarifies the difference between enabling a runtime configuration and making code safe for concurrent execution, then notes an implementation distinction.",
+      "repeats": false,
+      "contributes": true,
+      "relationship": "comparative",
+      "basis": "explicit",
+      "sourceSupports": true,
+      "narrativeAuthorizes": true
+    },
+    {
+      "id": 3,
+      "category": "D1",
+      "proposition": "Windows extension builds do not automatically receive the Py_GIL_DISABLED macro, and sysconfig can be used to check the configuration.",
+      "narrativeQuotes": [
+        "On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds; the configuration can be checked via sysconfig."
+      ],
+      "sourceQuotes": [
+        "On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds; the configuration can be checked via sysconfig."
+      ],
+      "distinct": true,
+      "purpose": "Provides platform-specific build information and a way to check the configuration.",
+      "repeats": false,
+      "contributes": true,
+      "relationship": "none",
+      "basis": "explicit",
+      "sourceSupports": true,
+      "narrativeAuthorizes": true
+    }
+  ],
+  "distinctPropositions": 3,
+  "unsupportedRelationships": 0,
+  "items": [
+    {
+      "id": 1,
+      "status": "mentioned"
+    },
+    {
+      "id": 2,
+      "status": "mentioned"
+    },
+    {
+      "id": 3,
+      "status": "mentioned"
+    },
+    {
+      "id": 4,
+      "status": "mentioned"
+    },
+    {
+      "id": 5,
+      "status": "mentioned"
+    },
+    {
+      "id": 6,
+      "status": "mentioned"
+    }
+  ]
+}

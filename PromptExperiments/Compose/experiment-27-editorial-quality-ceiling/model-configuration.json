@@ -1,0 +1,17 @@
+{
+  "baseline": "236f84030be1331a74fb14867d51dfa335e54bfe",
+  "model": "gpt-6-luna",
+  "A": "Production single-agent CLI with OpenAI defaults",
+  "B": "Copilot non-interactive CLI with no tools or custom instructions",
+  "C": "Production A plus separate Copilot revision call",
+  "review": "Independent Copilot processes with no tools",
+  "temperature": null,
+  "seed": null,
+  "providerBuild": null,
+  "preflight": {
+    "build": "pass",
+    "tests": 303,
+    "productionProbe": "pass",
+    "copilotProbe": "pass"
+  }
+}

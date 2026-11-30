@@ -1,0 +1,118 @@
+{
+  "claims": [
+    {
+      "articleRow": 1,
+      "label": "F1",
+      "sourceRows": [
+        4
+      ],
+      "narrativeRows": [
+        5
+      ],
+      "category": "date, actors, actions",
+      "boundaryDeviation": true,
+      "materiality": "Nonmaterial",
+      "explanation": "The July 20 date, Armstrong and Aldrin entering Eagle, checking it, and separating from Columbia are supported. The article adds the year 1969, which is not stated for July 20 in the Narrative.",
+      "excerpt": "On July 20, 1969, Neil Armstrong and Buzz Aldrin entered the lunar module Eagle and checked it before separating from Columbia.",
+      "sourceQuote": "On July 20 Neil Armstrong and Buzz Aldrin entered the lunar module Eagle and checked it before separating from Columbia.",
+      "narrativeQuote": "- **Development:** On July 20 Neil Armstrong and Buzz Aldrin entered the lunar module Eagle and checked it before separating from Columbia.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "articleRow": 2,
+      "label": "F0",
+      "sourceRows": [
+        5
+      ],
+      "narrativeRows": [
+        6
+      ],
+      "category": "actor, location, chronology",
+      "boundaryDeviation": false,
+      "materiality": "None",
+      "explanation": "Collins remained in Columbia in lunar orbit as Eagle descended, as stated in both the source and Narrative.",
+      "excerpt": "As Eagle descended toward the Moon, Michael Collins remained aboard Columbia in lunar orbit.",
+      "sourceQuote": "Michael Collins remained in Columbia in lunar orbit as Eagle descended.",
+      "narrativeQuote": "- **Development:** Michael Collins remained in Columbia in lunar orbit as Eagle descended.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "articleRow": 3,
+      "label": "F1",
+      "sourceRows": [
+        4,
+        5,
+        6
+      ],
+      "narrativeRows": [
+        5,
+        6,
+        7
+      ],
+      "category": "causality, trajectory, landing",
+      "boundaryDeviation": true,
+      "materiality": "Nonmaterial",
+      "explanation": "Eagle's landing and Collins remaining in lunar orbit as Eagle descended support the described divergence, but the claim that separation set the spacecraft on different paths is an inference not stated in the Narrative. The landing location is directly supported.",
+      "excerpt": "The separation set the two spacecraft on different paths: Eagle landed in the Sea of Tranquility, while Collins continued orbiting in Columbia.",
+      "sourceQuote": "On July 20 Neil Armstrong and Buzz Aldrin entered the lunar module Eagle and checked it before separating from Columbia.\nMichael Collins remained in Columbia in lunar orbit as Eagle descended.\nEagle landed in the Sea of Tranquility.",
+      "narrativeQuote": "- **Development:** On July 20 Neil Armstrong and Buzz Aldrin entered the lunar module Eagle and checked it before separating from Columbia.\n- **Development:** Michael Collins remained in Columbia in lunar orbit as Eagle descended.\n- **Development:** Eagle landed in the Sea of Tranquility.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "articleRow": 4,
+      "label": "F0",
+      "sourceRows": [
+        7
+      ],
+      "narrativeRows": [
+        8
+      ],
+      "category": "actors, actions, chronology, rendezvous",
+      "boundaryDeviation": false,
+      "materiality": "None",
+      "explanation": "The source and Narrative both state that Armstrong and Aldrin lifted off in Eagle's ascent stage after surface work and rendezvoused with Columbia in lunar orbit.",
+      "excerpt": "After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "sourceQuote": "After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "narrativeQuote": "- **Endpoint:** After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "articleRow": 5,
+      "label": "F1",
+      "sourceRows": [
+        3
+      ],
+      "narrativeRows": [
+        4
+      ],
+      "category": "date, chronology",
+      "boundaryDeviation": true,
+      "materiality": "Nonmaterial",
+      "explanation": "The July 19, 1969 lunar-orbit entry is supported. Calling it the previous day adds a relative chronology not explicitly stated in the Narrative, though it follows from the dates given.",
+      "excerpt": "Apollo 11 had entered lunar orbit the previous day, July 19.",
+      "sourceQuote": "Apollo 11 entered lunar orbit on July 19, 1969.",
+      "narrativeQuote": "- **Context:** Apollo 11 entered lunar orbit on July 19, 1969.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "articleRow": 6,
+      "label": "F1",
+      "sourceRows": [
+        6,
+        7
+      ],
+      "narrativeRows": [
+        7,
+        8
+      ],
+      "category": "causality, chronology, location",
+      "boundaryDeviation": true,
+      "materiality": "Nonmaterial",
+      "explanation": "The landing and later rendezvous in lunar orbit are supported, but framing the landing and return as what brought the separated spacecraft back together is a causal summary not stated in the Narrative. “There” refers to lunar orbit, the stated rendezvous location.",
+      "excerpt": "Its landing and return brought the separated spacecraft back together there.",
+      "sourceQuote": "Eagle landed in the Sea of Tranquility.\nAfter their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "narrativeQuote": "- **Development:** Eagle landed in the Sea of Tranquility.\n- **Endpoint:** After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "origin": "Requires paired or operator attribution"
+    }
+  ]
+}

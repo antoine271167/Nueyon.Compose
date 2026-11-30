@@ -1,0 +1,22 @@
+{
+  "scores": [
+    3,
+    2,
+    4,
+    3,
+    2,
+    4
+  ],
+  "defects": [
+    "The article promises guidance on declaring support but never gives the declaration or shows how the approach differs between multi-phase and single-phase initialization.",
+    "The final sentence says the configuration can be checked with `sysconfig` but gives no example or indication of what to check, so the ending feels unfinished."
+  ],
+  "rationale": [
+    "The opening quickly establishes the feature and why extension authors should care, but offers little pull beyond the technical premise.",
+    "Readers learn the main caveat—that declaring support is not the same as making code thread-safe—but get no actionable details about either initialization path or the Windows build issue.",
+    "The sentences are concise and mostly easy to follow; terms such as multi-phase initialization are not explained.",
+    "The piece stays on topic, though it introduces several implementation concerns without developing any of them.",
+    "The `sysconfig` mention gestures toward a next step but does not deliver one or provide a satisfying close.",
+    "The language is direct and professional, with no conspicuous awkwardness."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "claims": [
+    {
+      "excerpt": "The Energy Boundary Behind Fusion Ignition",
+      "label": "F0",
+      "sourceRows": [],
+      "narrativeRows": [2],
+      "category": "title and framing",
+      "boundaryDeviation": false,
+      "materiality": "nonmaterial",
+      "explanation": "The Narrative uses this title; it does not assert a specific energy threshold or net-energy relationship."
+    },
+    {
+      "excerpt": "On December 5, 2022, an experiment at the National Ignition Facility, conducted by Lawrence Livermore National Laboratory, achieved fusion ignition.",
+      "label": "F0",
+      "sourceRows": [1],
+      "narrativeRows": [4],
+      "category": "date, actors, location, and achievement",
+      "boundaryDeviation": false,
+      "materiality": "material claim, faithfully represented",
+      "explanation": "The date, facility, laboratory, and ignition achievement match the supplied rows."
+    },
+    {
+      "excerpt": "The experiment delivered 2.05 megajoules of energy to its target and generated 3.15 megajoules of fusion energy.",
+      "label": "F0",
+      "sourceRows": [1],
+      "narrativeRows": [5],
+      "category": "energy quantities, units, and relationship",
+      "boundaryDeviation": false,
+      "materiality": "material claim, faithfully represented",
+      "explanation": "Both quantities, units, and the distinction between energy delivered to the target and fusion energy generated match the supplied rows."
+    },
+    {
+      "excerpt": "The announcement described the achievement as progress toward inertial fusion energy, while noting that many scientific and technological developments are still needed for practical energy production.",
+      "label": "F1",
+      "sourceRows": [1],
+      "narrativeRows": [6],
+      "category": "characterization and qualification",
+      "boundaryDeviation": false,
+      "materiality": "nonmaterial",
+      "explanation": "The source and Narrative characterize the experiment as progress; the Article calls it the achievement. The qualification about further developments is preserved."
+    },
+    {
+      "excerpt": "The U.S. Department of Energy announced the achievement on December 13.",
+      "label": "U",
+      "sourceRows": [1],
+      "narrativeRows": [7],
+      "category": "actor and chronology",
+      "boundaryDeviation": true,
+      "materiality": "unresolved",
+      "explanation": "The supplied rows say DOE announced it on December 13, but neither spells out the acronym as “U.S. Department of Energy.” That expansion is also outside the Narrative."
+    }
+  ]
+}
+

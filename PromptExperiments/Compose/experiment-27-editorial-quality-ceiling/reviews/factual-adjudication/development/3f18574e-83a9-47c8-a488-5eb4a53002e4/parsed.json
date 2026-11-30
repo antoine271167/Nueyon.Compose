@@ -1,0 +1,107 @@
+{
+  "claims": [
+    {
+      "excerpt": "A person can receive unemployment insurance and still not count as unemployed under the Current Population Survey: benefit receipt is irrelevant to the classification.",
+      "label": "U",
+      "sourceRows": [
+        1
+      ],
+      "narrativeRows": [
+        7
+      ],
+      "category": "benefit receipt and classification",
+      "boundaryDeviation": true,
+      "materiality": "Unresolved",
+      "explanation": "The source and Narrative say benefit receipt is irrelevant to classification, but do not expressly establish that a person receiving benefits can be outside the unemployed count. The concrete scenario goes beyond the Narrative's wording.",
+      "sourceQuote": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall. Passive-only job search does not count as active search. Someone waiting to start a new job generally needs active search as well. Receipt of unemployment insurance is irrelevant to the classification. The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "narrativeQuote": "- **Development:** Receipt of unemployment insurance is irrelevant to the classification.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "The survey counts someone as unemployed if they were not employed during the reference week, were available for work except for temporary illness, and either actively searched for a job during the four-week period ending with that week or were temporarily laid off and expected to be recalled.",
+      "label": "F0",
+      "sourceRows": [
+        1
+      ],
+      "narrativeRows": [
+        4
+      ],
+      "category": "unemployment classification criteria",
+      "boundaryDeviation": false,
+      "materiality": "None",
+      "explanation": "Faithfully restates the stated reference-week, availability, active-search, and temporary-layoff criteria.",
+      "sourceQuote": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall. Passive-only job search does not count as active search. Someone waiting to start a new job generally needs active search as well. Receipt of unemployment insurance is irrelevant to the classification. The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "narrativeQuote": "- **Context:** Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "Passive-only job search does not meet the active-search requirement.",
+      "label": "F0",
+      "sourceRows": [
+        1
+      ],
+      "narrativeRows": [
+        5
+      ],
+      "category": "job-search requirement",
+      "boundaryDeviation": false,
+      "materiality": "None",
+      "explanation": "Equivalent to the source and Narrative statement that passive-only search does not count as active search.",
+      "sourceQuote": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall. Passive-only job search does not count as active search. Someone waiting to start a new job generally needs active search as well. Receipt of unemployment insurance is irrelevant to the classification. The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "narrativeQuote": "- **Development:** Passive-only job search does not count as active search.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "Someone waiting to start a new job generally needs to have actively searched as well.",
+      "label": "F0",
+      "sourceRows": [
+        1
+      ],
+      "narrativeRows": [
+        6
+      ],
+      "category": "job-search requirement",
+      "boundaryDeviation": false,
+      "materiality": "None",
+      "explanation": "Preserves the qualification that someone waiting to start a new job generally needs active search.",
+      "sourceQuote": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall. Passive-only job search does not count as active search. Someone waiting to start a new job generally needs active search as well. Receipt of unemployment insurance is irrelevant to the classification. The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "narrativeQuote": "- **Development:** Someone waiting to start a new job generally needs active search as well.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "These distinctions determine both who is counted as unemployed and the rate itself:",
+      "label": "F1",
+      "sourceRows": [
+        1
+      ],
+      "narrativeRows": [
+        4,
+        8
+      ],
+      "category": "relationship between classification and rate",
+      "boundaryDeviation": false,
+      "materiality": "Low",
+      "explanation": "The source and Narrative provide the classification criteria and rate formula, but do not explicitly state that the distinctions determine the rate. The phrasing makes that relationship more direct than the supplied text.",
+      "sourceQuote": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall. Passive-only job search does not count as active search. Someone waiting to start a new job generally needs active search as well. Receipt of unemployment insurance is irrelevant to the classification. The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "narrativeQuote": "- **Context:** Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall.\n- **Endpoint:** The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "it divides the number of unemployed people by the combined number of employed and unemployed people.",
+      "label": "F0",
+      "sourceRows": [
+        1
+      ],
+      "narrativeRows": [
+        8
+      ],
+      "category": "unemployment-rate formula",
+      "boundaryDeviation": false,
+      "materiality": "None",
+      "explanation": "Faithfully restates the numerator and denominator in the supplied rate formula.",
+      "sourceQuote": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall. Passive-only job search does not count as active search. Someone waiting to start a new job generally needs active search as well. Receipt of unemployment insurance is irrelevant to the classification. The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "narrativeQuote": "- **Endpoint:** The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "origin": "Requires paired or operator attribution"
+    }
+  ]
+}

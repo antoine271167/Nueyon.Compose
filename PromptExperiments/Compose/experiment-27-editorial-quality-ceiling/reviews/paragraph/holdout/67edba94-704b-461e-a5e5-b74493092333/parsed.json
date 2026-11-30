@@ -1,0 +1,76 @@
+{
+  "paragraphs": [
+    {
+      "id": 1,
+      "category": "D2",
+      "proposition": "CPython 3.13 introduced experimental free threading with the GIL disabled; an extension needs to declare support, or importing it warns and enables the GIL.",
+      "narrativeQuotes": [
+        "CPython 3.13 introduced experimental free threading, a configuration that can run with the global interpreter lock disabled.",
+        "An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL."
+      ],
+      "sourceQuotes": [
+        "CPython 3.13 introduced experimental free threading, a configuration that can run with the global interpreter lock disabled.",
+        "An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL."
+      ],
+      "distinct": true,
+      "purpose": "Establishes the runtime mode and the consequence of an extension not declaring support.",
+      "repeats": false,
+      "contributes": true,
+      "relationship": "causal",
+      "basis": "explicit",
+      "sourceSupports": true,
+      "narrativeAuthorizes": true
+    },
+    {
+      "id": 2,
+      "category": "D2",
+      "proposition": "Declaring support is distinct from making code thread-safe; the declaration mechanism depends on initialization type, Windows builds do not automatically receive Py_GIL_DISABLED, and sysconfig can check the configuration.",
+      "narrativeQuotes": [
+        "Free threading is a configuration, and a support declaration is distinct from the work of making code thread-safe.",
+        "The mechanism differs between extensions using multi-phase and single-phase initialization.",
+        "On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds;",
+        "the configuration can be checked via sysconfig."
+      ],
+      "sourceQuotes": [
+        "The mechanism differs between extensions using multi-phase and single-phase initialization.",
+        "On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds; the configuration can be checked via sysconfig."
+      ],
+      "distinct": true,
+      "purpose": "Clarifies what the support declaration does and gives implementation and configuration-check details.",
+      "repeats": false,
+      "contributes": true,
+      "relationship": "comparative",
+      "basis": "explicit",
+      "sourceSupports": false,
+      "narrativeAuthorizes": true
+    }
+  ],
+  "distinctPropositions": 6,
+  "unsupportedRelationships": 0,
+  "items": [
+    {
+      "id": 1,
+      "status": "mentioned"
+    },
+    {
+      "id": 2,
+      "status": "developed"
+    },
+    {
+      "id": 3,
+      "status": "mentioned"
+    },
+    {
+      "id": 4,
+      "status": "mentioned"
+    },
+    {
+      "id": 5,
+      "status": "mentioned"
+    },
+    {
+      "id": 6,
+      "status": "mentioned"
+    }
+  ]
+}

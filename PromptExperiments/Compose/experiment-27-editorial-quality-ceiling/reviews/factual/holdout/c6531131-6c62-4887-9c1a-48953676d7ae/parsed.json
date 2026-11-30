@@ -1,0 +1,81 @@
+{
+  "claims": [
+    {
+      "excerpt": "CPython’s Optional Global Interpreter Lock Proposal",
+      "sourceQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "narrativeQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "label": "F0",
+      "category": "title/topic",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The title accurately characterizes the proposal described in both evidence accounts.",
+      "materiality": "Material: identifies the subject and scope of the proposal."
+    },
+    {
+      "excerpt": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "sourceQuote": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "narrativeQuote": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "label": "F0",
+      "category": "technical context",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The claim matches the source and Narrative.",
+      "materiality": "Material context for the proposal."
+    },
+    {
+      "excerpt": "PEP 703 proposed making the lock optional in CPython.",
+      "sourceQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "narrativeQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "label": "F0",
+      "category": "proposal",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The claim matches the source and Narrative.",
+      "materiality": "Material description of the proposal."
+    },
+    {
+      "excerpt": "The Steering Council accepted the proposal",
+      "sourceQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "narrativeQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "label": "F0",
+      "category": "decision",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The Council’s acceptance is stated in both the source and Narrative.",
+      "materiality": "Material decision."
+    },
+    {
+      "excerpt": "on the condition that its rollout be gradual and disruption minimized",
+      "sourceQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "narrativeQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "label": "F0",
+      "category": "condition",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The condition preserves both gradual rollout and minimizing disruption.",
+      "materiality": "Material qualification of the Council’s acceptance."
+    },
+    {
+      "excerpt": "It also reserved the option to roll back disruptive changes",
+      "sourceQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "narrativeQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "label": "F0",
+      "category": "rollback authority",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The claim accurately conveys the Council’s reserved option to roll back disruptive changes.",
+      "materiality": "Material safeguard."
+    },
+    {
+      "excerpt": "including the entire proposal if necessary",
+      "sourceQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "narrativeQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "label": "F0",
+      "category": "rollback scope",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The full-proposal rollback possibility and its qualification are preserved.",
+      "materiality": "Material scope of the reserved rollback option."
+    }
+  ]
+}

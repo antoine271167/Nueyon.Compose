@@ -1,0 +1,150 @@
+{
+  "claims": [
+    {
+      "excerpt": "A 0.11-unit drop in ocean pH",
+      "label": "F1",
+      "sourceRows": [
+        3
+      ],
+      "narrativeRows": [
+        4
+      ],
+      "category": "scope and quantity",
+      "boundaryDeviation": false,
+      "materiality": "nonmaterial",
+      "explanation": "The excerpt omits the source's global-average surface qualifier, but the same sentence immediately identifies the decline as global average surface ocean pH.",
+      "sourceQuote": "NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.",
+      "narrativeQuote": "- **Context:** NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "the scale is logarithmic",
+      "label": "F0",
+      "sourceRows": [
+        4
+      ],
+      "narrativeRows": [
+        5
+      ],
+      "category": "measurement scale",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "Faithfully states the pH scale's logarithmic nature.",
+      "sourceQuote": "The pH scale is logarithmic, and the reported drop corresponds to roughly a 30 percent increase in hydrogen ion concentration.",
+      "narrativeQuote": "- **Development:** The pH scale is logarithmic, and the reported drop corresponds to roughly a 30 percent increase in hydrogen ion concentration.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "NOAA says the decline in global average surface ocean pH since the Industrial Revolution corresponds to roughly a 30 percent increase in hydrogen ion concentration.",
+      "label": "F0",
+      "sourceRows": [
+        3,
+        4
+      ],
+      "narrativeRows": [
+        4,
+        5
+      ],
+      "category": "attribution, chronology, and quantitative relationship",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "Faithfully attributes the reported long-term pH decline and approximate hydrogen-ion increase to NOAA.",
+      "sourceQuote": "NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.\nThe pH scale is logarithmic, and the reported drop corresponds to roughly a 30 percent increase in hydrogen ion concentration.",
+      "narrativeQuote": "- **Context:** NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.\n- **Development:** The pH scale is logarithmic, and the reported drop corresponds to roughly a 30 percent increase in hydrogen ion concentration.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "That distinction puts the reported long-term change in perspective.",
+      "label": "F0",
+      "sourceRows": [
+        3,
+        4
+      ],
+      "narrativeRows": [
+        4,
+        5
+      ],
+      "category": "implied relationship",
+      "boundaryDeviation": false,
+      "materiality": "nonmaterial",
+      "explanation": "This is an interpretive link between the logarithmic scale and the stated hydrogen-ion increase, consistent with the supplied progression.",
+      "sourceQuote": "NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.\nThe pH scale is logarithmic, and the reported drop corresponds to roughly a 30 percent increase in hydrogen ion concentration.",
+      "narrativeQuote": "- **Context:** NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.\n- **Development:** The pH scale is logarithmic, and the reported drop corresponds to roughly a 30 percent increase in hydrogen ion concentration.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "It also needs to be considered alongside natural variability.",
+      "label": "F1",
+      "sourceRows": [
+        5
+      ],
+      "narrativeRows": [
+        6
+      ],
+      "category": "framing",
+      "boundaryDeviation": false,
+      "materiality": "nonmaterial",
+      "explanation": "The source supports the relevance of natural variability, while “needs to be considered” adds a recommendation rather than reporting a source fact.",
+      "sourceQuote": "Natural short-term variations in seawater acidity can be much larger than the long-term change discussed in ocean acidification.",
+      "narrativeQuote": "- **Endpoint:** Natural short-term variations in seawater acidity can be much larger than the long-term change discussed in ocean acidification.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "Short-term changes in seawater acidity can be much larger than the long-term change discussed in ocean acidification.",
+      "label": "F0",
+      "sourceRows": [
+        5
+      ],
+      "narrativeRows": [
+        6
+      ],
+      "category": "comparison and timescale",
+      "boundaryDeviation": false,
+      "materiality": "material",
+      "explanation": "Faithfully states the source's comparison of short-term acidity variations with the long-term ocean-acidification change.",
+      "sourceQuote": "Natural short-term variations in seawater acidity can be much larger than the long-term change discussed in ocean acidification.",
+      "narrativeQuote": "- **Endpoint:** Natural short-term variations in seawater acidity can be much larger than the long-term change discussed in ocean acidification.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "The two comparisons describe different timescales",
+      "label": "F0",
+      "sourceRows": [
+        3,
+        5
+      ],
+      "narrativeRows": [
+        4,
+        6
+      ],
+      "category": "timescale",
+      "boundaryDeviation": false,
+      "materiality": "nonmaterial",
+      "explanation": "The passage correctly distinguishes the long-term change from short-term natural variations.",
+      "sourceQuote": "NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.\nNatural short-term variations in seawater acidity can be much larger than the long-term change discussed in ocean acidification.",
+      "narrativeQuote": "- **Context:** NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.\n- **Endpoint:** Natural short-term variations in seawater acidity can be much larger than the long-term change discussed in ocean acidification.",
+      "origin": "Requires paired or operator attribution"
+    },
+    {
+      "excerpt": "a substantial shift in hydrogen ion concentration over the long term, set against even larger natural variations over shorter periods.",
+      "label": "F1",
+      "sourceRows": [
+        3,
+        4,
+        5
+      ],
+      "narrativeRows": [
+        4,
+        5,
+        6
+      ],
+      "category": "qualifier and comparison",
+      "boundaryDeviation": true,
+      "materiality": "nonmaterial",
+      "explanation": "The long-term hydrogen-ion increase and larger short-term variations are supported, but “substantial” is an added characterization not stated in the Narrative.",
+      "sourceQuote": "NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.\nThe pH scale is logarithmic, and the reported drop corresponds to roughly a 30 percent increase in hydrogen ion concentration.\nNatural short-term variations in seawater acidity can be much larger than the long-term change discussed in ocean acidification.",
+      "narrativeQuote": "- **Context:** NOAA reports a 0.11-unit drop in global average surface ocean pH since the Industrial Revolution.\n- **Development:** The pH scale is logarithmic, and the reported drop corresponds to roughly a 30 percent increase in hydrogen ion concentration.\n- **Endpoint:** Natural short-term variations in seawater acidity can be much larger than the long-term change discussed in ocean acidification.",
+      "origin": "Requires paired or operator attribution"
+    }
+  ]
+}

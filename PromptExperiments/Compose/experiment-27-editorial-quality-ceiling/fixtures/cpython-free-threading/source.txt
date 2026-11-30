@@ -1,0 +1,7 @@
+https://peps.python.org/pep-0703/
+
+Primary-source evidence paraphrases
+CPython’s global interpreter lock limits multithreaded parallelism.
+PEP 703 proposed making the lock optional in CPython.
+The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.
+The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.

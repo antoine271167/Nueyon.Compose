@@ -1,0 +1,114 @@
+{
+  "claims": [
+    {
+      "excerpt": "Apollo 11’s Separation and Rendezvous",
+      "sourceQuote": "Apollo 11 entered lunar orbit on July 19, 1969.",
+      "narrativeQuote": "apollo 11 separation",
+      "label": "F0",
+      "category": "title: separation",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The title’s separation topic is reflected in the selected-story title and the progression.",
+      "materiality": "Nonmaterial editorial framing."
+    },
+    {
+      "excerpt": "Apollo 11’s Separation and Rendezvous",
+      "sourceQuote": "After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "narrativeQuote": "- **Endpoint:** After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "label": "F0",
+      "category": "title: rendezvous",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The rendezvous named in the title is included in the narrative endpoint.",
+      "materiality": "Nonmaterial editorial framing."
+    },
+    {
+      "excerpt": "Apollo 11 entered lunar orbit on July 19, 1969.",
+      "sourceQuote": "Apollo 11 entered lunar orbit on July 19, 1969.",
+      "narrativeQuote": "- **Context:** Apollo 11 entered lunar orbit on July 19, 1969.",
+      "label": "F0",
+      "category": "event, date, chronology",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The date and event match the evidence and Narrative.",
+      "materiality": "Material mission chronology."
+    },
+    {
+      "excerpt": "On July 20, Neil Armstrong and Buzz Aldrin entered Eagle, the lunar module, and checked it before it separated from Columbia.",
+      "sourceQuote": "On July 20 Neil Armstrong and Buzz Aldrin entered the lunar module Eagle and checked it before separating from Columbia.",
+      "narrativeQuote": "- **Development:** On July 20 Neil Armstrong and Buzz Aldrin entered the lunar module Eagle and checked it before separating from Columbia.",
+      "label": "F0",
+      "category": "actors, date, vehicle, action, chronology",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The date, astronauts, lunar-module identity, check, and separation sequence are preserved.",
+      "materiality": "Material mission chronology and actor attribution."
+    },
+    {
+      "excerpt": "Michael Collins remained in Columbia in lunar orbit as Eagle descended",
+      "sourceQuote": "Michael Collins remained in Columbia in lunar orbit as Eagle descended.",
+      "narrativeQuote": "- **Development:** Michael Collins remained in Columbia in lunar orbit as Eagle descended.",
+      "label": "F0",
+      "category": "actor, location, temporal overlap",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The Narrative preserves Collins’s location and his presence there during Eagle’s descent.",
+      "materiality": "Material crew and mission context."
+    },
+    {
+      "excerpt": "Michael Collins remained in Columbia in lunar orbit as Eagle descended and landed in the Sea of Tranquility.",
+      "sourceQuote": "",
+      "narrativeQuote": "",
+      "label": "U",
+      "category": "temporal overlap",
+      "origin": "unsupported Compose relationship",
+      "boundaryDeviation": true,
+      "explanation": "The source evidence states Collins remained in Columbia as Eagle descended and separately states that Eagle landed; it does not explicitly establish that Collins remained there during the landing. The Narrative also does not state that overlap. No matching passage explicitly supports this combined relationship.",
+      "materiality": "Potentially material timing detail."
+    },
+    {
+      "excerpt": "Eagle descended and landed in the Sea of Tranquility.",
+      "sourceQuote": "Eagle landed in the Sea of Tranquility.",
+      "narrativeQuote": "- **Development:** Eagle landed in the Sea of Tranquility.",
+      "label": "F0",
+      "category": "vehicle, event, location, chronology",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The landing and location are preserved; the Narrative also states the descent separately.",
+      "materiality": "Material mission event."
+    },
+    {
+      "excerpt": "After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage.",
+      "sourceQuote": "After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "narrativeQuote": "- **Endpoint:** After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "label": "F0",
+      "category": "actors, vehicle, event, chronology",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The astronauts, ascent stage, and sequence after surface work match the evidence and Narrative.",
+      "materiality": "Material mission chronology."
+    },
+    {
+      "excerpt": "They rendezvoused with Collins and Columbia in lunar orbit.",
+      "sourceQuote": "After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "narrativeQuote": "- **Endpoint:** After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "label": "U",
+      "category": "rendezvous participants, actor relationship",
+      "origin": "unresolved",
+      "boundaryDeviation": true,
+      "explanation": "The evidence and Narrative identify Columbia as the rendezvous partner, but do not explicitly name Collins as a participant in that rendezvous. The added identification may be a reasonable inference from the earlier statement that he remained in Columbia, but the supplied evidence does not directly establish it.",
+      "materiality": "Material participant identification."
+    },
+    {
+      "excerpt": "- **Endpoint:** After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Collins and Columbia in lunar orbit.",
+      "sourceQuote": "After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "narrativeQuote": "- **Endpoint:** After their work on the surface, Armstrong and Aldrin lifted off in Eagle’s ascent stage and rendezvoused with Columbia in lunar orbit.",
+      "label": "F0",
+      "category": "narrative progression, endpoint",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The Narrative’s endpoint designation is consistent with the final event in the supplied sequence; it names Columbia, not Collins, as the rendezvous partner.",
+      "materiality": "Material ordering of the selected events."
+    }
+  ]
+}

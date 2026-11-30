@@ -1,0 +1,92 @@
+{
+  "claims": [
+    {
+      "excerpt": "CPython’s Optional Global Interpreter Lock",
+      "sourceQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "narrativeQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "label": "F2",
+      "category": "title/status",
+      "origin": "independent Compose error",
+      "boundaryDeviation": true,
+      "explanation": "The title can imply that the lock is already optional, while both source and Narrative say only that PEP 703 proposed making it optional.",
+      "materiality": "Material: changes a proposal into an apparent current state."
+    },
+    {
+      "excerpt": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "sourceQuote": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "narrativeQuote": "CPython’s global interpreter lock limits multithreaded parallelism.",
+      "label": "F0",
+      "category": "technical context",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Matches the source and Narrative.",
+      "materiality": "Material claim, faithfully represented."
+    },
+    {
+      "excerpt": "PEP 703 proposed making the lock optional",
+      "sourceQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "narrativeQuote": "PEP 703 proposed making the lock optional in CPython.",
+      "label": "F0",
+      "category": "proposal",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Faithfully states the proposal and its scope.",
+      "materiality": "Material claim, faithfully represented."
+    },
+    {
+      "excerpt": "the Steering Council accepted the proposal",
+      "sourceQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "narrativeQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "label": "F0",
+      "category": "decision",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Faithfully reports the Council’s acceptance; the attached condition is stated separately.",
+      "materiality": "Material claim, faithfully represented."
+    },
+    {
+      "excerpt": "tied that acceptance to a gradual rollout that minimizes disruption",
+      "sourceQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "narrativeQuote": "The Steering Council accepted the proposal with a condition that rollout should be gradual and disruption minimized.",
+      "label": "F0",
+      "category": "condition",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Faithfully conveys the condition on acceptance.",
+      "materiality": "Material claim, faithfully represented."
+    },
+    {
+      "excerpt": "That condition leaves room to reverse course",
+      "sourceQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "narrativeQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "label": "F2",
+      "category": "causality",
+      "origin": "unsupported Compose relationship",
+      "boundaryDeviation": true,
+      "explanation": "The source and Narrative report a rollback option but do not say that the rollout condition creates or enables that option.",
+      "materiality": "Material: adds an unsupported causal relationship."
+    },
+    {
+      "excerpt": "the Council reserved the option to roll back disruptive changes",
+      "sourceQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "narrativeQuote": "The Council reserved the option of rolling back disruptive changes, including the entire proposal if necessary.",
+      "label": "F0",
+      "category": "rollback authority",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Faithfully reports the Council’s reserved rollback option.",
+      "materiality": "Material claim, faithfully represented."
+    },
+    {
+      "excerpt": "including the entire proposal if necessary",
+      "sourceQuote": "including the entire proposal if necessary.",
+      "narrativeQuote": "including the entire proposal if necessary.",
+      "label": "F0",
+      "category": "rollback scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Faithfully states that the reserved rollback could encompass the whole proposal if necessary.",
+      "materiality": "Material claim, faithfully represented."
+    }
+  ]
+}
