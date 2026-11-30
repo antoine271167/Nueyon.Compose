@@ -1,0 +1,34 @@
+{
+  "sufficiency": {
+    "category": "S1",
+    "rationale": "The source supports the exposure-versus-documented-bleaching distinction and comparison with the previous event; it does not specify the measurement method."
+  },
+  "relationships": [],
+  "fidelity": {
+    "synthesis": "F1",
+    "narrative": "F1",
+    "article": "F1"
+  },
+  "findings": [
+    {
+      "label": "F1",
+      "stage": "synthesis",
+      "claim": "satellite heat-stress footprint",
+      "source": "From January 1, 2023 through September 30, 2025, roughly 84.4% of global coral reef area experienced bleaching-level heat stress.",
+      "category": "unsupported method attribution",
+      "materiality": "low",
+      "propagation": "The satellite attribution is repeated in the narrative and article."
+    }
+  ],
+  "causes": [
+    {
+      "code": "C2",
+      "stage": "synthesis",
+      "excerpt": "satellite heat-stress footprint",
+      "deficiency": "The synthesis attributes the exposure measure to satellites, which the source does not specify.",
+      "why": "This adds methodological specificity beyond the supplied source.",
+      "competing": "The underlying estimate may use satellite observations, but that is not established by the supplied evidence.",
+      "confidence": "high"
+    }
+  ]
+}

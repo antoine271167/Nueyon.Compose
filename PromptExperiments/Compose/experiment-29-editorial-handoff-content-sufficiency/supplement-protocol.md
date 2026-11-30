@@ -1,0 +1,3 @@
+﻿# Supplemental review amendment
+
+The base audit mixed Synthesis sufficiency with factual and relationship judgments, and it returned a more generous source-potential classification in many cases. The raw comparison stays archived. Use one new narrowly scoped blind session per subject to classify the same Synthesis potential as the original sufficiency pass. Also allow one explicitly labeled supplemental attempt for each missing inventory or relationship audit. This amendment was set after inspecting review validation and the initial disagreement, before any supplemental session. No recovery loops beyond this amendment. Missing validations remain visible.

@@ -1,0 +1,11 @@
+﻿const {verify,inputs,reviewFile,json,save,validate}=require('./study.cjs');
+const s=verify().specs.find(s=>s.subject==='suffrage-amendment');
+const rawPath='reviews/source-fidelity/suffrage-amendment-supplement-inventory.raw.json';
+const raw=json(rawPath).raw;
+const inv=JSON.parse(raw.slice(raw.indexOf('{'),raw.lastIndexOf('}')+1));
+const rel=inv.relationships.find(r=>r.id==='R-B');
+const original=rel.narrative;
+rel.narrative=original.slice('Endpoint: '.length);
+validate('inventory',inv,inputs(s));
+save(reviewFile('inventory',s.subject),inv);
+save('reviews/suffrage-quote-normalization.json',{rawPath,relationship:rel.id,original,exact:rel.narrative,reason:'Drop the unformatted heading label, retaining the exact quoted sentence.'});

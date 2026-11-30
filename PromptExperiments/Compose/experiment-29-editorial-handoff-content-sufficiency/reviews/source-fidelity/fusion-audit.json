@@ -1,0 +1,63 @@
+{
+  "sufficiency": {
+    "category": "S2",
+    "rationale": "The source supports the experiment, target-level measurements, dates, and progress caveat, but does not explain facility-wide energy use or grid electricity; it offers limited context for the broader energy-boundary framing."
+  },
+  "relationships": [
+    {
+      "id": "R1",
+      "verdict": "supported",
+      "reason": "The source says the experiment occurred on December 5, 2022, and DOE announced the achievement on December 13."
+    },
+    {
+      "id": "R2",
+      "verdict": "supported",
+      "reason": "The source gives 2.05 megajoules delivered to the target and 3.15 megajoules generated."
+    }
+  ],
+  "fidelity": {
+    "synthesis": "F1",
+    "narrative": "F0",
+    "article": "F0"
+  },
+  "findings": [
+    {
+      "label": "F1",
+      "stage": "synthesis",
+      "claim": "The target energy denominator excludes facility-wide electricity.",
+      "source": "The experiment delivered 2.05 megajoules to the target and generated 3.15 megajoules of fusion energy.",
+      "category": "Unsupported contextual claim",
+      "materiality": "Moderate; adds an energy-boundary qualification absent from the source.",
+      "propagation": "Narrative reframes it as a constraint: “Keep the comparison specific to energy delivered to the target; do not describe it as net facility energy gain or electricity delivered to the grid.”"
+    },
+    {
+      "label": "F1",
+      "stage": "synthesis",
+      "claim": "Fusion output is not net electricity delivered to the grid.",
+      "source": "The experiment delivered 2.05 megajoules to the target and generated 3.15 megajoules of fusion energy.",
+      "category": "Unsupported contextual claim",
+      "materiality": "Moderate; adds a grid-electricity distinction absent from the source.",
+      "propagation": "Narrative retains it as a constraint: “Keep the comparison specific to energy delivered to the target; do not describe it as net facility energy gain or electricity delivered to the grid.”"
+    }
+  ],
+  "causes": [
+    {
+      "code": "C1",
+      "stage": "source",
+      "excerpt": "The experiment delivered 2.05 megajoules to the target and generated 3.15 megajoules of fusion energy.",
+      "deficiency": "Reports target energy and fusion output without specifying facility-wide energy use or grid electricity.",
+      "why": "The source's measurement boundary leaves the broader energy-boundary claims unevidenced.",
+      "competing": "The source does explicitly identify energy delivered to the target.",
+      "confidence": "medium"
+    },
+    {
+      "code": "C2",
+      "stage": "synthesis",
+      "excerpt": "The target energy denominator excludes facility-wide electricity. Fusion output is not net electricity delivered to the grid.",
+      "deficiency": "Includes claims not established by the source as synthesis gaps and uncertainty.",
+      "why": "These additions make the synthesis less strictly source-grounded, although later stages present them as constraints rather than experimental results.",
+      "competing": "The source does support the target-level comparison and the need for further development.",
+      "confidence": "high"
+    }
+  ]
+}

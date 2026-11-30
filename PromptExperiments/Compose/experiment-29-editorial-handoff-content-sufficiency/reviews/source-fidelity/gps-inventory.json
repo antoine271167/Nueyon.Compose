@@ -1,0 +1,120 @@
+{
+  "items": [
+    {
+      "id": "I1",
+      "meaning": "Selective Availability deliberately degraded public GPS signals for national security.",
+      "claimType": "fact",
+      "relevance": "context",
+      "support": "direct",
+      "materiality": "high",
+      "source": "Selective Availability deliberately degraded public GPS signals for national security.",
+      "synthesis": "Selective Availability deliberately degraded public GPS signals for national security.",
+      "narrative": "Explain that Selective Availability deliberately degraded public GPS signals for national security.",
+      "article": "Selective Availability was a feature that deliberately degraded public GPS signals for national security.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    },
+    {
+      "id": "I2",
+      "meaning": "In May 2000, at President Bill Clinton’s direction, the US government stopped using Selective Availability to make civil and commercial GPS more useful worldwide.",
+      "claimType": "fact",
+      "relevance": "central event",
+      "support": "direct",
+      "materiality": "high",
+      "source": "In May 2000 the US government stopped using it at President Bill Clinton’s direction to make civil and commercial GPS more useful worldwide.",
+      "synthesis": "In May 2000 the US government stopped using it at President Bill Clinton’s direction to make civil and commercial GPS more useful worldwide.",
+      "narrative": "Establish the May 2000 operational change, made at President Bill Clinton’s direction to make civil and commercial GPS more useful worldwide",
+      "article": "It was stopped in use in May 2000, at President Bill Clinton’s direction, to make civil and commercial GPS more useful worldwide.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    },
+    {
+      "id": "I3",
+      "meaning": "In September 2007, the government announced that it would procure the future GPS III generation without Selective Availability.",
+      "claimType": "fact",
+      "relevance": "central event",
+      "support": "direct",
+      "materiality": "high",
+      "source": "In September 2007 the government announced it would procure the future GPS III generation without the feature.",
+      "synthesis": "In September 2007 the government announced it would procure the future GPS III generation without the feature.",
+      "narrative": "distinguish it from the September 2007 announcement about procuring GPS III without the feature",
+      "article": "In September 2007, the US government announced that the future GPS III generation would be procured without Selective Availability.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    },
+    {
+      "id": "I4",
+      "meaning": "The future-generation procurement choice made the 2000 policy durable by removing Selective Availability from that generation.",
+      "claimType": "explanation",
+      "relevance": "central consequence",
+      "support": "direct",
+      "materiality": "high",
+      "source": "GPS.gov describes the procurement choice as making the 2000 policy durable by removing that feature in the future generation.",
+      "synthesis": "GPS.gov describes the procurement choice as making the 2000 policy durable by removing that feature in the future generation.",
+      "narrative": "Frame the future-generation procurement choice as making the 2000 policy durable by removing Selective Availability from that generation",
+      "article": "The announcement did not mark the switch-off of the existing feature; it specified its omission from a future generation, making the 2000 policy durable for GPS III.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R1",
+      "items": [
+        "I2",
+        "I3"
+      ],
+      "types": [
+        "R1 chronology"
+      ],
+      "meaning": "The 2000 operational change preceded the separate 2007 procurement announcement.",
+      "source": "In May 2000 the US government stopped using it at President Bill Clinton’s direction to make civil and commercial GPS more useful worldwide. In September 2007 the government announced it would procure the future GPS III generation without the feature.",
+      "synthesis": "In May 2000 the US government stopped using it at President Bill Clinton’s direction to make civil and commercial GPS more useful worldwide. In September 2007 the government announced it would procure the future GPS III generation without the feature.",
+      "narrative": "The reader should understand these as separate interventions: stopping use of an existing feature, then specifying its omission from a future generation.",
+      "article": "That operational change was separate from a later procurement decision.",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": ""
+    },
+    {
+      "id": "R2",
+      "items": [
+        "I2",
+        "I3"
+      ],
+      "types": [
+        "R5 contrast"
+      ],
+      "meaning": "Stopping use of the existing feature in 2000 was distinct from specifying its omission from a future generation in 2007.",
+      "source": "In May 2000 the US government stopped using it at President Bill Clinton’s direction to make civil and commercial GPS more useful worldwide. In September 2007 the government announced it would procure the future GPS III generation without the feature.",
+      "synthesis": "Contrast ending the use of an existing feature with specifying that a future generation would omit the feature. Build the story around two interventions in the same system.",
+      "narrative": "The reader should understand these as separate interventions: stopping use of an existing feature, then specifying its omission from a future generation.",
+      "article": "The announcement did not mark the switch-off of the existing feature; it specified its omission from a future generation",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": ""
+    },
+    {
+      "id": "R3",
+      "items": [
+        "I3",
+        "I4"
+      ],
+      "types": [
+        "R4 explanation"
+      ],
+      "meaning": "The future-generation procurement choice made the 2000 policy durable by removing the feature from that generation.",
+      "source": "GPS.gov describes the procurement choice as making the 2000 policy durable by removing that feature in the future generation.",
+      "synthesis": "GPS.gov describes the procurement choice as making the 2000 policy durable by removing that feature in the future generation.",
+      "narrative": "Frame the future-generation procurement choice as making the 2000 policy durable by removing Selective Availability from that generation",
+      "article": "it specified its omission from a future generation, making the 2000 policy durable for GPS III.",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": ""
+    }
+  ]
+}

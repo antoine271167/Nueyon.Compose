@@ -1,0 +1,54 @@
+{
+  "items": [
+    {
+      "id": "I1",
+      "meaning": "Webb’s size required a folded launch configuration to fit the Ariane 5 fairing.",
+      "claimType": "design constraint",
+      "relevance": "Establishes why deployment was necessary.",
+      "support": "The source directly links Webb’s operational size to the need to fold it for launch.",
+      "materiality": "high",
+      "source": "Webb's fully deployed operational configuration is far too large to fit into any available rocket so it was designed to fold into a compact launch configuration that fit inside the Ariane 5.",
+      "synthesis": "Webb was designed to fold into the Ariane 5 fairing because its operational configuration was too large for the available rocket.",
+      "narrative": "Webb moest compact in de Ariane 5-raket passen, hoewel zijn operationele configuratie daarvoor te groot was.",
+      "article": "De James Webb-ruimtetelescoop moest opgevouwen in de kuip van de Ariane 5-raket passen: zijn operationele configuratie was daarvoor te groot.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": "The size constraint and folding rationale are retained."
+    },
+    {
+      "id": "I4",
+      "meaning": "Webb reached its fully deployed operational configuration in its second week after launch.",
+      "claimType": "milestone",
+      "relevance": "Separates completion of physical deployment from later commissioning.",
+      "support": "The source dates the final mirror deployment to the second week and identifies it as completion of the operational configuration.",
+      "materiality": "high",
+      "source": "Second Week: Mirror/Telescope Deployment: During the second week after launch, we finished deploying the telescope structures by unfolding and latching the secondary mirror tripod and rotating and latching the two primary mirror wings. This brought Webb into its fully deployed operational configuration.",
+      "synthesis": "By the second week, the secondary mirror and both primary-mirror wings had unfolded and latched, completing the telescope’s fully deployed operational configuration.",
+      "narrative": "In de tweede week waren de spiegels uitgevouwen en vergrendeld en had Webb zijn operationele configuratie bereikt.",
+      "article": "In de tweede week waren de spiegels uitgevouwen en vergrendeld en had Webb zijn operationele configuratie bereikt.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": "The second-week milestone is retained, with some mechanical detail omitted."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R1",
+      "items": [
+        "I1",
+        "I4"
+      ],
+      "types": [
+        "R3 causality"
+      ],
+      "meaning": "Because Webb was too large for the fairing in its operational configuration, it was designed to fold for launch and later deploy.",
+      "source": "Webb is the largest space telescope ever built. Its fully deployed operational configuration measures approximately 70ft long, 47 ft wide, 28 ft tall (21m x 14m x 8m ) far too big to fit into any available rocket.\n\nThe Ariane 5 launch vehicle's rocket fairing has a diameter of approximately 18 ft (5.4 m) x 43ft (13m) tall. Webb was designed to fold compactly to fit into the fairing.",
+      "synthesis": "Webb was designed to fold into the Ariane 5 fairing because its operational configuration was too large for the available rocket.",
+      "narrative": "Webb moest compact in de Ariane 5-raket passen, hoewel zijn operationele configuratie daarvoor te groot was.",
+      "article": "De James Webb-ruimtetelescoop moest opgevouwen in de kuip van de Ariane 5-raket passen: zijn operationele configuratie was daarvoor te groot.",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": "The causal design rationale is preserved; the article also introduces the subsequent deployment."
+    }
+  ]
+}

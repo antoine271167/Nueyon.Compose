@@ -1,0 +1,102 @@
+{
+  "items": [
+    {
+      "id": "I1",
+      "meaning": "AI RMF 1.0 was released in January 2023.",
+      "claimType": "fact",
+      "relevance": "Establishes the timeline’s starting point.",
+      "support": "Directly stated.",
+      "materiality": "High.",
+      "source": "NIST released AI RMF 1.0 in January 2023.",
+      "synthesis": "NIST released AI RMF 1.0 in January 2023.",
+      "narrative": "The framework, released in January 2023, is designed to help organizations incorporate trustworthiness considerations across AI design, development, use, and evaluation.",
+      "article": "NIST released AI Risk Management Framework 1.0 in January 2023 as a voluntary, broad framework to help organizations incorporate trustworthiness considerations across the AI lifecycle, including design, development, use, and evaluation.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    },
+    {
+      "id": "I2",
+      "meaning": "The framework is voluntary and aims to help organizations incorporate trustworthiness throughout AI design, development, use, and evaluation.",
+      "claimType": "fact",
+      "relevance": "Defines the broad framework’s purpose and scope.",
+      "support": "Directly stated.",
+      "materiality": "High.",
+      "source": "It was designed for voluntary use and aims to help organizations bring trustworthiness considerations into the design, development, use and evaluation of AI.",
+      "synthesis": "It was designed for voluntary use and aims to help organizations bring trustworthiness considerations into the design, development, use and evaluation of AI.",
+      "narrative": "The framework, released in January 2023, is designed to help organizations incorporate trustworthiness considerations across AI design, development, use, and evaluation.",
+      "article": "NIST released AI Risk Management Framework 1.0 in January 2023 as a voluntary, broad framework to help organizations incorporate trustworthiness considerations across the AI lifecycle, including design, development, use, and evaluation.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": "The later stages paraphrase the source’s purpose without changing its meaning."
+    },
+    {
+      "id": "I3",
+      "meaning": "AI 600-1 was published in July 2024 as a cross-sector companion profile focused on generative AI.",
+      "claimType": "fact",
+      "relevance": "Establishes the later publication and its distinct scope.",
+      "support": "Directly stated.",
+      "materiality": "High.",
+      "source": "In July 2024 NIST published AI 600-1, a companion profile for generative AI with cross-sector scope.",
+      "synthesis": "In July 2024 NIST published AI 600-1, a companion profile for generative AI with cross-sector scope.",
+      "narrative": "In July 2024, NIST published AI 600-1 as a cross-sector companion profile for generative AI.",
+      "article": "In July 2024, NIST published AI 600-1, a cross-sector companion profile focused on generative AI.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    },
+    {
+      "id": "I4",
+      "meaning": "The Executive Order attribution concerns development of the publication; the source does not describe mandatory private-sector compliance.",
+      "claimType": "qualification",
+      "relevance": "Prevents an unsupported compliance inference.",
+      "support": "Directly stated as a qualification in the source.",
+      "materiality": "Relevant guardrail; not necessary to the article’s central scope comparison.",
+      "source": "The publication was prepared pursuant to Executive Order 14110. Its relation to the order concerns development of the publication; the abstract does not describe mandatory private-sector compliance.",
+      "synthesis": "The publication was prepared pursuant to Executive Order 14110. Its relation to the order concerns development of the publication; the abstract does not describe mandatory private-sector compliance.",
+      "narrative": "Do not treat the Executive Order attribution as establishing mandatory private-sector compliance or make claims about present legal status.",
+      "article": "",
+      "nStatus": "weakened",
+      "aStatus": "absent",
+      "meaningChange": "The narrative retains the compliance guardrail but omits the source’s specific description of the order’s relation to publication development; the article omits this item."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R1",
+      "items": [
+        "I1",
+        "I3"
+      ],
+      "types": [
+        "R1 chronology"
+      ],
+      "meaning": "The generative AI profile followed the broader framework.",
+      "source": "NIST released AI RMF 1.0 in January 2023. It was designed for voluntary use and aims to help organizations bring trustworthiness considerations into the design, development, use and evaluation of AI. In July 2024 NIST published AI 600-1, a companion profile for generative AI with cross-sector scope.",
+      "synthesis": "Follow the timeline from the broad framework to a profile focused on one class of AI.",
+      "narrative": "The framework, released in January 2023, is designed to help organizations incorporate trustworthiness considerations across AI design, development, use, and evaluation. In July 2024, NIST published AI 600-1 as a cross-sector companion profile for generative AI.",
+      "article": "NIST released AI Risk Management Framework 1.0 in January 2023 as a voluntary, broad framework to help organizations incorporate trustworthiness considerations across the AI lifecycle, including design, development, use, and evaluation.\n\nIn July 2024, NIST published AI 600-1, a cross-sector companion profile focused on generative AI.",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": ""
+    },
+    {
+      "id": "R2",
+      "items": [
+        "I2",
+        "I3"
+      ],
+      "types": [
+        "R2 comparison"
+      ],
+      "meaning": "The framework addresses AI broadly, while the companion profile focuses on generative AI across sectors.",
+      "source": "NIST released AI RMF 1.0 in January 2023. It was designed for voluntary use and aims to help organizations bring trustworthiness considerations into the design, development, use and evaluation of AI. In July 2024 NIST published AI 600-1, a companion profile for generative AI with cross-sector scope.",
+      "synthesis": "Follow the timeline from the broad framework to a profile focused on one class of AI. Show why the two documents should be read together.",
+      "narrative": "Readers should understand the two publications as related but distinct in scope: the later profile focuses on one class of AI, while companion status alone does not mean it replaces the broader framework.",
+      "article": "The two publications are related but distinct in scope: AI RMF 1.0 addresses AI broadly, while AI 600-1 focuses on generative AI.",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": ""
+    }
+  ]
+}

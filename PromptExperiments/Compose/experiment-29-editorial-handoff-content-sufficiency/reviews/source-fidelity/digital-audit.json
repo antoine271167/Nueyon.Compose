@@ -1,0 +1,40 @@
+{
+  "sufficiency": {
+    "category": "S2",
+    "rationale": "De bron ondersteunt de kern over aanvragers eerst en het organiseren van onderzoek en testen. Ze noemt assisted-digital dienstverlening, maar geeft geen details over de ondersteuning die de idee wil onderzoeken; ook is geen causaal verband met de lancering of resultaten aangetoond."
+  },
+  "relationships": [
+    {
+      "id": "R1",
+      "verdict": "supported",
+      "reason": "De bron zegt expliciet dat caseworkers later kwamen omdat die gebruikers nog niet bestonden voor de nieuwe dienst, en dat het team onder tijdsdruk aannames wilde vermijden."
+    }
+  ],
+  "fidelity": {
+    "synthesis": "F0",
+    "narrative": "F1",
+    "article": "F1"
+  },
+  "findings": [
+    {
+      "label": "F1",
+      "stage": "narrative",
+      "claim": "Tijdens de private beta wisselden tweewekelijkse sprints af tussen aanvragen aannemen en tijd besteden aan testen, onderzoek en verwerking.",
+      "source": "We achieved this by splitting our fortnightly sprints in two: testing, researching and accepting applications in the first week and then suspending submissions to concentrate on testing, researching and processing applications the second.",
+      "category": "temporal structure",
+      "materiality": "De formulering verandert de beschreven sprintindeling en daarmee de aanpak.",
+      "propagation": "Het artikel herhaalt dit als afwisselende sprints: “Tijdens de private beta wisselden tweewekelijkse sprints af. In de ene sprint werden aanvragen aangenomen; in de andere was tijd gereserveerd voor testen, onderzoek en verwerking.”"
+    }
+  ],
+  "causes": [
+    {
+      "code": "C4",
+      "stage": "narrative",
+      "excerpt": "Tijdens de private beta wisselden tweewekelijkse sprints af tussen aanvragen aannemen en tijd besteden aan testen, onderzoek en verwerking.",
+      "deficiency": "De tekst stelt dat volledige tweewekelijkse sprints elkaar afwisselden, in plaats van dat elke tweewekelijkse sprint in twee weken werd verdeeld.",
+      "why": "Dit verandert de concrete cadans die de bron beschrijft en wordt vervolgens overgenomen in het artikel.",
+      "competing": "De bron zegt dat de eerste week aanvragen aannam en de tweede week inzendingen pauzeerde voor onderzoek, testen en verwerking.",
+      "confidence": "high"
+    }
+  ]
+}

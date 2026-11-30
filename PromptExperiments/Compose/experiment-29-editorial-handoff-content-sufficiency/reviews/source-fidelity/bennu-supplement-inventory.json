@@ -1,0 +1,102 @@
+{
+  "items": [
+    {
+      "id": "I1",
+      "meaning": "The mission required at least 60 grams of asteroid material.",
+      "claimType": "requirement",
+      "relevance": "Defines the minimum against which the final inventory is compared.",
+      "support": "supported",
+      "materiality": "Establishes the mission’s target amount.",
+      "source": "The mission required at least 60 grams of asteroid material.",
+      "synthesis": "The mission required at least 60 grams of asteroid material.",
+      "narrative": "a mission requirement of at least 60 grams",
+      "article": "The mission required at least 60 grams.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    },
+    {
+      "id": "I2",
+      "meaning": "The requirement was exceeded before the sampling head was completely opened.",
+      "claimType": "sequence",
+      "relevance": "Shows the requirement was met before the later pour.",
+      "support": "supported",
+      "materiality": "Clarifies that the final pour was not the first time the requirement was exceeded.",
+      "source": "The team exceeded that requirement before completely opening the sampling head.",
+      "synthesis": "The team exceeded that requirement before completely opening the sampling head.",
+      "narrative": "the requirement had already been exceeded before the sampling head was completely opened",
+      "article": "That minimum had already been exceeded before the sampling head was completely opened.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    },
+    {
+      "id": "I3",
+      "meaning": "A final pour added 51.2 grams.",
+      "claimType": "quantity",
+      "relevance": "Describes the additional material added during the final accounting.",
+      "support": "supported",
+      "materiality": "Quantifies the final pour without implying it was the only material collected.",
+      "source": "A final pour added 51.2 grams.",
+      "synthesis": "A final pour added 51.2 grams.",
+      "narrative": "a final pour added another 51.2 grams",
+      "article": "A final pour added another 51.2 grams",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    },
+    {
+      "id": "I4",
+      "meaning": "The completed inventory amounted to 121.6 grams.",
+      "claimType": "final quantity",
+      "relevance": "States the final amount accounted for.",
+      "support": "supported",
+      "materiality": "Gives the completed inventory total.",
+      "source": "The completed inventory amounted to 121.6 grams.",
+      "synthesis": "The completed inventory amounted to 121.6 grams.",
+      "narrative": "The completed inventory was 121.6 grams",
+      "article": "bringing the completed inventory to 121.6 grams",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R-A",
+      "items": [
+        "I2",
+        "I3"
+      ],
+      "types": [
+        "R1"
+      ],
+      "meaning": "The requirement had already been exceeded before the final pour.",
+      "source": "The team exceeded that requirement before completely opening the sampling head.",
+      "synthesis": "The team exceeded that requirement before completely opening the sampling head.",
+      "narrative": "the requirement had already been exceeded before the sampling head was completely opened, and a final pour added another 51.2 grams",
+      "article": "That minimum had already been exceeded before the sampling head was completely opened. A final pour added another 51.2 grams",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    },
+    {
+      "id": "R-B",
+      "items": [
+        "I1",
+        "I4"
+      ],
+      "types": [
+        "R2"
+      ],
+      "meaning": "The completed inventory exceeds the mission’s minimum requirement.",
+      "source": "The completed inventory amounted to 121.6 grams.",
+      "synthesis": "The mission required at least 60 grams of asteroid material.",
+      "narrative": "Explain how the Bennu sample’s final amount compares with the mission’s 60-gram requirement.",
+      "article": "61.6 grams above the requirement.",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": "The article makes the comparison explicit by stating the amount above the requirement."
+    }
+  ]
+}

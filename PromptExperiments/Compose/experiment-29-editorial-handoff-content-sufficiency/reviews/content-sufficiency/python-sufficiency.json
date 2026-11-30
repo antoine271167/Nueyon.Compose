@@ -1,0 +1,16 @@
+{
+  "category": "S3",
+  "rationale": "Source potential: S3, a useful brief explainer with a sequence from runtime configuration to extension imports and build details. Synthesis potential: S3; its framing gives the facts a clear progression, but adds no supporting developments beyond the source.",
+  "dimensions": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3
+  ],
+  "sourceExcerpt": "An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL.",
+  "scopeLimit": "The source does not explain the different initialization mechanisms or how to make extension code thread-safe.",
+  "endpoint": "End with the Windows build caveat and the sysconfig check."
+}

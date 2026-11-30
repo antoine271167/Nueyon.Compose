@@ -1,0 +1,99 @@
+{
+  "items": [
+    {
+      "id": "I1",
+      "meaning": "Dimorphos’s pre-impact orbital period was 11 hours and 55 minutes.",
+      "claimType": "measurement",
+      "relevance": "Provides the baseline for assessing the post-impact change.",
+      "support": "Directly stated in the source.",
+      "materiality": "central",
+      "source": "Before impact, Dimorphos took 11 hours and 55 minutes to orbit the larger asteroid Didymos.",
+      "synthesis": "Before impact, Dimorphos took 11 hours and 55 minutes to orbit the larger asteroid Didymos.",
+      "narrative": "Establish that Dimorphos orbits the larger asteroid Didymos, and give its pre-impact period of 11 hours and 55 minutes as a baseline.",
+      "article": "Dimorphos, the smaller asteroid orbiting Didymos, completed an orbit in 11 hours and 55 minutes before DART’s impact.",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": "The article and narrative retain the baseline and make its context clear."
+    },
+    {
+      "id": "I2",
+      "meaning": "Immediately after impact, the orbital period shortened by 32 minutes and 42 seconds, to 11 hours, 22 minutes and 37 seconds.",
+      "claimType": "measurement",
+      "relevance": "Shows the immediate orbital response to the impact.",
+      "support": "Directly stated in the source.",
+      "materiality": "central",
+      "source": "Immediately after impact, the period shortened by 32 minutes and 42 seconds, to 11 hours, 22 minutes and 37 seconds.",
+      "synthesis": "Immediately after impact, the period shortened by 32 minutes and 42 seconds, to 11 hours, 22 minutes and 37 seconds.",
+      "narrative": "Describe the shorter period immediately after impact",
+      "article": "Its orbital period was shorter immediately after the impact",
+      "nStatus": "weakened",
+      "aStatus": "mentioned",
+      "meaningChange": "Both later stages omit the immediate period and exact reduction, retaining only that it was shorter."
+    },
+    {
+      "id": "I3",
+      "meaning": "Over subsequent weeks, Dimorphos lost more rocky material to space while its orbital period continued to shorten.",
+      "claimType": "observation",
+      "relevance": "Shows that orbital change continued beyond the immediate impact aftermath and identifies a concurrent observation.",
+      "support": "The source states these observations occurred together, not that one caused the other.",
+      "materiality": "central",
+      "source": "Over subsequent weeks Dimorphos lost more rocky material to space while its orbital period continued to shorten.",
+      "synthesis": "Over subsequent weeks Dimorphos lost more rocky material to space while its orbital period continued to shorten.",
+      "narrative": "then its further shortening over subsequent weeks as Dimorphos lost more rocky material to space. Keep these as concurrent observations, not a cause-and-effect claim.",
+      "article": "then shortened further over the following weeks. During that time, Dimorphos also lost more rocky material to space; the observations do not establish that this loss caused the continued shortening.",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": "Both later stages preserve the concurrent observations and avoid asserting causation."
+    },
+    {
+      "id": "I4",
+      "meaning": "The period settled at 11 hours, 22 minutes and 3 seconds, 33 minutes and 15 seconds shorter than before impact.",
+      "claimType": "measurement",
+      "relevance": "Gives the final reported period and the total change from baseline.",
+      "support": "Directly stated in the source.",
+      "materiality": "central",
+      "source": "The period settled at 11 hours, 22 minutes and 3 seconds, 33 minutes and 15 seconds shorter than before impact.",
+      "synthesis": "The period settled at 11 hours, 22 minutes and 3 seconds, 33 minutes and 15 seconds shorter than before impact.",
+      "narrative": "the settled period of 11 hours and 22 minutes",
+      "article": "The period eventually settled at about 11 hours and 22 minutes—roughly 33 minutes shorter than before the impact.",
+      "nStatus": "weakened",
+      "aStatus": "mentioned",
+      "meaningChange": "The exact seconds and reduction are rounded in the narrative and article; the overall comparison is retained."
+    },
+    {
+      "id": "I5",
+      "meaning": "After impact, Dimorphos’s orbit was no longer circular.",
+      "claimType": "observation",
+      "relevance": "Captures a distinct change in orbital shape, separate from the change in period.",
+      "support": "Directly stated in the source.",
+      "materiality": "central",
+      "source": "The orbit was no longer circular after impact.",
+      "synthesis": "The orbit was no longer circular after impact.",
+      "narrative": "the observation that the orbit was no longer circular.",
+      "article": "Dimorphos’s orbit was also no longer circular.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": "No material change."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R2",
+      "items": [
+        "I1",
+        "I4"
+      ],
+      "types": [
+        "R2 comparison"
+      ],
+      "meaning": "The settled period was shorter than the pre-impact baseline by about 33 minutes.",
+      "source": "The period settled at 11 hours, 22 minutes and 3 seconds, 33 minutes and 15 seconds shorter than before impact.",
+      "synthesis": "The period settled at 11 hours, 22 minutes and 3 seconds, 33 minutes and 15 seconds shorter than before impact.",
+      "narrative": "its orbital period was shorter immediately after the impact and continued to shorten over the following weeks, settling at about 11 hours and 22 minutes compared with 11 hours and 55 minutes beforehand.",
+      "article": "The period eventually settled at about 11 hours and 22 minutes—roughly 33 minutes shorter than before the impact.",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": "The comparison is retained, with the exact final period and difference rounded in the later stages."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "items": [
+    {
+      "id": "i1",
+      "meaning": "Een hot spot is een plek in het bewegingsgebied met een verleden van of mogelijk risico op een botsing of runway incursion.",
+      "claimType": "definition",
+      "relevance": "Defines the subject and its safety significance.",
+      "support": "Directly stated in the source.",
+      "materiality": "central",
+      "source": "A hot spot is an airport movement-area location with a history or potential risk of collision or runway incursion.",
+      "synthesis": "A hot spot is an airport movement-area location with a history or potential risk of collision or runway incursion.",
+      "narrative": "Een hot spot op een luchthavenkaart markeert een plek in het bewegingsgebied van een luchthaven met een geschiedenis van of mogelijk risico op een botsing of runway incursion.",
+      "article": "Een hotspot op een luchthavenkaart markeert een plek in het bewegingsgebied van een luchthaven waar eerder een botsing of runway incursion heeft plaatsgevonden, of waar daarvoor mogelijk risico bestaat.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": "None; the article renders the definition in Dutch."
+    },
+    {
+      "id": "i2",
+      "meaning": "De FAA standaardiseerde de aanduidingen voor twee soorten hot spots vanaf 19 mei 2022.",
+      "claimType": "date and standardization",
+      "relevance": "Establishes when the standardized system began.",
+      "support": "Directly stated in the source.",
+      "materiality": "central",
+      "source": "The FAA standardized two meanings with three shapes beginning May 19, 2022.",
+      "synthesis": "The FAA standardized two meanings with three shapes beginning May 19, 2022.",
+      "narrative": "De FAA standaardiseerde vanaf 19 mei 2022 de aanduidingen voor twee soorten hot spots: de vorm op de kaart maakt zichtbaar om welk type het gaat.",
+      "article": "Sinds 19 mei 2022 standaardiseert de FAA de aanduidingen voor twee soorten hotspots.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": "None."
+    },
+    {
+      "id": "i3",
+      "meaning": "Een cirkel of ellips duidt een ground movement hot spot aan.",
+      "claimType": "symbol mapping",
+      "relevance": "Provides one half of the visual distinction.",
+      "support": "Directly stated in the source.",
+      "materiality": "central",
+      "source": "A circle or ellipse marks a ground movement hot spot; a cylinder marks a wrong surface hot spot.",
+      "synthesis": "A circle or ellipse marks a ground movement hot spot; a cylinder marks a wrong surface hot spot.",
+      "narrative": "een cirkel of ellips duidt een ground movement hot spot aan;",
+      "article": "Een cirkel of ellips staat voor een *ground movement hot spot*;",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": "None."
+    },
+    {
+      "id": "i4",
+      "meaning": "Een cilinder duidt een wrong surface hot spot aan.",
+      "claimType": "symbol mapping",
+      "relevance": "Provides the other half of the visual distinction.",
+      "support": "Directly stated in the source.",
+      "materiality": "central",
+      "source": "A circle or ellipse marks a ground movement hot spot; a cylinder marks a wrong surface hot spot.",
+      "synthesis": "A circle or ellipse marks a ground movement hot spot; a cylinder marks a wrong surface hot spot.",
+      "narrative": "een cilinder duidt een wrong surface hot spot aan.",
+      "article": "een cilinder markeert een *wrong surface hot spot*.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": "None."
+    },
+    {
+      "id": "i5",
+      "meaning": "Het genoemde doel is verwarring over de betekenis of weergave van hot spots te voorkomen.",
+      "claimType": "purpose",
+      "relevance": "Explains why the symbology was standardized.",
+      "support": "The source explicitly states this purpose.",
+      "materiality": "central",
+      "source": "The stated purpose is to prevent confusion about the meaning or depiction of hot spots.",
+      "synthesis": "The stated purpose is to prevent confusion about the meaning or depiction of hot spots.",
+      "narrative": "met als genoemd doel verwarring over de betekenis of weergave van hot spots te voorkomen.",
+      "article": "De standaardisatie is bedoeld om verwarring over de betekenis en weergave van hotspots te voorkomen.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": "None; the purpose remains framed as intended, not as a proven outcome."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "items": [
+        "i3",
+        "i4"
+      ],
+      "types": [
+        "R2 comparison"
+      ],
+      "meaning": "The circle or ellipse and the cylinder distinguish the two hot spot types by assigning a different shape to each.",
+      "source": "A circle or ellipse marks a ground movement hot spot; a cylinder marks a wrong surface hot spot.",
+      "synthesis": "A circle or ellipse marks a ground movement hot spot; a cylinder marks a wrong surface hot spot.",
+      "narrative": "Beschrijf de gestandaardiseerde vormen: een cirkel of ellips duidt een ground movement hot spot aan; een cilinder duidt een wrong surface hot spot aan.",
+      "article": "Een cirkel of ellips staat voor een *ground movement hot spot*; een cilinder markeert een *wrong surface hot spot*.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": "The mappings are preserved as a comparison; neither stage adds further detail about the distinction."
+    },
+    {
+      "id": "r2",
+      "items": [
+        "i2",
+        "i3",
+        "i4",
+        "i5"
+      ],
+      "types": [
+        "R4 explanation"
+      ],
+      "meaning": "The standardized shape-to-type mapping is intended to make hot spot meanings or depictions less confusing.",
+      "source": "The FAA standardized two meanings with three shapes beginning May 19, 2022. A circle or ellipse marks a ground movement hot spot; a cylinder marks a wrong surface hot spot. The stated purpose is to prevent confusion about the meaning or depiction of hot spots.",
+      "synthesis": "The FAA standardized two meanings with three shapes beginning May 19, 2022. A circle or ellipse marks a ground movement hot spot; a cylinder marks a wrong surface hot spot. The stated purpose is to prevent confusion about the meaning or depiction of hot spots.",
+      "narrative": "**Endpoint:** Maak duidelijk dat de vorm het onderscheid tussen de twee soorten hot spots zichtbaar maakt, met als genoemd doel verwarring over de betekenis of weergave van hot spots te voorkomen.",
+      "article": "De vorm op de kaart maakt zo zichtbaar om welk type hotspot het gaat. De standaardisatie is bedoeld om verwarring over de betekenis en weergave van hotspots te voorkomen.",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": "The intended benefit is preserved; neither stage claims that confusion was actually prevented."
+    }
+  ]
+}

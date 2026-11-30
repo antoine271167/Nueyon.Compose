@@ -1,0 +1,99 @@
+{
+  "items": [
+    {
+      "id": "I1",
+      "meaning": "The unemployment-rate denominator is employed people plus unemployed people.",
+      "claimType": "definition",
+      "relevance": "Central: defines the rate’s denominator.",
+      "support": "The source directly states the calculation.",
+      "materiality": "High",
+      "source": "The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "synthesis": "The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "narrative": "The rate’s denominator is the number of employed people plus unemployed people.",
+      "article": "The unemployment rate is calculated using the number of unemployed people and the number of employed people—not everyone who does not have a job.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": "No material change."
+    },
+    {
+      "id": "I2",
+      "meaning": "Unemployed classification generally requires no employment during the reference week, availability for work, and active search in the specified four-week period.",
+      "claimType": "definition",
+      "relevance": "Central: sets the conditions for inclusion among the unemployed.",
+      "support": "The source specifies each condition and the temporary-illness exception.",
+      "materiality": "High",
+      "source": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall.",
+      "synthesis": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall.",
+      "narrative": "Preserve the conditions: the person must not have been employed during the reference week and must have been available for work, except for temporary illness. Active search must fall within the four-week period ending with the reference week, unless the person is temporarily laid off and expects recall.",
+      "article": "To be counted as unemployed, a person generally must not have been employed during the reference week, have been available for work (with an exception for temporary illness), and have actively looked for work during the four-week period ending with that week.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": "No material change."
+    },
+    {
+      "id": "I3",
+      "meaning": "A temporarily laid-off person expecting recall may qualify without active search, if the other conditions are met.",
+      "claimType": "exception",
+      "relevance": "Central: one of the two requested contrasting situations.",
+      "support": "The source makes temporary layoff with expected recall an alternative to active search.",
+      "materiality": "High",
+      "source": "or was temporarily laid off and expected recall.",
+      "synthesis": "a person on temporary layoff awaiting recall",
+      "narrative": "a person on temporary layoff who expects recall",
+      "article": "There is an exception to the active-search requirement for someone on temporary layoff who expects to be recalled. If that person meets the other conditions, they may count as unemployed without searching for work during the four-week period.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": "The article explicitly retains the other eligibility conditions."
+    },
+    {
+      "id": "I4",
+      "meaning": "Passive-only job search does not meet the active-search requirement.",
+      "claimType": "boundary",
+      "relevance": "Central: the other requested contrasting situation.",
+      "support": "The source explicitly excludes passive-only searching from active search.",
+      "materiality": "High",
+      "source": "Passive-only job search does not count as active search.",
+      "synthesis": "Passive-only job search does not count as active search.",
+      "narrative": "someone whose only job-search activity was browsing listings",
+      "article": "By contrast, someone whose only job-search activity was browsing job listings has not met the active-search requirement.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": "Browsing is used as the example of passive-only searching, consistent with the source."
+    },
+    {
+      "id": "I5",
+      "meaning": "Someone waiting to start a new job generally still needs active search to qualify as unemployed.",
+      "claimType": "qualification",
+      "relevance": "Relevant boundary on the active-search rule, though outside the selected two-situation focus.",
+      "support": "The source states this qualification directly.",
+      "materiality": "Low",
+      "source": "Someone waiting to start a new job generally needs active search as well.",
+      "synthesis": "Someone waiting to start a new job generally needs active search as well.",
+      "narrative": "",
+      "article": "",
+      "nStatus": "absent",
+      "aStatus": "absent",
+      "meaningChange": "Omission leaves this additional qualification unstated."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R1",
+      "items": [
+        "I2",
+        "I1"
+      ],
+      "types": [
+        "R4 explanation"
+      ],
+      "meaning": "The eligibility rules determine who counts as unemployed, and unemployed people are included with employed people in the rate’s denominator.",
+      "source": "Under the Current Population Survey, an unemployed person was not employed during the survey reference week, was available for work except for temporary illness, and made an active job search effort in the four-week period ending with that week or was temporarily laid off and expected recall. Passive-only job search does not count as active search. Someone waiting to start a new job generally needs active search as well. Receipt of unemployment insurance is irrelevant to the classification. The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "synthesis": "The unemployment rate divides unemployed people by the sum of employed and unemployed people.",
+      "narrative": "Clarify that availability and the survey reference periods also matter, and that the classification determines whether a person is counted among the unemployed in the rate’s denominator.",
+      "article": "These conditions determine whether someone is counted as unemployed—and included, along with employed people, in the rate’s denominator.",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": "The article makes the connection between eligibility and denominator membership explicit."
+    }
+  ]
+}

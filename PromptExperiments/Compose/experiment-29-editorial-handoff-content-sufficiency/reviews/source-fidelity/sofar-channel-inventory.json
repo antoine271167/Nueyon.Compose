@@ -1,0 +1,102 @@
+{
+  "items": [
+    {
+      "id": "i1",
+      "meaning": "The SOFAR channel is naturally occurring and lets low-frequency sound travel long distances.",
+      "claimType": "mechanism",
+      "relevance": "Establishes the channel’s sound-carrying role.",
+      "support": "This naturally occurring ocean channel allows low-frequency sound to travel long distances",
+      "materiality": "central",
+      "source": "This naturally occurring ocean channel allows low-frequency sound to travel long distances",
+      "synthesis": "This naturally occurring ocean channel allows low-frequency sound to travel long distances as sound waves bend up and down.",
+      "narrative": "The SOFAR channel is a naturally occurring ocean pathway that allows low-frequency sound to travel long distances.",
+      "article": "The SOFAR channel is a naturally occurring pathway in the ocean through which low-frequency sound can travel long distances.",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": ""
+    },
+    {
+      "id": "i2",
+      "meaning": "Sound waves bend up and down as they travel through the channel.",
+      "claimType": "mechanism",
+      "relevance": "Describes how sound moves through the channel.",
+      "support": "as sound waves bend up and down",
+      "materiality": "central",
+      "source": "as sound waves bend up and down",
+      "synthesis": "as sound waves bend up and down.",
+      "narrative": "As sound waves bend up and down through the channel, a hydrophone positioned near its axis can detect distant sounds, including whale calls.",
+      "article": "Sound waves bend up and down as they move through it.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    },
+    {
+      "id": "i3",
+      "meaning": "Hydrophones at the channel’s axis can detect faraway sounds, including whale calls.",
+      "claimType": "capability",
+      "relevance": "Provides the listening example central to the account.",
+      "support": "Hydrophones at the channel's axis can detect faraway sounds, including whale calls.",
+      "materiality": "central",
+      "source": "Hydrophones at the channel's axis can detect faraway sounds, including whale calls.",
+      "synthesis": "Hydrophones at the channel's axis can detect faraway sounds, including whale calls.",
+      "narrative": "a hydrophone positioned near its axis can detect distant sounds, including whale calls.",
+      "article": "A hydrophone positioned near the channel’s axis can detect distant sounds, including whale calls.",
+      "nStatus": "weakened",
+      "aStatus": "mentioned",
+      "meaningChange": "Changes hydrophones at the axis to a hydrophone near the axis."
+    },
+    {
+      "id": "i4",
+      "meaning": "In some instances, low-frequency sounds can travel across entire ocean basins.",
+      "claimType": "extent",
+      "relevance": "Shows the possible scale of the channel’s reach.",
+      "support": "In some instances low-frequency sounds carry across entire ocean basins.",
+      "materiality": "central",
+      "source": "In some instances low-frequency sounds carry across entire ocean basins.",
+      "synthesis": "In some instances low-frequency sounds carry across entire ocean basins.",
+      "narrative": "in some instances, it can travel across entire ocean basins",
+      "article": "In some instances, low-frequency sound can travel across entire ocean basins",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": ""
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "items": [
+        "i1",
+        "i2"
+      ],
+      "types": [
+        "R4 explanation"
+      ],
+      "meaning": "Sound waves bending up and down is presented alongside the channel’s long-distance sound travel as its mechanism.",
+      "source": "This naturally occurring ocean channel allows low-frequency sound to travel long distances as sound waves bend up and down.",
+      "synthesis": "This naturally occurring ocean channel allows low-frequency sound to travel long distances as sound waves bend up and down.",
+      "narrative": "The SOFAR channel is a naturally occurring ocean pathway that allows low-frequency sound to travel long distances. As sound waves bend up and down through the channel, a hydrophone positioned near its axis can detect distant sounds, including whale calls.",
+      "article": "The SOFAR channel is a naturally occurring pathway in the ocean through which low-frequency sound can travel long distances. Sound waves bend up and down as they move through it.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    },
+    {
+      "id": "r2",
+      "items": [
+        "i1",
+        "i3"
+      ],
+      "types": [
+        "R4 explanation"
+      ],
+      "meaning": "The channel’s long-distance sound travel helps explain how a hydrophone can detect distant whale calls.",
+      "source": "This naturally occurring ocean channel allows low-frequency sound to travel long distances as sound waves bend up and down. Hydrophones at the channel's axis can detect faraway sounds, including whale calls.",
+      "synthesis": "This naturally occurring ocean channel allows low-frequency sound to travel long distances as sound waves bend up and down. Hydrophones at the channel's axis can detect faraway sounds, including whale calls.",
+      "narrative": "The central idea is that this channel’s sound-carrying behavior makes faraway whale calls audible to hydrophones.",
+      "article": "In some instances, low-frequency sound can travel across entire ocean basins, helping explain how calls from far away can reach a hydrophone.",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": "The article makes the link to calls reaching a hydrophone explicit; the source gives the related propagation and detection facts."
+    }
+  ]
+}

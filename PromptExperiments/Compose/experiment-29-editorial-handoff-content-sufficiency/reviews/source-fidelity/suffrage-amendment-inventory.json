@@ -1,0 +1,88 @@
+{
+  "items": [
+    {
+      "id": "I1",
+      "meaning": "Congress passed the proposed 19th Amendment on June 4, 1919.",
+      "claimType": "event",
+      "relevance": "Establishes the first date in the timeline.",
+      "support": "supported",
+      "materiality": "high",
+      "source": "passed the proposed 19th Amendment on June 4, 1919.",
+      "synthesis": "passed the proposed 19th Amendment on June 4, 1919.",
+      "narrative": "Congress’s passage of the proposal on June 4, 1919",
+      "article": "Congress passed the proposed 19th Amendment on June 4, 1919.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    },
+    {
+      "id": "I2",
+      "meaning": "The amendment was ratified on August 18, 1920.",
+      "claimType": "event",
+      "relevance": "Establishes the next date in the timeline.",
+      "support": "supported",
+      "materiality": "high",
+      "source": "It was ratified on August 18, 1920.",
+      "synthesis": "It was ratified on August 18, 1920.",
+      "narrative": "its ratification on August 18, 1920",
+      "article": "It was ratified on August 18, 1920.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    },
+    {
+      "id": "I3",
+      "meaning": "The amendment's text bars denying or abridging voting rights on account of sex.",
+      "claimType": "legal_prohibition",
+      "relevance": "States the change expressed by the amendment's text.",
+      "support": "supported",
+      "materiality": "high",
+      "source": "The text bars the United States or any state from denying or abridging voting rights on account of sex.",
+      "synthesis": "The text bars the United States or any state from denying or abridging voting rights on account of sex.",
+      "narrative": "the United States or any state may not deny or abridge voting rights on account of sex",
+      "article": "The amendment’s text prohibits the United States or any state from denying or abridging the right to vote on account of sex.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R-A",
+      "items": [
+        "I1",
+        "I2"
+      ],
+      "types": [
+        "R1"
+      ],
+      "meaning": "The passage date precedes the ratification date.",
+      "source": "passed the proposed 19th Amendment on June 4, 1919. It was ratified on August 18, 1920.",
+      "synthesis": "passed the proposed 19th Amendment on June 4, 1919. It was ratified on August 18, 1920.",
+      "narrative": "from Congress’s passage of the proposal on June 4, 1919, to its ratification on August 18, 1920",
+      "article": "Congress passed the proposed 19th Amendment on June 4, 1919. It was ratified on August 18, 1920.",
+      "nStatus": "preserved",
+      "aStatus": "mentioned",
+      "meaningChange": ""
+    },
+    {
+      "id": "R-B",
+      "items": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "types": [
+        "R8"
+      ],
+      "meaning": "The amendment's stated prohibition is presented as the endpoint of the timeline's explanation.",
+      "source": "The text bars the United States or any state from denying or abridging voting rights on account of sex.",
+      "synthesis": "Use the short timeline to explain the change established by the amendment's text.",
+      "narrative": "Explain the text’s stated change: the United States or any state is barred from denying or abridging voting rights on account of sex.",
+      "article": "The amendment’s text prohibits the United States or any state from denying or abridging the right to vote on account of sex.",
+      "nStatus": "preserved",
+      "aStatus": "developed",
+      "meaningChange": ""
+    }
+  ]
+}

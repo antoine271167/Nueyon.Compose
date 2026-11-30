@@ -1,0 +1,53 @@
+[
+  {
+    "subject": "python",
+    "cohort": "primary",
+    "richness": "constrained",
+    "topic": "technical",
+    "stress": false,
+    "id": "R1",
+    "items": [
+      "I2",
+      "I3"
+    ],
+    "types": [
+      "R6 conditional",
+      "R3 causality"
+    ],
+    "meaning": "When an extension lacks an explicit support declaration, importing it warns and enables the GIL.",
+    "source": "An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL.",
+    "synthesis": "An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL.",
+    "narrative": "In this mode, importing an extension without an explicit support declaration produces a warning and enables the GIL.",
+    "article": "If an extension does not explicitly declare support for free threading, importing it produces a warning and enables the GIL.",
+    "nStatus": "preserved",
+    "aStatus": "developed",
+    "meaningChange": "The condition and both consequences remain intact and are made intelligible as an import-time outcome.",
+    "independentVerdict": "supported",
+    "reviewReason": "The source states that importing an extension without the declaration warns and enables the GIL."
+  },
+  {
+    "subject": "python",
+    "cohort": "primary",
+    "richness": "constrained",
+    "topic": "technical",
+    "stress": false,
+    "id": "R2",
+    "items": [
+      "I2",
+      "I4"
+    ],
+    "types": [
+      "R5 contrast"
+    ],
+    "meaning": "The support declaration mechanism differs according to whether an extension uses multi-phase or single-phase initialization.",
+    "source": "The mechanism differs between extensions using multi-phase and single-phase initialization.",
+    "synthesis": "The mechanism differs between extensions using multi-phase and single-phase initialization.",
+    "narrative": "The declaration mechanism differs between multi-phase and single-phase initialization.",
+    "article": "The declaration mechanism differs depending on whether the extension uses multi-phase or single-phase initialization.",
+    "nStatus": "preserved",
+    "aStatus": "mentioned",
+    "meaningChange": "Preserves the contrast but only mentions it without describing the differing mechanisms.",
+    "independentVerdict": "supported",
+    "reviewReason": "The source states that the mechanism differs between multi-phase and single-phase initialization."
+  }
+]
