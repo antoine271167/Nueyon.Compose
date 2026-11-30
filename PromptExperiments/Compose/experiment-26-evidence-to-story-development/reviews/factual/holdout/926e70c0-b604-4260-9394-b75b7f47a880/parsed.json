@@ -1,0 +1,103 @@
+{
+  "claims": [
+    {
+      "excerpt": "Hoe groot is het aandeel hernieuwbare energie?",
+      "sourceQuote": "The renewable share of all energy consumption was also 7%.",
+      "narrativeQuote": "Hoe groot is het aandeel hernieuwbare energie?",
+      "label": "F0",
+      "category": "title and scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The title asks about renewable-energy shares, which the story answers across electricity and total energy.",
+      "materiality": "Frames the story’s subject without asserting a conflicting figure or scope."
+    },
+    {
+      "excerpt": "De tabel voor 2024 vermeldt 10,0 biljoen kWh aan hernieuwbare elektriciteitsproductie, tegenover 30,7 biljoen kWh totale elektriciteitsproductie.",
+      "sourceQuote": "The table for 2024 lists 10.0 trillion kWh of renewable electricity production out of 30.7 trillion kWh of total electricity production",
+      "narrativeQuote": "The table for 2024 lists 10.0 trillion kWh of renewable electricity production out of 30.7 trillion kWh of total electricity production",
+      "label": "F0",
+      "category": "quantity, unit, year, and scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The translated figures, kWh units, 2024 reference, and renewable-versus-total production relationship match.",
+      "materiality": "Core production figures and denominator."
+    },
+    {
+      "excerpt": "Hernieuwbare bronnen vormden daarmee 32% van de elektriciteitsproductie.",
+      "sourceQuote": "reported as 32%.",
+      "narrativeQuote": "reported as 32%.",
+      "label": "F0",
+      "category": "percentage and scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The 32% is reported for electricity production, not consumption or total energy.",
+      "materiality": "Core share figure; scope is preserved."
+    },
+    {
+      "excerpt": "De totale elektriciteitsconsumptie bedroeg 28,5 biljoen kWh;",
+      "sourceQuote": "Total electricity consumption was 28.5 trillion kWh;",
+      "narrativeQuote": "Total electricity consumption was 28.5 trillion kWh;",
+      "label": "F0",
+      "category": "quantity, unit, and scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The consumption amount and kWh unit match.",
+      "materiality": "Core consumption figure."
+    },
+    {
+      "excerpt": "het aandeel hernieuwbare energie in die consumptie is niet beschikbaar.",
+      "sourceQuote": "the renewable portion is listed as unavailable.",
+      "narrativeQuote": "the renewable portion is listed as unavailable.",
+      "label": "F0",
+      "category": "availability and scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The renewable share of electricity consumption is stated as unavailable, not zero.",
+      "materiality": "Preserves an important data limitation."
+    },
+    {
+      "excerpt": "Voor de totale energieproductie — dus niet alleen elektriciteit — vermeldt de tabel 42,4 quadriljoen Btu uit hernieuwbare bronnen, van in totaal 605,6 quadriljoen Btu.",
+      "sourceQuote": "Across all energy production, renewables were 42.4 out of 605.6 quadrillion Btu, reported as 7%.",
+      "narrativeQuote": "Across all energy production, renewables were 42.4 out of 605.6 quadrillion Btu, reported as 7%.",
+      "label": "F2",
+      "category": "quantity, unit, and scope",
+      "origin": "independent Compose error",
+      "boundaryDeviation": false,
+      "explanation": "The figures and total-energy-production scope match, but Dutch “quadriljoen” denotes 10^24, whereas English “quadrillion” here denotes 10^15. The corresponding Dutch long-scale term is “biljard”; the translated unit therefore changes both quantities by a factor of a billion.",
+      "materiality": "Material unit-scale error affects both renewable and total production amounts."
+    },
+    {
+      "excerpt": "Dat aandeel is gerapporteerd als 7%.",
+      "sourceQuote": "reported as 7%.",
+      "narrativeQuote": "reported as 7%.",
+      "label": "F0",
+      "category": "percentage and scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The reported 7% is the renewable share of total energy production. The preceding unit translation error does not alter this separately reported percentage.",
+      "materiality": "Core share figure; scope is preserved."
+    },
+    {
+      "excerpt": "Het aandeel hernieuwbare energie in de totale energieconsumptie staat eveneens op 7%.",
+      "sourceQuote": "The renewable share of all energy consumption was also 7%.",
+      "narrativeQuote": "The renewable share of all energy consumption was also 7%.",
+      "label": "F0",
+      "category": "percentage and scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The 7% is assigned to total energy consumption, distinct from electricity consumption.",
+      "materiality": "Core share figure; scope is preserved."
+    },
+    {
+      "excerpt": "Deze gegevens hebben als peildatum 1 juli 2026 en kunnen veranderen.",
+      "sourceQuote": "This is a July 1, 2026 data vintage subject to change.",
+      "narrativeQuote": "This is a July 1, 2026 data vintage subject to change.",
+      "label": "F0",
+      "category": "date and qualification",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The date and caveat that the data may change are preserved.",
+      "materiality": "Preserves the data-vintage qualification."
+    }
+  ]
+}

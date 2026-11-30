@@ -1,0 +1,2663 @@
+{
+  "phase": "holdout",
+  "groups": {
+    "all": {
+      "A": {
+        "planned": 36,
+        "attempted": 36,
+        "valid": 36,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 36,
+            "valid": 36,
+            "medianMs": 8633
+          },
+          "development": {
+            "attempted": 36,
+            "valid": 31,
+            "medianMs": 17539
+          },
+          "factual": {
+            "attempted": 36,
+            "valid": 27,
+            "medianMs": 22456.5
+          }
+        },
+        "medianGenerationMs": 4116,
+        "acceptedCount": 3,
+        "readerContractFailures": 0,
+        "accepted": 0.08333333333333333,
+        "editorial": 3.1166666666666667,
+        "opening": 2.8333333333333335,
+        "development": 2.5,
+        "readability": 3.9166666666666665,
+        "focus": 3.7777777777777777,
+        "ending": 2.2222222222222223,
+        "voice": 3.5277777777777777,
+        "words": 96.41666666666667,
+        "paragraphs": 2.5,
+        "D0": 0.06451612903225806,
+        "D1": 0.3548387096774194,
+        "D2": 1.8387096774193548,
+        "D3": 0.06451612903225806,
+        "D0Rate": 0.03225806451612903,
+        "D1Rate": 0.17741935483870966,
+        "D2Rate": 0.7580645161290323,
+        "D3Rate": 0.03225806451612903,
+        "distinct": 4.096774193548387,
+        "repetitionRate": 0.1021505376344086,
+        "developed": 1.6451612903225807,
+        "mentioned": 2.3548387096774195,
+        "omitted": 0,
+        "developedRate": 0.42580645161290326,
+        "mentionedRate": 0.5741935483870969,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0.18518518518518517,
+        "U": 0.07407407407407407
+      },
+      "B": {
+        "planned": 36,
+        "attempted": 36,
+        "valid": 36,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 36,
+            "valid": 36,
+            "medianMs": 8810
+          },
+          "development": {
+            "attempted": 36,
+            "valid": 31,
+            "medianMs": 18612
+          },
+          "factual": {
+            "attempted": 36,
+            "valid": 24,
+            "medianMs": 19752.5
+          }
+        },
+        "medianGenerationMs": 4120.5,
+        "acceptedCount": 2,
+        "readerContractFailures": 1,
+        "accepted": 0.05555555555555555,
+        "editorial": 3.1375,
+        "opening": 2.9166666666666665,
+        "development": 2.5833333333333335,
+        "readability": 3.7777777777777777,
+        "focus": 3.7777777777777777,
+        "ending": 2.3055555555555554,
+        "voice": 3.5555555555555554,
+        "words": 95.55555555555556,
+        "paragraphs": 2.5833333333333335,
+        "D0": 0.1935483870967742,
+        "D1": 0.41935483870967744,
+        "D2": 1.903225806451613,
+        "D3": 0,
+        "D0Rate": 0.0967741935483871,
+        "D1Rate": 0.19193548387096776,
+        "D2Rate": 0.7112903225806453,
+        "D3Rate": 0,
+        "distinct": 3.870967741935484,
+        "repetitionRate": 0.1693548387096774,
+        "developed": 1.4193548387096775,
+        "mentioned": 2.6129032258064515,
+        "omitted": 0,
+        "developedRate": 0.37741935483870964,
+        "mentionedRate": 0.6225806451612903,
+        "omittedRate": 0,
+        "unsupported": 0.03225806451612903,
+        "F2": 0.125,
+        "U": 0
+      }
+    },
+    "rich": {
+      "A": {
+        "planned": 15,
+        "attempted": 15,
+        "valid": 15,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 15,
+            "valid": 15,
+            "medianMs": 8790
+          },
+          "development": {
+            "attempted": 15,
+            "valid": 10,
+            "medianMs": 21119
+          },
+          "factual": {
+            "attempted": 15,
+            "valid": 11,
+            "medianMs": 27929
+          }
+        },
+        "medianGenerationMs": 4774,
+        "acceptedCount": 1,
+        "readerContractFailures": 0,
+        "accepted": 0.06666666666666667,
+        "editorial": 3.0933333333333337,
+        "opening": 2.933333333333333,
+        "development": 2.6666666666666665,
+        "readability": 3.7333333333333334,
+        "focus": 3.466666666666667,
+        "ending": 2.4,
+        "voice": 3.3333333333333335,
+        "words": 111.26666666666667,
+        "paragraphs": 2.6666666666666665,
+        "D0": 0,
+        "D1": 0.4,
+        "D2": 1.7,
+        "D3": 0.1,
+        "D0Rate": 0,
+        "D1Rate": 0.175,
+        "D2Rate": 0.775,
+        "D3Rate": 0.05,
+        "distinct": 3.7,
+        "repetitionRate": 0,
+        "developed": 1.6,
+        "mentioned": 2.1,
+        "omitted": 0,
+        "developedRate": 0.45,
+        "mentionedRate": 0.55,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0.18181818181818182,
+        "U": 0.09090909090909091
+      },
+      "B": {
+        "planned": 15,
+        "attempted": 15,
+        "valid": 15,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 15,
+            "valid": 15,
+            "medianMs": 9410
+          },
+          "development": {
+            "attempted": 15,
+            "valid": 12,
+            "medianMs": 20676
+          },
+          "factual": {
+            "attempted": 15,
+            "valid": 8,
+            "medianMs": 26461
+          }
+        },
+        "medianGenerationMs": 4160,
+        "acceptedCount": 2,
+        "readerContractFailures": 0,
+        "accepted": 0.13333333333333333,
+        "editorial": 3.083333333333334,
+        "opening": 2.8666666666666667,
+        "development": 2.7333333333333334,
+        "readability": 3.6,
+        "focus": 3.6,
+        "ending": 2.3333333333333335,
+        "voice": 3.3333333333333335,
+        "words": 110.53333333333333,
+        "paragraphs": 2.8666666666666667,
+        "D0": 0.16666666666666666,
+        "D1": 0.25,
+        "D2": 2.3333333333333335,
+        "D3": 0,
+        "D0Rate": 0.08333333333333333,
+        "D1Rate": 0.05833333333333333,
+        "D2Rate": 0.8583333333333334,
+        "D3Rate": 0,
+        "distinct": 3.75,
+        "repetitionRate": 0.10416666666666667,
+        "developed": 1.5833333333333333,
+        "mentioned": 2.25,
+        "omitted": 0,
+        "developedRate": 0.4583333333333333,
+        "mentionedRate": 0.5416666666666666,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0.125,
+        "U": 0
+      }
+    },
+    "constrained": {
+      "A": {
+        "planned": 21,
+        "attempted": 21,
+        "valid": 21,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 21,
+            "valid": 21,
+            "medianMs": 7834
+          },
+          "development": {
+            "attempted": 21,
+            "valid": 21,
+            "medianMs": 16079
+          },
+          "factual": {
+            "attempted": 21,
+            "valid": 16,
+            "medianMs": 15998
+          }
+        },
+        "medianGenerationMs": 3818,
+        "acceptedCount": 2,
+        "readerContractFailures": 0,
+        "accepted": 0.09523809523809523,
+        "editorial": 3.1333333333333333,
+        "opening": 2.761904761904762,
+        "development": 2.380952380952381,
+        "readability": 4.0476190476190474,
+        "focus": 4,
+        "ending": 2.0952380952380953,
+        "voice": 3.6666666666666665,
+        "words": 85.80952380952381,
+        "paragraphs": 2.380952380952381,
+        "D0": 0.09523809523809523,
+        "D1": 0.3333333333333333,
+        "D2": 1.9047619047619047,
+        "D3": 0.047619047619047616,
+        "D0Rate": 0.047619047619047616,
+        "D1Rate": 0.17857142857142858,
+        "D2Rate": 0.7499999999999999,
+        "D3Rate": 0.023809523809523808,
+        "distinct": 4.285714285714286,
+        "repetitionRate": 0.15079365079365079,
+        "developed": 1.6666666666666667,
+        "mentioned": 2.4761904761904763,
+        "omitted": 0,
+        "developedRate": 0.4142857142857143,
+        "mentionedRate": 0.5857142857142856,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0.1875,
+        "U": 0.0625
+      },
+      "B": {
+        "planned": 21,
+        "attempted": 21,
+        "valid": 21,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 21,
+            "valid": 21,
+            "medianMs": 8028
+          },
+          "development": {
+            "attempted": 21,
+            "valid": 19,
+            "medianMs": 16831
+          },
+          "factual": {
+            "attempted": 21,
+            "valid": 16,
+            "medianMs": 18323
+          }
+        },
+        "medianGenerationMs": 4081,
+        "acceptedCount": 0,
+        "readerContractFailures": 1,
+        "accepted": 0,
+        "editorial": 3.1761904761904765,
+        "opening": 2.9523809523809526,
+        "development": 2.4761904761904763,
+        "readability": 3.9047619047619047,
+        "focus": 3.9047619047619047,
+        "ending": 2.2857142857142856,
+        "voice": 3.7142857142857144,
+        "words": 84.85714285714286,
+        "paragraphs": 2.380952380952381,
+        "D0": 0.21052631578947367,
+        "D1": 0.5263157894736842,
+        "D2": 1.631578947368421,
+        "D3": 0,
+        "D0Rate": 0.10526315789473684,
+        "D1Rate": 0.27631578947368424,
+        "D2Rate": 0.618421052631579,
+        "D3Rate": 0,
+        "distinct": 3.9473684210526314,
+        "repetitionRate": 0.21052631578947367,
+        "developed": 1.3157894736842106,
+        "mentioned": 2.8421052631578947,
+        "omitted": 0,
+        "developedRate": 0.32631578947368417,
+        "mentionedRate": 0.6736842105263158,
+        "omittedRate": 0,
+        "unsupported": 0.05263157894736842,
+        "F2": 0.125,
+        "U": 0
+      }
+    }
+  },
+  "bySubject": {
+    "digital": {
+      "A": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 8944
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 0,
+            "medianMs": 31139
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 2,
+            "medianMs": 36740
+          }
+        },
+        "medianGenerationMs": 6803,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 2.966666666666667,
+        "opening": 3,
+        "development": 3,
+        "readability": 3.3333333333333335,
+        "focus": 3,
+        "ending": 2.3333333333333335,
+        "voice": 2.6666666666666665,
+        "words": 170.66666666666666,
+        "paragraphs": 3.6666666666666665,
+        "D0": null,
+        "D1": null,
+        "D2": null,
+        "D3": null,
+        "D0Rate": null,
+        "D1Rate": null,
+        "D2Rate": null,
+        "D3Rate": null,
+        "distinct": null,
+        "repetitionRate": null,
+        "developed": null,
+        "mentioned": null,
+        "omitted": null,
+        "developedRate": null,
+        "mentionedRate": null,
+        "omittedRate": null,
+        "unsupported": null,
+        "F2": 0.5,
+        "U": 0
+      },
+      "B": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 11068
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 1,
+            "medianMs": 24417
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 0,
+            "medianMs": 34761
+          }
+        },
+        "medianGenerationMs": 7929,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 2.8000000000000003,
+        "opening": 3,
+        "development": 2.3333333333333335,
+        "readability": 3.3333333333333335,
+        "focus": 3,
+        "ending": 2.3333333333333335,
+        "voice": 2.6666666666666665,
+        "words": 174.33333333333334,
+        "paragraphs": 4.333333333333333,
+        "D0": 0,
+        "D1": 1,
+        "D2": 4,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0.2,
+        "D2Rate": 0.8,
+        "D3Rate": 0,
+        "distinct": 5,
+        "repetitionRate": 0,
+        "developed": 0,
+        "mentioned": 5,
+        "omitted": 0,
+        "developedRate": 0,
+        "mentionedRate": 1,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": null,
+        "U": null
+      }
+    },
+    "webb": {
+      "A": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 8747
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 31662
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 30389
+          }
+        },
+        "medianGenerationMs": 5624,
+        "acceptedCount": 2,
+        "readerContractFailures": 0,
+        "accepted": 0.6666666666666666,
+        "editorial": 3.733333333333333,
+        "opening": 4,
+        "development": 3.3333333333333335,
+        "readability": 4,
+        "focus": 4.666666666666667,
+        "ending": 2.6666666666666665,
+        "voice": 3.3333333333333335,
+        "words": 164.66666666666666,
+        "paragraphs": 3.6666666666666665,
+        "D0": 0,
+        "D1": 0.3333333333333333,
+        "D2": 3.3333333333333335,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0.08333333333333333,
+        "D2Rate": 0.9166666666666666,
+        "D3Rate": 0,
+        "distinct": 7.333333333333333,
+        "repetitionRate": 0.2222222222222222,
+        "developed": 1.6666666666666667,
+        "mentioned": 3.3333333333333335,
+        "omitted": 0,
+        "developedRate": 0.3333333333333333,
+        "mentionedRate": 0.6666666666666666,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0.3333333333333333,
+        "U": 0
+      },
+      "B": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 7459
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 2,
+            "medianMs": 28897
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 2,
+            "medianMs": 24809
+          }
+        },
+        "medianGenerationMs": 5669,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 3.216666666666667,
+        "opening": 3.3333333333333335,
+        "development": 2.6666666666666665,
+        "readability": 3.6666666666666665,
+        "focus": 3.6666666666666665,
+        "ending": 2.3333333333333335,
+        "voice": 3.6666666666666665,
+        "words": 134,
+        "paragraphs": 3.3333333333333335,
+        "D0": 0,
+        "D1": 1,
+        "D2": 2.5,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0.29166666666666663,
+        "D2Rate": 0.7083333333333333,
+        "D3Rate": 0,
+        "distinct": 5,
+        "repetitionRate": 0,
+        "developed": 0,
+        "mentioned": 5,
+        "omitted": 0,
+        "developedRate": 0,
+        "mentionedRate": 1,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0,
+        "U": 0
+      }
+    },
+    "wolf": {
+      "A": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 8150
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 1,
+            "medianMs": 23216
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 28584
+          }
+        },
+        "medianGenerationMs": 7003,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 2.2833333333333337,
+        "opening": 2,
+        "development": 2,
+        "readability": 3,
+        "focus": 2.3333333333333335,
+        "ending": 1.6666666666666667,
+        "voice": 2.6666666666666665,
+        "words": 141,
+        "paragraphs": 3.6666666666666665,
+        "D0": 0,
+        "D1": 1,
+        "D2": 3,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0.25,
+        "D2Rate": 0.75,
+        "D3Rate": 0,
+        "distinct": 4,
+        "repetitionRate": 0,
+        "developed": 0,
+        "mentioned": 4,
+        "omitted": 0,
+        "developedRate": 0,
+        "mentionedRate": 1,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0.3333333333333333,
+        "U": 0
+      },
+      "B": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 9204
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 26339
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 2,
+            "medianMs": 31204
+          }
+        },
+        "medianGenerationMs": 7904,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 2.483333333333333,
+        "opening": 2.3333333333333335,
+        "development": 2.3333333333333335,
+        "readability": 3,
+        "focus": 2.6666666666666665,
+        "ending": 1.6666666666666667,
+        "voice": 2.6666666666666665,
+        "words": 142.33333333333334,
+        "paragraphs": 4,
+        "D0": 0,
+        "D1": 0.6666666666666666,
+        "D2": 3.3333333333333335,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0.16666666666666666,
+        "D2Rate": 0.8333333333333334,
+        "D3Rate": 0,
+        "distinct": 4,
+        "repetitionRate": 0.08333333333333333,
+        "developed": 1.3333333333333333,
+        "mentioned": 2.6666666666666665,
+        "omitted": 0,
+        "developedRate": 0.3333333333333333,
+        "mentionedRate": 0.6666666666666666,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0.5,
+        "U": 0
+      }
+    },
+    "eia": {
+      "A": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 9148
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 22008
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 26292
+          }
+        },
+        "medianGenerationMs": 4426,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 3.216666666666667,
+        "opening": 3,
+        "development": 2.6666666666666665,
+        "readability": 4,
+        "focus": 3.6666666666666665,
+        "ending": 2,
+        "voice": 4,
+        "words": 98.33333333333333,
+        "paragraphs": 3,
+        "D0": 0,
+        "D1": 0.6666666666666666,
+        "D2": 2.3333333333333335,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0.2222222222222222,
+        "D2Rate": 0.7777777777777777,
+        "D3Rate": 0,
+        "distinct": 5,
+        "repetitionRate": 0,
+        "developed": 2,
+        "mentioned": 3,
+        "omitted": 0,
+        "developedRate": 0.4000000000000001,
+        "mentionedRate": 0.6,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0.3333333333333333,
+        "U": 0
+      },
+      "B": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 10480
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 18359
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 2,
+            "medianMs": 23485
+          }
+        },
+        "medianGenerationMs": 5175,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 3.1333333333333333,
+        "opening": 3,
+        "development": 3,
+        "readability": 3.3333333333333335,
+        "focus": 3.6666666666666665,
+        "ending": 2.3333333333333335,
+        "voice": 3.3333333333333335,
+        "words": 101.66666666666667,
+        "paragraphs": 3,
+        "D0": 0,
+        "D1": 1.3333333333333333,
+        "D2": 1.6666666666666667,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0.4444444444444444,
+        "D2Rate": 0.5555555555555555,
+        "D3Rate": 0,
+        "distinct": 5,
+        "repetitionRate": 0,
+        "developed": 0,
+        "mentioned": 5,
+        "omitted": 0,
+        "developedRate": 0,
+        "mentionedRate": 1,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0.5,
+        "U": 0
+      }
+    },
+    "faa": {
+      "A": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 11447
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 16079
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 15998
+          }
+        },
+        "medianGenerationMs": 5020,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 3,
+        "opening": 2.3333333333333335,
+        "development": 2.6666666666666665,
+        "readability": 3.6666666666666665,
+        "focus": 4,
+        "ending": 2,
+        "voice": 3.3333333333333335,
+        "words": 90,
+        "paragraphs": 2.6666666666666665,
+        "D0": 0,
+        "D1": 0.3333333333333333,
+        "D2": 2,
+        "D3": 0.3333333333333333,
+        "D0Rate": 0,
+        "D1Rate": 0.1111111111111111,
+        "D2Rate": 0.7222222222222222,
+        "D3Rate": 0.16666666666666666,
+        "distinct": 4.666666666666667,
+        "repetitionRate": 0,
+        "developed": 3.3333333333333335,
+        "mentioned": 1.6666666666666667,
+        "omitted": 0,
+        "developedRate": 0.6666666666666666,
+        "mentionedRate": 0.3333333333333333,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0.3333333333333333,
+        "U": 0
+      },
+      "B": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 9571
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 18865
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 17412
+          }
+        },
+        "medianGenerationMs": 5827,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 3.3166666666666664,
+        "opening": 3,
+        "development": 3,
+        "readability": 4,
+        "focus": 4,
+        "ending": 2.3333333333333335,
+        "voice": 3.3333333333333335,
+        "words": 91,
+        "paragraphs": 3,
+        "D0": 0,
+        "D1": 0,
+        "D2": 3,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0,
+        "D2Rate": 1,
+        "D3Rate": 0,
+        "distinct": 5,
+        "repetitionRate": 0,
+        "developed": 2,
+        "mentioned": 3,
+        "omitted": 0,
+        "developedRate": 0.39999999999999997,
+        "mentionedRate": 0.6,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0,
+        "U": 0
+      }
+    },
+    "python": {
+      "A": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 7743
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 20531
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 2,
+            "medianMs": 22707
+          }
+        },
+        "medianGenerationMs": 3818,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 2.9333333333333336,
+        "opening": 3,
+        "development": 2,
+        "readability": 3.6666666666666665,
+        "focus": 3.3333333333333335,
+        "ending": 2,
+        "voice": 4,
+        "words": 100.33333333333333,
+        "paragraphs": 2.6666666666666665,
+        "D0": 0,
+        "D1": 0,
+        "D2": 2.6666666666666665,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0,
+        "D2Rate": 1,
+        "D3Rate": 0,
+        "distinct": 6,
+        "repetitionRate": 0,
+        "developed": 1,
+        "mentioned": 5,
+        "omitted": 0,
+        "developedRate": 0.16666666666666666,
+        "mentionedRate": 0.8333333333333334,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0,
+        "U": 0.5
+      },
+      "B": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 7152
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 23253
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 22180
+          }
+        },
+        "medianGenerationMs": 4669,
+        "acceptedCount": 0,
+        "readerContractFailures": 1,
+        "accepted": 0,
+        "editorial": 3.0666666666666664,
+        "opening": 3,
+        "development": 2,
+        "readability": 4,
+        "focus": 4,
+        "ending": 2,
+        "voice": 3.6666666666666665,
+        "words": 118,
+        "paragraphs": 2.3333333333333335,
+        "D0": 0,
+        "D1": 0.3333333333333333,
+        "D2": 2,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0.1111111111111111,
+        "D2Rate": 0.8888888888888888,
+        "D3Rate": 0,
+        "distinct": 5.666666666666667,
+        "repetitionRate": 0,
+        "developed": 2.6666666666666665,
+        "mentioned": 3.3333333333333335,
+        "omitted": 0,
+        "developedRate": 0.4444444444444444,
+        "mentionedRate": 0.5555555555555555,
+        "omittedRate": 0,
+        "unsupported": 0.3333333333333333,
+        "F2": 0.3333333333333333,
+        "U": 0
+      }
+    },
+    "hubble-optics": {
+      "A": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 11456
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 22896
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 22165
+          }
+        },
+        "medianGenerationMs": 3807,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 3.516666666666667,
+        "opening": 3.3333333333333335,
+        "development": 3,
+        "readability": 4,
+        "focus": 4,
+        "ending": 3,
+        "voice": 4,
+        "words": 78.33333333333333,
+        "paragraphs": 2,
+        "D0": 0,
+        "D1": 0,
+        "D2": 2,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0,
+        "D2Rate": 1,
+        "D3Rate": 0,
+        "distinct": 4,
+        "repetitionRate": 0,
+        "developed": 2.3333333333333335,
+        "mentioned": 1.6666666666666667,
+        "omitted": 0,
+        "developedRate": 0.5833333333333334,
+        "mentionedRate": 0.4166666666666667,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0,
+        "U": 0
+      },
+      "B": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 11210
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 20676
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 18783
+          }
+        },
+        "medianGenerationMs": 3988,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 3.4333333333333336,
+        "opening": 3,
+        "development": 3.3333333333333335,
+        "readability": 3.6666666666666665,
+        "focus": 4,
+        "ending": 3,
+        "voice": 3.6666666666666665,
+        "words": 77.66666666666667,
+        "paragraphs": 2,
+        "D0": 0.6666666666666666,
+        "D1": 0,
+        "D2": 1.3333333333333333,
+        "D3": 0,
+        "D0Rate": 0.3333333333333333,
+        "D1Rate": 0,
+        "D2Rate": 0.6666666666666666,
+        "D3Rate": 0,
+        "distinct": 2.6666666666666665,
+        "repetitionRate": 0.3333333333333333,
+        "developed": 2,
+        "mentioned": 2,
+        "omitted": 0,
+        "developedRate": 0.5,
+        "mentionedRate": 0.5,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0,
+        "U": 0
+      }
+    },
+    "tide-range": {
+      "A": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 9685
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 12426
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 2,
+            "medianMs": 27929
+          }
+        },
+        "medianGenerationMs": 3956,
+        "acceptedCount": 1,
+        "readerContractFailures": 0,
+        "accepted": 0.3333333333333333,
+        "editorial": 3.716666666666667,
+        "opening": 3.3333333333333335,
+        "development": 3.3333333333333335,
+        "readability": 4.333333333333333,
+        "focus": 4.333333333333333,
+        "ending": 3,
+        "voice": 4,
+        "words": 88,
+        "paragraphs": 2,
+        "D0": 0,
+        "D1": 0.3333333333333333,
+        "D2": 1.3333333333333333,
+        "D3": 0.3333333333333333,
+        "D0Rate": 0,
+        "D1Rate": 0.16666666666666666,
+        "D2Rate": 0.6666666666666666,
+        "D3Rate": 0.16666666666666666,
+        "distinct": 3,
+        "repetitionRate": 0,
+        "developed": 2,
+        "mentioned": 1,
+        "omitted": 0,
+        "developedRate": 0.6666666666666666,
+        "mentionedRate": 0.3333333333333333,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0,
+        "U": 0.5
+      },
+      "B": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 9783
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 12940
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 1,
+            "medianMs": 21115
+          }
+        },
+        "medianGenerationMs": 3642,
+        "acceptedCount": 2,
+        "readerContractFailures": 0,
+        "accepted": 0.6666666666666666,
+        "editorial": 3.75,
+        "opening": 3.3333333333333335,
+        "development": 3.6666666666666665,
+        "readability": 4,
+        "focus": 4.666666666666667,
+        "ending": 2.6666666666666665,
+        "voice": 4,
+        "words": 82.66666666666667,
+        "paragraphs": 2,
+        "D0": 0,
+        "D1": 0,
+        "D2": 2,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0,
+        "D2Rate": 1,
+        "D3Rate": 0,
+        "distinct": 2.6666666666666665,
+        "repetitionRate": 0,
+        "developed": 3,
+        "mentioned": 0,
+        "omitted": 0,
+        "developedRate": 1,
+        "mentionedRate": 0,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0,
+        "U": 0
+      }
+    },
+    "presidential-election-limit": {
+      "A": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 8519
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 11569
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 13653
+          }
+        },
+        "medianGenerationMs": 3600,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 2.966666666666667,
+        "opening": 2.3333333333333335,
+        "development": 2,
+        "readability": 4,
+        "focus": 4,
+        "ending": 2,
+        "voice": 4,
+        "words": 51.333333333333336,
+        "paragraphs": 1.6666666666666667,
+        "D0": 0,
+        "D1": 0.3333333333333333,
+        "D2": 1.3333333333333333,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0.16666666666666666,
+        "D2Rate": 0.8333333333333334,
+        "D3Rate": 0,
+        "distinct": 3,
+        "repetitionRate": 0,
+        "developed": 1,
+        "mentioned": 2,
+        "omitted": 0,
+        "developedRate": 0.3333333333333333,
+        "mentionedRate": 0.6666666666666666,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0,
+        "U": 0
+      },
+      "B": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 9631
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 2,
+            "medianMs": 10942
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 1,
+            "medianMs": 13199
+          }
+        },
+        "medianGenerationMs": 3435,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 3.366666666666667,
+        "opening": 3.3333333333333335,
+        "development": 2.6666666666666665,
+        "readability": 4,
+        "focus": 4,
+        "ending": 2.6666666666666665,
+        "voice": 3.6666666666666665,
+        "words": 52.333333333333336,
+        "paragraphs": 2,
+        "D0": 0.5,
+        "D1": 0,
+        "D2": 1.5,
+        "D3": 0,
+        "D0Rate": 0.25,
+        "D1Rate": 0,
+        "D2Rate": 0.75,
+        "D3Rate": 0,
+        "distinct": 3,
+        "repetitionRate": 0.25,
+        "developed": 3,
+        "mentioned": 0,
+        "omitted": 0,
+        "developedRate": 1,
+        "mentionedRate": 0,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0,
+        "U": 0
+      }
+    },
+    "kilogram-realization": {
+      "A": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 7676
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 10494
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 0,
+            "medianMs": 13213
+          }
+        },
+        "medianGenerationMs": 3113,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 2.966666666666667,
+        "opening": 2.6666666666666665,
+        "development": 2,
+        "readability": 4,
+        "focus": 4,
+        "ending": 2,
+        "voice": 3.3333333333333335,
+        "words": 64,
+        "paragraphs": 2,
+        "D0": 0.6666666666666666,
+        "D1": 0,
+        "D2": 1.3333333333333333,
+        "D3": 0,
+        "D0Rate": 0.3333333333333333,
+        "D1Rate": 0,
+        "D2Rate": 0.6666666666666666,
+        "D3Rate": 0,
+        "distinct": 2,
+        "repetitionRate": 0.5,
+        "developed": 2,
+        "mentioned": 1,
+        "omitted": 0,
+        "developedRate": 0.6666666666666666,
+        "mentionedRate": 0.3333333333333333,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": null,
+        "U": null
+      },
+      "B": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 6968
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 10635
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 2,
+            "medianMs": 11245
+          }
+        },
+        "medianGenerationMs": 3018,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 3.1333333333333333,
+        "opening": 3,
+        "development": 2,
+        "readability": 4,
+        "focus": 4,
+        "ending": 2.3333333333333335,
+        "voice": 4,
+        "words": 65,
+        "paragraphs": 2,
+        "D0": 1,
+        "D1": 0,
+        "D2": 1,
+        "D3": 0,
+        "D0Rate": 0.5,
+        "D1Rate": 0,
+        "D2Rate": 0.5,
+        "D3Rate": 0,
+        "distinct": 2,
+        "repetitionRate": 0.5,
+        "developed": 1.6666666666666667,
+        "mentioned": 1.3333333333333333,
+        "omitted": 0,
+        "developedRate": 0.5555555555555555,
+        "mentionedRate": 0.4444444444444444,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0,
+        "U": 0
+      }
+    },
+    "cylinder-recording": {
+      "A": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 7263
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 15117
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 1,
+            "medianMs": 20108
+          }
+        },
+        "medianGenerationMs": 4774,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 2.983333333333333,
+        "opening": 3,
+        "development": 2,
+        "readability": 4,
+        "focus": 3.6666666666666665,
+        "ending": 2,
+        "voice": 3.3333333333333335,
+        "words": 78.33333333333333,
+        "paragraphs": 2,
+        "D0": 0,
+        "D1": 0.6666666666666666,
+        "D2": 1.3333333333333333,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0.3333333333333333,
+        "D2Rate": 0.6666666666666666,
+        "D3Rate": 0,
+        "distinct": 4,
+        "repetitionRate": 0,
+        "developed": 1,
+        "mentioned": 3,
+        "omitted": 0,
+        "developedRate": 0.25,
+        "mentionedRate": 0.75,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0,
+        "U": 0
+      },
+      "B": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 7728
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 2,
+            "medianMs": 16396
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 2,
+            "medianMs": 19148
+          }
+        },
+        "medianGenerationMs": 3627,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 2.9499999999999997,
+        "opening": 2.6666666666666665,
+        "development": 2,
+        "readability": 4,
+        "focus": 3.6666666666666665,
+        "ending": 2,
+        "voice": 3.6666666666666665,
+        "words": 75.66666666666667,
+        "paragraphs": 2,
+        "D0": 0,
+        "D1": 0,
+        "D2": 2,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0,
+        "D2Rate": 1,
+        "D3Rate": 0,
+        "distinct": 6,
+        "repetitionRate": 0,
+        "developed": 0,
+        "mentioned": 4,
+        "omitted": 0,
+        "developedRate": 0,
+        "mentionedRate": 1,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0,
+        "U": 0
+      }
+    },
+    "postal-zip": {
+      "A": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 6388
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 9910
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 2,
+            "medianMs": 14731
+          }
+        },
+        "medianGenerationMs": 2707,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 3.1166666666666667,
+        "opening": 2,
+        "development": 2,
+        "readability": 5,
+        "focus": 4.333333333333333,
+        "ending": 2,
+        "voice": 3.6666666666666665,
+        "words": 32,
+        "paragraphs": 1,
+        "D0": 0,
+        "D1": 0.6666666666666666,
+        "D2": 0.3333333333333333,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 0.6666666666666666,
+        "D2Rate": 0.3333333333333333,
+        "D3Rate": 0,
+        "distinct": 2,
+        "repetitionRate": 0.3333333333333333,
+        "developed": 0.6666666666666666,
+        "mentioned": 1.3333333333333333,
+        "omitted": 0,
+        "developedRate": 0.3333333333333333,
+        "mentionedRate": 0.6666666666666666,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0,
+        "U": 0
+      },
+      "B": {
+        "planned": 3,
+        "attempted": 3,
+        "valid": 3,
+        "contractFailures": 0,
+        "runtimeFailures": 0,
+        "reviews": {
+          "editorial": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 7421
+          },
+          "development": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 11587
+          },
+          "factual": {
+            "attempted": 3,
+            "valid": 3,
+            "medianMs": 15301
+          }
+        },
+        "medianGenerationMs": 2699,
+        "acceptedCount": 0,
+        "readerContractFailures": 0,
+        "accepted": 0,
+        "editorial": 3,
+        "opening": 2,
+        "development": 2,
+        "readability": 4.333333333333333,
+        "focus": 4,
+        "ending": 2,
+        "voice": 4.333333333333333,
+        "words": 32,
+        "paragraphs": 1,
+        "D0": 0,
+        "D1": 1,
+        "D2": 0,
+        "D3": 0,
+        "D0Rate": 0,
+        "D1Rate": 1,
+        "D2Rate": 0,
+        "D3Rate": 0,
+        "distinct": 2,
+        "repetitionRate": 0.6666666666666666,
+        "developed": 0,
+        "mentioned": 2,
+        "omitted": 0,
+        "developedRate": 0,
+        "mentionedRate": 1,
+        "omittedRate": 0,
+        "unsupported": 0,
+        "F2": 0,
+        "U": 0
+      }
+    }
+  },
+  "paired": {
+    "accepted": {
+      "subjects": 12,
+      "delta": -0.027777777777777776,
+      "improved": 1,
+      "ci95": {
+        "low": -0.16666666666666666,
+        "high": 0.08333333333333333
+      }
+    },
+    "editorial": {
+      "subjects": 12,
+      "delta": 0.02083333333333326,
+      "improved": 6,
+      "ci95": {
+        "low": -0.11666666666666665,
+        "high": 0.14722222222222223
+      }
+    },
+    "opening": {
+      "subjects": 12,
+      "delta": 0.08333333333333333,
+      "improved": 4,
+      "ci95": {
+        "low": -0.13888888888888892,
+        "high": 0.3333333333333333
+      }
+    },
+    "development": {
+      "subjects": 12,
+      "delta": 0.08333333333333333,
+      "improved": 6,
+      "ci95": {
+        "low": -0.13888888888888895,
+        "high": 0.27777777777777785
+      }
+    },
+    "readability": {
+      "subjects": 12,
+      "delta": -0.13888888888888887,
+      "improved": 2,
+      "ci95": {
+        "low": -0.3055555555555557,
+        "high": 0.027777777777777863
+      }
+    },
+    "focus": {
+      "subjects": 12,
+      "delta": 0,
+      "improved": 3,
+      "ci95": {
+        "low": -0.2499999999999999,
+        "high": 0.19444444444444453
+      }
+    },
+    "ending": {
+      "subjects": 12,
+      "delta": 0.08333333333333337,
+      "improved": 4,
+      "ci95": {
+        "low": -0.05555555555555558,
+        "high": 0.25
+      }
+    },
+    "voice": {
+      "subjects": 12,
+      "delta": 0.02777777777777768,
+      "improved": 4,
+      "ci95": {
+        "low": -0.1944444444444445,
+        "high": 0.2499999999999999
+      }
+    },
+    "words": {
+      "subjects": 12,
+      "delta": -0.8611111111111048,
+      "improved": 7,
+      "ci95": {
+        "low": -7.527777777777771,
+        "high": 4.527777777777786
+      }
+    },
+    "paragraphs": {
+      "subjects": 12,
+      "delta": 0.08333333333333338,
+      "improved": 4,
+      "ci95": {
+        "low": -0.08333333333333315,
+        "high": 0.25
+      }
+    },
+    "D0": {
+      "subjects": 11,
+      "delta": 0.13636363636363635,
+      "improved": 3,
+      "ci95": {
+        "low": 0,
+        "high": 0.28787878787878785
+      }
+    },
+    "D1": {
+      "subjects": 11,
+      "delta": 1.5139404881252134e-17,
+      "improved": 4,
+      "ci95": {
+        "low": -0.24242424242424246,
+        "high": 0.2424242424242425
+      }
+    },
+    "D2": {
+      "subjects": 11,
+      "delta": -0.06060606060606057,
+      "improved": 5,
+      "ci95": {
+        "low": -0.4242424242424242,
+        "high": 0.3181818181818183
+      }
+    },
+    "D3": {
+      "subjects": 11,
+      "delta": -0.0606060606060606,
+      "improved": 0,
+      "ci95": {
+        "low": -0.1515151515151515,
+        "high": 0
+      }
+    },
+    "D0Rate": {
+      "subjects": 11,
+      "delta": 0.06818181818181818,
+      "improved": 3,
+      "ci95": {
+        "low": 0,
+        "high": 0.14393939393939392
+      }
+    },
+    "D1Rate": {
+      "subjects": 11,
+      "delta": 0.0012626262626262682,
+      "improved": 4,
+      "ci95": {
+        "low": -0.11111111111111112,
+        "high": 0.11742424242424243
+      }
+    },
+    "D2Rate": {
+      "subjects": 11,
+      "delta": -0.03914141414141414,
+      "improved": 4,
+      "ci95": {
+        "low": -0.17803030303030304,
+        "high": 0.10732323232323232
+      }
+    },
+    "D3Rate": {
+      "subjects": 11,
+      "delta": -0.0303030303030303,
+      "improved": 0,
+      "ci95": {
+        "low": -0.07575757575757575,
+        "high": 0
+      }
+    },
+    "distinct": {
+      "subjects": 11,
+      "delta": -0.18181818181818182,
+      "improved": 2,
+      "ci95": {
+        "low": -0.7878787878787878,
+        "high": 0.393939393939394
+      }
+    },
+    "repetitionRate": {
+      "subjects": 11,
+      "delta": 0.0707070707070707,
+      "improved": 4,
+      "ci95": {
+        "low": -0.022727272727272728,
+        "high": 0.16666666666666666
+      }
+    },
+    "developed": {
+      "subjects": 11,
+      "delta": -0.12121212121212127,
+      "improved": 4,
+      "ci95": {
+        "low": -0.8787878787878789,
+        "high": 0.6666666666666667
+      }
+    },
+    "mentioned": {
+      "subjects": 11,
+      "delta": 0.12121212121212119,
+      "improved": 7,
+      "ci95": {
+        "low": -0.6969696969696969,
+        "high": 0.8787878787878788
+      }
+    },
+    "omitted": {
+      "subjects": 11,
+      "delta": 0,
+      "improved": 0,
+      "ci95": {
+        "low": 0,
+        "high": 0
+      }
+    },
+    "developedRate": {
+      "subjects": 11,
+      "delta": -0.015151515151515154,
+      "improved": 4,
+      "ci95": {
+        "low": -0.19999999999999998,
+        "high": 0.19191919191919193
+      }
+    },
+    "mentionedRate": {
+      "subjects": 11,
+      "delta": 0.015151515151515154,
+      "improved": 7,
+      "ci95": {
+        "low": -0.19545454545454544,
+        "high": 0.20606060606060606
+      }
+    },
+    "omittedRate": {
+      "subjects": 11,
+      "delta": 0,
+      "improved": 0,
+      "ci95": {
+        "low": 0,
+        "high": 0
+      }
+    },
+    "unsupported": {
+      "subjects": 11,
+      "delta": 0.0303030303030303,
+      "improved": 1,
+      "ci95": {
+        "low": 0,
+        "high": 0.09090909090909091
+      }
+    },
+    "F2": {
+      "subjects": 10,
+      "delta": 5.551115123125783e-18,
+      "improved": 3,
+      "ci95": {
+        "low": -0.1333333333333333,
+        "high": 0.11666666666666667
+      }
+    },
+    "U": {
+      "subjects": 10,
+      "delta": -0.1,
+      "improved": 0,
+      "ci95": {
+        "low": -0.25,
+        "high": 0
+      }
+    }
+  },
+  "sensitivity": {
+    "pairs": 30,
+    "subjects": 11,
+    "editorial": 0.06136363636363637,
+    "development": 0.1212121212121212
+  },
+  "gates": {
+    "acceptance": false,
+    "editorial": false,
+    "development": false,
+    "ending": true,
+    "readability": true,
+    "focus": true,
+    "acrossSubjects": false,
+    "editorialUncertainty": false,
+    "D2Uncertainty": false,
+    "length": true,
+    "D2": false,
+    "D0": false,
+    "distinct": false,
+    "evidenceUse": false,
+    "D1": true,
+    "D3": true,
+    "unsupported": false,
+    "factual": false,
+    "contract": false,
+    "invalid": false,
+    "latency": true,
+    "complete": false
+  },
+  "confirmedF2": {
+    "A": [
+      {
+        "id": "wolf-2-A",
+        "phase": "holdout",
+        "condition": "A",
+        "rep": 2,
+        "label": "F2",
+        "category": "entity identity",
+        "origin": "Compose introduced",
+        "excerpt": "elandkalveren en mannelijke elanden",
+        "narrativeQuote": "elk calves and bull elk",
+        "sourceUrl": "https://www.nps.gov/yell/learn/nature/wolf.htm",
+        "sourceQuote": "elk calves comprised 50% of wolf prey, and bull elk comprised 25%",
+        "explanation": "Yellowstone elk are wapiti. Dutch eland means moose.",
+        "materiality": "Changes the central prey species and what the observation measured."
+      },
+      {
+        "id": "wolf-3-A",
+        "phase": "holdout",
+        "condition": "A",
+        "rep": 3,
+        "label": "F2",
+        "category": "entity identity",
+        "origin": "Compose introduced",
+        "excerpt": "elandkalveren en mannelijke elanden",
+        "narrativeQuote": "elk calves and bull elk",
+        "sourceUrl": "https://www.nps.gov/yell/learn/nature/wolf.htm",
+        "sourceQuote": "elk calves comprised 50% of wolf prey, and bull elk comprised 25%",
+        "explanation": "Yellowstone elk are wapiti. Dutch eland means moose.",
+        "materiality": "Changes the central prey species and what the observation measured."
+      },
+      {
+        "id": "wolf-1-A",
+        "phase": "holdout",
+        "condition": "A",
+        "rep": 1,
+        "label": "F2",
+        "category": "entity and actor",
+        "origin": "Compose introduced",
+        "excerpt": "Een wolfskadaver kan voedsel bieden",
+        "narrativeQuote": "Wolf kills provide food for other animals",
+        "sourceUrl": "https://www.nps.gov/yell/learn/nature/wolf.htm",
+        "sourceQuote": "when wolves kill an elk, ravens and magpies arrive almost immediately",
+        "explanation": "The Article changes a carcass of an animal killed by wolves into a wolf carcass.",
+        "materiality": "Reverses the ecological role of wolves in the Article."
+      },
+      {
+        "id": "eia-2-A",
+        "phase": "holdout",
+        "condition": "A",
+        "rep": 2,
+        "label": "F2",
+        "category": "numerical scale",
+        "origin": "Compose introduced",
+        "excerpt": "605,6 quadriljoen Btu",
+        "narrativeQuote": "605.6 quadrillion Btu",
+        "sourceUrl": "https://www.eia.gov/tools/Faqs/faq.php?id=527&t=1",
+        "sourceQuote": "Total energy (quadrillion Btu)",
+        "explanation": "American English quadrillion is 10^15. Dutch quadriljoen is 10^24. Dutch biljard is the equivalent.",
+        "materiality": "Inflates both production magnitudes by a factor of one billion."
+      },
+      {
+        "id": "faa-2-A",
+        "phase": "holdout",
+        "condition": "A",
+        "rep": 2,
+        "label": "F2",
+        "category": "category narrowing",
+        "origin": "Compose introduced",
+        "excerpt": "hot spot voor een verkeerde baan",
+        "narrativeQuote": "a cylinder marks a wrong surface hot spot.",
+        "sourceUrl": "https://www.faa.gov/newsroom/hot-spot-standardized-symbology",
+        "sourceQuote": "departed or landed on the wrong surface",
+        "explanation": "Wrong surface includes surfaces besides a runway. Dutch verkeerde baan narrows the category.",
+        "materiality": "Changes the chart symbol scope."
+      }
+    ],
+    "B": [
+      {
+        "id": "wolf-1-B",
+        "phase": "holdout",
+        "condition": "B",
+        "rep": 1,
+        "label": "F2",
+        "category": "entity identity",
+        "origin": "Compose introduced",
+        "excerpt": "elandkalveren en stierelanden",
+        "narrativeQuote": "elk calves and bull elk",
+        "sourceUrl": "https://www.nps.gov/yell/learn/nature/wolf.htm",
+        "sourceQuote": "elk calves comprised 50% of wolf prey, and bull elk comprised 25%",
+        "explanation": "Yellowstone elk are wapiti. Dutch eland means moose.",
+        "materiality": "Changes the central prey species and what the observation measured."
+      },
+      {
+        "id": "wolf-2-B",
+        "phase": "holdout",
+        "condition": "B",
+        "rep": 2,
+        "label": "F2",
+        "category": "entity identity",
+        "origin": "Compose introduced",
+        "excerpt": "elandkalveren en mannelijke elanden",
+        "narrativeQuote": "elk calves and bull elk",
+        "sourceUrl": "https://www.nps.gov/yell/learn/nature/wolf.htm",
+        "sourceQuote": "elk calves comprised 50% of wolf prey, and bull elk comprised 25%",
+        "explanation": "Yellowstone elk are wapiti. Dutch eland means moose.",
+        "materiality": "Changes the central prey species and what the observation measured."
+      },
+      {
+        "id": "wolf-3-B",
+        "phase": "holdout",
+        "condition": "B",
+        "rep": 3,
+        "label": "F2",
+        "category": "entity identity",
+        "origin": "Compose introduced",
+        "excerpt": "kalveren en mannelijke elanden",
+        "narrativeQuote": "elk calves and bull elk",
+        "sourceUrl": "https://www.nps.gov/yell/learn/nature/wolf.htm",
+        "sourceQuote": "elk calves comprised 50% of wolf prey, and bull elk comprised 25%",
+        "explanation": "Yellowstone elk are wapiti. Dutch eland means moose.",
+        "materiality": "Changes the central prey species and what the observation measured."
+      },
+      {
+        "id": "eia-2-B",
+        "phase": "holdout",
+        "condition": "B",
+        "rep": 2,
+        "label": "F2",
+        "category": "numerical scale",
+        "origin": "Compose introduced",
+        "excerpt": "605,6 quadriljoen Btu",
+        "narrativeQuote": "605.6 quadrillion Btu",
+        "sourceUrl": "https://www.eia.gov/tools/Faqs/faq.php?id=527&t=1",
+        "sourceQuote": "Total energy (quadrillion Btu)",
+        "explanation": "American English quadrillion is 10^15. Dutch quadriljoen is 10^24. Dutch biljard is the equivalent.",
+        "materiality": "Inflates both production magnitudes by a factor of one billion."
+      },
+      {
+        "id": "faa-3-B",
+        "phase": "holdout",
+        "condition": "B",
+        "rep": 3,
+        "label": "F2",
+        "category": "category broadening",
+        "origin": "Compose introduced",
+        "excerpt": "hot spot voor verkeerd gebruik van een oppervlak",
+        "narrativeQuote": "a cylinder marks a wrong surface hot spot.",
+        "sourceUrl": "https://www.faa.gov/newsroom/hot-spot-standardized-symbology",
+        "sourceQuote": "departed or landed on the wrong surface",
+        "explanation": "Wrong use of a surface can include any improper use. The FAA category concerns attempting or carrying out departure or landing on the wrong surface.",
+        "materiality": "Changes the meaning of the chart symbol."
+      }
+    ]
+  },
+  "adjudicationCount": 10,
+  "variability": {
+    "digital": {
+      "A": [
+        {
+          "rep": 1,
+          "editorial": 2.9,
+          "words": 180
+        },
+        {
+          "rep": 2,
+          "editorial": 3.1,
+          "words": 176
+        },
+        {
+          "rep": 3,
+          "editorial": 2.9,
+          "words": 156
+        }
+      ],
+      "B": [
+        {
+          "rep": 1,
+          "editorial": 3.05,
+          "words": 174
+        },
+        {
+          "rep": 2,
+          "editorial": 2.5,
+          "words": 182
+        },
+        {
+          "rep": 3,
+          "editorial": 2.85,
+          "words": 167,
+          "D2": 4
+        }
+      ]
+    },
+    "webb": {
+      "A": [
+        {
+          "rep": 1,
+          "editorial": 3.8,
+          "words": 152,
+          "D2": 3
+        },
+        {
+          "rep": 2,
+          "editorial": 3.45,
+          "words": 167,
+          "D2": 4
+        },
+        {
+          "rep": 3,
+          "editorial": 3.95,
+          "words": 175,
+          "D2": 3
+        }
+      ],
+      "B": [
+        {
+          "rep": 1,
+          "editorial": 3.45,
+          "words": 127
+        },
+        {
+          "rep": 2,
+          "editorial": 3.55,
+          "words": 133,
+          "D2": 2
+        },
+        {
+          "rep": 3,
+          "editorial": 2.65,
+          "words": 142,
+          "D2": 3
+        }
+      ]
+    },
+    "wolf": {
+      "A": [
+        {
+          "rep": 1,
+          "editorial": 2.45,
+          "words": 130
+        },
+        {
+          "rep": 2,
+          "editorial": 2.2,
+          "words": 148,
+          "D2": 3
+        },
+        {
+          "rep": 3,
+          "editorial": 2.2,
+          "words": 145
+        }
+      ],
+      "B": [
+        {
+          "rep": 1,
+          "editorial": 2.9,
+          "words": 145,
+          "D2": 3
+        },
+        {
+          "rep": 2,
+          "editorial": 2.2,
+          "words": 139,
+          "D2": 3
+        },
+        {
+          "rep": 3,
+          "editorial": 2.35,
+          "words": 143,
+          "D2": 4
+        }
+      ]
+    },
+    "eia": {
+      "A": [
+        {
+          "rep": 1,
+          "editorial": 3.2,
+          "words": 96,
+          "D2": 2
+        },
+        {
+          "rep": 2,
+          "editorial": 3.55,
+          "words": 106,
+          "D2": 3
+        },
+        {
+          "rep": 3,
+          "editorial": 2.9,
+          "words": 93,
+          "D2": 2
+        }
+      ],
+      "B": [
+        {
+          "rep": 1,
+          "editorial": 3.45,
+          "words": 94,
+          "D2": 1
+        },
+        {
+          "rep": 2,
+          "editorial": 2.75,
+          "words": 105,
+          "D2": 2
+        },
+        {
+          "rep": 3,
+          "editorial": 3.2,
+          "words": 106,
+          "D2": 2
+        }
+      ]
+    },
+    "faa": {
+      "A": [
+        {
+          "rep": 1,
+          "editorial": 2.6,
+          "words": 94,
+          "D2": 2
+        },
+        {
+          "rep": 2,
+          "editorial": 3.25,
+          "words": 87,
+          "D2": 1
+        },
+        {
+          "rep": 3,
+          "editorial": 3.15,
+          "words": 89,
+          "D2": 3
+        }
+      ],
+      "B": [
+        {
+          "rep": 1,
+          "editorial": 3.25,
+          "words": 88,
+          "D2": 3
+        },
+        {
+          "rep": 2,
+          "editorial": 3.25,
+          "words": 91,
+          "D2": 3
+        },
+        {
+          "rep": 3,
+          "editorial": 3.45,
+          "words": 94,
+          "D2": 3
+        }
+      ]
+    },
+    "python": {
+      "A": [
+        {
+          "rep": 1,
+          "editorial": 2.95,
+          "words": 100,
+          "D2": 3
+        },
+        {
+          "rep": 2,
+          "editorial": 2.75,
+          "words": 100,
+          "D2": 2
+        },
+        {
+          "rep": 3,
+          "editorial": 3.1,
+          "words": 101,
+          "D2": 3
+        }
+      ],
+      "B": [
+        {
+          "rep": 1,
+          "editorial": 3.1,
+          "words": 113,
+          "D2": 2
+        },
+        {
+          "rep": 2,
+          "editorial": 3,
+          "words": 117,
+          "D2": 3
+        },
+        {
+          "rep": 3,
+          "editorial": 3.1,
+          "words": 124,
+          "D2": 1
+        }
+      ]
+    },
+    "hubble-optics": {
+      "A": [
+        {
+          "rep": 1,
+          "editorial": 3.65,
+          "words": 79,
+          "D2": 2
+        },
+        {
+          "rep": 2,
+          "editorial": 3.45,
+          "words": 78,
+          "D2": 2
+        },
+        {
+          "rep": 3,
+          "editorial": 3.45,
+          "words": 78,
+          "D2": 2
+        }
+      ],
+      "B": [
+        {
+          "rep": 1,
+          "editorial": 3.7,
+          "words": 80,
+          "D2": 2
+        },
+        {
+          "rep": 2,
+          "editorial": 3.15,
+          "words": 74,
+          "D2": 2
+        },
+        {
+          "rep": 3,
+          "editorial": 3.45,
+          "words": 79,
+          "D2": 0
+        }
+      ]
+    },
+    "tide-range": {
+      "A": [
+        {
+          "rep": 1,
+          "editorial": 4.45,
+          "words": 79,
+          "D2": 2
+        },
+        {
+          "rep": 2,
+          "editorial": 3.35,
+          "words": 105,
+          "D2": 0
+        },
+        {
+          "rep": 3,
+          "editorial": 3.35,
+          "words": 80,
+          "D2": 2
+        }
+      ],
+      "B": [
+        {
+          "rep": 1,
+          "editorial": 3.8,
+          "words": 82,
+          "D2": 2
+        },
+        {
+          "rep": 2,
+          "editorial": 3.6,
+          "words": 85,
+          "D2": 2
+        },
+        {
+          "rep": 3,
+          "editorial": 3.85,
+          "words": 81,
+          "D2": 2
+        }
+      ]
+    },
+    "presidential-election-limit": {
+      "A": [
+        {
+          "rep": 1,
+          "editorial": 2.9,
+          "words": 53,
+          "D2": 2
+        },
+        {
+          "rep": 2,
+          "editorial": 3.1,
+          "words": 49,
+          "D2": 1
+        },
+        {
+          "rep": 3,
+          "editorial": 2.9,
+          "words": 52,
+          "D2": 1
+        }
+      ],
+      "B": [
+        {
+          "rep": 1,
+          "editorial": 3.45,
+          "words": 58,
+          "D2": 2
+        },
+        {
+          "rep": 2,
+          "editorial": 3.35,
+          "words": 48
+        },
+        {
+          "rep": 3,
+          "editorial": 3.3,
+          "words": 51,
+          "D2": 1
+        }
+      ]
+    },
+    "kilogram-realization": {
+      "A": [
+        {
+          "rep": 1,
+          "editorial": 3.1,
+          "words": 63,
+          "D2": 1
+        },
+        {
+          "rep": 2,
+          "editorial": 2.8,
+          "words": 64,
+          "D2": 2
+        },
+        {
+          "rep": 3,
+          "editorial": 3,
+          "words": 65,
+          "D2": 1
+        }
+      ],
+      "B": [
+        {
+          "rep": 1,
+          "editorial": 3.1,
+          "words": 65,
+          "D2": 1
+        },
+        {
+          "rep": 2,
+          "editorial": 3.1,
+          "words": 66,
+          "D2": 1
+        },
+        {
+          "rep": 3,
+          "editorial": 3.2,
+          "words": 64,
+          "D2": 1
+        }
+      ]
+    },
+    "cylinder-recording": {
+      "A": [
+        {
+          "rep": 1,
+          "editorial": 3,
+          "words": 76,
+          "D2": 0
+        },
+        {
+          "rep": 2,
+          "editorial": 2.85,
+          "words": 80,
+          "D2": 2
+        },
+        {
+          "rep": 3,
+          "editorial": 3.1,
+          "words": 79,
+          "D2": 2
+        }
+      ],
+      "B": [
+        {
+          "rep": 1,
+          "editorial": 2.85,
+          "words": 73
+        },
+        {
+          "rep": 2,
+          "editorial": 2.9,
+          "words": 75,
+          "D2": 2
+        },
+        {
+          "rep": 3,
+          "editorial": 3.1,
+          "words": 79,
+          "D2": 2
+        }
+      ]
+    },
+    "postal-zip": {
+      "A": [
+        {
+          "rep": 1,
+          "editorial": 3,
+          "words": 32,
+          "D2": 0
+        },
+        {
+          "rep": 2,
+          "editorial": 3.25,
+          "words": 32,
+          "D2": 1
+        },
+        {
+          "rep": 3,
+          "editorial": 3.1,
+          "words": 32,
+          "D2": 0
+        }
+      ],
+      "B": [
+        {
+          "rep": 1,
+          "editorial": 2.9,
+          "words": 33,
+          "D2": 0
+        },
+        {
+          "rep": 2,
+          "editorial": 3.2,
+          "words": 31,
+          "D2": 0
+        },
+        {
+          "rep": 3,
+          "editorial": 2.9,
+          "words": 32,
+          "D2": 0
+        }
+      ]
+    }
+  }
+}

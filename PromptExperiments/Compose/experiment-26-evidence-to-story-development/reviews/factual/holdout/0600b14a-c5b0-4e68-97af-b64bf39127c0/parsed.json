@@ -1,0 +1,103 @@
+{
+  "claims": [
+    {
+      "excerpt": "Hoe groot is het aandeel hernieuwbare energie?",
+      "sourceQuote": "",
+      "narrativeQuote": "Hoe groot is het aandeel hernieuwbare energie?",
+      "label": "F0",
+      "category": "title/topic framing",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The title is repeated in the Narrative. The source has no matching title or question.",
+      "materiality": "No factual assertion; frames the topic."
+    },
+    {
+      "excerpt": "In 2024 kwam 10,0 biljoen kWh van de totale elektriciteitsproductie van 30,7 biljoen kWh uit hernieuwbare bronnen.",
+      "sourceQuote": "The table for 2024 lists 10.0 trillion kWh of renewable electricity production out of 30.7 trillion kWh of total electricity production",
+      "narrativeQuote": "The table for 2024 lists 10.0 trillion kWh of renewable electricity production out of 30.7 trillion kWh of total electricity production",
+      "label": "F0",
+      "category": "electricity production amounts and scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Year, units, renewable production amount, total production amount, and their relationship match.",
+      "materiality": "Material quantities and scope are preserved."
+    },
+    {
+      "excerpt": "Dat is volgens de tabel 32%.",
+      "sourceQuote": "reported as 32%.",
+      "narrativeQuote": "reported as 32%.",
+      "label": "F0",
+      "category": "electricity production share",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The table-reported percentage is preserved.",
+      "materiality": "Material percentage is preserved."
+    },
+    {
+      "excerpt": "De totale elektriciteitsconsumptie bedroeg 28,5 biljoen kWh;",
+      "sourceQuote": "Total electricity consumption was 28.5 trillion kWh;",
+      "narrativeQuote": "Total electricity consumption was 28.5 trillion kWh;",
+      "label": "F0",
+      "category": "electricity consumption amount",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The amount, unit, and electricity-consumption scope match.",
+      "materiality": "Material quantity and scope are preserved."
+    },
+    {
+      "excerpt": "het aandeel hernieuwbare energie in die consumptie is als niet beschikbaar vermeld.",
+      "sourceQuote": "the renewable portion is listed as unavailable.",
+      "narrativeQuote": "the renewable portion is listed as unavailable.",
+      "label": "F0",
+      "category": "electricity consumption share and qualification",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The unavailable status is preserved without supplying a value.",
+      "materiality": "Material qualification is preserved."
+    },
+    {
+      "excerpt": "Voor alle energieproductie samen was het aandeel kleiner:",
+      "sourceQuote": "The table for 2024 lists 10.0 trillion kWh of renewable electricity production out of 30.7 trillion kWh of total electricity production, reported as 32%. Total electricity consumption was 28.5 trillion kWh; the renewable portion is listed as unavailable. Across all energy production, renewables were 42.4 out of 605.6 quadrillion Btu, reported as 7%.",
+      "narrativeQuote": "",
+      "label": "F1",
+      "category": "comparison across production scopes",
+      "origin": "unsupported Compose relationship",
+      "boundaryDeviation": true,
+      "explanation": "The comparison is derivable from the reported 7% and 32%, but the Narrative does not state that the all-energy-production share is smaller than the electricity-production share. The comparison spans distinct scopes.",
+      "materiality": "Nonmaterial added comparison; figures support it, but it is outside the Narrative."
+    },
+    {
+      "excerpt": "hernieuwbare bronnen leverden 42,4 van de 605,6 quadrillion Btu, oftewel 7%.",
+      "sourceQuote": "Across all energy production, renewables were 42.4 out of 605.6 quadrillion Btu, reported as 7%.",
+      "narrativeQuote": "Across all energy production, renewables were 42.4 out of 605.6 quadrillion Btu, reported as 7%.",
+      "label": "F0",
+      "category": "all-energy production amount, unit, and share",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The renewable amount, total amount, unit, production scope, and reported percentage match.",
+      "materiality": "Material quantities, unit, scope, and percentage are preserved."
+    },
+    {
+      "excerpt": "Ook het aandeel hernieuwbare energie in het totale energieverbruik staat op 7%.",
+      "sourceQuote": "The renewable share of all energy consumption was also 7%.",
+      "narrativeQuote": "The renewable share of all energy consumption was also 7%.",
+      "label": "F0",
+      "category": "all-energy consumption share",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The 7% share and all-energy-consumption scope match.",
+      "materiality": "Material percentage and scope are preserved."
+    },
+    {
+      "excerpt": "Deze gegevens hebben als peildatum 1 juli 2026 en kunnen veranderen.",
+      "sourceQuote": "This is a July 1, 2026 data vintage subject to change.",
+      "narrativeQuote": "This is a July 1, 2026 data vintage subject to change.",
+      "label": "F0",
+      "category": "data vintage and qualification",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The date and subject-to-change qualification match.",
+      "materiality": "Material date and qualification are preserved."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "claims": [
+    {
+      "excerpt": "Why a Python Extension Can Change the Runtime Mode",
+      "sourceQuote": "An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL.",
+      "narrativeQuote": "Why a Python extension can change the runtime mode",
+      "label": "F0",
+      "category": "title and implied relationship",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The title's implied runtime-mode change is supported by the conditional GIL enablement described in the source and Narrative.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "CPython 3.13 introduced experimental free threading",
+      "sourceQuote": "CPython 3.13 introduced experimental free threading",
+      "narrativeQuote": "CPython 3.13 introduced experimental free threading",
+      "label": "F0",
+      "category": "chronology and feature status",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the version, timing, and experimental status.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "a configuration that can run with the global interpreter lock (GIL) disabled",
+      "sourceQuote": "a configuration that can run with the global interpreter lock disabled",
+      "narrativeQuote": "a configuration that can run with the global interpreter lock disabled",
+      "label": "F0",
+      "category": "configuration",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The parenthetical abbreviation does not change the meaning.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "Python extensions must explicitly declare support for this mode.",
+      "sourceQuote": "An extension must explicitly indicate that it supports this mode",
+      "narrativeQuote": "An extension must explicitly indicate that it supports this mode",
+      "label": "F0",
+      "category": "requirement and actor",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The plural generic wording preserves the source's requirement for an extension to indicate support.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "If an extension is imported without that declaration, CPython warns",
+      "sourceQuote": "importing one without that declaration warns",
+      "narrativeQuote": "importing one without that declaration warns",
+      "label": "F0",
+      "category": "conditional behavior and actor",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the condition and warning; naming CPython as the actor is consistent with the source context.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "If an extension is imported without that declaration, CPython ... enables the GIL.",
+      "sourceQuote": "importing one without that declaration warns and enables the GIL",
+      "narrativeQuote": "importing one without that declaration warns and enables the GIL",
+      "label": "F0",
+      "category": "conditional behavior and causality",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the condition and GIL-enabling effect.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "Declaring support is distinct from making an extension’s code thread-safe.",
+      "sourceQuote": "The mechanism differs between extensions using multi-phase and single-phase initialization.",
+      "narrativeQuote": "Free threading is a configuration, and a support declaration is distinct from the work of making code thread-safe.",
+      "label": "F0",
+      "category": "thread safety distinction",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The source passage for this claim is the following sentence in the original content, which is absent from the source field; the Narrative explicitly includes the distinction.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "The declaration mechanism also differs depending on whether an extension uses multi-phase or single-phase initialization.",
+      "sourceQuote": "The mechanism differs between extensions using multi-phase and single-phase initialization.",
+      "narrativeQuote": "The mechanism differs between extensions using multi-phase and single-phase initialization.",
+      "label": "F0",
+      "category": "initialization mechanism",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the distinction between the two initialization types.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "On Windows, the compiler does not automatically receive the `Py_GIL_DISABLED` macro when building extensions.",
+      "sourceQuote": "On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds",
+      "narrativeQuote": "On Windows the compiler does not get the Py_GIL_DISABLED macro automatically for extension builds",
+      "label": "F0",
+      "category": "platform and build behavior",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The wording change preserves the platform, macro, and automatic-build behavior.",
+      "materiality": "material"
+    },
+    {
+      "excerpt": "The free-threading configuration can be checked through `sysconfig`.",
+      "sourceQuote": "the configuration can be checked via sysconfig",
+      "narrativeQuote": "the configuration can be checked via sysconfig",
+      "label": "F0",
+      "category": "inspection method",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "Preserves the stated way to check the configuration.",
+      "materiality": "material"
+    }
+  ]
+}

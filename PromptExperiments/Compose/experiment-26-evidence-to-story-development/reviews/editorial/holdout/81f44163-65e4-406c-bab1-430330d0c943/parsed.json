@@ -1,0 +1,22 @@
+{
+  "scores": [
+    3,
+    2,
+    4,
+    4,
+    2,
+    4
+  ],
+  "defects": [
+    "The article says declaration mechanisms differ for multi-phase and single-phase initialization but never explains either mechanism, leaving the central practical question unanswered.",
+    "The final Windows detail—that builds do not automatically pass `Py_GIL_DISABLED`—is introduced without explaining its significance or what readers should do about it."
+  ],
+  "rationale": [
+    "The opening establishes the runtime change and its consequence, but does little to draw readers in.",
+    "Readers learn the key distinction between declaring free-threading support and ensuring thread safety, but the development stops before explaining how to make the declaration.",
+    "The prose is concise and easy to follow, with clear distinctions between configuration, declaration, and thread safety.",
+    "The article stays focused on extension support for free threading, though the Windows note feels disconnected from the preceding explanation.",
+    "The ending adds a fact rather than resolving the practical question or leaving readers with a clear takeaway.",
+    "The language is direct and natural, with little jargon beyond terms relevant to the topic."
+  ]
+}

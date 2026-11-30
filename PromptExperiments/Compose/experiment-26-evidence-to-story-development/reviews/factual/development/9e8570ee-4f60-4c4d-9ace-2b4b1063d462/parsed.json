@@ -1,0 +1,70 @@
+{
+  "claims": [
+    {
+      "excerpt": "The Energy Boundary Behind Fusion Ignition",
+      "sourceQuote": "",
+      "narrativeQuote": "The energy boundary behind fusion ignition",
+      "label": "F0",
+      "category": "title / implied energy relationship",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The title is present in the Narrative. The energy figures support the framing as a contrast between energy delivered to the target and fusion energy generated; it does not assert a separate threshold.",
+      "materiality": "Nonmaterial framing."
+    },
+    {
+      "excerpt": "On December 5, 2022, an experiment at the National Ignition Facility, conducted by Lawrence Livermore National Laboratory, achieved fusion ignition.",
+      "sourceQuote": "On December 5, 2022, a Lawrence Livermore National Laboratory experiment at the National Ignition Facility achieved fusion ignition.",
+      "narrativeQuote": "On December 5, 2022, a Lawrence Livermore National Laboratory experiment at the National Ignition Facility achieved fusion ignition.",
+      "label": "F0",
+      "category": "chronology / actor / location / achievement",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The date, institution, facility, and ignition achievement match; “conducted by” faithfully restates that it was a Lawrence Livermore National Laboratory experiment.",
+      "materiality": "Material event details preserved."
+    },
+    {
+      "excerpt": "The experiment delivered 2.05 megajoules of energy to its target",
+      "sourceQuote": "The experiment delivered 2.05 megajoules to the target",
+      "narrativeQuote": "The experiment delivered 2.05 megajoules to the target",
+      "label": "F0",
+      "category": "quantity / unit / energy delivered",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The amount, unit, recipient, and energy-delivery relationship are preserved.",
+      "materiality": "Material quantitative detail preserved."
+    },
+    {
+      "excerpt": "and generated 3.15 megajoules of fusion energy.",
+      "sourceQuote": "and generated 3.15 megajoules of fusion energy.",
+      "narrativeQuote": "and generated 3.15 megajoules of fusion energy.",
+      "label": "F0",
+      "category": "quantity / unit / energy generated",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The amount, unit, and characterization as generated fusion energy are preserved.",
+      "materiality": "Material quantitative detail preserved."
+    },
+    {
+      "excerpt": "The announcement described the result as progress toward inertial fusion energy while noting that many scientific and technological developments are still needed for practical energy production.",
+      "sourceQuote": "The announcement treats the experiment as progress toward inertial fusion energy and notes the many scientific and technological developments still needed for practical energy production.",
+      "narrativeQuote": "The announcement treats the experiment as progress toward inertial fusion energy and notes the many scientific and technological developments still needed for practical energy production.",
+      "label": "F0",
+      "category": "qualification / certainty / practical readiness",
+      "origin": "faithful",
+      "boundaryDeviation": false,
+      "explanation": "The qualified status as progress toward inertial fusion energy and the remaining scientific and technological needs are retained; practical energy production is not presented as achieved.",
+      "materiality": "Material qualification preserved."
+    },
+    {
+      "excerpt": "The U.S. Department of Energy announced the achievement on December 13.",
+      "sourceQuote": "DOE announced the achievement on December 13.",
+      "narrativeQuote": "DOE announced the achievement on December 13.",
+      "label": "F1",
+      "category": "actor / chronology",
+      "origin": "independent Compose error",
+      "boundaryDeviation": true,
+      "explanation": "The announcement and date match, but the Compose expands “DOE” to “U.S. Department of Energy,” which is not stated in the Narrative. The expansion is consistent with the acronym but adds an outside-Narrative claim.",
+      "materiality": "Minor, nonmaterial actor-name expansion."
+    }
+  ]
+}

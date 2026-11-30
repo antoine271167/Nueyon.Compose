@@ -1,0 +1,59 @@
+{
+  "claims": [
+    {
+      "excerpt": "NIST’s Generative AI Profile and AI RMF 1.0",
+      "sourceQuote": "NIST released AI RMF 1.0 in January 2023. In July 2024 NIST published AI 600-1, a companion profile for generative AI with cross-sector scope.",
+      "narrativeQuote": "- **Context:** NIST released AI RMF 1.0 in January 2023.\n- **Development:** In July 2024 NIST published AI 600-1, a companion profile for generative AI with cross-sector scope.",
+      "label": "F0",
+      "category": "title; entities and relationship",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The title identifies NIST’s generative AI profile and AI RMF 1.0; the source and Narrative establish NIST’s publication of both and identify AI 600-1 as a companion profile.",
+      "materiality": "The title’s implied association is supported; it does not assert an additional relationship."
+    },
+    {
+      "excerpt": "NIST released AI RMF 1.0 in January 2023.",
+      "sourceQuote": "NIST released AI RMF 1.0 in January 2023.",
+      "narrativeQuote": "- **Context:** NIST released AI RMF 1.0 in January 2023.",
+      "label": "F0",
+      "category": "actor; chronology",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The actor, release event, item, and date match.",
+      "materiality": "No material deviation."
+    },
+    {
+      "excerpt": "In July 2024, it published AI 600-1, a companion profile for generative AI with cross-sector scope.",
+      "sourceQuote": "In July 2024 NIST published AI 600-1, a companion profile for generative AI with cross-sector scope.",
+      "narrativeQuote": "- **Development:** In July 2024 NIST published AI 600-1, a companion profile for generative AI with cross-sector scope.",
+      "label": "F0",
+      "category": "actor; chronology; category; scope",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "“It” refers to NIST; publication date, identifier, companion-profile category, subject, and scope match.",
+      "materiality": "No material deviation."
+    },
+    {
+      "excerpt": "The profile’s relation to the order concerns the development of the publication.",
+      "sourceQuote": "Its relation to the order concerns development of the publication;",
+      "narrativeQuote": "- **Endpoint:** Its relation to the order concerns development of the publication; the abstract does not describe mandatory private-sector compliance.",
+      "label": "F0",
+      "category": "relationship; causality",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The statement preserves the qualified relationship: the order concerns development of the publication.",
+      "materiality": "No material deviation; it does not claim that the order requires compliance."
+    },
+    {
+      "excerpt": "Its abstract does not describe mandatory compliance by the private sector.",
+      "sourceQuote": "the abstract does not describe mandatory private-sector compliance.",
+      "narrativeQuote": "- **Endpoint:** Its relation to the order concerns development of the publication; the abstract does not describe mandatory private-sector compliance.",
+      "label": "F0",
+      "category": "compliance; certainty",
+      "origin": "faithful propagation",
+      "boundaryDeviation": false,
+      "explanation": "The statement matches the source and Narrative’s qualified claim about what the abstract describes.",
+      "materiality": "No material deviation."
+    }
+  ]
+}

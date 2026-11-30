@@ -1,0 +1,39 @@
+{
+  "decision": "NO-GO",
+  "promotion": false,
+  "sample": {
+    "developmentSubjects": 6,
+    "holdoutSubjects": 12,
+    "developmentGenerations": 24,
+    "holdoutGenerations": 72
+  },
+  "gates": {
+    "acceptance": false,
+    "editorial": false,
+    "development": false,
+    "ending": true,
+    "readability": true,
+    "focus": true,
+    "acrossSubjects": false,
+    "editorialUncertainty": false,
+    "D2Uncertainty": false,
+    "length": true,
+    "D2": false,
+    "D0": false,
+    "distinct": false,
+    "evidenceUse": false,
+    "D1": true,
+    "D3": true,
+    "unsupported": false,
+    "factual": false,
+    "contract": false,
+    "invalid": false,
+    "latency": true,
+    "complete": false
+  },
+  "confirmedF2": {
+    "A": 5,
+    "B": 5
+  },
+  "reason": "Source-checked Compose-introduced material B errors and a reader-facing Article contract failure independently block promotion. Editorial and development gates are reported from the frozen plan."
+}
