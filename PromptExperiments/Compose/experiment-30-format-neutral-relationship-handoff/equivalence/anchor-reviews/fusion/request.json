@@ -1,0 +1,81 @@
+{
+  "instruction": "For every listed fact or relationship, find the supporting exact text in the provided line arrays. Return {items:[{key, lines:[integer]}]} with zero-based indexes into the corresponding array. You may select multiple lines when evidence is distributed. Select only lines directly supporting the identified meaning, allowing source paraphrase when the archived evidence is a digest. If support is missing, return an empty array, never a guess. No prose or quotes in your output.",
+  "payload": {
+    "missing": [
+      {
+        "key": "F06/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The result is not practical electricity production.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F08/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The target-level comparison must not be described as net facility energy gain.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F09/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The target-level comparison must not be described as electricity delivered to the grid.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R03/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "Progress toward inertial fusion energy is distinguished from practical electricity production.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R04/narrativeQuote",
+        "field": "narrativeQuote",
+        "meaning": "The progress toward inertial fusion energy is contrasted with the further developments still needed for practical energy production.",
+        "originalAnchor": "Explain that this comparison marks progress toward inertial fusion energy, but practical energy production still requires substantial scientific and technological development."
+      },
+      {
+        "key": "R05/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The comparison is limited to energy delivered to the target and does not establish net facility energy gain or electricity delivered to the grid.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R06/narrativeQuote",
+        "field": "narrativeQuote",
+        "meaning": "The outline ends by emphasizing that practical energy production remains unachieved and requires further development.",
+        "originalAnchor": "- **Endpoint:** Explain that this comparison marks progress toward inertial fusion energy, but practical energy production still requires substantial scientific and technological development."
+      }
+    ],
+    "lines": {
+      "narrativeQuote": [
+        "### Selected Story",
+        "The National Ignition Facility experiment achieved fusion ignition by producing 3.15 megajoules of fusion energy after delivering 2.05 megajoules to the target. The story centers on what that target-level comparison establishes: fusion output exceeded the energy delivered to the target, a result treated as progress toward inertial fusion energy, not as practical electricity production.",
+        "",
+        "### Story Progression",
+        "- **Context:** Introduce the National Ignition Facility experiment and the target-level energy measurement as the frame for understanding the ignition result.",
+        "- **Development:** Make the comparison concrete: 2.05 megajoules were delivered to the target, and 3.15 megajoules of fusion energy were generated.",
+        "- **Endpoint:** Explain that this comparison marks progress toward inertial fusion energy, while practical energy production still requires substantial scientific and technological development.",
+        "",
+        "### Critical Constraints",
+        "- Keep the comparison specific to energy delivered to the target; do not describe it as net facility energy gain or electricity delivered to the grid.",
+        "- Do not imply that practical energy production has been achieved."
+      ],
+      "candidateQuote": [
+        "### Selected Story",
+        "The National Ignition Facility experiment achieved fusion ignition by producing 3.15 megajoules of fusion energy after delivering 2.05 megajoules to the target. The story centers on what that target-level comparison establishes: fusion output exceeded the energy delivered to the target, a result treated as progress toward inertial fusion energy, not as practical electricity production.",
+        "",
+        "### Story Progression",
+        "- **Context:** Introduce the National Ignition Facility experiment and the target-level energy measurement as the frame for understanding the ignition result.",
+        "- **Development:** Make the comparison concrete: 2.05 megajoules were delivered to the target, and 3.15 megajoules of fusion energy were generated.",
+        "- **Endpoint:** Explain that this comparison marks progress toward inertial fusion energy, but practical energy production still requires substantial scientific and technological development.",
+        "",
+        "### Critical Constraints",
+        "- Keep the comparison specific to energy delivered to the target; do not describe it as net facility energy gain or electricity delivered to the grid.",
+        "- Do not imply that practical energy production has been achieved."
+      ],
+      "sourceQuote": [
+        "On December 5, 2022, a Lawrence Livermore National Laboratory experiment at the National Ignition Facility achieved fusion ignition. The experiment delivered 2.05 megajoules to the target and generated 3.15 megajoules of fusion energy. DOE announced the achievement on December 13. The announcement treats the experiment as progress toward inertial fusion energy and notes the many scientific and technological developments still needed for practical energy production.",
+        ""
+      ]
+    }
+  }
+}

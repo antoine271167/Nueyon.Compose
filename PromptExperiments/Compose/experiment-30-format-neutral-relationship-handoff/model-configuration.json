@@ -1,0 +1,16 @@
+{
+  "generation": {
+    "provider": "OpenAI ChatClient through production .NET Compose CLI",
+    "model": "gpt-6-luna",
+    "probe": "Authenticated model metadata returned gpt-6-luna",
+    "productionDefaults": true
+  },
+  "review": {
+    "provider": "GitHub Copilot CLI 1.0.117",
+    "model": "gpt-6-luna",
+    "probe": "READY",
+    "freshProcesses": true
+  },
+  "sdk": "10.0.404",
+  "credentials": "Production user secrets, omitted from artifacts"
+}

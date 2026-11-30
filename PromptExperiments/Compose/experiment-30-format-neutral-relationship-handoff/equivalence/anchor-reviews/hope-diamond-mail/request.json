@@ -1,0 +1,70 @@
+{
+  "instruction": "For every listed fact or relationship, find the supporting exact text in the provided line arrays. Return {items:[{key, lines:[integer]}]} with zero-based indexes into the corresponding array. You may select multiple lines when evidence is distributed. Select only lines directly supporting the identified meaning, allowing source paraphrase when the archived evidence is a digest. If support is missing, return an empty array, never a guess. No prose or quotes in your output.",
+  "payload": {
+    "missing": [
+      {
+        "key": "F08/narrativeQuote",
+        "field": "narrativeQuote",
+        "meaning": "The diamond reached the Smithsonian on November 10.",
+        "originalAnchor": "it reached the Smithsonian on November 10"
+      },
+      {
+        "key": "F11/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "Do not imply that the mailing method or package provided a particular level of security beyond the stated registered first-class service.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F12/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The journey is described as lasting two days.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R02/narrativeQuote",
+        "field": "narrativeQuote",
+        "meaning": "The arrival and presentation ceremony are designated as the story’s endpoint.",
+        "originalAnchor": "Endpoint: It reached the Smithsonian on November 10 and was presented at a ceremony attended by Postmaster General Arthur Summerfield."
+      },
+      {
+        "key": "R02/candidateQuote",
+        "field": "candidateQuote",
+        "meaning": "The arrival and presentation ceremony are designated as the story’s endpoint.",
+        "originalAnchor": "Endpoint: Two days later, on November 10, it reached the Smithsonian and was presented at a ceremony attended by Postmaster General Arthur Summerfield."
+      }
+    ],
+    "lines": {
+      "narrativeQuote": [
+        "### Selected Story",
+        "The story follows the Hope Diamond’s two-day journey by mail from New York to the Smithsonian in 1958. Jeweler Harry Winston donated the 45.5-carat gem; it was sent in a plain brown package by registered first-class mail and arrived in time for a presentation ceremony attended by Postmaster General Arthur Summerfield. The reader should understand the journey through its concrete details: the mailing method, the listed costs, the dates, and the ceremony that marked its arrival.",
+        "",
+        "### Story Progression",
+        "- **Context:** In 1958, jeweler Harry Winston donated the 45.5-carat Hope Diamond to the Smithsonian.",
+        "- **Development:** On November 8, it was sent from New York’s General Post Office in a plain brown package by registered first-class mail. Postage was $2.44 and registration cost $142.85.",
+        "- **Endpoint:** It reached the Smithsonian on November 10 and was presented at a ceremony attended by Postmaster General Arthur Summerfield.",
+        "",
+        "### Critical Constraints",
+        "- Do not imply that the mailing method or package provided a particular level of security beyond the stated registered first-class service."
+      ],
+      "candidateQuote": [
+        "### Selected Story",
+        "The story follows the Hope Diamond’s two-day journey by mail from New York to the Smithsonian in 1958. Jeweler Harry Winston donated the 45.5-carat gem; it was sent in a plain brown package by registered first-class mail and arrived in time for a presentation ceremony attended by Postmaster General Arthur Summerfield. The reader should understand the journey through its concrete details: the mailing method, the listed costs, the dates, and the ceremony that marked its arrival.",
+        "",
+        "### Story Progression",
+        "- **Context:** In 1958, jeweler Harry Winston donated the 45.5-carat Hope Diamond to the Smithsonian.",
+        "- **Development:** On November 8, it was sent from New York’s General Post Office in a plain brown package by registered first-class mail. Postage was $2.44 and registration cost $142.85.",
+        "- **Endpoint:** Two days later, on November 10, it reached the Smithsonian and was presented at a ceremony attended by Postmaster General Arthur Summerfield.",
+        "",
+        "### Critical Constraints",
+        "- Do not imply that the mailing method or package provided a particular level of security beyond the stated registered first-class service."
+      ],
+      "sourceQuote": [
+        "https://postalmuseum.si.edu/hope-diamond-packaging https://naturalhistory.si.edu/explore/collections/hope-diamond-history https://siarchives.si.edu/collections/siris_arc_402898",
+        "",
+        "Evidence summary (paraphrased):",
+        "Jeweler Harry Winston donated the Hope Diamond to the Smithsonian in 1958. The 45.5-carat gem was sent from New York's General Post Office on November 8 by registered first-class mail in a plain brown package. Postage cost $2.44 and registration cost $142.85. It reached the Smithsonian on November 10 and was presented in a ceremony attended by Postmaster General Arthur Summerfield.",
+        ""
+      ]
+    }
+  }
+}

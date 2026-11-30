@@ -1,0 +1,48 @@
+{
+  "instruction": "For every provided relationship classify U0 omitted, U1 facts present but relationship undeveloped, U2 relationship meaningfully explained in a way that advances understanding, U3 distorted meaning, direction, certainty or scope. Exact excerpt required for U1–U3. Return {items:[{id,classification,excerpt,reason}]} and classify every ID once.",
+  "payload": {
+    "article": "## Uitgevouwen, maar nog niet klaar voor routinewetenschap\n\nDe James Webb-ruimtetelescoop was ontworpen om opgevouwen in de kuip van de Ariane 5-raket te passen. Eenmaal in de ruimte moest hij zich ontvouwen tot zijn operationele configuratie. Dat proces omvatte veel stappen en mogelijke faalpunten, maar verliep soepel.\n\nIn de tweede week waren de spiegels uitgevouwen en vergrendeld. Webb had daarmee zijn operationele configuratie bereikt — een belangrijke mijlpaal, maar nog niet het einde van de ingebruikname.\n\nDe afkoeling, die tijdens de uitvouwing was begonnen, ging door. Ook de uitlijning van de spiegels en de kalibratie van de instrumenten maakten deel uit van de ingebruikname, die zes maanden duurde. Pas daarna begon Webb aan routinewetenschap.",
+    "relationships": [
+      {
+        "id": "R01",
+        "type": "explanatory",
+        "meaning": "Because the operational configuration was too large for the rocket, Webb was designed to fold compactly to fit."
+      },
+      {
+        "id": "R02",
+        "type": "contrastive",
+        "meaning": "The unfolding was risky because it involved many steps and possible failures, yet it proceeded smoothly."
+      },
+      {
+        "id": "R03",
+        "type": "chronological",
+        "meaning": "Webb reached its operational configuration in the second week."
+      },
+      {
+        "id": "R04",
+        "type": "contrastive",
+        "meaning": "Reaching the unfolded configuration was distinct from being ready for routine science; commissioning work continued before routine operations began."
+      },
+      {
+        "id": "R05",
+        "type": "chronological",
+        "meaning": "Cooldown began during unfolding and carried on into commissioning."
+      },
+      {
+        "id": "R06",
+        "type": "explanatory",
+        "meaning": "Mirror alignment and instrument calibration were commissioning activities."
+      },
+      {
+        "id": "R07",
+        "type": "chronological",
+        "meaning": "Routine science operations began after the six-month commissioning period."
+      },
+      {
+        "id": "R08",
+        "type": "editorial endpoint",
+        "meaning": "The unfolded configuration was a milestone, not the endpoint of Webb's path to science operations."
+      }
+    ]
+  }
+}

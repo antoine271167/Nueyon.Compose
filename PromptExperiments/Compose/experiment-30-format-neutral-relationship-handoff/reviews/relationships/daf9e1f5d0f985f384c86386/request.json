@@ -1,0 +1,18 @@
+{
+  "instruction": "For every provided relationship classify U0 omitted, U1 facts present but relationship undeveloped, U2 relationship meaningfully explained in a way that advances understanding, U3 distorted meaning, direction, certainty or scope. Exact excerpt required for U1–U3. Return {items:[{id,classification,excerpt,reason}]} and classify every ID once.",
+  "payload": {
+    "article": "# The Hope Diamond’s Two-Day Journey by Mail\n\nIn 1958, jeweler Harry Winston donated the 45.5-carat Hope Diamond to the Smithsonian. On November 8, it began a two-day journey from New York’s General Post Office in a plain brown package, sent by registered first-class mail.\n\nThe postage cost $2.44, and registration cost $142.85. The diamond reached the Smithsonian on November 10. Its arrival was marked by a presentation ceremony attended by Postmaster General Arthur Summerfield.",
+    "relationships": [
+      {
+        "id": "R01",
+        "type": "chronological",
+        "meaning": "The November 8 dispatch precedes the November 10 arrival, a two-day journey."
+      },
+      {
+        "id": "R02",
+        "type": "editorial endpoint",
+        "meaning": "The arrival and presentation ceremony are designated as the story’s endpoint."
+      }
+    ]
+  }
+}

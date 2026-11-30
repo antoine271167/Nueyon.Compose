@@ -1,0 +1,43 @@
+{
+  "instruction": "For every provided relationship classify U0 omitted, U1 facts present but relationship undeveloped, U2 relationship meaningfully explained in a way that advances understanding, U3 distorted meaning, direction, certainty or scope. Exact excerpt required for U1–U3. Return {items:[{id,classification,excerpt,reason}]} and classify every ID once.",
+  "payload": {
+    "article": "## Eerst aanvragers, daarna caseworkers: de aanpak van het POA-refundteam\n\nDe POA-refunddienst werd onder tijdsdruk ontwikkeld en ging na twaalf weken publiek. Levering binnen de aanvankelijk gevraagde termijn van enkele weken werd niet haalbaar geacht als de kwaliteit van de gebruikersdienst behouden moest blijven.\n\nDe aanpak begon bij de ervaring van aanvragers. Plannen voor het werk van caseworkers kwamen later aan bod. Tijdens de private beta bood het tweewekelijkse ritme vaste tijd voor onderzoek en testen, naast het aannemen en verwerken van aanvragen.\n\nZo bestond de beschreven werkwijze uit een volgorde van gebruikersgroepen — eerst aanvragers, later caseworkers — en gereserveerde tijd voor onderzoek en testen tijdens de private beta.",
+    "relationships": [
+      {
+        "id": "R01",
+        "type": "chronological",
+        "meaning": "De ervaring van aanvragers kwam eerst; caseworkerwerk volgde later."
+      },
+      {
+        "id": "R02",
+        "type": "conditional",
+        "meaning": "De termijn van enkele weken werd onhaalbaar geacht onder de voorwaarde dat de dienst kwalitatief moest zijn voor gebruikers."
+      },
+      {
+        "id": "R03",
+        "type": "chronological",
+        "meaning": "De gereserveerde onderzoek- en testtijd hoorde bij het tweewekelijkse ritme tijdens private beta."
+      },
+      {
+        "id": "R04",
+        "type": "chronological",
+        "meaning": "Onderzoek en testen waren ingepast in het tweewekelijkse ritme naast het aannemen en verwerken van aanvragen."
+      },
+      {
+        "id": "R05",
+        "type": "editorial endpoint",
+        "meaning": "Het verhaal brengt de volgorde van gebruikersgroepen en de gereserveerde onderzoeks- en testtijd samen als zichtbaar kenmerk van de beschreven aanpak."
+      },
+      {
+        "id": "R06",
+        "type": "evidential limitation",
+        "meaning": "De beschreven werkwijzen worden niet als bewezen verklaring of oorzaak van de lanceringstermijn of gerapporteerde resultaten gepresenteerd."
+      },
+      {
+        "id": "R07",
+        "type": "evidential limitation",
+        "meaning": "De tekst laat de werking of vorm van ondersteuning van de assisted-digital route ongespecificeerd."
+      }
+    ]
+  }
+}

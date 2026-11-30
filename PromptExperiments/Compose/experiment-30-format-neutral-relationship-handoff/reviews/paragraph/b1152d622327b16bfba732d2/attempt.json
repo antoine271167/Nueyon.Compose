@@ -1,0 +1,7 @@
+{
+  "code": 0,
+  "signal": null,
+  "elapsedMs": 7700,
+  "stdout": "{\"items\":[{\"index\":0,\"classification\":\"D2\",\"excerpt\":\"CPython 3.13 introduced experimental free threading, a configuration in which the GIL can be disabled. When an application in this mode imports an extension without an explicit support declaration, the import produces a warning and enables the GIL. How an extension makes that declaration depends on whether it uses multi-phase or single-phase initialization.\",\"reason\":\"Adds supported context and import-time behavior, including the distinction between initialization methods.\"},{\"index\":1,\"classification\":\"D2\",\"excerpt\":\"The declaration signals support for the free-threading runtime mode. It is separate from making the extension’s code thread-safe: declaring support does not, by itself, make the code thread-safe.\",\"reason\":\"Adds the supported distinction between declaring runtime-mode support and ensuring thread safety.\"}],\"distinctSupportedPropositions\":2,\"redundantParagraphs\":0}\n\n",
+  "stderr": ""
+}

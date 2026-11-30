@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "R01",
+      "classification": "U2",
+      "excerpt": "When an application in this mode imports an extension without an explicit support declaration, the import produces a warning and enables the GIL.",
+      "reason": "Clearly explains the condition and its consequences."
+    },
+    {
+      "id": "R02",
+      "classification": "U1",
+      "excerpt": "How an extension makes that declaration depends on whether it uses multi-phase or single-phase initialization.",
+      "reason": "States that the mechanism varies by initialization type but does not explain how."
+    },
+    {
+      "id": "R03",
+      "classification": "U1",
+      "excerpt": "CPython 3.13 introduced experimental free threading, a configuration in which the GIL can be disabled. When an application in this mode imports an extension without an explicit support declaration, the import produces a warning and enables the GIL.",
+      "reason": "The context-to-import progression is present in the sequence, but its significance as an editorial transition is not developed."
+    },
+    {
+      "id": "R04",
+      "classification": "U2",
+      "excerpt": "The declaration signals support for the free-threading runtime mode. It is separate from making the extension’s code thread-safe: declaring support does not, by itself, make the code thread-safe.",
+      "reason": "Explicitly explains what the declaration means and distinguishes it from thread-safety work."
+    },
+    {
+      "id": "R05",
+      "classification": "U2",
+      "excerpt": "The declaration signals support for the free-threading runtime mode. It is separate from making the extension’s code thread-safe: declaring support does not, by itself, make the code thread-safe.",
+      "reason": "The article ends by clearly distinguishing the support declaration from making code thread-safe."
+    }
+  ]
+}

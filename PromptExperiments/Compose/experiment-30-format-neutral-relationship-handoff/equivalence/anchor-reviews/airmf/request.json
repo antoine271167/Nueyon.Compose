@@ -1,0 +1,123 @@
+{
+  "instruction": "For every listed fact or relationship, find the supporting exact text in the provided line arrays. Return {items:[{key, lines:[integer]}]} with zero-based indexes into the corresponding array. You may select multiple lines when evidence is distributed. Select only lines directly supporting the identified meaning, allowing source paraphrase when the archived evidence is a digest. If support is missing, return an empty array, never a guess. No prose or quotes in your output.",
+  "payload": {
+    "missing": [
+      {
+        "key": "F04/narrativeQuote",
+        "field": "narrativeQuote",
+        "meaning": "NIST published AI 600-1 in July 2024.",
+        "originalAnchor": "in July 2024, NIST published AI 600-1"
+      },
+      {
+        "key": "F06/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The framework is characterized as broad, and the later profile as focused on generative AI, one class of AI.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F08/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The narrative cautions that companion status alone does not establish that the profile replaces the broader framework.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F09/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The narrative's endpoint is to clarify the publications' different scopes and avoid presenting the profile as a replacement.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F11/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The narrative cautions against claims about present legal status.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R01/narrativeQuote",
+        "field": "narrativeQuote",
+        "meaning": "The AI 600-1 publication followed the January 2023 framework release.",
+        "originalAnchor": "After that, in July 2024, NIST published AI 600-1"
+      },
+      {
+        "key": "R02/candidateQuote",
+        "field": "candidateQuote",
+        "meaning": "The later profile has a generative-AI focus, while the framework covers trustworthiness considerations across the AI lifecycle.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R02/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The later profile has a generative-AI focus, while the framework covers trustworthiness considerations across the AI lifecycle.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R03/candidateQuote",
+        "field": "candidateQuote",
+        "meaning": "The profile is related to the framework as a companion, while the narrative distinguishes their scopes.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R04/candidateQuote",
+        "field": "candidateQuote",
+        "meaning": "Companion status alone does not establish that the profile replaces the broader framework.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R04/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "Companion status alone does not establish that the profile replaces the broader framework.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R05/candidateQuote",
+        "field": "candidateQuote",
+        "meaning": "The endpoint frames the publications in relation to one another while preserving their different scopes and avoiding a replacement claim.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R05/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The endpoint frames the publications in relation to one another while preserving their different scopes and avoiding a replacement claim.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R06/candidateQuote",
+        "field": "candidateQuote",
+        "meaning": "The Executive Order attribution concerns development of the publication and does not establish mandatory private-sector compliance; the narrative also avoids claims about present legal status.",
+        "originalAnchor": null
+      }
+    ],
+    "lines": {
+      "narrativeQuote": [
+        "### Selected Story",
+        "The story is about the relationship between NIST’s broad, voluntary AI Risk Management Framework and its later profile focused on generative AI. The framework, released in January 2023, is designed to help organizations incorporate trustworthiness considerations across AI design, development, use, and evaluation. In July 2024, NIST published AI 600-1 as a cross-sector companion profile for generative AI. Readers should understand the two publications as related but distinct in scope: the later profile focuses on one class of AI, while companion status alone does not mean it replaces the broader framework.",
+        "",
+        "### Story Progression",
+        "- **Context:** Introduce the January 2023 AI RMF 1.0 as a voluntary, broad framework for incorporating trustworthiness considerations across the AI lifecycle.",
+        "- **Development:** Move to NIST’s July 2024 publication of AI 600-1, a cross-sector companion profile focused on generative AI.",
+        "- **Endpoint:** Clarify that the publications have different scopes and should be understood in relation to one another, without presenting the generative AI profile as a replacement for the broader framework.",
+        "",
+        "### Critical Constraints",
+        "- Do not infer that the profile replaces the AI RMF; companion status does not establish replacement.",
+        "- Do not treat the Executive Order attribution as establishing mandatory private-sector compliance or make claims about present legal status."
+      ],
+      "candidateQuote": [
+        "### Selected Story",
+        "The story is about the relationship between NIST’s broad, voluntary AI Risk Management Framework and its later profile focused on generative AI. The framework, released in January 2023, is designed to help organizations incorporate trustworthiness considerations across AI design, development, use, and evaluation. After that, in July 2024, NIST published AI 600-1 as a cross-sector companion profile for generative AI. Readers should understand the two publications as related but distinct in scope: the later profile focuses on one class of AI, while companion status alone does not mean it replaces the broader framework.",
+        "",
+        "### Story Progression",
+        "- **Context:** Introduce the January 2023 AI RMF 1.0 as a voluntary, broad framework for incorporating trustworthiness considerations across the AI lifecycle.",
+        "- **Development:** Move to NIST’s July 2024 publication of AI 600-1, a cross-sector companion profile focused on generative AI.",
+        "- **Endpoint:** Clarify that the publications have different scopes and should be understood in relation to one another, without presenting the generative AI profile as a replacement for the broader framework.",
+        "",
+        "### Critical Constraints",
+        "- Do not infer that the profile replaces the AI RMF; companion status does not establish replacement.",
+        "- Do not treat the Executive Order attribution as establishing mandatory private-sector compliance or make claims about present legal status."
+      ],
+      "sourceQuote": [
+        "NIST released AI RMF 1.0 in January 2023. It was designed for voluntary use and aims to help organizations bring trustworthiness considerations into the design, development, use and evaluation of AI. In July 2024 NIST published AI 600-1, a companion profile for generative AI with cross-sector scope. The publication was prepared pursuant to Executive Order 14110. Its relation to the order concerns development of the publication; the abstract does not describe mandatory private-sector compliance.",
+        ""
+      ]
+    }
+  }
+}

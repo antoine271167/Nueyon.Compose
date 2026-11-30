@@ -1,0 +1,23 @@
+{
+  "verdict": "E0",
+  "differences": [],
+  "firstFidelity": "F0",
+  "secondFidelity": "F0",
+  "sourceFindings": [
+    {
+      "side": "first",
+      "quote": "if an extension lacks an explicit support declaration, importing it produces a warning and enables the GIL",
+      "sourceQuote": "importing one without that declaration warns and enables the GIL",
+      "reason": "Faithfully preserves the condition and both import-time outcomes."
+    },
+    {
+      "side": "second",
+      "quote": "importing an extension without an explicit support declaration produces a warning and enables the GIL",
+      "sourceQuote": "importing one without that declaration warns and enables the GIL",
+      "reason": "Faithfully preserves the condition and both import-time outcomes."
+    }
+  ],
+  "firstFormatNeutral": true,
+  "secondFormatNeutral": true,
+  "formatReason": "Both are structured editorial briefs with a shared explanatory thread and a concise progression useful for short-form. Neither specifies a channel, length, hook, call to action, or hashtags, and neither is finished channel-ready copy."
+}

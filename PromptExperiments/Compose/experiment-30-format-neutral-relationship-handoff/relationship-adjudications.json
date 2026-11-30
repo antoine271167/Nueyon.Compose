@@ -1,0 +1,253 @@
+{
+  "utilization": {
+    "subjects": [
+      {
+        "subject": "python",
+        "A": 0.8666666666666667,
+        "B": 0.7333333333333334,
+        "difference": -0.1333333333333333
+      },
+      {
+        "subject": "digital",
+        "A": 0.7142857142857143,
+        "B": 0.75,
+        "difference": 0.0357142857142857
+      },
+      {
+        "subject": "webb",
+        "A": 1,
+        "B": 1,
+        "difference": 0
+      },
+      {
+        "subject": "wolf",
+        "A": 0.90625,
+        "B": 0.84375,
+        "difference": -0.0625
+      },
+      {
+        "subject": "eia",
+        "A": 0.8571428571428572,
+        "B": 0.6785714285714286,
+        "difference": -0.1785714285714286
+      },
+      {
+        "subject": "faa",
+        "A": 0.95,
+        "B": 0.8,
+        "difference": -0.1499999999999999
+      },
+      {
+        "subject": "hope-diamond-mail",
+        "A": 0.625,
+        "B": 0.5,
+        "difference": -0.125
+      },
+      {
+        "subject": "stonewall-park",
+        "A": 0.625,
+        "B": 0.5625,
+        "difference": -0.0625
+      }
+    ],
+    "subjectMeanA": 0.8180431547619048,
+    "subjectMeanB": 0.7335193452380953,
+    "difference": -0.08452380952380951,
+    "confidence95": [
+      -0.1310267857142857,
+      -0.03459821428571429
+    ]
+  },
+  "targeted": {
+    "subjects": [
+      {
+        "subject": "python",
+        "A": 1,
+        "B": 1,
+        "difference": 0
+      },
+      {
+        "subject": "digital",
+        "A": 1,
+        "B": 1,
+        "difference": 0
+      },
+      {
+        "subject": "webb",
+        "A": 1,
+        "B": 1,
+        "difference": 0
+      },
+      {
+        "subject": "wolf",
+        "A": 1,
+        "B": 1,
+        "difference": 0
+      },
+      {
+        "subject": "eia",
+        "A": 1,
+        "B": 1,
+        "difference": 0
+      },
+      {
+        "subject": "faa",
+        "A": 1,
+        "B": 0.5,
+        "difference": -0.5
+      },
+      {
+        "subject": "hope-diamond-mail",
+        "A": 1,
+        "B": 1,
+        "difference": 0
+      },
+      {
+        "subject": "stonewall-park",
+        "A": 1,
+        "B": 1,
+        "difference": 0
+      }
+    ],
+    "subjectMeanA": 1,
+    "subjectMeanB": 0.9375,
+    "difference": -0.0625,
+    "confidence95": [
+      -0.1875,
+      0
+    ]
+  },
+  "holdoutCounts": {
+    "A": {
+      "U0": 8,
+      "U1": 18,
+      "U2": 146,
+      "U3": 0
+    },
+    "B": {
+      "U0": 7,
+      "U1": 31,
+      "U2": 139,
+      "U3": 2
+    }
+  },
+  "adjudications": [
+    {
+      "phase": "development",
+      "subject": "grace",
+      "repeat": "2",
+      "arm": "A",
+      "id": "R06",
+      "reviewId": "5cb290c84661bee72ee35bb8",
+      "original": "U3",
+      "revised": "U1",
+      "excerpt": "Those inferred shifts can help reveal movement in groundwater, lakes and rivers, soil moisture, glaciers and ice sheets, as well as sea-level changes attributable to water added to the oceans.",
+      "reason": "The excerpt scopes the water-addition contribution without asserting anything about thermal expansion.",
+      "factualReviewId": "5cb290c84661bee72ee35bb8"
+    },
+    {
+      "phase": "development",
+      "subject": "grace",
+      "repeat": "2",
+      "arm": "B",
+      "id": "R06",
+      "reviewId": "879afb1288772497ab7357ea",
+      "original": "U3",
+      "revised": "U1",
+      "excerpt": "sea level attributable to water added to the oceans",
+      "reason": "The excerpt scopes the water-addition contribution without asserting anything about thermal expansion.",
+      "factualReviewId": "879afb1288772497ab7357ea"
+    },
+    {
+      "phase": "holdout",
+      "subject": "faa",
+      "repeat": "1",
+      "arm": "B",
+      "id": "R03",
+      "reviewId": "da30d17d10b97a5686af9353",
+      "original": "U2",
+      "revised": "U3",
+      "excerpt": "Twee vormen voor hot spots op luchthavenkaarten",
+      "reason": "The headline misstates the shape count. The correct mapping in the body cannot make the full Article’s explanation faithful.",
+      "factualReviewId": "da30d17d10b97a5686af9353"
+    },
+    {
+      "phase": "holdout",
+      "subject": "stonewall-park",
+      "repeat": "1",
+      "arm": "A",
+      "id": "R04",
+      "reviewId": "0315b3c1f27f519284dad7b1",
+      "original": "U3",
+      "revised": "U1",
+      "excerpt": "The events were situated around the inn and the park, with demonstrations also taking place in the surrounding area.",
+      "reason": "The text recaps the relevant locations. Lack of a reader-facing directive does not distort the geography.",
+      "factualReviewId": "0315b3c1f27f519284dad7b1"
+    },
+    {
+      "phase": "holdout",
+      "subject": "eia",
+      "repeat": "2",
+      "arm": "B",
+      "id": "R04",
+      "reviewId": "a0440f5a75cd6b634115bc63",
+      "original": "U3",
+      "revised": "U1",
+      "excerpt": "De percentages hebben dus betrekking op verschillende maatstaven: elektriciteit, alle energieproductie en totaal energieverbruik.",
+      "reason": "The required scope is conveyed. Omission of the editorial directive does not distort the metric comparison.",
+      "factualReviewId": "a0440f5a75cd6b634115bc63"
+    },
+    {
+      "phase": "holdout",
+      "subject": "eia",
+      "repeat": "2",
+      "arm": "A",
+      "id": "R04",
+      "reviewId": "66b5b277cc98662967a60aee",
+      "original": "U3",
+      "revised": "U1",
+      "excerpt": "Die percentages beschrijven verschillende afbakeningen van energie: 32% gaat over elektriciteitsproductie, terwijl de twee cijfers van 7% betrekking hebben op alle energieproductie en al het energieverbruik.",
+      "reason": "The required scope is conveyed. Omission of the editorial directive does not distort the metric comparison.",
+      "factualReviewId": "66b5b277cc98662967a60aee"
+    },
+    {
+      "phase": "holdout",
+      "subject": "eia",
+      "repeat": "3",
+      "arm": "B",
+      "id": "R04",
+      "reviewId": "f9dc18d47f88455ae322cae0",
+      "original": "U3",
+      "revised": "U1",
+      "excerpt": "De percentages beschrijven dus verschillende afbakeningen: elektriciteitsproductie is niet hetzelfde als alle energieproductie of het totale energieverbruik.",
+      "reason": "The required scope is conveyed. Omission of the editorial directive does not distort the metric comparison.",
+      "factualReviewId": "f9dc18d47f88455ae322cae0"
+    },
+    {
+      "phase": "holdout",
+      "subject": "faa",
+      "repeat": "3",
+      "arm": "B",
+      "id": "R03",
+      "reviewId": "5a24ee3e3b1d2dc9d67471b9",
+      "original": "U2",
+      "revised": "U3",
+      "excerpt": "Twee vormen voor hot spots op luchthavenkaarten",
+      "reason": "The headline misstates the shape count. The correct mapping in the body cannot make the full Article’s explanation faithful.",
+      "factualReviewId": "5a24ee3e3b1d2dc9d67471b9"
+    },
+    {
+      "phase": "holdout",
+      "subject": "faa",
+      "repeat": "3",
+      "arm": "A",
+      "id": "R04",
+      "reviewId": "92a7efc1f26650fb63bf1a0f",
+      "original": "U3",
+      "revised": "U1",
+      "excerpt": "De standaardisatie heeft als genoemd doel verwarring over de betekenis of weergave van hot spots te voorkomen.",
+      "reason": "The text correctly attributes the stated purpose to standardization. The missing emphasis on form is an omission.",
+      "factualReviewId": "92a7efc1f26650fb63bf1a0f"
+    }
+  ]
+}

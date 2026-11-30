@@ -1,0 +1,7 @@
+{
+  "code": 0,
+  "signal": null,
+  "elapsedMs": 7329,
+  "stdout": "{\"items\":[{\"id\":\"R01\",\"classification\":\"U2\",\"excerpt\":\"If an extension does not explicitly declare support for free threading, importing it produces a warning and enables the GIL.\",\"reason\":\"Clearly states the condition and its consequences at import time.\"},{\"id\":\"R02\",\"classification\":\"U1\",\"excerpt\":\"The declaration mechanism differs depending on whether the extension uses multi-phase or single-phase initialization.\",\"reason\":\"States that the mechanisms differ but does not explain how.\"},{\"id\":\"R03\",\"classification\":\"U2\",\"excerpt\":\"CPython 3.13 introduced experimental free threading as a configuration in which the Global Interpreter Lock (GIL) can be disabled. That runtime choice also affects what happens when an application imports an extension.\",\"reason\":\"Connects the runtime configuration context to behavior at the import boundary.\"},{\"id\":\"R04\",\"classification\":\"U2\",\"excerpt\":\"Declaring support signals compatibility with the free-threading runtime mode. It is separate from making the extension’s code thread-safe.\",\"reason\":\"Explains what the declaration signals and distinguishes it from thread-safety work.\"},{\"id\":\"R05\",\"classification\":\"U2\",\"excerpt\":\"It is separate from making the extension’s code thread-safe.\",\"reason\":\"The ending explicitly distinguishes the support declaration from thread-safety work.\"}]}\n\n",
+  "stderr": ""
+}

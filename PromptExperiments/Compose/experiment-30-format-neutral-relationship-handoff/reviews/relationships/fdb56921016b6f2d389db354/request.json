@@ -1,0 +1,33 @@
+{
+  "instruction": "For every provided relationship classify U0 omitted, U1 facts present but relationship undeveloped, U2 relationship meaningfully explained in a way that advances understanding, U3 distorted meaning, direction, certainty or scope. Exact excerpt required for U1–U3. Return {items:[{id,classification,excerpt,reason}]} and classify every ID once.",
+  "payload": {
+    "article": "# CPython 3.13 Free Threading and Extension Imports\n\nCPython 3.13 introduced experimental free threading as a configuration in which the Global Interpreter Lock (GIL) can be disabled. That runtime choice also affects what happens when an application imports an extension.\n\nIf an extension does not explicitly declare support for free threading, importing it produces a warning and enables the GIL. The declaration mechanism differs depending on whether the extension uses multi-phase or single-phase initialization.\n\nDeclaring support signals compatibility with the free-threading runtime mode. It is separate from making the extension’s code thread-safe.",
+    "relationships": [
+      {
+        "id": "R01",
+        "type": "conditional",
+        "meaning": "When an extension lacks an explicit support declaration, importing it warns and enables the GIL."
+      },
+      {
+        "id": "R02",
+        "type": "comparative",
+        "meaning": "The declaration mechanism differs according to whether initialization is multi-phase or single-phase."
+      },
+      {
+        "id": "R03",
+        "type": "editorial endpoint",
+        "meaning": "The progression moves from runtime configuration context to behavior at the import boundary."
+      },
+      {
+        "id": "R04",
+        "type": "explanatory",
+        "meaning": "The declaration indicates support for the runtime mode and is presented as distinct from the work of making code thread-safe."
+      },
+      {
+        "id": "R05",
+        "type": "editorial endpoint",
+        "meaning": "The story ends by distinguishing the support declaration from thread-safety work."
+      }
+    ]
+  }
+}

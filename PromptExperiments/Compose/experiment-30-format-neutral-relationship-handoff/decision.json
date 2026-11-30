@@ -1,0 +1,80 @@
+{
+  "decision": "NO-GO",
+  "thresholdsMet": {
+    "development": false,
+    "acceptance": false,
+    "positiveDevelopmentSubjects": false,
+    "readability": true,
+    "focus": true,
+    "utilization": false,
+    "equivalence": true
+  },
+  "factualGate": false,
+  "operationsGate": true,
+  "factual": {
+    "newBTransformationF2": 0,
+    "composeA": 0,
+    "composeB": 2,
+    "other": 0
+  },
+  "positiveDevelopmentSubjects": 2,
+  "sensitivity": {
+    "acceptance": [
+      0.03125,
+      0.125
+    ],
+    "development": [
+      -0.15625,
+      0.21875
+    ],
+    "utilization": [
+      -0.11607142857142858,
+      -0.022321428571428565
+    ]
+  },
+  "promoted": false,
+  "reliability": {
+    "development": {
+      "A": {
+        "count": 8,
+        "valid": 8,
+        "invalid": [],
+        "failedCli": 0,
+        "medianMs": 4568.5,
+        "p90Ms": 6805
+      },
+      "B": {
+        "count": 8,
+        "valid": 8,
+        "invalid": [],
+        "failedCli": 0,
+        "medianMs": 4828,
+        "p90Ms": 6008
+      }
+    },
+    "holdout": {
+      "A": {
+        "count": 32,
+        "valid": 30,
+        "invalid": [
+          "eia-3-A",
+          "python-3-A"
+        ],
+        "failedCli": 0,
+        "medianMs": 3619,
+        "p90Ms": 5159
+      },
+      "B": {
+        "count": 32,
+        "valid": 31,
+        "invalid": [
+          "python-4-B"
+        ],
+        "failedCli": 0,
+        "medianMs": 3550,
+        "p90Ms": 6332
+      }
+    }
+  },
+  "latencyOverhead": -0.019066040342636037
+}

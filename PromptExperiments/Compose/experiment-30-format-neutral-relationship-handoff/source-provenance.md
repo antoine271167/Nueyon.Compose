@@ -1,0 +1,5 @@
+# Source provenance
+
+The manifest points to frozen archived evidence and upstream files used by Experiments 24, 25 and 29. The archives retain excerpts and publication references. Research is unavailable as a standalone archived stage. For Digital, use the alternative archived production Narrative from Experiment 25, which describes a two-week rhythm without assigning work to alternating two-week sprints. Its source and upstream are the Experiment 29 chain’s evidence for the same subject.
+
+Webb and Wolf are repaired common fixtures. Both arms use the corrected starting point. Webb preserves cooling onset during deployment based on NASA’s archived evidence. Wolf uses wapiti for the NPS prey data. The runner records exact substitutions. EIA preserves the frozen category and stated vintage. Missing absolute denominators and missing-data distinctions remain outside the treatment. FAA preserves three named forms grouped into two categories. Experiment 29 localized its historical shape-count error to the Article headline.

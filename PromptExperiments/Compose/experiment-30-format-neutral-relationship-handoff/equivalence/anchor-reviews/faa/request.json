@@ -1,0 +1,49 @@
+{
+  "instruction": "For every listed fact or relationship, find the supporting exact text in the provided line arrays. Return {items:[{key, lines:[integer]}]} with zero-based indexes into the corresponding array. You may select multiple lines when evidence is distributed. Select only lines directly supporting the identified meaning, allowing source paraphrase when the archived evidence is a digest. If support is missing, return an empty array, never a guess. No prose or quotes in your output.",
+  "payload": {
+    "missing": [
+      {
+        "key": "F08/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "De lezer kan begrijpen dat de markering niet één algemene betekenis heeft.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R05/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "De zichtbare vorm stelt de lezer in staat de markering niet als één algemene betekenis te begrijpen.",
+        "originalAnchor": null
+      }
+    ],
+    "lines": {
+      "narrativeQuote": [
+        "### Selected Story",
+        "Een hot spot op een luchthavenkaart markeert een plek in het bewegingsgebied van een luchthaven met een geschiedenis van of mogelijk risico op een botsing of runway incursion. De FAA standaardiseerde vanaf 19 mei 2022 de aanduidingen voor twee soorten hot spots: de vorm op de kaart maakt zichtbaar om welk type het gaat. Zo kan de lezer begrijpen dat de markering niet één algemene betekenis heeft.",
+        "",
+        "### Story Progression",
+        "- **Context:** Leg uit dat een hot spot een plek in het bewegingsgebied van een luchthaven aanduidt waar een geschiedenis van of mogelijk risico op een botsing of runway incursion bestaat.",
+        "- **Development:** Beschrijf de gestandaardiseerde vormen: een cirkel of ellips duidt een ground movement hot spot aan; een cilinder duidt een wrong surface hot spot aan. De FAA-standaard geldt vanaf 19 mei 2022.",
+        "- **Endpoint:** Maak duidelijk dat de vorm het onderscheid tussen de twee soorten hot spots zichtbaar maakt, met als genoemd doel verwarring over de betekenis of weergave van hot spots te voorkomen."
+      ],
+      "candidateQuote": [
+        "### Selected Story",
+        "Een hot spot op een luchthavenkaart markeert een plek in het bewegingsgebied van een luchthaven met een geschiedenis van of mogelijk risico op een botsing of runway incursion. De FAA standaardiseerde vanaf 19 mei 2022 de aanduidingen voor twee soorten hot spots: een cirkel of ellips duidt een ground movement hot spot aan; een cilinder duidt een wrong surface hot spot aan. Zo kan de lezer begrijpen dat de markering niet één algemene betekenis heeft.",
+        "",
+        "### Story Progression",
+        "- **Context:** Leg uit dat een hot spot een plek in het bewegingsgebied van een luchthaven aanduidt waar een geschiedenis van of mogelijk risico op een botsing of runway incursion bestaat.",
+        "- **Development:** Beschrijf de gestandaardiseerde vormen: een cirkel of ellips duidt een ground movement hot spot aan; een cilinder duidt een wrong surface hot spot aan. De FAA-standaard geldt vanaf 19 mei 2022.",
+        "- **Endpoint:** Maak duidelijk dat de vorm het onderscheid tussen de twee soorten hot spots zichtbaar maakt, met als genoemd doel verwarring over de betekenis of weergave van hot spots te voorkomen."
+      ],
+      "sourceQuote": [
+        "# FAA Hot Spot Standardized Symbology",
+        "",
+        "Source: https://www.faa.gov/newsroom/hot-spot-standardized-symbology",
+        "",
+        "Locally retained evidence abstract (paraphrased from the cited official source).",
+        "",
+        "A hot spot is an airport movement-area location with a history or potential risk of collision or runway incursion. The FAA standardized two meanings with three shapes beginning May 19, 2022. A circle or ellipse marks a ground movement hot spot; a cylinder marks a wrong surface hot spot. The stated purpose is to prevent confusion about the meaning or depiction of hot spots.",
+        ""
+      ]
+    }
+  }
+}

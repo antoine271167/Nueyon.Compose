@@ -1,0 +1,48 @@
+{
+  "instruction": "For every provided relationship classify U0 omitted, U1 facts present but relationship undeveloped, U2 relationship meaningfully explained in a way that advances understanding, U3 distorted meaning, direction, certainty or scope. Exact excerpt required for U1–U3. Return {items:[{id,classification,excerpt,reason}]} and classify every ID once.",
+  "payload": {
+    "article": "## Yellowstonewolven in sociale en voedselrelaties\n\nYellowstonewolven leven in sociale familiegroepen. Ze jagen samen en zorgen voor hun jongen. Wanneer een wolf of groep wolven een prooi doodt, wordt die ook voedsel voor andere dieren: van raven en coyotes tot beren en ongewervelden.\n\nDe prooien van de wolven veranderden eveneens. In de vroege winter verschoof tussen 1995–2000 en 2001–2007 de verhouding tussen wapitikalveren en volwassen mannelijke wapiti’s onder de prooien. Die verschuiving hing samen met veranderingen in de beschikbaarheid en kwetsbaarheid van prooien.\n\nDe sociale levenswijze van de wolven en de dieren die van hun prooien eten, zijn onderdeel van een breder samenspel. Veranderingen in predatie en de effecten daarvan op wapiti’s vallen ook samen met andere factoren, waaronder andere roofdieren, het beheer van hoefdieren buiten het park en het weer. De wolven zijn daarmee niet de enige bepalende kracht in de relaties tussen roofdieren en prooien in Yellowstone.",
+    "relationships": [
+      {
+        "id": "R01",
+        "type": "causal",
+        "meaning": "Het doden van een prooi door wolven maakt voedsel beschikbaar voor andere dieren."
+      },
+      {
+        "id": "R02",
+        "type": "comparative",
+        "meaning": "De verhouding tussen de genoemde prooicategorieën verschuift tussen de twee perioden."
+      },
+      {
+        "id": "R03",
+        "type": "explanatory",
+        "meaning": "De verschuiving in prooisamenstelling dient als concreet voorbeeld van veranderende predatiepatronen."
+      },
+      {
+        "id": "R04",
+        "type": "explanatory",
+        "meaning": "De verandering in de prooiverhouding wijst op veranderingen in prooikwetsbaarheid en -beschikbaarheid."
+      },
+      {
+        "id": "R05",
+        "type": "explanatory",
+        "meaning": "Predatieveranderingen en effecten op wapiti’s staan in verband met meerdere andere factoren."
+      },
+      {
+        "id": "R06",
+        "type": "explanatory",
+        "meaning": "De sociale familiegroepscontext omvat gezamenlijke jacht en zorg voor jongen."
+      },
+      {
+        "id": "R07",
+        "type": "editorial endpoint",
+        "meaning": "Het endpoint voegt de observaties over sociale en voedselrelaties samen met de observatie dat predatieveranderingen en effecten op wapiti’s met andere factoren samenhangen."
+      },
+      {
+        "id": "R08",
+        "type": "editorial endpoint",
+        "meaning": "De afsluiting kiest voor een complex samenspel en vermijdt wolven als enige bepalende kracht neer te zetten."
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "instruction": "Assess the standalone Article as an editor. Rate opening and reader interest, development and substance, readability and flow, focus and coherence, ending and impact, voice and naturalness on integers 1–5. A 3 is adequate, 4 strong, 5 exceptional. A concise article may earn high development if it builds distinct meaningful insights. Return keys opening, development, readability, focus, ending, voice, genericOpening, genericEnding, repetition (nonnegative integer), reason.",
+  "payload": {
+    "article": "## CPython 3.13 Free Threading and Extension Imports\n\nCPython 3.13 introduced experimental free threading, a configuration in which the GIL can be disabled. When an application in this mode imports an extension without an explicit support declaration, the import produces a warning and enables the GIL. How an extension makes that declaration depends on whether it uses multi-phase or single-phase initialization.\n\nThe declaration signals support for the free-threading runtime mode. It is separate from making the extension’s code thread-safe: declaring support does not, by itself, make the code thread-safe."
+  }
+}

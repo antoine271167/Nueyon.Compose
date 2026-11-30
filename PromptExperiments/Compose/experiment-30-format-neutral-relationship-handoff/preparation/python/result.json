@@ -1,0 +1,114 @@
+{
+  "content": "### Selected Story\nExplain how CPython 3.13’s experimental free-threading configuration connects an application’s runtime choice to what happens when it imports an extension. In this mode, if an extension lacks an explicit support declaration, importing it produces a warning and enables the GIL. The reader should understand that extension authors have a distinct compatibility responsibility: declaring support for the mode is separate from making the extension’s code thread-safe.\n\n### Story Progression\n- **Context:** Establish that CPython 3.13 introduced experimental free threading as a configuration in which the GIL can be disabled.\n- **Development:** Move from that runtime configuration to the import boundary: an extension without an explicit support declaration triggers a warning and enables the GIL. The declaration mechanism differs between multi-phase and single-phase initialization.\n- **Endpoint:** Clarify that the declaration signals support for the runtime mode; it is distinct from the work of making extension code thread-safe.\n\n### Critical Constraints\n- Keep claims specific to CPython 3.13 and describe free threading as experimental.\n- Do not imply that declaring support makes an extension thread-safe.",
+  "facts": [
+    {
+      "id": "F01",
+      "meaning": "CPython 3.13 introduced experimental free threading, a configuration in which the GIL can be disabled.",
+      "narrativeQuote": "CPython 3.13 introduced experimental free threading as a configuration in which the GIL can be disabled.",
+      "sourceQuote": "CPython 3.13 introduced experimental free threading, a configuration that can run with the global interpreter lock disabled."
+    },
+    {
+      "id": "F02",
+      "meaning": "In this mode, importing an extension without an explicit support declaration produces a warning and enables the GIL.",
+      "narrativeQuote": "In this mode, if an extension lacks an explicit support declaration, importing it produces a warning and enables the GIL.",
+      "sourceQuote": "An extension must explicitly indicate that it supports this mode; importing one without that declaration warns and enables the GIL."
+    },
+    {
+      "id": "F03",
+      "meaning": "The declaration mechanism differs between extensions using multi-phase and single-phase initialization.",
+      "narrativeQuote": "The declaration mechanism differs between multi-phase and single-phase initialization.",
+      "sourceQuote": "The mechanism differs between extensions using multi-phase and single-phase initialization."
+    },
+    {
+      "id": "F04",
+      "meaning": "The declaration signals support for the runtime mode.",
+      "narrativeQuote": "the declaration signals support for the runtime mode",
+      "sourceQuote": "An extension must explicitly indicate that it supports this mode"
+    },
+    {
+      "id": "F05",
+      "meaning": "Declaring support is separate from making extension code thread-safe.",
+      "narrativeQuote": "declaring support for the mode is separate from making the extension’s code thread-safe.",
+      "sourceQuote": null
+    },
+    {
+      "id": "F06",
+      "meaning": "Extension authors have a responsibility to explicitly declare support for the mode.",
+      "narrativeQuote": "extension authors have a distinct compatibility responsibility",
+      "sourceQuote": "An extension must explicitly indicate that it supports this mode"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R01",
+      "factIds": [
+        "F02"
+      ],
+      "type": "conditional",
+      "meaning": "When an extension lacks an explicit support declaration, importing it warns and enables the GIL.",
+      "narrativeQuote": "In this mode, importing an extension without an explicit support declaration produces a warning and enables the GIL.",
+      "sourceQuote": "importing one without that declaration warns and enables the GIL.",
+      "candidateQuote": "In this mode, if an extension lacks an explicit support declaration, importing it produces a warning and enables the GIL.",
+      "moreExplicit": true,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R02",
+      "factIds": [
+        "F03"
+      ],
+      "type": "comparative",
+      "meaning": "The declaration mechanism differs according to whether initialization is multi-phase or single-phase.",
+      "narrativeQuote": "The declaration mechanism differs between multi-phase and single-phase initialization.",
+      "sourceQuote": "The mechanism differs between extensions using multi-phase and single-phase initialization.",
+      "candidateQuote": "The declaration mechanism differs between multi-phase and single-phase initialization.",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R03",
+      "factIds": [
+        "F01",
+        "F02"
+      ],
+      "type": "editorial endpoint",
+      "meaning": "The progression moves from runtime configuration context to behavior at the import boundary.",
+      "narrativeQuote": "Move from that runtime configuration to the import boundary",
+      "sourceQuote": null,
+      "candidateQuote": "Move from that runtime configuration to the import boundary",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R04",
+      "factIds": [
+        "F04",
+        "F05"
+      ],
+      "type": "explanatory",
+      "meaning": "The declaration indicates support for the runtime mode and is presented as distinct from the work of making code thread-safe.",
+      "narrativeQuote": "the declaration signals support for the runtime mode; it is distinct from the work of making extension code thread-safe.",
+      "sourceQuote": null,
+      "candidateQuote": "the declaration signals support for the runtime mode; it is distinct from the work of making extension code thread-safe.",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R05",
+      "factIds": [
+        "F05"
+      ],
+      "type": "editorial endpoint",
+      "meaning": "The story ends by distinguishing the support declaration from thread-safety work.",
+      "narrativeQuote": "Clarify that the declaration signals support for the runtime mode; it is distinct from the work of making extension code thread-safe.",
+      "sourceQuote": null,
+      "candidateQuote": "Clarify that the declaration signals support for the runtime mode; it is distinct from the work of making extension code thread-safe.",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    }
+  ],
+  "upstreamLimitations": [
+    "The source does not discuss thread safety or state that a support declaration is separate from making code thread-safe; those Narrative propositions have no verbatim source support, so they were retained without adding further claims.",
+    "The source also mentions the Windows compiler macro and checking the configuration via sysconfig, but those details are absent from the Narrative and were not restored."
+  ]
+}

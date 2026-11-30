@@ -1,0 +1,4 @@
+CPython 3.13 documentation, C API Extension Support for Free Threading
+https://docs.python.org/3.13/howto/free-threading-extensions.html
+
+The General API Guidelines and Protecting Internal Extension State sections independently discuss making extension code safe after the separate Module Initialization declaration. Example wording from the internal state section: your extension may need to add locking to protect that state

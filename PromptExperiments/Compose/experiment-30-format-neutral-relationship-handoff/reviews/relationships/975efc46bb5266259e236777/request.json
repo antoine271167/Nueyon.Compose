@@ -1,0 +1,53 @@
+{
+  "instruction": "For every provided relationship classify U0 omitted, U1 facts present but relationship undeveloped, U2 relationship meaningfully explained in a way that advances understanding, U3 distorted meaning, direction, certainty or scope. Exact excerpt required for U1–U3. Return {items:[{id,classification,excerpt,reason}]} and classify every ID once.",
+  "payload": {
+    "article": "# Two Different Tracks Under the Acid Rain Program\n\nUnder Title IV, the Acid Rain Program addressed sulfur dioxide and nitrogen oxides from the power sector through different regulatory mechanisms. In the sulfur dioxide system, each allowance represents permission to emit one ton under an aggregate cap, with allowances traded among covered sources.\n\nSulfur dioxide coverage expanded in phases. Phase I began in 1995 with 263 initial units at 110 plants. Substitution or compensating units brought the Phase I total to 445 units. Phase II began in 2000, and the final cap, in 2010, was 8.95 million tons.\n\nThe program’s nitrogen oxides component followed a separate track. For certain coal-fired units, it began in 1996 and used a rate-based approach, without a cap or allowance trading. The two pollutants therefore had distinct timelines and mechanisms.",
+    "relationships": [
+      {
+        "id": "R01",
+        "type": "contrastive",
+        "meaning": "The sulfur dioxide and nitrogen oxides components used distinct mechanisms."
+      },
+      {
+        "id": "R02",
+        "type": "chronological",
+        "meaning": "The sulfur dioxide phase and cap milestones progress from Phase I in 1995, to Phase II in 2000, to the final cap in 2010."
+      },
+      {
+        "id": "R03",
+        "type": "chronological",
+        "meaning": "The nitrogen oxides component began in 1996, between the sulfur dioxide Phase I start in 1995 and Phase II start in 2000."
+      },
+      {
+        "id": "R04",
+        "type": "explanatory",
+        "meaning": "An allowance is the sulfur dioxide system’s one-ton unit under the aggregate cap and trading mechanism."
+      },
+      {
+        "id": "R05",
+        "type": "contrastive",
+        "meaning": "Sulfur dioxide had an aggregate cap and trading, unlike nitrogen oxides, which had neither."
+      },
+      {
+        "id": "R06",
+        "type": "editorial endpoint",
+        "meaning": "The selected endpoint is the distinction between the pollutants’ mechanisms and timelines, directing the reader not to treat them as one rule."
+      },
+      {
+        "id": "R07",
+        "type": "evidential limitation",
+        "meaning": "The narrative constrains cap wording to a permitted total and rules out presenting it as reported actual emissions."
+      },
+      {
+        "id": "R08",
+        "type": "evidential limitation",
+        "meaning": "The stated unit counts are not plant counts; the Phase I figures distinguish units from plants."
+      },
+      {
+        "id": "R09",
+        "type": "evidential limitation",
+        "meaning": "The source does not establish why the two pollutants were regulated through different mechanisms."
+      }
+    ]
+  }
+}

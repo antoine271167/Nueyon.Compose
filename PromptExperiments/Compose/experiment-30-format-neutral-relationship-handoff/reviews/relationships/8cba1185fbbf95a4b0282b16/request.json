@@ -1,0 +1,33 @@
+{
+  "instruction": "For every provided relationship classify U0 omitted, U1 facts present but relationship undeveloped, U2 relationship meaningfully explained in a way that advances understanding, U3 distorted meaning, direction, certainty or scope. Exact excerpt required for U1–U3. Return {items:[{id,classification,excerpt,reason}]} and classify every ID once.",
+  "payload": {
+    "article": "## Twee soorten hot spots op luchthavenkaarten\n\nEen hot spot op een luchthavenkaart markeert een plek in het bewegingsgebied van een luchthaven waar in het verleden een botsing of runway incursion heeft plaatsgevonden, of waar een risico daarop bestaat.\n\nVanaf 19 mei 2022 standaardiseerde de FAA de aanduidingen voor twee soorten hot spots. Een cirkel of ellips duidt een *ground movement hot spot* aan; een cilinder duidt een *wrong surface hot spot* aan. De verschillende vormen maken zichtbaar om welk type hot spot het gaat en zijn bedoeld om verwarring over de betekenis of weergave van de markeringen te voorkomen.",
+    "relationships": [
+      {
+        "id": "R01",
+        "type": "explanatory",
+        "meaning": "De locatie wordt als hot spot aangeduid in verband met de genoemde geschiedenis of het mogelijke risico."
+      },
+      {
+        "id": "R02",
+        "type": "chronological",
+        "meaning": "De standaardisering geldt vanaf 19 mei 2022."
+      },
+      {
+        "id": "R03",
+        "type": "explanatory",
+        "meaning": "De gestandaardiseerde vormen corresponderen met de twee soorten hot spots: cirkel of ellips met ground movement, cilinder met wrong surface."
+      },
+      {
+        "id": "R04",
+        "type": "editorial endpoint",
+        "meaning": "Het zichtbare onderscheid is het endpoint; het genoemde doel daarvan is verwarring over betekenis of weergave te voorkomen."
+      },
+      {
+        "id": "R05",
+        "type": "explanatory",
+        "meaning": "De zichtbare vorm stelt de lezer in staat de markering niet als één algemene betekenis te begrijpen."
+      }
+    ]
+  }
+}

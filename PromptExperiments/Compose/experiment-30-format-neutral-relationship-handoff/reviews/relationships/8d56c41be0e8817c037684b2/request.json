@@ -1,0 +1,28 @@
+{
+  "instruction": "For every provided relationship classify U0 omitted, U1 facts present but relationship undeveloped, U2 relationship meaningfully explained in a way that advances understanding, U3 distorted meaning, direction, certainty or scope. Exact excerpt required for U1–U3. Return {items:[{id,classification,excerpt,reason}]} and classify every ID once.",
+  "payload": {
+    "article": "## The Stonewall Inn, Christopher Park, and the Nearby Neighborhood\n\nIn the early hours of June 28, 1969, police raided the Stonewall Inn. Resistance followed. On subsequent nights, demonstrations continued across from the inn in Christopher Park and in the nearby neighborhood.",
+    "relationships": [
+      {
+        "id": "R01",
+        "type": "chronological",
+        "meaning": "The demonstrations continued on subsequent nights after the raid."
+      },
+      {
+        "id": "R02",
+        "type": "causal",
+        "meaning": "The raid prompted resistance."
+      },
+      {
+        "id": "R03",
+        "type": "explanatory",
+        "meaning": "The locations situate the demonstrations geographically: Christopher Park is across from the inn, and the nearby neighborhood is also included."
+      },
+      {
+        "id": "R04",
+        "type": "editorial endpoint",
+        "meaning": "The story ends by directing the reader to the geographic relationship among the inn, park, and nearby area where demonstrations continued."
+      }
+    ]
+  }
+}

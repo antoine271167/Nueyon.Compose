@@ -1,0 +1,16 @@
+{
+  "instruction": "Classify each supplied numbered Article paragraph once as D0 repetition/filler, D1 supported mention only, D2 distinct supported editorial development, D3 unsupported development. Return {items:[{index,classification,excerpt,reason}],distinctSupportedPropositions:integer,redundantParagraphs:integer}. Excerpt must be an exact substring of that paragraph.",
+  "payload": {
+    "narrative": "### Selected Story\nDe vraag welk deel van de energie wereldwijd hernieuwbaar is, heeft in 2024 niet één antwoord: het hangt af van wat je meet. Hernieuwbare bronnen leverden 32% van de elektriciteit, terwijl hernieuwbare energie 7% uitmaakte van zowel de totale energieproductie als het totale energieverbruik. De lezer moet begrijpen dat een percentage voor elektriciteit niet hetzelfde is als een percentage voor alle energie.\n\n### Story Progression\n- **Context:** Introduceer de vraag naar het wereldwijde aandeel hernieuwbare energie in 2024 en maak duidelijk dat het antwoord afhangt van de gekozen maatstaf.\n- **Development:** Het aandeel verschilt per maatstaf: 32% voor elektriciteitsproductie, tegenover 7% voor totale energieproductie en eveneens 7% voor totaal energieverbruik.\n- **Endpoint:** Benadruk dat de percentages verschillende afbakeningen van energie beschrijven; noem daarom steeds waarop het aandeel betrekking heeft.\n\n### Critical Constraints\n- Presenteer de 32% voor elektriciteitsproductie niet als het aandeel hernieuwbare energie in alle energieproductie of in het totale energieverbruik.\n- De cijfers zijn voor 2024 en horen bij een gegevensversie van 1 juli 2026, die kan worden bijgewerkt.",
+    "paragraphs": [
+      {
+        "index": 0,
+        "text": "Wereldwijd kwam in 2024 32% van de elektriciteitsproductie uit hernieuwbare bronnen. Kijk je naar de totale energieproductie of het totale energieverbruik, dan was het aandeel in beide gevallen 7%."
+      },
+      {
+        "index": 1,
+        "text": "De percentages beschrijven verschillende maatstaven: elektriciteitsproductie is niet hetzelfde als alle energieproductie of het totale energieverbruik. De cijfers horen bij een gegevensversie van 1 juli 2026 en kunnen worden bijgewerkt."
+      }
+    ]
+  }
+}

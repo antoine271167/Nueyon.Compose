@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "index": 0,
+      "classification": "D2",
+      "excerpt": "CPython 3.13 introduced experimental free threading as a configuration in which the Global Interpreter Lock (GIL) can be disabled.",
+      "reason": "Establishes the specified runtime context and its experimental status."
+    },
+    {
+      "index": 1,
+      "classification": "D2",
+      "excerpt": "importing it produces a warning and enables the GIL.",
+      "reason": "Develops the distinct import-time behavior and notes the separate declaration mechanisms."
+    },
+    {
+      "index": 2,
+      "classification": "D2",
+      "excerpt": "It is separate from making the extension’s code thread-safe.",
+      "reason": "Clarifies that declaring runtime support does not itself make the extension thread-safe."
+    }
+  ],
+  "distinctSupportedPropositions": 3,
+  "redundantParagraphs": 0
+}

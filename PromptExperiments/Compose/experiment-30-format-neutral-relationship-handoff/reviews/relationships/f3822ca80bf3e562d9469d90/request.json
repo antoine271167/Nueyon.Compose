@@ -1,0 +1,38 @@
+{
+  "instruction": "For every provided relationship classify U0 omitted, U1 facts present but relationship undeveloped, U2 relationship meaningfully explained in a way that advances understanding, U3 distorted meaning, direction, certainty or scope. Exact excerpt required for U1–U3. Return {items:[{id,classification,excerpt,reason}]} and classify every ID once.",
+  "payload": {
+    "article": "## How GRACE Follow-On Tracks Water Movement\n\nGRACE Follow-On consists of two satellites that follow one another about 137 miles (220 kilometers) apart. As they pass a larger concentration of mass, gravity affects the leading satellite first, initially increasing the distance between it and the trailing satellite.\n\nThe satellites’ changing separation is a measurement scientists use to infer shifts in mass. Those inferred shifts can help investigate changes in Earth’s water stores, including groundwater, lakes and rivers, soil moisture, glaciers and ice sheets, and sea level changes attributable to water added to the oceans.",
+    "relationships": [
+      {
+        "id": "R01",
+        "type": "chronological",
+        "meaning": "Gravity acts on the leading satellite first, before the separation initially increases."
+      },
+      {
+        "id": "R02",
+        "type": "causal",
+        "meaning": "The leading satellite’s earlier response to gravity results in its distance from the trailing satellite initially increasing."
+      },
+      {
+        "id": "R03",
+        "type": "evidential limitation",
+        "meaning": "Separation change is used as evidence to infer mass shifts, not described as an altitude change or direct groundwater image or measurement."
+      },
+      {
+        "id": "R04",
+        "type": "causal",
+        "meaning": "The narrative says inferred mass shifts can reveal changes involving groundwater and other water stores."
+      },
+      {
+        "id": "R05",
+        "type": "editorial endpoint",
+        "meaning": "The progression ends by connecting inferred mass shifts with the investigated water changes and their listed examples."
+      },
+      {
+        "id": "R06",
+        "type": "contrastive",
+        "meaning": "The sea-level claim is restricted to water added to the oceans and excludes thermal expansion."
+      }
+    ]
+  }
+}

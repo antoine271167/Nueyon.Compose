@@ -1,0 +1,38 @@
+{
+  "instruction": "For every provided relationship classify U0 omitted, U1 facts present but relationship undeveloped, U2 relationship meaningfully explained in a way that advances understanding, U3 distorted meaning, direction, certainty or scope. Exact excerpt required for U1–U3. Return {items:[{id,classification,excerpt,reason}]} and classify every ID once.",
+  "payload": {
+    "article": "## What the National Ignition Facility’s Fusion Result Shows\n\nThe National Ignition Facility experiment achieved fusion ignition, generating 3.15 megajoules of fusion energy after 2.05 megajoules were delivered to the target. At the target level, the fusion output exceeded the energy delivered to it.\n\nThat comparison marks progress toward inertial fusion energy. It does not mean practical electricity production has been achieved: substantial scientific and technological development is still required.",
+    "relationships": [
+      {
+        "id": "R01",
+        "type": "comparative",
+        "meaning": "The fusion energy generated exceeded the energy delivered to the target."
+      },
+      {
+        "id": "R02",
+        "type": "explanatory",
+        "meaning": "The result is interpreted as progress toward inertial fusion energy."
+      },
+      {
+        "id": "R03",
+        "type": "contrastive",
+        "meaning": "Progress toward inertial fusion energy is distinguished from practical electricity production."
+      },
+      {
+        "id": "R04",
+        "type": "contrastive",
+        "meaning": "The progress toward inertial fusion energy is contrasted with the further developments still needed for practical energy production."
+      },
+      {
+        "id": "R05",
+        "type": "evidential limitation",
+        "meaning": "The comparison is limited to energy delivered to the target and does not establish net facility energy gain or electricity delivered to the grid."
+      },
+      {
+        "id": "R06",
+        "type": "editorial endpoint",
+        "meaning": "The outline ends by emphasizing that practical energy production remains unachieved and requires further development."
+      }
+    ]
+  }
+}

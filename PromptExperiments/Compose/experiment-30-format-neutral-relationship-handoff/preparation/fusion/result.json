@@ -1,0 +1,157 @@
+{
+  "content": "### Selected Story\nThe National Ignition Facility experiment achieved fusion ignition by producing 3.15 megajoules of fusion energy after delivering 2.05 megajoules to the target. The story centers on what that target-level comparison establishes: fusion output exceeded the energy delivered to the target, a result treated as progress toward inertial fusion energy, not as practical electricity production.\n\n### Story Progression\n- **Context:** Introduce the National Ignition Facility experiment and the target-level energy measurement as the frame for understanding the ignition result.\n- **Development:** Make the comparison concrete: 2.05 megajoules were delivered to the target, and 3.15 megajoules of fusion energy were generated.\n- **Endpoint:** Explain that this comparison marks progress toward inertial fusion energy, but practical energy production still requires substantial scientific and technological development.\n\n### Critical Constraints\n- Keep the comparison specific to energy delivered to the target; do not describe it as net facility energy gain or electricity delivered to the grid.\n- Do not imply that practical energy production has been achieved.",
+  "facts": [
+    {
+      "id": "F01",
+      "meaning": "The National Ignition Facility experiment achieved fusion ignition.",
+      "narrativeQuote": "The National Ignition Facility experiment achieved fusion ignition",
+      "sourceQuote": "a Lawrence Livermore National Laboratory experiment at the National Ignition Facility achieved fusion ignition."
+    },
+    {
+      "id": "F02",
+      "meaning": "The experiment delivered 2.05 megajoules to the target.",
+      "narrativeQuote": "delivering 2.05 megajoules to the target",
+      "sourceQuote": "The experiment delivered 2.05 megajoules to the target"
+    },
+    {
+      "id": "F03",
+      "meaning": "The experiment generated 3.15 megajoules of fusion energy.",
+      "narrativeQuote": "producing 3.15 megajoules of fusion energy",
+      "sourceQuote": "generated 3.15 megajoules of fusion energy."
+    },
+    {
+      "id": "F04",
+      "meaning": "Fusion output exceeded the energy delivered to the target.",
+      "narrativeQuote": "fusion output exceeded the energy delivered to the target",
+      "sourceQuote": "The experiment delivered 2.05 megajoules to the target and generated 3.15 megajoules of fusion energy."
+    },
+    {
+      "id": "F05",
+      "meaning": "The result is treated as progress toward inertial fusion energy.",
+      "narrativeQuote": "a result treated as progress toward inertial fusion energy",
+      "sourceQuote": "The announcement treats the experiment as progress toward inertial fusion energy"
+    },
+    {
+      "id": "F06",
+      "meaning": "The result is not practical electricity production.",
+      "narrativeQuote": "not as practical electricity production",
+      "sourceQuote": null
+    },
+    {
+      "id": "F07",
+      "meaning": "Practical energy production still requires substantial scientific and technological development.",
+      "narrativeQuote": "practical energy production still requires substantial scientific and technological development",
+      "sourceQuote": "the many scientific and technological developments still needed for practical energy production."
+    },
+    {
+      "id": "F08",
+      "meaning": "The target-level comparison must not be described as net facility energy gain.",
+      "narrativeQuote": "do not describe it as net facility energy gain",
+      "sourceQuote": null
+    },
+    {
+      "id": "F09",
+      "meaning": "The target-level comparison must not be described as electricity delivered to the grid.",
+      "narrativeQuote": "or electricity delivered to the grid",
+      "sourceQuote": null
+    },
+    {
+      "id": "F10",
+      "meaning": "The narrative must not imply that practical energy production has been achieved.",
+      "narrativeQuote": "Do not imply that practical energy production has been achieved.",
+      "sourceQuote": "the many scientific and technological developments still needed for practical energy production."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R01",
+      "factIds": [
+        "F02",
+        "F03",
+        "F04"
+      ],
+      "type": "comparative",
+      "meaning": "The fusion energy generated exceeded the energy delivered to the target.",
+      "narrativeQuote": "fusion output exceeded the energy delivered to the target",
+      "sourceQuote": "The experiment delivered 2.05 megajoules to the target and generated 3.15 megajoules of fusion energy.",
+      "candidateQuote": "fusion output exceeded the energy delivered to the target",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R02",
+      "factIds": [
+        "F04",
+        "F05"
+      ],
+      "type": "explanatory",
+      "meaning": "The result is interpreted as progress toward inertial fusion energy.",
+      "narrativeQuote": "a result treated as progress toward inertial fusion energy",
+      "sourceQuote": "The announcement treats the experiment as progress toward inertial fusion energy",
+      "candidateQuote": "a result treated as progress toward inertial fusion energy",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R03",
+      "factIds": [
+        "F05",
+        "F06"
+      ],
+      "type": "contrastive",
+      "meaning": "Progress toward inertial fusion energy is distinguished from practical electricity production.",
+      "narrativeQuote": "a result treated as progress toward inertial fusion energy, not as practical electricity production",
+      "sourceQuote": null,
+      "candidateQuote": "a result treated as progress toward inertial fusion energy, not as practical electricity production",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R04",
+      "factIds": [
+        "F05",
+        "F07"
+      ],
+      "type": "contrastive",
+      "meaning": "The progress toward inertial fusion energy is contrasted with the further developments still needed for practical energy production.",
+      "narrativeQuote": "Explain that this comparison marks progress toward inertial fusion energy, but practical energy production still requires substantial scientific and technological development.",
+      "sourceQuote": "The announcement treats the experiment as progress toward inertial fusion energy and notes the many scientific and technological developments still needed for practical energy production.",
+      "candidateQuote": "Explain that this comparison marks progress toward inertial fusion energy, but practical energy production still requires substantial scientific and technological development.",
+      "moreExplicit": true,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R05",
+      "factIds": [
+        "F02",
+        "F08",
+        "F09"
+      ],
+      "type": "evidential limitation",
+      "meaning": "The comparison is limited to energy delivered to the target and does not establish net facility energy gain or electricity delivered to the grid.",
+      "narrativeQuote": "Keep the comparison specific to energy delivered to the target; do not describe it as net facility energy gain or electricity delivered to the grid.",
+      "sourceQuote": null,
+      "candidateQuote": "Keep the comparison specific to energy delivered to the target; do not describe it as net facility energy gain or electricity delivered to the grid.",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R06",
+      "factIds": [
+        "F07",
+        "F10"
+      ],
+      "type": "editorial endpoint",
+      "meaning": "The outline ends by emphasizing that practical energy production remains unachieved and requires further development.",
+      "narrativeQuote": "- **Endpoint:** Explain that this comparison marks progress toward inertial fusion energy, but practical energy production still requires substantial scientific and technological development.",
+      "sourceQuote": "The announcement treats the experiment as progress toward inertial fusion energy and notes the many scientific and technological developments still needed for practical energy production.",
+      "candidateQuote": "- **Endpoint:** Explain that this comparison marks progress toward inertial fusion energy, but practical energy production still requires substantial scientific and technological development.",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    }
+  ],
+  "upstreamLimitations": [
+    "The source does not specifically characterize the result as practical electricity production, so that qualification has no verbatim source support.",
+    "The source gives target-delivery and fusion-output measurements but does not mention net facility energy gain or electricity delivered to the grid; these exclusions are retained as narrative constraints, not source-established facts."
+  ]
+}

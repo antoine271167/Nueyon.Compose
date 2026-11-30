@@ -1,0 +1,38 @@
+{
+  "instruction": "For every provided relationship classify U0 omitted, U1 facts present but relationship undeveloped, U2 relationship meaningfully explained in a way that advances understanding, U3 distorted meaning, direction, certainty or scope. Exact excerpt required for U1–U3. Return {items:[{id,classification,excerpt,reason}]} and classify every ID once.",
+  "payload": {
+    "article": "# NIST’s AI Risk Management Framework and Its Generative AI Profile\n\nNIST released AI RMF 1.0 in January 2023 as a voluntary, broad framework to help organizations incorporate trustworthiness considerations across AI design, development, use, and evaluation.\n\nIn July 2024, NIST published AI 600-1, a cross-sector companion profile focused on generative AI. The two publications are related but distinct in scope: the framework addresses AI broadly, while the profile focuses on generative AI. Its companion status alone does not mean that AI 600-1 replaces the broader framework.",
+    "relationships": [
+      {
+        "id": "R01",
+        "type": "chronological",
+        "meaning": "The AI 600-1 publication followed the January 2023 framework release."
+      },
+      {
+        "id": "R02",
+        "type": "comparative",
+        "meaning": "The later profile has a generative-AI focus, while the framework covers trustworthiness considerations across the AI lifecycle."
+      },
+      {
+        "id": "R03",
+        "type": "explanatory",
+        "meaning": "The profile is related to the framework as a companion, while the narrative distinguishes their scopes."
+      },
+      {
+        "id": "R04",
+        "type": "evidential limitation",
+        "meaning": "Companion status alone does not establish that the profile replaces the broader framework."
+      },
+      {
+        "id": "R05",
+        "type": "editorial endpoint",
+        "meaning": "The endpoint frames the publications in relation to one another while preserving their different scopes and avoiding a replacement claim."
+      },
+      {
+        "id": "R06",
+        "type": "evidential limitation",
+        "meaning": "The Executive Order attribution concerns development of the publication and does not establish mandatory private-sector compliance; the narrative also avoids claims about present legal status."
+      }
+    ]
+  }
+}

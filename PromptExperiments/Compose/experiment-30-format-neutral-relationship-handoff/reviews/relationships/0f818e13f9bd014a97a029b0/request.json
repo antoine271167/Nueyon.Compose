@@ -1,0 +1,43 @@
+{
+  "instruction": "For every provided relationship classify U0 omitted, U1 facts present but relationship undeveloped, U2 relationship meaningfully explained in a way that advances understanding, U3 distorted meaning, direction, certainty or scope. Exact excerpt required for U1–U3. Return {items:[{id,classification,excerpt,reason}]} and classify every ID once.",
+  "payload": {
+    "article": "## Het aandeel hernieuwbare energie in 2024 hangt af van wat je meet\n\nWereldwijd kwam in 2024 32% van de elektriciteitsproductie uit hernieuwbare bronnen. Kijk je naar de totale energieproductie of het totale energieverbruik, dan was het aandeel in beide gevallen 7%.\n\nDe percentages beschrijven verschillende maatstaven: elektriciteitsproductie is niet hetzelfde als alle energieproductie of het totale energieverbruik. De cijfers horen bij een gegevensversie van 1 juli 2026 en kunnen worden bijgewerkt.",
+    "relationships": [
+      {
+        "id": "R01",
+        "type": "explanatory",
+        "meaning": "De vraag naar het aandeel heeft niet één antwoord omdat de uitkomst afhangt van de gekozen maatstaf."
+      },
+      {
+        "id": "R02",
+        "type": "comparative",
+        "meaning": "Het aandeel voor elektriciteitsproductie wordt naast de aandelen voor totale energieproductie en totaal energieverbruik geplaatst."
+      },
+      {
+        "id": "R03",
+        "type": "contrastive",
+        "meaning": "Het elektriciteitspercentage is niet hetzelfde als een percentage voor alle energie, omdat de percentages verschillende afbakeningen betreffen."
+      },
+      {
+        "id": "R04",
+        "type": "editorial endpoint",
+        "meaning": "Het endpoint benadrukt dat de afbakeningen verschillen en schrijft voor steeds te noemen waarop het aandeel betrekking heeft."
+      },
+      {
+        "id": "R05",
+        "type": "contrastive",
+        "meaning": "De 32% voor elektriciteitsproductie wordt uitdrukkelijk onderscheiden van het aandeel voor alle energieproductie en totaal energieverbruik."
+      },
+      {
+        "id": "R06",
+        "type": "chronological",
+        "meaning": "De cijfers betreffen 2024 en zijn gekoppeld aan een gegevensversie van 1 juli 2026."
+      },
+      {
+        "id": "R07",
+        "type": "evidential limitation",
+        "meaning": "De gegevensversie van 1 juli 2026 kan worden bijgewerkt."
+      }
+    ]
+  }
+}

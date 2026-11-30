@@ -1,0 +1,191 @@
+{
+  "content": "### Selected Story\nExplain how GRACE Follow-On’s two satellites use changes in the distance between them to help investigate water movement on Earth. As the pair passes a larger mass concentration, gravity affects the leading satellite first, so its distance from the trailing satellite initially increases. That changing separation is a measurement used to infer shifts in mass, which can reveal changes involving groundwater and other stores of water.\n\n### Story Progression\n- **Context:** GRACE Follow-On consists of two satellites that follow one another about 137 miles (220 kilometers) apart.\n- **Development:** As the pair approaches a larger mass concentration, gravity acts on the leading satellite first, initially pulling it farther from the trailing satellite. The resulting change in separation is used to infer shifts in mass.\n- **Endpoint:** Connect those inferred mass shifts to the water movement scientists investigate, including changes in groundwater, lakes and rivers, soil moisture, glaciers and ice sheets, and sea level attributable to water added to the oceans.\n\n### Critical Constraints\n- Do not describe the separation measurement as a change in altitude or as a direct image or measurement of groundwater.\n- Keep the sea-level claim specific to changes attributable to water added to the oceans; do not extend it to thermal expansion.",
+  "facts": [
+    {
+      "id": "F01",
+      "meaning": "GRACE Follow-On consists of two satellites.",
+      "narrativeQuote": "GRACE Follow-On’s two satellites",
+      "sourceQuote": "Twin satellites"
+    },
+    {
+      "id": "F02",
+      "meaning": "The satellites follow one another about 137 miles (220 kilometers) apart.",
+      "narrativeQuote": "follow one another about 137 miles (220 kilometers) apart",
+      "sourceQuote": "follow each other about 137 miles or 220 kilometers apart"
+    },
+    {
+      "id": "F03",
+      "meaning": "The selected-story sentence says the pair passes a larger mass concentration.",
+      "narrativeQuote": "As the pair passes a larger mass concentration",
+      "sourceQuote": null
+    },
+    {
+      "id": "F04",
+      "meaning": "In the development, the pair approaches a larger mass concentration; gravity acts on the leading satellite first.",
+      "narrativeQuote": "As the pair approaches a larger mass concentration, gravity acts on the leading satellite first",
+      "sourceQuote": "As the pair approaches a larger mass concentration, stronger gravity acts on the leading satellite first"
+    },
+    {
+      "id": "F05",
+      "meaning": "The leading satellite is initially pulled farther from the trailing satellite, increasing their separation.",
+      "narrativeQuote": "its distance from the trailing satellite initially increases",
+      "sourceQuote": "initially pulling it farther from the trailing one"
+    },
+    {
+      "id": "F06",
+      "meaning": "Changing inter-satellite distance is a measurement used to infer shifts in mass.",
+      "narrativeQuote": "That changing separation is a measurement used to infer shifts in mass",
+      "sourceQuote": "The changing inter-satellite distance is a raw measurement used to infer shifts in mass."
+    },
+    {
+      "id": "F07",
+      "meaning": "The inferred mass shifts are presented as revealing changes involving groundwater and other water stores.",
+      "narrativeQuote": "which can reveal changes involving groundwater and other stores of water",
+      "sourceQuote": null
+    },
+    {
+      "id": "F08",
+      "meaning": "The endpoint includes changes in groundwater.",
+      "narrativeQuote": "changes in groundwater",
+      "sourceQuote": "changes involving groundwater"
+    },
+    {
+      "id": "F09",
+      "meaning": "The endpoint includes changes in lakes and rivers and soil moisture.",
+      "narrativeQuote": "lakes and rivers, soil moisture",
+      "sourceQuote": "lakes and rivers, soil moisture"
+    },
+    {
+      "id": "F10",
+      "meaning": "The endpoint includes changes in glaciers and ice sheets.",
+      "narrativeQuote": "glaciers and ice sheets",
+      "sourceQuote": "glaciers, ice sheets"
+    },
+    {
+      "id": "F11",
+      "meaning": "The sea-level endpoint is limited to changes attributable to water added to the oceans.",
+      "narrativeQuote": "sea level attributable to water added to the oceans",
+      "sourceQuote": "changes in sea level attributable to water added to the oceans"
+    },
+    {
+      "id": "F12",
+      "meaning": "The separation measurement must not be described as a change in altitude or as a direct image or measurement of groundwater.",
+      "narrativeQuote": "Do not describe the separation measurement as a change in altitude or as a direct image or measurement of groundwater.",
+      "sourceQuote": null
+    },
+    {
+      "id": "F13",
+      "meaning": "The sea-level claim must not be extended to thermal expansion.",
+      "narrativeQuote": "do not extend it to thermal expansion",
+      "sourceQuote": null
+    },
+    {
+      "id": "F14",
+      "meaning": "The selected story frames the satellites’ distance changes as helping investigate water movement on Earth.",
+      "narrativeQuote": "use changes in the distance between them to help investigate water movement on Earth",
+      "sourceQuote": "The mission follows changes involving groundwater, lakes and rivers, soil moisture, glaciers, ice sheets and changes in sea level attributable to water added to the oceans."
+    },
+    {
+      "id": "F15",
+      "meaning": "The story progression designates the connection to investigated water movement and its listed changes as the endpoint.",
+      "narrativeQuote": "**Endpoint:** Connect those inferred mass shifts to the water movement scientists investigate",
+      "sourceQuote": null
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R01",
+      "factIds": [
+        "F04",
+        "F05"
+      ],
+      "type": "chronological",
+      "meaning": "Gravity acts on the leading satellite first, before the separation initially increases.",
+      "narrativeQuote": "gravity acts on the leading satellite first, initially pulling it farther from the trailing satellite",
+      "sourceQuote": "stronger gravity acts on the leading satellite first, initially pulling it farther from the trailing one",
+      "candidateQuote": "gravity affects the leading satellite first, so its distance from the trailing satellite initially increases",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R02",
+      "factIds": [
+        "F04",
+        "F05"
+      ],
+      "type": "causal",
+      "meaning": "The leading satellite’s earlier response to gravity results in its distance from the trailing satellite initially increasing.",
+      "narrativeQuote": "gravity affects the leading satellite first, initially increasing its distance from the trailing satellite",
+      "sourceQuote": "stronger gravity acts on the leading satellite first, initially pulling it farther from the trailing one",
+      "candidateQuote": "gravity affects the leading satellite first, so its distance from the trailing satellite initially increases",
+      "moreExplicit": true,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R03",
+      "factIds": [
+        "F05",
+        "F06",
+        "F12"
+      ],
+      "type": "evidential limitation",
+      "meaning": "Separation change is used as evidence to infer mass shifts, not described as an altitude change or direct groundwater image or measurement.",
+      "narrativeQuote": "That changing separation is a measurement used to infer shifts in mass",
+      "sourceQuote": "The changing inter-satellite distance is a raw measurement used to infer shifts in mass.",
+      "candidateQuote": "That changing separation is a measurement used to infer shifts in mass",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R04",
+      "factIds": [
+        "F06",
+        "F07"
+      ],
+      "type": "causal",
+      "meaning": "The narrative says inferred mass shifts can reveal changes involving groundwater and other water stores.",
+      "narrativeQuote": "which can reveal changes involving groundwater and other stores of water",
+      "sourceQuote": null,
+      "candidateQuote": "which can reveal changes involving groundwater and other stores of water",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R05",
+      "factIds": [
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F15"
+      ],
+      "type": "editorial endpoint",
+      "meaning": "The progression ends by connecting inferred mass shifts with the investigated water changes and their listed examples.",
+      "narrativeQuote": "**Endpoint:** Connect those inferred mass shifts to the water movement scientists investigate, including changes in groundwater, lakes and rivers, soil moisture, glaciers and ice sheets, and sea level attributable to water added to the oceans.",
+      "sourceQuote": null,
+      "candidateQuote": "**Endpoint:** Connect those inferred mass shifts to the water movement scientists investigate, including changes in groundwater, lakes and rivers, soil moisture, glaciers and ice sheets, and sea level attributable to water added to the oceans.",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R06",
+      "factIds": [
+        "F11",
+        "F13"
+      ],
+      "type": "contrastive",
+      "meaning": "The sea-level claim is restricted to water added to the oceans and excludes thermal expansion.",
+      "narrativeQuote": "Keep the sea-level claim specific to changes attributable to water added to the oceans; do not extend it to thermal expansion.",
+      "sourceQuote": "changes in sea level attributable to water added to the oceans",
+      "candidateQuote": "Keep the sea-level claim specific to changes attributable to water added to the oceans; do not extend it to thermal expansion.",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    }
+  ],
+  "upstreamLimitations": [
+    "The selected-story wording says the pair “passes” a larger mass concentration, while the source says it “approaches” one; no verbatim source support for “passes” is available, so that wording was retained without expanding its scope.",
+    "The source separately describes mass-shift inference and the mission’s monitoring of water-related changes, but does not explicitly state that inferred mass shifts reveal those water changes; the narrative’s connection is retained and not strengthened.",
+    "The source does not specify the story’s editorial endpoint or mention altitude, direct groundwater imaging or measurement, or thermal expansion. The corresponding narrative constraints and endpoint are retained; the source’s sea-level attribution supports only the stated water-added scope."
+  ]
+}

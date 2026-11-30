@@ -1,0 +1,87 @@
+{
+  "instruction": "For every listed fact or relationship, find the supporting exact text in the provided line arrays. Return {items:[{key, lines:[integer]}]} with zero-based indexes into the corresponding array. You may select multiple lines when evidence is distributed. Select only lines directly supporting the identified meaning, allowing source paraphrase when the archived evidence is a digest. If support is missing, return an empty array, never a guess. No prose or quotes in your output.",
+  "payload": {
+    "missing": [
+      {
+        "key": "F03/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The selected-story sentence says the pair passes a larger mass concentration.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F05/narrativeQuote",
+        "field": "narrativeQuote",
+        "meaning": "The leading satellite is initially pulled farther from the trailing satellite, increasing their separation.",
+        "originalAnchor": "its distance from the trailing satellite initially increases"
+      },
+      {
+        "key": "F07/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The inferred mass shifts are presented as revealing changes involving groundwater and other water stores.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F12/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The separation measurement must not be described as a change in altitude or as a direct image or measurement of groundwater.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F13/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The sea-level claim must not be extended to thermal expansion.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F15/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The story progression designates the connection to investigated water movement and its listed changes as the endpoint.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R04/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The narrative says inferred mass shifts can reveal changes involving groundwater and other water stores.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R05/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The progression ends by connecting inferred mass shifts with the investigated water changes and their listed examples.",
+        "originalAnchor": null
+      }
+    ],
+    "lines": {
+      "narrativeQuote": [
+        "### Selected Story",
+        "Explain how GRACE Follow-On’s two satellites use changes in the distance between them to help investigate water movement on Earth. As the pair passes a larger mass concentration, gravity affects the leading satellite first, initially increasing its distance from the trailing satellite. That changing separation is a measurement used to infer shifts in mass, which can reveal changes involving groundwater and other stores of water.",
+        "",
+        "### Story Progression",
+        "- **Context:** GRACE Follow-On consists of two satellites that follow one another about 137 miles (220 kilometers) apart.",
+        "- **Development:** As the pair approaches a larger mass concentration, gravity acts on the leading satellite first, initially pulling it farther from the trailing satellite. The resulting change in separation is used to infer shifts in mass.",
+        "- **Endpoint:** Connect those inferred mass shifts to the water movement scientists investigate, including changes in groundwater, lakes and rivers, soil moisture, glaciers and ice sheets, and sea level attributable to water added to the oceans.",
+        "",
+        "### Critical Constraints",
+        "- Do not describe the separation measurement as a change in altitude or as a direct image or measurement of groundwater.",
+        "- Keep the sea-level claim specific to changes attributable to water added to the oceans; do not extend it to thermal expansion."
+      ],
+      "candidateQuote": [
+        "### Selected Story",
+        "Explain how GRACE Follow-On’s two satellites use changes in the distance between them to help investigate water movement on Earth. As the pair passes a larger mass concentration, gravity affects the leading satellite first, so its distance from the trailing satellite initially increases. That changing separation is a measurement used to infer shifts in mass, which can reveal changes involving groundwater and other stores of water.",
+        "",
+        "### Story Progression",
+        "- **Context:** GRACE Follow-On consists of two satellites that follow one another about 137 miles (220 kilometers) apart.",
+        "- **Development:** As the pair approaches a larger mass concentration, gravity acts on the leading satellite first, initially pulling it farther from the trailing satellite. The resulting change in separation is used to infer shifts in mass.",
+        "- **Endpoint:** Connect those inferred mass shifts to the water movement scientists investigate, including changes in groundwater, lakes and rivers, soil moisture, glaciers and ice sheets, and sea level attributable to water added to the oceans.",
+        "",
+        "### Critical Constraints",
+        "- Do not describe the separation measurement as a change in altitude or as a direct image or measurement of groundwater.",
+        "- Keep the sea-level claim specific to changes attributable to water added to the oceans; do not extend it to thermal expansion."
+      ],
+      "sourceQuote": [
+        "GRACE Follow-On launched May 22, 2018. Twin satellites follow each other about 137 miles or 220 kilometers apart. As the pair approaches a larger mass concentration, stronger gravity acts on the leading satellite first, initially pulling it farther from the trailing one. The changing inter-satellite distance is a raw measurement used to infer shifts in mass. The mission follows changes involving groundwater, lakes and rivers, soil moisture, glaciers, ice sheets and changes in sea level attributable to water added to the oceans.",
+        ""
+      ]
+    }
+  }
+}

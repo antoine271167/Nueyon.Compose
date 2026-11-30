@@ -1,0 +1,38 @@
+{
+  "relationships": [
+    {
+      "id": "R01",
+      "factIds": [
+        "F03",
+        "F08",
+        "F12"
+      ],
+      "type": "chronological",
+      "meaning": "The November 8 dispatch precedes the November 10 arrival, a two-day journey.",
+      "narrativeQuote": "two-day journey by mail from New York to the Smithsonian in 1958",
+      "sourceQuote": "The 45.5-carat gem was sent from New York's General Post Office on November 8 by registered first-class mail in a plain brown package. Postage cost $2.44 and registration cost $142.85. It reached the Smithsonian on November 10",
+      "candidateQuote": "Two days later, on November 10, it reached the Smithsonian",
+      "moreExplicit": true,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R02",
+      "factIds": [
+        "F08",
+        "F09",
+        "F10"
+      ],
+      "type": "editorial endpoint",
+      "meaning": "The arrival and presentation ceremony are designated as the story’s endpoint.",
+      "narrativeQuote": "- **Endpoint:** It reached the Smithsonian on November 10 and was presented at a ceremony attended by Postmaster General Arthur Summerfield.",
+      "sourceQuote": "It reached the Smithsonian on November 10 and was presented in a ceremony attended by Postmaster General Arthur Summerfield.",
+      "candidateQuote": "- **Endpoint:** Two days later, on November 10, it reached the Smithsonian and was presented at a ceremony attended by Postmaster General Arthur Summerfield.",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    }
+  ],
+  "upstreamLimitations": [
+    "The source provides the November 8 and November 10 dates but does not state the phrase “two-day journey” verbatim; that duration is derived from the dates.",
+    "The source does not address the security level of the package or mailing method; the security constraint has no verbatim source support."
+  ]
+}

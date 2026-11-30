@@ -1,0 +1,33 @@
+{
+  "instruction": "For every provided relationship classify U0 omitted, U1 facts present but relationship undeveloped, U2 relationship meaningfully explained in a way that advances understanding, U3 distorted meaning, direction, certainty or scope. Exact excerpt required for U1–U3. Return {items:[{id,classification,excerpt,reason}]} and classify every ID once.",
+  "payload": {
+    "article": "## De vorm van een hot spot op de luchthavenkaart\n\nEen hot spot op een luchthavenkaart markeert een plek in het bewegingsgebied van een luchthaven waar een geschiedenis van of mogelijk risico op een botsing of runway incursion bestaat.\n\nSinds 19 mei 2022 gebruikt de FAA gestandaardiseerde aanduidingen voor twee soorten hot spots. Een cirkel of ellips staat voor een *ground movement hot spot*; een cilinder staat voor een *wrong surface hot spot*.\n\nDe vorm maakt zichtbaar om welk type het gaat. Zo is duidelijk dat hot spots niet allemaal dezelfde betekenis of weergave hebben, met als doel verwarring daarover te voorkomen.",
+    "relationships": [
+      {
+        "id": "R01",
+        "type": "explanatory",
+        "meaning": "De locatie wordt als hot spot aangeduid in verband met de genoemde geschiedenis of het mogelijke risico."
+      },
+      {
+        "id": "R02",
+        "type": "chronological",
+        "meaning": "De standaardisering geldt vanaf 19 mei 2022."
+      },
+      {
+        "id": "R03",
+        "type": "explanatory",
+        "meaning": "De gestandaardiseerde vormen corresponderen met de twee soorten hot spots: cirkel of ellips met ground movement, cilinder met wrong surface."
+      },
+      {
+        "id": "R04",
+        "type": "editorial endpoint",
+        "meaning": "Het zichtbare onderscheid is het endpoint; het genoemde doel daarvan is verwarring over betekenis of weergave te voorkomen."
+      },
+      {
+        "id": "R05",
+        "type": "explanatory",
+        "meaning": "De zichtbare vorm stelt de lezer in staat de markering niet als één algemene betekenis te begrijpen."
+      }
+    ]
+  }
+}

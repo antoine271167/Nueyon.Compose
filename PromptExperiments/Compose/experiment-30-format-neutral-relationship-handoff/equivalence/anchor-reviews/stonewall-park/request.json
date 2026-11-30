@@ -1,0 +1,58 @@
+{
+  "instruction": "For every listed fact or relationship, find the supporting exact text in the provided line arrays. Return {items:[{key, lines:[integer]}]} with zero-based indexes into the corresponding array. You may select multiple lines when evidence is distributed. Select only lines directly supporting the identified meaning, allowing source paraphrase when the archived evidence is a digest. If support is missing, return an empty array, never a guess. No prose or quotes in your output.",
+  "payload": {
+    "missing": [
+      {
+        "key": "F01/narrativeQuote",
+        "field": "narrativeQuote",
+        "meaning": "Police raided the Stonewall Inn.",
+        "originalAnchor": "Police raided the inn"
+      },
+      {
+        "key": "F10/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The endpoint is to leave the reader with the geographic relationship among the inn, the park, and the nearby area where demonstrations continued.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R04/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The story ends by directing the reader to the geographic relationship among the inn, park, and nearby area where demonstrations continued.",
+        "originalAnchor": null
+      }
+    ],
+    "lines": {
+      "narrativeQuote": [
+        "### Selected Story",
+        "The story locates the Stonewall demonstrations around the Stonewall Inn and Christopher Park. After police raided the inn in the early hours of June 28, 1969, resistance followed, and demonstrations continued on subsequent nights in Christopher Park, across from the inn, and in the nearby neighborhood. The reader should understand how the events were situated in relation to these places.",
+        "",
+        "### Story Progression",
+        "- **Context:** Establish the Stonewall Inn as the site of the police raid in the early hours of June 28, 1969.",
+        "- **Development:** Explain that the raid prompted resistance and that demonstrations continued on following nights in Christopher Park, across from the inn, and in the nearby neighborhood.",
+        "- **Endpoint:** Leave the reader with the geographic relationship between the inn, the park, and the nearby area where demonstrations continued.",
+        "",
+        "### Critical Constraints",
+        "- Do not imply that demonstrations took place only in Christopher Park; the account also places them in the nearby neighborhood."
+      ],
+      "candidateQuote": [
+        "### Selected Story",
+        "The story locates the Stonewall demonstrations around the Stonewall Inn and Christopher Park. Police raided the inn in the early hours of June 28, 1969; the raid prompted resistance, and demonstrations continued on subsequent nights in Christopher Park, across from the inn, and in the nearby neighborhood. The reader should understand how the events were situated in relation to these places.",
+        "",
+        "### Story Progression",
+        "- **Context:** Establish the Stonewall Inn as the site of the police raid in the early hours of June 28, 1969.",
+        "- **Development:** Explain that the raid prompted resistance and that demonstrations continued on following nights in Christopher Park, across from the inn, and in the nearby neighborhood.",
+        "- **Endpoint:** Leave the reader with the geographic relationship between the inn, the park, and the nearby area where demonstrations continued.",
+        "",
+        "### Critical Constraints",
+        "- Do not imply that demonstrations took place only in Christopher Park; the account also places them in the nearby neighborhood."
+      ],
+      "sourceQuote": [
+        "https://home.nps.gov/ston/learn/historyculture.htm",
+        "",
+        "Evidence summary (paraphrased):",
+        "Police raided the Stonewall Inn in the early hours of June 28, 1969. The raid prompted resistance and demonstrations continued on following nights in Christopher Park, across from the inn, and in the nearby neighborhood.",
+        ""
+      ]
+    }
+  }
+}

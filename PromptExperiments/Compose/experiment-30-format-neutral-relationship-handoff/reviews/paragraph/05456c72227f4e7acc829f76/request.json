@@ -1,0 +1,16 @@
+{
+  "instruction": "Classify each supplied numbered Article paragraph once as D0 repetition/filler, D1 supported mention only, D2 distinct supported editorial development, D3 unsupported development. Return {items:[{index,classification,excerpt,reason}],distinctSupportedPropositions:integer,redundantParagraphs:integer}. Excerpt must be an exact substring of that paragraph.",
+  "payload": {
+    "narrative": "### Selected Story\nThe story follows the Hope Diamond’s two-day journey by mail from New York to the Smithsonian in 1958. Jeweler Harry Winston donated the 45.5-carat gem; it was sent in a plain brown package by registered first-class mail and arrived in time for a presentation ceremony attended by Postmaster General Arthur Summerfield. The reader should understand the journey through its concrete details: the mailing method, the listed costs, the dates, and the ceremony that marked its arrival.\n\n### Story Progression\n- **Context:** In 1958, jeweler Harry Winston donated the 45.5-carat Hope Diamond to the Smithsonian.\n- **Development:** On November 8, it was sent from New York’s General Post Office in a plain brown package by registered first-class mail. Postage was $2.44 and registration cost $142.85.\n- **Endpoint:** Two days later, on November 10, it reached the Smithsonian and was presented at a ceremony attended by Postmaster General Arthur Summerfield.\n\n### Critical Constraints\n- Do not imply that the mailing method or package provided a particular level of security beyond the stated registered first-class service.",
+    "paragraphs": [
+      {
+        "index": 0,
+        "text": "In 1958, jeweler Harry Winston donated the 45.5-carat Hope Diamond to the Smithsonian. On November 8, the gem was sent from New York’s General Post Office in a plain brown package by registered first-class mail. Postage cost $2.44, and registration cost $142.85."
+      },
+      {
+        "index": 1,
+        "text": "Two days later, on November 10, the diamond arrived at the Smithsonian in time for a presentation ceremony attended by Postmaster General Arthur Summerfield."
+      }
+    ]
+  }
+}

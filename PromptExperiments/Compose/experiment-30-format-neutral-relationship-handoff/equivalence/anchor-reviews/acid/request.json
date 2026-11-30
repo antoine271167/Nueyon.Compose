@@ -1,0 +1,83 @@
+{
+  "instruction": "For every listed fact or relationship, find the supporting exact text in the provided line arrays. Return {items:[{key, lines:[integer]}]} with zero-based indexes into the corresponding array. You may select multiple lines when evidence is distributed. Select only lines directly supporting the identified meaning, allowing source paraphrase when the archived evidence is a digest. If support is missing, return an empty array, never a guess. No prose or quotes in your output.",
+  "payload": {
+    "missing": [
+      {
+        "key": "F04/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The sulfur dioxide program’s coverage expanded across phases.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F11/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The two pollutants had distinct mechanisms and timelines.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F13/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "A cap is to be described as a permitted total, not as reported actual emissions.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F15/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The reader is directed to distinguish pollutant-specific tracks rather than assume one rule applied to both.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R06/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The selected endpoint is the distinction between the pollutants’ mechanisms and timelines, directing the reader not to treat them as one rule.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R07/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The narrative constrains cap wording to a permitted total and rules out presenting it as reported actual emissions.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R09/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "The source does not establish why the two pollutants were regulated through different mechanisms.",
+        "originalAnchor": null
+      }
+    ],
+    "lines": {
+      "narrativeQuote": [
+        "### Selected Story",
+        "The Acid Rain Program addressed sulfur dioxide and nitrogen oxides from the power sector, but it did not use one shared emissions mechanism. An allowance provides an entry point to the sulfur dioxide system: each covered allowance represents permission for one ton under an aggregate cap with trading. The program’s sulfur dioxide coverage expanded across phases, while its nitrogen oxides component followed a separate, rate-based approach. The reader should understand the difference between these two pollutant-specific tracks, rather than assume the program applied one rule to both.",
+        "",
+        "### Story Progression",
+        "- **Context:** Introduce the Acid Rain Program under Title IV and explain that an allowance in its sulfur dioxide system covers one ton under an aggregate cap.",
+        "- **Development:** Trace the sulfur dioxide program’s coverage: Phase I began in 1995 with 263 initial units at 110 plants; substitution or compensating units brought the Phase I total to 445 units. Phase II began in 2000, and the final cap in 2010 was 8.95 million tons.",
+        "- **Endpoint:** Contrast that track with nitrogen oxides regulation for certain coal-fired units: it began in 1996 and was rate-based, without a cap or allowance trading. The program’s two pollutants therefore had distinct mechanisms and timelines.",
+        "",
+        "### Critical Constraints",
+        "- Do not suggest the source establishes why the two pollutants were regulated through different mechanisms.",
+        "- Describe a cap as a permitted total, not as reported actual emissions.",
+        "- Keep units distinct from plants; do not present unit counts as plant counts."
+      ],
+      "candidateQuote": [
+        "### Selected Story",
+        "The Acid Rain Program addressed sulfur dioxide and nitrogen oxides from the power sector, but it did not use one shared emissions mechanism. An allowance provides an entry point to the sulfur dioxide system: each covered allowance represents permission for one ton under an aggregate cap with trading. The program’s sulfur dioxide coverage expanded across phases, while its nitrogen oxides component followed a separate, rate-based approach without a cap or allowance trading. The reader should understand the difference between these two pollutant-specific tracks, rather than assume the program applied one rule to both.",
+        "",
+        "### Story Progression",
+        "- **Context:** Introduce the Acid Rain Program under Title IV and explain that an allowance in its sulfur dioxide system covers one ton under an aggregate cap.",
+        "- **Development:** Trace the sulfur dioxide program’s coverage: Phase I began in 1995 with 263 initial units at 110 plants; substitution or compensating units brought the Phase I total to 445 units. Phase II began in 2000, and the final cap in 2010 was 8.95 million tons.",
+        "- **Endpoint:** Contrast that track with nitrogen oxides regulation for certain coal-fired units: it began in 1996 and was rate-based, without a cap or allowance trading. The program’s two pollutants therefore had distinct mechanisms and timelines.",
+        "",
+        "### Critical Constraints",
+        "- Do not suggest the source establishes why the two pollutants were regulated through different mechanisms.",
+        "- Describe a cap as a permitted total, not as reported actual emissions.",
+        "- Keep units distinct from plants; do not present unit counts as plant counts."
+      ],
+      "sourceQuote": [
+        "EPA’s Acid Rain Program addresses sulfur dioxide and nitrogen oxides from the power sector under Title IV. The sulfur dioxide mechanism applies an aggregate cap and allows trading; one allowance covers one ton. Its phase I began in 1995 with 263 initial units at 110 plants; substitution or compensating units brought the phase I total to 445 units. Phase II began in 2000. The final 2010 cap was 8.95 million tons. The nitrogen oxides component was rate-based for certain coal-fired units, began in 1996 and did not introduce a cap or allowance trading.",
+        ""
+      ]
+    }
+  }
+}

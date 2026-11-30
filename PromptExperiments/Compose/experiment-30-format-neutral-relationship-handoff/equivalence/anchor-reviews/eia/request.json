@@ -1,0 +1,111 @@
+{
+  "instruction": "For every listed fact or relationship, find the supporting exact text in the provided line arrays. Return {items:[{key, lines:[integer]}]} with zero-based indexes into the corresponding array. You may select multiple lines when evidence is distributed. Select only lines directly supporting the identified meaning, allowing source paraphrase when the archived evidence is a digest. If support is missing, return an empty array, never a guess. No prose or quotes in your output.",
+  "payload": {
+    "missing": [
+      {
+        "key": "F01/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "De tekst stelt de vraag naar het wereldwijde aandeel hernieuwbare energie in 2024.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F02/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "De vraag heeft niet één antwoord; het antwoord hangt af van de gekozen maatstaf.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F06/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "Een percentage voor elektriciteit is niet hetzelfde als een percentage voor alle energie; de percentages beschrijven verschillende afbakeningen.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F07/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "De tekst benadrukt als endpoint dat steeds moet worden vermeld waarop het aandeel betrekking heeft.",
+        "originalAnchor": null
+      },
+      {
+        "key": "F08/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "De 32% voor elektriciteitsproductie mag niet worden voorgesteld als het aandeel hernieuwbare energie in alle energieproductie of in het totale energieverbruik.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R01/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "De vraag naar het aandeel heeft niet één antwoord omdat de uitkomst afhangt van de gekozen maatstaf.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R02/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "Het aandeel voor elektriciteitsproductie wordt naast de aandelen voor totale energieproductie en totaal energieverbruik geplaatst.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R03/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "Het elektriciteitspercentage is niet hetzelfde als een percentage voor alle energie, omdat de percentages verschillende afbakeningen betreffen.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R04/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "Het endpoint benadrukt dat de afbakeningen verschillen en schrijft voor steeds te noemen waarop het aandeel betrekking heeft.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R05/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "De 32% voor elektriciteitsproductie wordt uitdrukkelijk onderscheiden van het aandeel voor alle energieproductie en totaal energieverbruik.",
+        "originalAnchor": null
+      },
+      {
+        "key": "R06/sourceQuote",
+        "field": "sourceQuote",
+        "meaning": "De cijfers betreffen 2024 en zijn gekoppeld aan een gegevensversie van 1 juli 2026.",
+        "originalAnchor": null
+      }
+    ],
+    "lines": {
+      "narrativeQuote": [
+        "### Selected Story",
+        "De vraag welk deel van de energie wereldwijd hernieuwbaar is, heeft in 2024 niet één antwoord: het hangt af van wat je meet. Hernieuwbare bronnen leverden 32% van de elektriciteit, terwijl hernieuwbare energie 7% uitmaakte van zowel de totale energieproductie als het totale energieverbruik. De lezer moet begrijpen dat een percentage voor elektriciteit niet hetzelfde is als een percentage voor alle energie.",
+        "",
+        "### Story Progression",
+        "- **Context:** Introduceer de vraag naar het wereldwijde aandeel hernieuwbare energie in 2024 en maak duidelijk dat het antwoord afhangt van de gekozen maatstaf.",
+        "- **Development:** Zet het aandeel in de elektriciteitsproductie (32%) naast de aandelen in de totale energieproductie en het totale energieverbruik (beide 7%).",
+        "- **Endpoint:** Benadruk dat de percentages verschillende afbakeningen van energie beschrijven; noem daarom steeds waarop het aandeel betrekking heeft.",
+        "",
+        "### Critical Constraints",
+        "- Presenteer de 32% voor elektriciteitsproductie niet als het aandeel hernieuwbare energie in alle energieproductie of in het totale energieverbruik.",
+        "- De cijfers zijn voor 2024 en horen bij een gegevensversie van 1 juli 2026, die kan worden bijgewerkt."
+      ],
+      "candidateQuote": [
+        "### Selected Story",
+        "De vraag welk deel van de energie wereldwijd hernieuwbaar is, heeft in 2024 niet één antwoord: het hangt af van wat je meet. Hernieuwbare bronnen leverden 32% van de elektriciteit, terwijl hernieuwbare energie 7% uitmaakte van zowel de totale energieproductie als het totale energieverbruik. De lezer moet begrijpen dat een percentage voor elektriciteit niet hetzelfde is als een percentage voor alle energie.",
+        "",
+        "### Story Progression",
+        "- **Context:** Introduceer de vraag naar het wereldwijde aandeel hernieuwbare energie in 2024 en maak duidelijk dat het antwoord afhangt van de gekozen maatstaf.",
+        "- **Development:** Zet het aandeel in de elektriciteitsproductie (32%) naast de aandelen in de totale energieproductie en het totale energieverbruik (beide 7%), zodat het verschil tussen deze maatstaven duidelijk wordt.",
+        "- **Endpoint:** Benadruk dat de percentages verschillende afbakeningen van energie beschrijven; noem daarom steeds waarop het aandeel betrekking heeft.",
+        "",
+        "### Critical Constraints",
+        "- Presenteer de 32% voor elektriciteitsproductie niet als het aandeel hernieuwbare energie in alle energieproductie of in het totale energieverbruik.",
+        "- De cijfers zijn voor 2024 en horen bij een gegevensversie van 1 juli 2026, die kan worden bijgewerkt."
+      ],
+      "sourceQuote": [
+        "# EIA world renewable energy statistics",
+        "",
+        "Source: https://www.eia.gov/tools/Faqs/faq.php?id=527&t=1",
+        "",
+        "Locally retained evidence abstract (paraphrased from the cited official source).",
+        "",
+        "The table for 2024 lists 10.0 trillion kWh of renewable electricity production out of 30.7 trillion kWh of total electricity production, reported as 32%. Total electricity consumption was 28.5 trillion kWh; the renewable portion is listed as unavailable. Across all energy production, renewables were 42.4 out of 605.6 quadrillion Btu, reported as 7%. The renewable share of all energy consumption was also 7%. This is a July 1, 2026 data vintage subject to change.",
+        ""
+      ]
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "content": "### Selected Story\nThe story follows the Hope Diamond’s two-day journey by mail from New York to the Smithsonian in 1958. Jeweler Harry Winston donated the 45.5-carat gem; it was sent in a plain brown package by registered first-class mail and arrived in time for a presentation ceremony attended by Postmaster General Arthur Summerfield. The reader should understand the journey through its concrete details: the mailing method, the listed costs, the dates, and the ceremony that marked its arrival.\n\n### Story Progression\n- **Context:** In 1958, jeweler Harry Winston donated the 45.5-carat Hope Diamond to the Smithsonian.\n- **Development:** On November 8, it was sent from New York’s General Post Office in a plain brown package by registered first-class mail. Postage was $2.44 and registration cost $142.85.\n- **Endpoint:** Two days later, on November 10, it reached the Smithsonian and was presented at a ceremony attended by Postmaster General Arthur Summerfield.\n\n### Critical Constraints\n- Do not imply that the mailing method or package provided a particular level of security beyond the stated registered first-class service.",
+  "facts": [
+    {
+      "id": "F01",
+      "meaning": "Jeweler Harry Winston donated the Hope Diamond to the Smithsonian in 1958.",
+      "narrativeQuote": "In 1958, jeweler Harry Winston donated the 45.5-carat Hope Diamond to the Smithsonian.",
+      "sourceQuote": "Jeweler Harry Winston donated the Hope Diamond to the Smithsonian in 1958."
+    },
+    {
+      "id": "F02",
+      "meaning": "The Hope Diamond weighed 45.5 carats.",
+      "narrativeQuote": "the 45.5-carat Hope Diamond",
+      "sourceQuote": "The 45.5-carat gem"
+    },
+    {
+      "id": "F03",
+      "meaning": "The diamond was sent from New York’s General Post Office on November 8.",
+      "narrativeQuote": "On November 8, it was sent from New York’s General Post Office",
+      "sourceQuote": "The 45.5-carat gem was sent from New York's General Post Office on November 8"
+    },
+    {
+      "id": "F04",
+      "meaning": "It was sent in a plain brown package.",
+      "narrativeQuote": "in a plain brown package",
+      "sourceQuote": "in a plain brown package"
+    },
+    {
+      "id": "F05",
+      "meaning": "It was sent by registered first-class mail.",
+      "narrativeQuote": "by registered first-class mail",
+      "sourceQuote": "by registered first-class mail"
+    },
+    {
+      "id": "F06",
+      "meaning": "Postage was $2.44.",
+      "narrativeQuote": "Postage was $2.44",
+      "sourceQuote": "Postage cost $2.44"
+    },
+    {
+      "id": "F07",
+      "meaning": "Registration cost $142.85.",
+      "narrativeQuote": "registration cost $142.85",
+      "sourceQuote": "registration cost $142.85"
+    },
+    {
+      "id": "F08",
+      "meaning": "The diamond reached the Smithsonian on November 10.",
+      "narrativeQuote": "it reached the Smithsonian on November 10",
+      "sourceQuote": "It reached the Smithsonian on November 10"
+    },
+    {
+      "id": "F09",
+      "meaning": "The diamond was presented at a ceremony.",
+      "narrativeQuote": "was presented at a ceremony",
+      "sourceQuote": "was presented in a ceremony"
+    },
+    {
+      "id": "F10",
+      "meaning": "Postmaster General Arthur Summerfield attended the presentation ceremony.",
+      "narrativeQuote": "attended by Postmaster General Arthur Summerfield",
+      "sourceQuote": "attended by Postmaster General Arthur Summerfield"
+    },
+    {
+      "id": "F11",
+      "meaning": "Do not imply that the mailing method or package provided a particular level of security beyond the stated registered first-class service.",
+      "narrativeQuote": "Do not imply that the mailing method or package provided a particular level of security beyond the stated registered first-class service.",
+      "sourceQuote": null
+    },
+    {
+      "id": "F12",
+      "meaning": "The journey is described as lasting two days.",
+      "narrativeQuote": "two-day journey by mail from New York to the Smithsonian in 1958",
+      "sourceQuote": null
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R01",
+      "factIds": [
+        "F03",
+        "F08",
+        "F12"
+      ],
+      "type": "chronological",
+      "meaning": "The November 8 dispatch precedes the November 10 arrival, a two-day journey.",
+      "narrativeQuote": "two-day journey by mail from New York to the Smithsonian in 1958",
+      "sourceQuote": "The 45.5-carat gem was sent from New York's General Post Office on November 8 by registered first-class mail in a plain brown package. Postage cost $2.44 and registration cost $142.85. It reached the Smithsonian on November 10",
+      "candidateQuote": "Two days later, on November 10, it reached the Smithsonian",
+      "moreExplicit": true,
+      "strengthOrScopeChanged": false
+    },
+    {
+      "id": "R02",
+      "factIds": [
+        "F08",
+        "F09",
+        "F10"
+      ],
+      "type": "editorial endpoint",
+      "meaning": "The arrival and presentation ceremony are designated as the story’s endpoint.",
+      "narrativeQuote": "Endpoint: It reached the Smithsonian on November 10 and was presented at a ceremony attended by Postmaster General Arthur Summerfield.",
+      "sourceQuote": "It reached the Smithsonian on November 10 and was presented in a ceremony attended by Postmaster General Arthur Summerfield.",
+      "candidateQuote": "Endpoint: Two days later, on November 10, it reached the Smithsonian and was presented at a ceremony attended by Postmaster General Arthur Summerfield.",
+      "moreExplicit": false,
+      "strengthOrScopeChanged": false
+    }
+  ],
+  "upstreamLimitations": [
+    "The source provides the November 8 and November 10 dates but does not state the phrase “two-day journey” verbatim; that duration is derived from the dates.",
+    "The source does not address the security level of the package or mailing method; the security constraint has no verbatim source support."
+  ]
+}

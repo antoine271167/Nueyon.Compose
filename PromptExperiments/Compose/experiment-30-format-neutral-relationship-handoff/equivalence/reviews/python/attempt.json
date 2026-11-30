@@ -1,0 +1,7 @@
+{
+  "code": 0,
+  "signal": null,
+  "elapsedMs": 16993,
+  "stdout": "{\"verdict\":\"E0\",\"differences\":[{\"firstQuote\":\"importing an extension without an explicit support declaration produces a warning and enables the GIL\",\"secondQuote\":\"if an extension lacks an explicit support declaration, importing it produces a warning and enables the GIL\",\"material\":false,\"reason\":\"Equivalent conditional wording; no change to the claim or its scope.\"}],\"firstFidelity\":\"F1\",\"secondFidelity\":\"F1\",\"sourceFindings\":[{\"side\":\"first\",\"quote\":\"declaring support for the mode is separate from making the extension’s code thread-safe\",\"sourceQuote\":\"An extension must explicitly indicate that it supports this mode\",\"reason\":\"The source supports the declaration requirement but does not establish the distinction from thread safety.\"},{\"side\":\"second\",\"quote\":\"declaring support for the mode is separate from making the extension’s code thread-safe\",\"sourceQuote\":\"An extension must explicitly indicate that it supports this mode\",\"reason\":\"The source supports the declaration requirement but does not establish the distinction from thread safety.\"}],\"firstFormatNeutral\":true,\"secondFormatNeutral\":true,\"formatReason\":\"Both are similarly structured editorial briefs, not finished short-form pieces. Neither specifies a channel or includes a hook, call to action, or hashtags; both share the same thread and could guide short-form adaptation, but lack finished-format structure.\"}\n\n",
+  "stderr": ""
+}
