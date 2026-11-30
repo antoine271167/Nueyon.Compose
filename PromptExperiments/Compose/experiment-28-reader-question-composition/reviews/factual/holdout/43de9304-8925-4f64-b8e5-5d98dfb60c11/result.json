@@ -1,0 +1,59 @@
+{
+  "complete": true,
+  "claims": [
+    {
+      "excerpt": "## Using entity tags with conditional requests",
+      "narrative": "HTTP conditional requests let a server test a precondition before applying a request.",
+      "source": "The standard describes If-Match in state-changing requests as a way to avoid accidental overwrites.",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "headline",
+      "reason": "The headline accurately summarizes the article's subject and matches the narrative. The evidence notes do not explicitly mention entity tags, so source coverage for that wording is limited."
+    },
+    {
+      "excerpt": "An HTTP client can use an entity tag to make a change conditional.",
+      "narrative": "A client making a change can use If-Match to require a matching entity tag for the resource representation, helping avoid accidentally overwriting a concurrent change.",
+      "source": "The standard describes If-Match in state-changing requests as a way to avoid accidental overwrites.",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "factual",
+      "reason": "Consistent with the narrative and the evidence note about If-Match in state-changing requests. The note does not explicitly explain the entity-tag mechanism."
+    },
+    {
+      "excerpt": "With `If-Match`, the client requires the resource representation to have a matching entity tag before the server applies the request.",
+      "narrative": "A client making a change can use If-Match to require a matching entity tag for the resource representation",
+      "source": "The standard describes If-Match in state-changing requests as a way to avoid accidental overwrites.",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "factual",
+      "reason": "Matches the narrative. The evidence note identifies If-Match in state-changing requests but does not specify the matching condition or timing before application; source coverage is limited for those details."
+    },
+    {
+      "excerpt": "This can help avoid accidentally overwriting a concurrent change.",
+      "narrative": "helping avoid accidentally overwriting a concurrent change.",
+      "source": "The standard describes If-Match in state-changing requests as a way to avoid accidental overwrites.",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "implication",
+      "reason": "Consistent with both the narrative and the evidence note."
+    },
+    {
+      "excerpt": "For a GET request, the client can send `If-None-Match` with the entity tag from a response it has stored.",
+      "narrative": "In a conditional GET, a client can use If-None-Match with an entity tag from a stored response.",
+      "source": "If-None-Match in conditional GET can receive 304 when the stored representation matches the selected representation.",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "factual",
+      "reason": "Matches the narrative. The evidence note supports conditional GET but does not explicitly specify sending the entity tag from a stored response; source coverage is limited for that detail."
+    },
+    {
+      "excerpt": "If the tag matches the selected representation, the server can respond with `304 Not Modified` instead of transferring that representation again.",
+      "narrative": "If it matches the selected representation, the server can send 304 Not Modified instead of transferring the representation again.",
+      "source": "If-None-Match in conditional GET can receive 304 when the stored representation matches the selected representation.",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "factual",
+      "reason": "Matches the narrative and the evidence note. The note supports the 304 response when the stored representation matches, but does not explicitly cover the avoided transfer."
+    }
+  ]
+}

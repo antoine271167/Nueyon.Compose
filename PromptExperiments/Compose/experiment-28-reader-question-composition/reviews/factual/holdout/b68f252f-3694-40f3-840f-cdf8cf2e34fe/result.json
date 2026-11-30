@@ -1,0 +1,50 @@
+{
+  "complete": true,
+  "claims": [
+    {
+      "excerpt": "Why UTC Can Show 23:59:60",
+      "narrative": "When a positive leap second is inserted, 23:59:60 comes after 23:59:59 and before 00:00:00.",
+      "source": "displayed sequence includes 23:59:60 between 23:59:59 and midnight.",
+      "grade": "F0",
+      "origin": "question-stimulated",
+      "category": "headline and explanation",
+      "reason": "The headline promises an explanation for UTC showing 23:59:60; the article gives the positive-leap-second condition, consistent with the narrative, evidence note, and reference question."
+    },
+    {
+      "excerpt": "UTC is based on International Atomic Time",
+      "narrative": "UTC is based on International Atomic Time.",
+      "source": "TAI as the basis for UTC",
+      "grade": "U",
+      "origin": "narrative",
+      "category": "time-scale relationship",
+      "reason": "The narrative matches the claim, but the evidence note uses TAI and does not spell out International Atomic Time; the supplied source evidence does not establish that expansion."
+    },
+    {
+      "excerpt": "UT1 varies with Earth’s rotation",
+      "narrative": "The astronomical time scale UT1 varies with the rotation of Earth.",
+      "source": "Earth's varying rotation as the reason UT1 varies",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "time-scale behavior",
+      "reason": "The claim matches both the narrative and the evidence note."
+    },
+    {
+      "excerpt": "Leap seconds keep the difference between the two time scales within 0.9 seconds.",
+      "narrative": "Leap seconds keep the difference between UTC and UT1 within 0.9 seconds.",
+      "source": "states the 0.9-second bound",
+      "grade": "F1",
+      "origin": "narrative",
+      "category": "quantitative relationship",
+      "reason": "The narrative identifies UTC and UT1, but the article leaves “the two time scales” ambiguous after mentioning UTC, International Atomic Time, and UT1. The evidence note confirms the bound but does not identify the pair, limiting source verification."
+    },
+    {
+      "excerpt": "When a positive leap second is inserted, the clock shows 23:59:60 after 23:59:59 and before 00:00:00.",
+      "narrative": "When a positive leap second is inserted, 23:59:60 comes after 23:59:59 and before 00:00:00.",
+      "source": "displayed sequence includes 23:59:60 between 23:59:59 and midnight.",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "timing sequence",
+      "reason": "The article preserves the condition and sequence stated in the narrative and evidence note."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "complete": true,
+  "claims": [
+    {
+      "excerpt": "Why UTC Can Show 23:59:60",
+      "narrative": "When a positive leap second is inserted, 23:59:60 comes after 23:59:59 and before 00:00:00.",
+      "source": "displayed sequence includes 23:59:60 between 23:59:59 and midnight",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "headline implication",
+      "reason": "The headline's implication that UTC can show this time is consistent with the narrative's positive-leap-second sequence and the source note. The supplied source is an evidence summary, so verification is limited to that summary."
+    },
+    {
+      "excerpt": "UTC can show 23:59:60 when a positive leap second is inserted.",
+      "narrative": "When a positive leap second is inserted, 23:59:60 comes after 23:59:59 and before 00:00:00.",
+      "source": "displayed sequence includes 23:59:60 between 23:59:59 and midnight",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "factual claim",
+      "reason": "The narrative provides the same positive-leap-second condition and time sequence. The source note supports the sequence; its summary does not explicitly state the full conditional wording."
+    },
+    {
+      "excerpt": "The extra second comes after 23:59:59 and before 00:00:00.",
+      "narrative": "23:59:60 comes after 23:59:59 and before 00:00:00.",
+      "source": "displayed sequence includes 23:59:60 between 23:59:59 and midnight",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "factual claim",
+      "reason": "The sequence matches the narrative and source note. The source note does not separately characterize it as an extra second; coverage is limited to the supplied summary."
+    },
+    {
+      "excerpt": "UTC is based on International Atomic Time",
+      "narrative": "UTC is based on International Atomic Time.",
+      "source": "TAI as the basis for UTC",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "factual claim",
+      "reason": "Matches the narrative and the source evidence note."
+    },
+    {
+      "excerpt": "UT1 varies with Earth’s rotation.",
+      "narrative": "The astronomical time scale UT1 varies with the rotation of Earth.",
+      "source": "Earth's varying rotation as the reason UT1 varies",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "factual claim",
+      "reason": "Matches the narrative and the source evidence note."
+    },
+    {
+      "excerpt": "Leap seconds keep the difference between UTC and UT1 within 0.9 seconds.",
+      "narrative": "Leap seconds keep the difference between UTC and UT1 within 0.9 seconds.",
+      "source": "states the 0.9-second bound",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "factual claim",
+      "reason": "Matches the narrative and the source evidence note."
+    }
+  ]
+}

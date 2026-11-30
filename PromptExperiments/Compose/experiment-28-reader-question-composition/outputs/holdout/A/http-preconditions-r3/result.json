@@ -1,0 +1,3 @@
+{
+  "content": "## HTTP Conditional Requests\n\nHTTP conditional requests let a server check a precondition before applying a request. For a change, a client can use \u0060If-Match\u0060 to require a matching entity tag for the resource representation, helping avoid accidentally overwriting a concurrent change.\n\nFor a conditional GET, the client can send \u0060If-None-Match\u0060 with an entity tag from a stored response. If the tag matches the selected representation, the server can respond with \u0060304 Not Modified\u0060 instead of transferring the representation again."
+}

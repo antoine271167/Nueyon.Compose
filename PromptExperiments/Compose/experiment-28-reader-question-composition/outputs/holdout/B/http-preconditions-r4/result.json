@@ -1,0 +1,3 @@
+{
+  "content": "## Using Entity Tags in Conditional Requests\n\nAn HTTP client can use \u0060If-Match\u0060 when making a change to require that the resource\u2019s entity tag matches a specified value. The server tests this precondition before applying the request, helping avoid accidentally overwriting a concurrent change.\n\nFor a conditional GET, the client can send \u0060If-None-Match\u0060 with an entity tag from a stored response. If that tag matches the selected representation, the server can respond with \u0060304 Not Modified\u0060 instead of transferring the representation again."
+}

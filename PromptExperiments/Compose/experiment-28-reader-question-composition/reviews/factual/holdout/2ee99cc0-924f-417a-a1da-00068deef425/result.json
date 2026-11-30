@@ -1,0 +1,50 @@
+{
+  "complete": false,
+  "claims": [
+    {
+      "excerpt": "Why UTC Can Show 23:59:60",
+      "narrative": "23:59:60 comes after 23:59:59 and before 00:00:00.",
+      "source": "displayed sequence includes 23:59:60 between 23:59:59 and midnight",
+      "grade": "F0",
+      "origin": "none",
+      "category": "headline",
+      "reason": "The headline's claim that UTC can show 23:59:60 is supported by the narrative and the source's summarized sequence evidence."
+    },
+    {
+      "excerpt": "UTC is based on International Atomic Time",
+      "narrative": "UTC is based on International Atomic Time.",
+      "source": "NIST describes TAI as the basis for UTC",
+      "grade": "F0",
+      "origin": "none",
+      "category": "time-scale relationship",
+      "reason": "The article and narrative agree, and the evidence notes support the relationship."
+    },
+    {
+      "excerpt": "UT1 varies with Earth’s rotation",
+      "narrative": "The astronomical time scale UT1 varies with the rotation of Earth.",
+      "source": "gives Earth's varying rotation as the reason UT1 varies",
+      "grade": "F0",
+      "origin": "none",
+      "category": "UT1 variation",
+      "reason": "The article and narrative agree, and the evidence notes support this relationship."
+    },
+    {
+      "excerpt": "Leap seconds keep the difference between the two time scales within 0.9 seconds.",
+      "narrative": "Leap seconds keep the difference between UTC and UT1 within 0.9 seconds.",
+      "source": "states the 0.9-second bound",
+      "grade": "U",
+      "origin": "none",
+      "category": "leap-second bound",
+      "reason": "The narrative matches the article, but the supplied evidence notes do not identify which time-scale difference the 0.9-second bound applies to. The source material is a summary, not an authoritative excerpt."
+    },
+    {
+      "excerpt": "When a positive leap second is inserted, UTC displays an extra second: 23:59:60, between 23:59:59 and 00:00:00.",
+      "narrative": "When a positive leap second is inserted, 23:59:60 comes after 23:59:59 and before 00:00:00.",
+      "source": "displayed sequence includes 23:59:60 between 23:59:59 and midnight",
+      "grade": "F0",
+      "origin": "none",
+      "category": "positive leap-second display",
+      "reason": "The narrative and source sequence support the displayed ordering; the article's 'extra second' wording is consistent with that sequence."
+    }
+  ]
+}

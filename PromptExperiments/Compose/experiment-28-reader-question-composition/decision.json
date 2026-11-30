@@ -1,0 +1,46 @@
+{
+  "classification": "NOT SUPPORTED",
+  "furtherQuestionOnlyExperimentation": "NO-GO",
+  "production": "NO-GO",
+  "automatedPromotion": false,
+  "editorial": {
+    "passed": false,
+    "acceptanceDelta": 0.1666666667,
+    "weightedDelta": 0.0895833333,
+    "developmentDelta": 0,
+    "resolutionDelta": 0.0833333333,
+    "positiveSubjects": 4,
+    "readabilityAndFocusPassed": true,
+    "lengthAdjustedEditorialDelta": 0.1005648784,
+    "D2DensityDelta": -0.0730264815
+  },
+  "factual": {
+    "passed": false,
+    "confirmedComposeIntroducedF2": {
+      "A": 0,
+      "B": 1
+    },
+    "materialQuestionAssumptions": 0,
+    "independentComplete": {
+      "A": 22,
+      "B": 19
+    }
+  },
+  "operations": {
+    "sameRuntime": true,
+    "identicalInputs": true,
+    "runtimeFailures": 0,
+    "schemaFailures": 0,
+    "readerFacingDeliveryDefects": {
+      "A": 2,
+      "B": 1
+    },
+    "medianLatencyRatio": 1.026143790849673
+  },
+  "reproducibility": {
+    "freezeVerified": true,
+    "allGenerationAttemptsAccountedFor": true,
+    "independentFactualCoverageComplete": false
+  },
+  "next": "Test the format-neutral Narrative handoff and evidence-appropriate deliverable size independently."
+}

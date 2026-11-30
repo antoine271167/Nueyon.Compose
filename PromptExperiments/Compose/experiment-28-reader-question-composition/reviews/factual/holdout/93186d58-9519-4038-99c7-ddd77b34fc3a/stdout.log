@@ -1,0 +1,51 @@
+{
+  "complete": true,
+  "claims": [
+    {
+      "excerpt": "HTTP Conditional Requests",
+      "narrative": "",
+      "source": "If-None-Match in conditional GET can receive 304 when the stored representation matches the selected representation.",
+      "grade": "F1",
+      "origin": "compose",
+      "category": "headline",
+      "reason": "The heading frames the article's subject, which is consistent with the evidence notes, but it is absent from Narrative; this is a writing-boundary deviation."
+    },
+    {
+      "excerpt": "HTTP conditional requests let a server check a precondition before applying a request.",
+      "narrative": "HTTP conditional requests let a server test a precondition before applying a request.",
+      "source": "",
+      "grade": "U",
+      "origin": "compose",
+      "category": "protocol behavior",
+      "reason": "The wording differs only slightly from Narrative, but the supplied evidence notes do not establish this general description. Source coverage is limited to the specific If-Match and If-None-Match cases."
+    },
+    {
+      "excerpt": "For a change, a client can use `If-Match` to require a matching entity tag for the resource representation, helping avoid accidentally overwriting a concurrent change.",
+      "narrative": "A client making a change can use If-Match to require a matching entity tag for the resource representation, helping avoid accidentally overwriting a concurrent change.",
+      "source": "The standard describes If-Match in state-changing requests as a way to avoid accidental overwrites.",
+      "grade": "F0",
+      "origin": "question-stimulated",
+      "category": "If-Match behavior",
+      "reason": "Narrative and evidence notes support the claim, and it addresses avoiding overwrites as asked. The notes do not separately detail the entity-tag/resource-representation condition."
+    },
+    {
+      "excerpt": "For a conditional GET, the client can send `If-None-Match` with an entity tag from a stored response.",
+      "narrative": "In a conditional GET, a client can use If-None-Match with an entity tag from a stored response.",
+      "source": "If-None-Match in conditional GET can receive 304 when the stored representation matches the selected representation.",
+      "grade": "F0",
+      "origin": "question-stimulated",
+      "category": "conditional GET",
+      "reason": "Narrative and evidence notes support the conditional GET behavior, which addresses avoiding another transfer. The notes do not explicitly specify that the entity tag comes from a stored response."
+    },
+    {
+      "excerpt": "If the tag matches the selected representation, the server can respond with `304 Not Modified` instead of transferring the representation again.",
+      "narrative": "If it matches the selected representation, the server can send 304 Not Modified instead of transferring the representation again.",
+      "source": "If-None-Match in conditional GET can receive 304 when the stored representation matches the selected representation.",
+      "grade": "F0",
+      "origin": "question-stimulated",
+      "category": "conditional GET result",
+      "reason": "The match condition and 304 response instead of another transfer are supported by Narrative and the evidence notes."
+    }
+  ]
+}
+

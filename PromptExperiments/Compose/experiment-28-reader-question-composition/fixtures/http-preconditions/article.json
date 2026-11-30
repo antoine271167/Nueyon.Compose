@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "HTTP conditional requests let a server test a precondition before applying a request. A client making a change can use If-Match to require a matching entity tag for the resource representation, helping avoid accidentally overwriting a concurrent change. In a conditional GET, a client can use If-None-Match with an entity tag from a stored response. If it matches the selected representation, the server can send 304 Not Modified instead of transferring the representation again."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

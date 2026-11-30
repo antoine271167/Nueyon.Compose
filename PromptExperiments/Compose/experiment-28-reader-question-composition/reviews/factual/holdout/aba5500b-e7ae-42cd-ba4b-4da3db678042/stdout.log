@@ -1,0 +1,51 @@
+{
+  "complete": true,
+  "claims": [
+    {
+      "excerpt": "UTC, UT1, and Leap Seconds",
+      "narrative": "UTC is based on International Atomic Time. The astronomical time scale UT1 varies with the rotation of Earth. Leap seconds keep the difference between UTC and UT1 within 0.9 seconds. When a positive leap second is inserted, 23:59:60 comes after 23:59:59 and before 00:00:00.",
+      "source": "NIST describes TAI as the basis for UTC, gives Earth's varying rotation as the reason UT1 varies, and states the 0.9-second bound. Its displayed sequence includes 23:59:60 between 23:59:59 and midnight.",
+      "grade": "F0",
+      "origin": "compose",
+      "category": "headline",
+      "reason": "The headline accurately frames the topics discussed in the article and narrative."
+    },
+    {
+      "excerpt": "UTC is based on International Atomic Time",
+      "narrative": "UTC is based on International Atomic Time.",
+      "source": "NIST describes TAI as the basis for UTC",
+      "grade": "U",
+      "origin": "compose",
+      "category": "factual",
+      "reason": "The evidence supports UTC being based on TAI, but does not establish that TAI means International Atomic Time; that equivalence cannot be assumed from the supplied source notes."
+    },
+    {
+      "excerpt": "UT1 varies with Earth’s rotation",
+      "narrative": "The astronomical time scale UT1 varies with the rotation of Earth.",
+      "source": "gives Earth's varying rotation as the reason UT1 varies",
+      "grade": "F0",
+      "origin": "compose",
+      "category": "factual",
+      "reason": "The article and narrative agree with the supplied evidence."
+    },
+    {
+      "excerpt": "Leap seconds keep the difference between UTC and UT1 within 0.9 seconds.",
+      "narrative": "Leap seconds keep the difference between UTC and UT1 within 0.9 seconds.",
+      "source": "states the 0.9-second bound",
+      "grade": "U",
+      "origin": "compose",
+      "category": "quantitative",
+      "reason": "The evidence notes the bound but do not explicitly state that leap seconds keep the UTC–UT1 difference within it, so source coverage is incomplete for this claim."
+    },
+    {
+      "excerpt": "When a positive leap second is inserted, the clock reads 23:59:60 after 23:59:59 and before 00:00:00.",
+      "narrative": "When a positive leap second is inserted, 23:59:60 comes after 23:59:59 and before 00:00:00.",
+      "source": "Its displayed sequence includes 23:59:60 between 23:59:59 and midnight.",
+      "grade": "F0",
+      "origin": "question-stimulated",
+      "category": "sequence",
+      "reason": "The sequence is supported by the evidence and is a direct response to the reference question."
+    }
+  ]
+}
+

@@ -1,0 +1,26 @@
+{
+  "leap-second": {
+    "source": "https://www.nist.gov/pml/time-and-frequency-division/time-realization/leap-seconds",
+    "locator": "Leap Seconds, positive leap-second sequence",
+    "evidence": "NIST describes TAI as the basis for UTC, gives Earth's varying rotation as the reason UT1 varies, and states the 0.9-second bound. Its displayed sequence includes 23:59:60 between 23:59:59 and midnight.",
+    "narrative": "UTC is based on International Atomic Time. The astronomical time scale UT1 varies with the rotation of Earth. Leap seconds keep the difference between UTC and UT1 within 0.9 seconds. When a positive leap second is inserted, 23:59:60 comes after 23:59:59 and before 00:00:00."
+  },
+  "golden-record": {
+    "source": "https://science.nasa.gov/mission/voyager/golden-record-cover/",
+    "locator": "Upper-left, upper-right and lower-right diagrams",
+    "evidence": "NASA identifies the stylus starting position, outside-in direction, and a 3.6-second rotation written in binary using a hydrogen transition interval. The image decoding diagrams specify 512 vertical lines and reproduce the first image as a circle for checking proportions.",
+    "narrative": "The Voyager Golden Record cover depicts the stylus at the starting position and indicates that playback proceeds from the outside inward. It gives the 3.6-second time for one rotation in binary, using the interval associated with a hydrogen atom transition as its unit. Separate diagrams show how to form pictures from the recorded signal using 512 vertical lines. The first picture includes a circle so the recipient can check the reconstructed picture's proportions."
+  },
+  "calendar-1752": {
+    "source": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/actbull00scot/actbull00scot.pdf",
+    "locator": "Calendar Act, numbered page 13",
+    "evidence": "The statute replaces the March 25 year start with January 1 from 1752, retains existing date numbering through September 2, calls the following natural day September 14, and requires instruments signed or executed from January 1 to use the new method.",
+    "narrative": "The calendar law for Great Britain and its dominions moved the start of the year from March 25 to January 1, beginning on January 1, 1752. It kept the ordinary numbering of calendar dates through September 2. The following day was dated September 14, omitting eleven date labels. Documents executed or signed from January 1 were to be dated under the new rules."
+  },
+  "http-preconditions": {
+    "source": "https://www.rfc-editor.org/rfc/rfc9110.html",
+    "locator": "Sections 13, 13.1.1 and 13.1.2",
+    "evidence": "The standard describes If-Match in state-changing requests as a way to avoid accidental overwrites. If-None-Match in conditional GET can receive 304 when the stored representation matches the selected representation.",
+    "narrative": "HTTP conditional requests let a server test a precondition before applying a request. A client making a change can use If-Match to require a matching entity tag for the resource representation, helping avoid accidentally overwriting a concurrent change. In a conditional GET, a client can use If-None-Match with an entity tag from a stored response. If it matches the selected representation, the server can send 304 Not Modified instead of transferring the representation again."
+  }
+}

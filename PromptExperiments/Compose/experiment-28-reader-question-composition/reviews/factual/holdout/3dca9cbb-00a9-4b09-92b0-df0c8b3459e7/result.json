@@ -1,0 +1,68 @@
+{
+  "complete": true,
+  "claims": [
+    {
+      "excerpt": "Using Entity Tags in HTTP Requests",
+      "narrative": "HTTP conditional requests let a server test a precondition before applying a request.",
+      "source": "The standard describes If-Match in state-changing requests as a way to avoid accidental overwrites.",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "headline",
+      "reason": "The headline accurately frames the conditional-request mechanisms described in the article and narrative."
+    },
+    {
+      "excerpt": "An HTTP client can use entity tags to set preconditions for a request.",
+      "narrative": "HTTP conditional requests let a server test a precondition before applying a request.",
+      "source": "The standard describes If-Match in state-changing requests as a way to avoid accidental overwrites.",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "summary",
+      "reason": "The narrative and evidence notes support the general summary through the described conditional request behavior."
+    },
+    {
+      "excerpt": "When making a change, it can send `If-Match` with the entity tag for the resource representation.",
+      "narrative": "A client making a change can use If-Match to require a matching entity tag for the resource representation",
+      "source": "The standard describes If-Match in state-changing requests as a way to avoid accidental overwrites.",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "request mechanism",
+      "reason": "The narrative matches this instruction, and the evidence notes identify If-Match for state-changing requests."
+    },
+    {
+      "excerpt": "The server applies the request only if the tag matches",
+      "narrative": "to require a matching entity tag for the resource representation",
+      "source": "",
+      "grade": "U",
+      "origin": "narrative",
+      "category": "request condition",
+      "reason": "The narrative supports the matching requirement, but the evidence notes do not explicitly state that the server applies the request only on a match; source coverage is limited."
+    },
+    {
+      "excerpt": "helping avoid accidentally overwriting a concurrent change.",
+      "narrative": "helping avoid accidentally overwriting a concurrent change.",
+      "source": "The standard describes If-Match in state-changing requests as a way to avoid accidental overwrites.",
+      "grade": "U",
+      "origin": "question-stimulated",
+      "category": "implication",
+      "reason": "The notes support avoiding accidental overwrites, but do not establish the added specificity that the overwritten change is concurrent; the question explicitly raises that scenario."
+    },
+    {
+      "excerpt": "For a conditional GET, the client can send `If-None-Match` with the entity tag from a stored response.",
+      "narrative": "In a conditional GET, a client can use If-None-Match with an entity tag from a stored response.",
+      "source": "If-None-Match in conditional GET can receive 304 when the stored representation matches the selected representation.",
+      "grade": "U",
+      "origin": "question-stimulated",
+      "category": "request mechanism",
+      "reason": "The notes cover If-None-Match in conditional GET, but do not explicitly say the client sends the tag from a stored response; source coverage is limited. The question asks about a copy the client already has."
+    },
+    {
+      "excerpt": "If the tag matches the selected representation, the server can respond with `304 Not Modified` instead of transferring the representation again.",
+      "narrative": "If it matches the selected representation, the server can send 304 Not Modified instead of transferring the representation again.",
+      "source": "If-None-Match in conditional GET can receive 304 when the stored representation matches the selected representation.",
+      "grade": "F0",
+      "origin": "narrative",
+      "category": "response behavior",
+      "reason": "The narrative and evidence notes support the match condition and 304 response; avoiding another transfer is consistent with the stated response."
+    }
+  ]
+}

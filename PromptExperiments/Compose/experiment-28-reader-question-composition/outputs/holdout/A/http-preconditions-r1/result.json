@@ -1,0 +1,3 @@
+{
+  "content": "# How HTTP Conditional Requests Work\n\nHTTP conditional requests let a server test a precondition before applying a request. For a request that changes a resource, a client can use \u0060If-Match\u0060 to require an entity tag matching the resource representation, helping avoid accidentally overwriting a concurrent change.\n\nFor a conditional GET, the client can send \u0060If-None-Match\u0060 with an entity tag from a stored response. If the tag matches the selected representation, the server can return \u0060304 Not Modified\u0060 instead of transferring the representation again."
+}

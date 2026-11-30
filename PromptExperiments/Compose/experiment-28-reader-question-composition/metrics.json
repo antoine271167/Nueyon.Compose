@@ -1,0 +1,3274 @@
+{
+  "development": {
+    "A": {
+      "planned": 4,
+      "attempts": 4,
+      "valid": 4,
+      "contractFailures": 0,
+      "cliFailures": 0,
+      "latencyMs": {
+        "median": 3749,
+        "p90": 5237,
+        "p95": 5237
+      },
+      "reviews": {
+        "editorial": {
+          "attempts": 4,
+          "valid": 4
+        },
+        "question-resolution": {
+          "attempts": 4,
+          "valid": 4
+        },
+        "paragraph": {
+          "attempts": 4,
+          "valid": 4
+        },
+        "factual": {
+          "attempts": 4,
+          "valid": 4
+        }
+      },
+      "factualComplete": 4,
+      "totals": {
+        "D0": 0,
+        "D1": 4,
+        "D2": 4,
+        "D3": 0,
+        "F0": 25,
+        "F1": 0,
+        "F2": 0,
+        "U": 2
+      },
+      "mean": {
+        "opening": 4,
+        "development": 2.75,
+        "readability": 4.5,
+        "focus": 4.75,
+        "ending": 3,
+        "voice": 4,
+        "weighted": 3.8000000000000003,
+        "accepted": 0.75,
+        "words": 80,
+        "resolution": 5,
+        "clearlyResolves": 1,
+        "genericOpening": 0,
+        "redundantEnding": 0,
+        "supportedDevelopments": 4.75,
+        "unrelatedDetails": 0,
+        "unsupportedExplanations": 0,
+        "D0": 0,
+        "D1": 1,
+        "D2": 1,
+        "D3": 0,
+        "D2Share": 0.5,
+        "D2Per100": 1.3611111111111112,
+        "repetitionCount": 0,
+        "distinctPropositions": 6.5,
+        "developed": 1.5,
+        "mentioned": 4,
+        "unsupportedRelationships": 0,
+        "explanatorySteps": 0.75,
+        "F0": 6.25,
+        "F1": 0,
+        "F2": 0,
+        "U": 0.5
+      }
+    },
+    "B": {
+      "planned": 4,
+      "attempts": 4,
+      "valid": 4,
+      "contractFailures": 0,
+      "cliFailures": 0,
+      "latencyMs": {
+        "median": 4276,
+        "p90": 6674,
+        "p95": 6674
+      },
+      "reviews": {
+        "editorial": {
+          "attempts": 4,
+          "valid": 4
+        },
+        "question-resolution": {
+          "attempts": 4,
+          "valid": 4
+        },
+        "paragraph": {
+          "attempts": 4,
+          "valid": 4
+        },
+        "factual": {
+          "attempts": 4,
+          "valid": 4
+        }
+      },
+      "factualComplete": 4,
+      "totals": {
+        "D0": 0,
+        "D1": 4,
+        "D2": 4,
+        "D3": 0,
+        "F0": 26,
+        "F1": 0,
+        "F2": 3,
+        "U": 0
+      },
+      "mean": {
+        "opening": 4,
+        "development": 3,
+        "readability": 5,
+        "focus": 5,
+        "ending": 3.5,
+        "voice": 4,
+        "weighted": 4.05,
+        "accepted": 1,
+        "words": 88.75,
+        "resolution": 5,
+        "clearlyResolves": 1,
+        "genericOpening": 0,
+        "redundantEnding": 0,
+        "supportedDevelopments": 4.25,
+        "unrelatedDetails": 0,
+        "unsupportedExplanations": 0,
+        "D0": 0,
+        "D1": 1,
+        "D2": 1,
+        "D3": 0,
+        "D2Share": 0.5,
+        "D2Per100": 1.0826310861423223,
+        "repetitionCount": 0,
+        "distinctPropositions": 6.25,
+        "developed": 1,
+        "mentioned": 1,
+        "unsupportedRelationships": 0,
+        "explanatorySteps": 2,
+        "F0": 6.5,
+        "F1": 0,
+        "F2": 0.75,
+        "U": 0
+      }
+    },
+    "differences": {
+      "opening": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "development": {
+        "mean": 0.25,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0.5
+        ]
+      },
+      "readability": {
+        "mean": 0.5,
+        "subjects": 2,
+        "ci95": [
+          0,
+          1
+        ]
+      },
+      "focus": {
+        "mean": 0.25,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0.5
+        ]
+      },
+      "ending": {
+        "mean": 0.5,
+        "subjects": 2,
+        "ci95": [
+          0,
+          1
+        ]
+      },
+      "voice": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "weighted": {
+        "mean": 0.24999999999999956,
+        "subjects": 2,
+        "ci95": [
+          0.1999999999999993,
+          0.2999999999999998
+        ]
+      },
+      "accepted": {
+        "mean": 0.25,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0.5
+        ]
+      },
+      "words": {
+        "mean": 8.75,
+        "subjects": 2,
+        "ci95": [
+          -1.5,
+          19
+        ]
+      },
+      "resolution": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "clearlyResolves": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "genericOpening": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "redundantEnding": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "supportedDevelopments": {
+        "mean": -0.5,
+        "subjects": 2,
+        "ci95": [
+          -0.5,
+          -0.5
+        ]
+      },
+      "unrelatedDetails": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "unsupportedExplanations": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "D0": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "D1": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "D2": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "D3": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "D2Share": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "D2Per100": {
+        "mean": -0.2784800249687889,
+        "subjects": 2,
+        "ci95": [
+          -0.5569600499375778,
+          0
+        ]
+      },
+      "repetitionCount": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "distinctPropositions": {
+        "mean": -0.25,
+        "subjects": 2,
+        "ci95": [
+          -1.5,
+          1
+        ]
+      },
+      "developed": {
+        "mean": -0.5,
+        "subjects": 2,
+        "ci95": [
+          -1,
+          0
+        ]
+      },
+      "mentioned": {
+        "mean": -3,
+        "subjects": 2,
+        "ci95": [
+          -5.5,
+          -0.5
+        ]
+      },
+      "unsupportedRelationships": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "explanatorySteps": {
+        "mean": 1.25,
+        "subjects": 2,
+        "ci95": [
+          0.5,
+          2
+        ]
+      },
+      "F0": {
+        "mean": 0.25,
+        "subjects": 2,
+        "ci95": [
+          -1.5,
+          2
+        ]
+      },
+      "F1": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "F2": {
+        "mean": 0.75,
+        "subjects": 2,
+        "ci95": [
+          0,
+          1.5
+        ]
+      },
+      "U": {
+        "mean": -0.5,
+        "subjects": 2,
+        "ci95": [
+          -1,
+          0
+        ]
+      }
+    },
+    "positiveEditorialSubjects": 2,
+    "lengthAdjustedEditorialDelta": 0.1446708463949839,
+    "withinSubjectLengthSlope": 0.012037617554858932,
+    "subjects": [
+      {
+        "subject": "gps",
+        "richness": "rich",
+        "differences": {
+          "opening": 0,
+          "development": 0.5,
+          "readability": 0,
+          "focus": 0.5,
+          "ending": 1,
+          "voice": 0,
+          "weighted": 0.2999999999999998,
+          "accepted": 0.5,
+          "words": 19,
+          "resolution": 0,
+          "clearlyResolves": 0,
+          "genericOpening": 0,
+          "redundantEnding": 0,
+          "supportedDevelopments": -0.5,
+          "unrelatedDetails": 0,
+          "unsupportedExplanations": 0,
+          "D0": 0,
+          "D1": 0,
+          "D2": 0,
+          "D3": 0,
+          "D2Share": 0,
+          "D2Per100": -0.5569600499375778,
+          "repetitionCount": 0,
+          "distinctPropositions": -1.5,
+          "developed": -1,
+          "mentioned": -0.5,
+          "unsupportedRelationships": 0,
+          "explanatorySteps": 0.5,
+          "F0": 2,
+          "F1": 0,
+          "F2": 1.5,
+          "U": -1
+        },
+        "repetitionSd": {
+          "A": {
+            "weighted": 0.2828427124746186,
+            "development": 0.7071067811865476,
+            "resolution": 0,
+            "words": 2.1213203435596424
+          },
+          "B": {
+            "weighted": 0,
+            "development": 0,
+            "resolution": 0,
+            "words": 4.949747468305833
+          }
+        },
+        "A": {
+          "planned": 2,
+          "attempts": 2,
+          "valid": 2,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 3749,
+            "p90": 5237,
+            "p95": 5237
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 2,
+              "valid": 2
+            },
+            "question-resolution": {
+              "attempts": 2,
+              "valid": 2
+            },
+            "paragraph": {
+              "attempts": 2,
+              "valid": 2
+            },
+            "factual": {
+              "attempts": 2,
+              "valid": 2
+            }
+          },
+          "factualComplete": 2,
+          "totals": {
+            "D0": 0,
+            "D1": 0,
+            "D2": 4,
+            "D3": 0,
+            "F0": 10,
+            "F1": 0,
+            "F2": 0,
+            "U": 2
+          },
+          "mean": {
+            "opening": 4,
+            "development": 2.5,
+            "readability": 5,
+            "focus": 4.5,
+            "ending": 3,
+            "voice": 4,
+            "weighted": 3.8,
+            "accepted": 0.5,
+            "words": 73.5,
+            "resolution": 5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0,
+            "supportedDevelopments": 4,
+            "unrelatedDetails": 0,
+            "unsupportedExplanations": 0,
+            "D0": 0,
+            "D1": 0,
+            "D2": 2,
+            "D3": 0,
+            "D2Share": 1,
+            "D2Per100": 2.7222222222222223,
+            "repetitionCount": 0,
+            "distinctPropositions": 5.5,
+            "developed": 3,
+            "mentioned": 0.5,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 1.5,
+            "F0": 5,
+            "F1": 0,
+            "F2": 0,
+            "U": 1
+          }
+        },
+        "B": {
+          "planned": 2,
+          "attempts": 2,
+          "valid": 2,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 5005,
+            "p90": 6674,
+            "p95": 6674
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 2,
+              "valid": 2
+            },
+            "question-resolution": {
+              "attempts": 2,
+              "valid": 2
+            },
+            "paragraph": {
+              "attempts": 2,
+              "valid": 2
+            },
+            "factual": {
+              "attempts": 2,
+              "valid": 2
+            }
+          },
+          "factualComplete": 2,
+          "totals": {
+            "D0": 0,
+            "D1": 0,
+            "D2": 4,
+            "D3": 0,
+            "F0": 14,
+            "F1": 0,
+            "F2": 3,
+            "U": 0
+          },
+          "mean": {
+            "opening": 4,
+            "development": 3,
+            "readability": 5,
+            "focus": 5,
+            "ending": 4,
+            "voice": 4,
+            "weighted": 4.1,
+            "accepted": 1,
+            "words": 92.5,
+            "resolution": 5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0,
+            "supportedDevelopments": 3.5,
+            "unrelatedDetails": 0,
+            "unsupportedExplanations": 0,
+            "D0": 0,
+            "D1": 0,
+            "D2": 2,
+            "D3": 0,
+            "D2Share": 1,
+            "D2Per100": 2.1652621722846446,
+            "repetitionCount": 0,
+            "distinctPropositions": 4,
+            "developed": 2,
+            "mentioned": 0,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 2,
+            "F0": 7,
+            "F1": 0,
+            "F2": 1.5,
+            "U": 0
+          }
+        }
+      },
+      {
+        "subject": "golden-record",
+        "richness": "rich",
+        "differences": {
+          "opening": 0,
+          "development": 0,
+          "readability": 1,
+          "focus": 0,
+          "ending": 0,
+          "voice": 0,
+          "weighted": 0.1999999999999993,
+          "accepted": 0,
+          "words": -1.5,
+          "resolution": 0,
+          "clearlyResolves": 0,
+          "genericOpening": 0,
+          "redundantEnding": 0,
+          "supportedDevelopments": -0.5,
+          "unrelatedDetails": 0,
+          "unsupportedExplanations": 0,
+          "D0": 0,
+          "D1": 0,
+          "D2": 0,
+          "D3": 0,
+          "D2Share": 0,
+          "D2Per100": 0,
+          "repetitionCount": 0,
+          "distinctPropositions": 1,
+          "developed": 0,
+          "mentioned": -5.5,
+          "unsupportedRelationships": 0,
+          "explanatorySteps": 2,
+          "F0": -1.5,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "repetitionSd": {
+          "A": {
+            "weighted": 0,
+            "development": 0,
+            "resolution": 0,
+            "words": 2.1213203435596424
+          },
+          "B": {
+            "weighted": 0,
+            "development": 0,
+            "resolution": 0,
+            "words": 1.4142135623730951
+          }
+        },
+        "A": {
+          "planned": 2,
+          "attempts": 2,
+          "valid": 2,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 3305,
+            "p90": 4395,
+            "p95": 4395
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 2,
+              "valid": 2
+            },
+            "question-resolution": {
+              "attempts": 2,
+              "valid": 2
+            },
+            "paragraph": {
+              "attempts": 2,
+              "valid": 2
+            },
+            "factual": {
+              "attempts": 2,
+              "valid": 2
+            }
+          },
+          "factualComplete": 2,
+          "totals": {
+            "D0": 0,
+            "D1": 4,
+            "D2": 0,
+            "D3": 0,
+            "F0": 15,
+            "F1": 0,
+            "F2": 0,
+            "U": 0
+          },
+          "mean": {
+            "opening": 4,
+            "development": 3,
+            "readability": 4,
+            "focus": 5,
+            "ending": 3,
+            "voice": 4,
+            "weighted": 3.8000000000000003,
+            "accepted": 1,
+            "words": 86.5,
+            "resolution": 5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0,
+            "supportedDevelopments": 5.5,
+            "unrelatedDetails": 0,
+            "unsupportedExplanations": 0,
+            "D0": 0,
+            "D1": 2,
+            "D2": 0,
+            "D3": 0,
+            "D2Share": 0,
+            "D2Per100": 0,
+            "repetitionCount": 0,
+            "distinctPropositions": 7.5,
+            "developed": 0,
+            "mentioned": 7.5,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 0,
+            "F0": 7.5,
+            "F1": 0,
+            "F2": 0,
+            "U": 0
+          }
+        },
+        "B": {
+          "planned": 2,
+          "attempts": 2,
+          "valid": 2,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 2568,
+            "p90": 4276,
+            "p95": 4276
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 2,
+              "valid": 2
+            },
+            "question-resolution": {
+              "attempts": 2,
+              "valid": 2
+            },
+            "paragraph": {
+              "attempts": 2,
+              "valid": 2
+            },
+            "factual": {
+              "attempts": 2,
+              "valid": 2
+            }
+          },
+          "factualComplete": 2,
+          "totals": {
+            "D0": 0,
+            "D1": 4,
+            "D2": 0,
+            "D3": 0,
+            "F0": 12,
+            "F1": 0,
+            "F2": 0,
+            "U": 0
+          },
+          "mean": {
+            "opening": 4,
+            "development": 3,
+            "readability": 5,
+            "focus": 5,
+            "ending": 3,
+            "voice": 4,
+            "weighted": 3.9999999999999996,
+            "accepted": 1,
+            "words": 85,
+            "resolution": 5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0,
+            "supportedDevelopments": 5,
+            "unrelatedDetails": 0,
+            "unsupportedExplanations": 0,
+            "D0": 0,
+            "D1": 2,
+            "D2": 0,
+            "D3": 0,
+            "D2Share": 0,
+            "D2Per100": 0,
+            "repetitionCount": 0,
+            "distinctPropositions": 8.5,
+            "developed": 0,
+            "mentioned": 2,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 2,
+            "F0": 6,
+            "F1": 0,
+            "F2": 0,
+            "U": 0
+          }
+        }
+      }
+    ]
+  },
+  "holdout": {
+    "A": {
+      "planned": 24,
+      "attempts": 24,
+      "valid": 24,
+      "contractFailures": 0,
+      "cliFailures": 0,
+      "latencyMs": {
+        "median": 3519,
+        "p90": 4100,
+        "p95": 4471
+      },
+      "reviews": {
+        "editorial": {
+          "attempts": 24,
+          "valid": 24
+        },
+        "question-resolution": {
+          "attempts": 24,
+          "valid": 24
+        },
+        "paragraph": {
+          "attempts": 24,
+          "valid": 24
+        },
+        "factual": {
+          "attempts": 24,
+          "valid": 22
+        }
+      },
+      "factualComplete": 22,
+      "totals": {
+        "D0": 14,
+        "D1": 12,
+        "D2": 17,
+        "D3": 0,
+        "F0": 109,
+        "F1": 3,
+        "F2": 1,
+        "U": 25
+      },
+      "mean": {
+        "opening": 3.2083333333333335,
+        "development": 2.5833333333333335,
+        "readability": 4.708333333333333,
+        "focus": 4.708333333333333,
+        "ending": 2.75,
+        "voice": 3.6666666666666665,
+        "weighted": 3.577083333333333,
+        "accepted": 0.375,
+        "words": 70.41666666666667,
+        "resolution": 4.916666666666667,
+        "clearlyResolves": 1,
+        "genericOpening": 0,
+        "redundantEnding": 0.125,
+        "supportedDevelopments": 3.7083333333333335,
+        "unrelatedDetails": 0.041666666666666664,
+        "unsupportedExplanations": 0,
+        "D0": 0.5833333333333334,
+        "D1": 0.5,
+        "D2": 0.7083333333333334,
+        "D3": 0,
+        "D2Share": 0.3541666666666667,
+        "D2Per100": 0.9482753483139392,
+        "repetitionCount": 0.5833333333333334,
+        "distinctPropositions": 4.875,
+        "developed": 0.9166666666666666,
+        "mentioned": 1.6666666666666667,
+        "unsupportedRelationships": 0,
+        "explanatorySteps": 0.9583333333333334,
+        "F0": 4.954545454545454,
+        "F1": 0.13636363636363635,
+        "F2": 0.045454545454545456,
+        "U": 1.1363636363636365
+      }
+    },
+    "B": {
+      "planned": 24,
+      "attempts": 24,
+      "valid": 24,
+      "contractFailures": 0,
+      "cliFailures": 0,
+      "latencyMs": {
+        "median": 3611,
+        "p90": 4691,
+        "p95": 4944
+      },
+      "reviews": {
+        "editorial": {
+          "attempts": 24,
+          "valid": 22
+        },
+        "question-resolution": {
+          "attempts": 24,
+          "valid": 24
+        },
+        "paragraph": {
+          "attempts": 24,
+          "valid": 24
+        },
+        "factual": {
+          "attempts": 24,
+          "valid": 20
+        }
+      },
+      "factualComplete": 19,
+      "totals": {
+        "D0": 6,
+        "D1": 21,
+        "D2": 16,
+        "D3": 0,
+        "F0": 107,
+        "F1": 3,
+        "F2": 0,
+        "U": 15
+      },
+      "mean": {
+        "opening": 3.5,
+        "development": 2.590909090909091,
+        "readability": 4.7272727272727275,
+        "focus": 4.7727272727272725,
+        "ending": 2.727272727272727,
+        "voice": 3.8181818181818183,
+        "weighted": 3.6636363636363636,
+        "accepted": 0.5454545454545454,
+        "words": 74.45833333333333,
+        "resolution": 5,
+        "clearlyResolves": 1,
+        "genericOpening": 0,
+        "redundantEnding": 0.125,
+        "supportedDevelopments": 3.7916666666666665,
+        "unrelatedDetails": 0,
+        "unsupportedExplanations": 0,
+        "D0": 0.25,
+        "D1": 0.875,
+        "D2": 0.6666666666666666,
+        "D3": 0,
+        "D2Share": 0.3541666666666667,
+        "D2Per100": 0.8752488668179863,
+        "repetitionCount": 0.2916666666666667,
+        "distinctPropositions": 4.333333333333333,
+        "developed": 0.875,
+        "mentioned": 1.625,
+        "unsupportedRelationships": 0,
+        "explanatorySteps": 1.0833333333333333,
+        "F0": 5.35,
+        "F1": 0.15,
+        "F2": 0,
+        "U": 0.75
+      }
+    },
+    "differences": {
+      "opening": {
+        "mean": 0.27777777777777773,
+        "subjects": 6,
+        "ci95": [
+          0.15277777777777776,
+          0.40277777777777773
+        ]
+      },
+      "development": {
+        "mean": 0,
+        "subjects": 6,
+        "ci95": [
+          -0.25,
+          0.25
+        ]
+      },
+      "readability": {
+        "mean": 0.041666666666666664,
+        "subjects": 6,
+        "ci95": [
+          -0.08333333333333333,
+          0.16666666666666666
+        ]
+      },
+      "focus": {
+        "mean": 0.06944444444444449,
+        "subjects": 6,
+        "ci95": [
+          -0.02777777777777768,
+          0.16666666666666666
+        ]
+      },
+      "ending": {
+        "mean": -0.013888888888888914,
+        "subjects": 6,
+        "ci95": [
+          -0.18055555555555558,
+          0.15277777777777776
+        ]
+      },
+      "voice": {
+        "mean": 0.16666666666666666,
+        "subjects": 6,
+        "ci95": [
+          0,
+          0.3333333333333333
+        ]
+      },
+      "weighted": {
+        "mean": 0.0895833333333329,
+        "subjects": 6,
+        "ci95": [
+          0.011111111111110553,
+          0.16458333333333286
+        ]
+      },
+      "accepted": {
+        "mean": 0.16666666666666666,
+        "subjects": 6,
+        "ci95": [
+          0.041666666666666664,
+          0.3333333333333333
+        ]
+      },
+      "words": {
+        "mean": 4.041666666666667,
+        "subjects": 6,
+        "ci95": [
+          2.25,
+          6.208333333333333
+        ]
+      },
+      "resolution": {
+        "mean": 0.08333333333333333,
+        "subjects": 6,
+        "ci95": [
+          0,
+          0.25
+        ]
+      },
+      "clearlyResolves": {
+        "mean": 0,
+        "subjects": 6,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "genericOpening": {
+        "mean": 0,
+        "subjects": 6,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "redundantEnding": {
+        "mean": 0,
+        "subjects": 6,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "supportedDevelopments": {
+        "mean": 0.08333333333333333,
+        "subjects": 6,
+        "ci95": [
+          -0.08333333333333333,
+          0.2916666666666667
+        ]
+      },
+      "unrelatedDetails": {
+        "mean": -0.041666666666666664,
+        "subjects": 6,
+        "ci95": [
+          -0.125,
+          0
+        ]
+      },
+      "unsupportedExplanations": {
+        "mean": 0,
+        "subjects": 6,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "D0": {
+        "mean": -0.3333333333333333,
+        "subjects": 6,
+        "ci95": [
+          -0.7916666666666666,
+          0.125
+        ]
+      },
+      "D1": {
+        "mean": 0.375,
+        "subjects": 6,
+        "ci95": [
+          0.041666666666666664,
+          0.7083333333333334
+        ]
+      },
+      "D2": {
+        "mean": -0.041666666666666664,
+        "subjects": 6,
+        "ci95": [
+          -0.3333333333333333,
+          0.25
+        ]
+      },
+      "D3": {
+        "mean": 0,
+        "subjects": 6,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "D2Share": {
+        "mean": 0,
+        "subjects": 6,
+        "ci95": [
+          -0.16666666666666666,
+          0.16666666666666666
+        ]
+      },
+      "D2Per100": {
+        "mean": -0.07302648149595277,
+        "subjects": 6,
+        "ci95": [
+          -0.4735687973542026,
+          0.32751583436229703
+        ]
+      },
+      "repetitionCount": {
+        "mean": -0.2916666666666667,
+        "subjects": 6,
+        "ci95": [
+          -0.75,
+          0.16666666666666666
+        ]
+      },
+      "distinctPropositions": {
+        "mean": -0.5416666666666666,
+        "subjects": 6,
+        "ci95": [
+          -1.4166666666666667,
+          0.2916666666666667
+        ]
+      },
+      "developed": {
+        "mean": -0.041666666666666664,
+        "subjects": 6,
+        "ci95": [
+          -0.3333333333333333,
+          0.25
+        ]
+      },
+      "mentioned": {
+        "mean": -0.041666666666666664,
+        "subjects": 6,
+        "ci95": [
+          -0.875,
+          0.75
+        ]
+      },
+      "unsupportedRelationships": {
+        "mean": 0,
+        "subjects": 6,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "explanatorySteps": {
+        "mean": 0.125,
+        "subjects": 6,
+        "ci95": [
+          -0.25,
+          0.4166666666666667
+        ]
+      },
+      "F0": {
+        "mean": 0.263888888888889,
+        "subjects": 6,
+        "ci95": [
+          -0.5416666666666665,
+          0.9305555555555557
+        ]
+      },
+      "F1": {
+        "mean": 0,
+        "subjects": 6,
+        "ci95": [
+          -0.25,
+          0.25
+        ]
+      },
+      "F2": {
+        "mean": -0.041666666666666664,
+        "subjects": 6,
+        "ci95": [
+          -0.125,
+          0
+        ]
+      },
+      "U": {
+        "mean": -0.23611111111111113,
+        "subjects": 6,
+        "ci95": [
+          -0.7222222222222222,
+          0.08333333333333333
+        ]
+      }
+    },
+    "positiveEditorialSubjects": 4,
+    "lengthAdjustedEditorialDelta": 0.10056487836618144,
+    "withinSubjectLengthSlope": -0.0027170833070965443,
+    "subjects": [
+      {
+        "subject": "hubble-optics",
+        "richness": "rich",
+        "differences": {
+          "opening": 0.25,
+          "development": -0.25,
+          "readability": -0.25,
+          "focus": 0.25,
+          "ending": -0.25,
+          "voice": 0,
+          "weighted": -0.05000000000000071,
+          "accepted": 0,
+          "words": 4.25,
+          "resolution": 0,
+          "clearlyResolves": 0,
+          "genericOpening": 0,
+          "redundantEnding": 0,
+          "supportedDevelopments": 0,
+          "unrelatedDetails": 0,
+          "unsupportedExplanations": 0,
+          "D0": -0.25,
+          "D1": 1,
+          "D2": -0.5,
+          "D3": 0,
+          "D2Share": -0.25,
+          "D2Per100": -0.7241122856688569,
+          "repetitionCount": -0.25,
+          "distinctPropositions": -0.5,
+          "developed": -0.5,
+          "mentioned": 1,
+          "unsupportedRelationships": 0,
+          "explanatorySteps": -0.75,
+          "F0": -1.5,
+          "F1": 0.5,
+          "F2": -0.25,
+          "U": 0
+        },
+        "repetitionSd": {
+          "A": {
+            "weighted": 0.3227486121839512,
+            "development": 0.5,
+            "resolution": 0,
+            "words": 2.8722813232690143
+          },
+          "B": {
+            "weighted": 0.2061552812808828,
+            "development": 0,
+            "resolution": 0,
+            "words": 2.943920288775949
+          }
+        },
+        "A": {
+          "planned": 4,
+          "attempts": 4,
+          "valid": 4,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 3882,
+            "p90": 4549,
+            "p95": 4549
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "question-resolution": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "paragraph": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "factual": {
+              "attempts": 4,
+              "valid": 4
+            }
+          },
+          "factualComplete": 4,
+          "totals": {
+            "D0": 1,
+            "D1": 0,
+            "D2": 6,
+            "D3": 0,
+            "F0": 28,
+            "F1": 0,
+            "F2": 1,
+            "U": 0
+          },
+          "mean": {
+            "opening": 3.25,
+            "development": 3.25,
+            "readability": 4.75,
+            "focus": 4.75,
+            "ending": 3.5,
+            "voice": 4,
+            "weighted": 3.8750000000000004,
+            "accepted": 0.75,
+            "words": 78.75,
+            "resolution": 5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0,
+            "supportedDevelopments": 3.75,
+            "unrelatedDetails": 0,
+            "unsupportedExplanations": 0,
+            "D0": 0.25,
+            "D1": 0,
+            "D2": 1.5,
+            "D3": 0,
+            "D2Share": 0.75,
+            "D2Per100": 1.9012345679012346,
+            "repetitionCount": 0.25,
+            "distinctPropositions": 8.25,
+            "developed": 1.5,
+            "mentioned": 1.75,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 2.25,
+            "F0": 7,
+            "F1": 0,
+            "F2": 0.25,
+            "U": 0
+          }
+        },
+        "B": {
+          "planned": 4,
+          "attempts": 4,
+          "valid": 4,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 4691,
+            "p90": 4961,
+            "p95": 4961
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "question-resolution": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "paragraph": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "factual": {
+              "attempts": 4,
+              "valid": 4
+            }
+          },
+          "factualComplete": 4,
+          "totals": {
+            "D0": 0,
+            "D1": 4,
+            "D2": 4,
+            "D3": 0,
+            "F0": 22,
+            "F1": 2,
+            "F2": 0,
+            "U": 0
+          },
+          "mean": {
+            "opening": 3.5,
+            "development": 3,
+            "readability": 4.5,
+            "focus": 5,
+            "ending": 3.25,
+            "voice": 4,
+            "weighted": 3.8249999999999997,
+            "accepted": 0.75,
+            "words": 83,
+            "resolution": 5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0,
+            "supportedDevelopments": 3.75,
+            "unrelatedDetails": 0,
+            "unsupportedExplanations": 0,
+            "D0": 0,
+            "D1": 1,
+            "D2": 1,
+            "D3": 0,
+            "D2Share": 0.5,
+            "D2Per100": 1.1771222822323777,
+            "repetitionCount": 0,
+            "distinctPropositions": 7.75,
+            "developed": 1,
+            "mentioned": 2.75,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 1.5,
+            "F0": 5.5,
+            "F1": 0.5,
+            "F2": 0,
+            "U": 0
+          }
+        }
+      },
+      {
+        "subject": "cylinder-recording",
+        "richness": "rich",
+        "differences": {
+          "opening": 0.25,
+          "development": -0.5,
+          "readability": 0.25,
+          "focus": 0.25,
+          "ending": -0.25,
+          "voice": 0,
+          "weighted": -0.012500000000000622,
+          "accepted": 0.25,
+          "words": 4.75,
+          "resolution": 0,
+          "clearlyResolves": 0,
+          "genericOpening": 0,
+          "redundantEnding": 0,
+          "supportedDevelopments": 0.5,
+          "unrelatedDetails": 0,
+          "unsupportedExplanations": 0,
+          "D0": 0.5,
+          "D1": -0.25,
+          "D2": 0,
+          "D3": 0,
+          "D2Share": 0,
+          "D2Per100": -0.12736542797737505,
+          "repetitionCount": 0.5,
+          "distinctPropositions": 0.75,
+          "developed": 0,
+          "mentioned": -1,
+          "unsupportedRelationships": 0,
+          "explanatorySteps": 0.25,
+          "F0": 0.41666666666666696,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "repetitionSd": {
+          "A": {
+            "weighted": 0.1931105037709414,
+            "development": 0.5,
+            "resolution": 0,
+            "words": 1.5
+          },
+          "B": {
+            "weighted": 0.4999999999999998,
+            "development": 0.5,
+            "resolution": 0,
+            "words": 0.816496580927726
+          }
+        },
+        "A": {
+          "planned": 4,
+          "attempts": 4,
+          "valid": 4,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 3592,
+            "p90": 3671,
+            "p95": 3671
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "question-resolution": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "paragraph": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "factual": {
+              "attempts": 4,
+              "valid": 3
+            }
+          },
+          "factualComplete": 3,
+          "totals": {
+            "D0": 0,
+            "D1": 1,
+            "D2": 6,
+            "D3": 0,
+            "F0": 22,
+            "F1": 0,
+            "F2": 0,
+            "U": 0
+          },
+          "mean": {
+            "opening": 3,
+            "development": 2.75,
+            "readability": 4,
+            "focus": 4,
+            "ending": 2.5,
+            "voice": 3.25,
+            "weighted": 3.2625000000000006,
+            "accepted": 0,
+            "words": 77.25,
+            "resolution": 5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0,
+            "supportedDevelopments": 5.25,
+            "unrelatedDetails": 0,
+            "unsupportedExplanations": 0,
+            "D0": 0,
+            "D1": 0.25,
+            "D2": 1.5,
+            "D3": 0,
+            "D2Share": 0.75,
+            "D2Per100": 1.9568151147098516,
+            "repetitionCount": 0,
+            "distinctPropositions": 6.75,
+            "developed": 2.75,
+            "mentioned": 1.5,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 2.25,
+            "F0": 7.333333333333333,
+            "F1": 0,
+            "F2": 0,
+            "U": 0
+          }
+        },
+        "B": {
+          "planned": 4,
+          "attempts": 4,
+          "valid": 4,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 4018,
+            "p90": 4130,
+            "p95": 4130
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "question-resolution": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "paragraph": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "factual": {
+              "attempts": 4,
+              "valid": 4
+            }
+          },
+          "factualComplete": 4,
+          "totals": {
+            "D0": 2,
+            "D1": 0,
+            "D2": 6,
+            "D3": 0,
+            "F0": 31,
+            "F1": 0,
+            "F2": 0,
+            "U": 0
+          },
+          "mean": {
+            "opening": 3.25,
+            "development": 2.25,
+            "readability": 4.25,
+            "focus": 4.25,
+            "ending": 2.25,
+            "voice": 3.25,
+            "weighted": 3.25,
+            "accepted": 0.25,
+            "words": 82,
+            "resolution": 5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0,
+            "supportedDevelopments": 5.75,
+            "unrelatedDetails": 0,
+            "unsupportedExplanations": 0,
+            "D0": 0.5,
+            "D1": 0,
+            "D2": 1.5,
+            "D3": 0,
+            "D2Share": 0.75,
+            "D2Per100": 1.8294496867324765,
+            "repetitionCount": 0.5,
+            "distinctPropositions": 7.5,
+            "developed": 2.75,
+            "mentioned": 0.5,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 2.5,
+            "F0": 7.75,
+            "F1": 0,
+            "F2": 0,
+            "U": 0
+          }
+        }
+      },
+      {
+        "subject": "calendar-1752",
+        "richness": "rich",
+        "differences": {
+          "opening": 0.5,
+          "development": 0,
+          "readability": 0,
+          "focus": 0,
+          "ending": 0,
+          "voice": 0.5,
+          "weighted": 0.14999999999999947,
+          "accepted": 0,
+          "words": 1.25,
+          "resolution": 0,
+          "clearlyResolves": 0,
+          "genericOpening": 0,
+          "redundantEnding": 0,
+          "supportedDevelopments": -0.25,
+          "unrelatedDetails": -0.25,
+          "unsupportedExplanations": 0,
+          "D0": -0.75,
+          "D1": 0.5,
+          "D2": 0,
+          "D3": 0,
+          "D2Share": 0,
+          "D2Per100": 0,
+          "repetitionCount": -0.75,
+          "distinctPropositions": -2.25,
+          "developed": 0,
+          "mentioned": 1.25,
+          "unsupportedRelationships": 0,
+          "explanatorySteps": 0,
+          "F0": 0.5,
+          "F1": 0,
+          "F2": 0,
+          "U": 0.25
+        },
+        "repetitionSd": {
+          "A": {
+            "weighted": 0.32787192621510014,
+            "development": 0.5,
+            "resolution": 0,
+            "words": 2.8722813232690143
+          },
+          "B": {
+            "weighted": 0.41733280085163027,
+            "development": 0.5,
+            "resolution": 0,
+            "words": 4.203173404306164
+          }
+        },
+        "A": {
+          "planned": 4,
+          "attempts": 4,
+          "valid": 4,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 3799,
+            "p90": 4100,
+            "p95": 4100
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "question-resolution": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "paragraph": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "factual": {
+              "attempts": 4,
+              "valid": 4
+            }
+          },
+          "factualComplete": 4,
+          "totals": {
+            "D0": 4,
+            "D1": 4,
+            "D2": 0,
+            "D3": 0,
+            "F0": 20,
+            "F1": 0,
+            "F2": 0,
+            "U": 5
+          },
+          "mean": {
+            "opening": 3,
+            "development": 2.25,
+            "readability": 4.75,
+            "focus": 4.75,
+            "ending": 2.25,
+            "voice": 3.25,
+            "weighted": 3.3750000000000004,
+            "accepted": 0.25,
+            "words": 65.25,
+            "resolution": 5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0,
+            "supportedDevelopments": 3.25,
+            "unrelatedDetails": 0.25,
+            "unsupportedExplanations": 0,
+            "D0": 1,
+            "D1": 1,
+            "D2": 0,
+            "D3": 0,
+            "D2Share": 0,
+            "D2Per100": 0,
+            "repetitionCount": 1,
+            "distinctPropositions": 5.5,
+            "developed": 0,
+            "mentioned": 1,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 0,
+            "F0": 5,
+            "F1": 0,
+            "F2": 0,
+            "U": 1.25
+          }
+        },
+        "B": {
+          "planned": 4,
+          "attempts": 4,
+          "valid": 4,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 3453,
+            "p90": 4032,
+            "p95": 4032
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "question-resolution": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "paragraph": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "factual": {
+              "attempts": 4,
+              "valid": 2
+            }
+          },
+          "factualComplete": 2,
+          "totals": {
+            "D0": 1,
+            "D1": 6,
+            "D2": 0,
+            "D3": 0,
+            "F0": 11,
+            "F1": 0,
+            "F2": 0,
+            "U": 3
+          },
+          "mean": {
+            "opening": 3.5,
+            "development": 2.25,
+            "readability": 4.75,
+            "focus": 4.75,
+            "ending": 2.25,
+            "voice": 3.75,
+            "weighted": 3.525,
+            "accepted": 0.25,
+            "words": 66.5,
+            "resolution": 5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0,
+            "supportedDevelopments": 3,
+            "unrelatedDetails": 0,
+            "unsupportedExplanations": 0,
+            "D0": 0.25,
+            "D1": 1.5,
+            "D2": 0,
+            "D3": 0,
+            "D2Share": 0,
+            "D2Per100": 0,
+            "repetitionCount": 0.25,
+            "distinctPropositions": 3.25,
+            "developed": 0,
+            "mentioned": 2.25,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 0,
+            "F0": 5.5,
+            "F1": 0,
+            "F2": 0,
+            "U": 1.5
+          }
+        }
+      },
+      {
+        "subject": "http-preconditions",
+        "richness": "rich",
+        "differences": {
+          "opening": 0.4166666666666665,
+          "development": 0.5,
+          "readability": 0,
+          "focus": 0,
+          "ending": 0.25,
+          "voice": 0,
+          "weighted": 0.23333333333333295,
+          "accepted": 0.5,
+          "words": 9,
+          "resolution": 0,
+          "clearlyResolves": 0,
+          "genericOpening": 0,
+          "redundantEnding": 0,
+          "supportedDevelopments": 0,
+          "unrelatedDetails": 0,
+          "unsupportedExplanations": 0,
+          "D0": 0.25,
+          "D1": 0,
+          "D2": -0.5,
+          "D3": 0,
+          "D2Share": -0.25,
+          "D2Per100": -0.6329113924050633,
+          "repetitionCount": 0.25,
+          "distinctPropositions": -1.25,
+          "developed": -0.5,
+          "mentioned": -0.75,
+          "unsupportedRelationships": 0,
+          "explanatorySteps": 0.25,
+          "F0": 1.5,
+          "F1": -0.5,
+          "F2": 0,
+          "U": -1.3333333333333335
+        },
+        "repetitionSd": {
+          "A": {
+            "weighted": 0.12247448713915896,
+            "development": 0.5773502691896257,
+            "resolution": 0,
+            "words": 2.217355782608345
+          },
+          "B": {
+            "weighted": 0.11547005383792475,
+            "development": 0,
+            "resolution": 0,
+            "words": 5.909032633745278
+          }
+        },
+        "A": {
+          "planned": 4,
+          "attempts": 4,
+          "valid": 4,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 3237,
+            "p90": 3540,
+            "p95": 3540
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "question-resolution": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "paragraph": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "factual": {
+              "attempts": 4,
+              "valid": 4
+            }
+          },
+          "factualComplete": 4,
+          "totals": {
+            "D0": 2,
+            "D1": 4,
+            "D2": 2,
+            "D3": 0,
+            "F0": 10,
+            "F1": 2,
+            "F2": 0,
+            "U": 16
+          },
+          "mean": {
+            "opening": 3.25,
+            "development": 2.5,
+            "readability": 5,
+            "focus": 5,
+            "ending": 2.75,
+            "voice": 4,
+            "weighted": 3.7,
+            "accepted": 0.5,
+            "words": 80.25,
+            "resolution": 5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0,
+            "supportedDevelopments": 4,
+            "unrelatedDetails": 0,
+            "unsupportedExplanations": 0,
+            "D0": 0.5,
+            "D1": 1,
+            "D2": 0.5,
+            "D3": 0,
+            "D2Share": 0.25,
+            "D2Per100": 0.6329113924050633,
+            "repetitionCount": 0.5,
+            "distinctPropositions": 3.25,
+            "developed": 0.5,
+            "mentioned": 1.75,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 0.5,
+            "F0": 2.5,
+            "F1": 0.5,
+            "F2": 0,
+            "U": 4
+          }
+        },
+        "B": {
+          "planned": 4,
+          "attempts": 4,
+          "valid": 4,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 2978,
+            "p90": 4188,
+            "p95": 4188
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 4,
+              "valid": 3
+            },
+            "question-resolution": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "paragraph": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "factual": {
+              "attempts": 4,
+              "valid": 3
+            }
+          },
+          "factualComplete": 3,
+          "totals": {
+            "D0": 3,
+            "D1": 4,
+            "D2": 0,
+            "D3": 0,
+            "F0": 12,
+            "F1": 0,
+            "F2": 0,
+            "U": 8
+          },
+          "mean": {
+            "opening": 3.6666666666666665,
+            "development": 3,
+            "readability": 5,
+            "focus": 5,
+            "ending": 3,
+            "voice": 4,
+            "weighted": 3.933333333333333,
+            "accepted": 1,
+            "words": 89.25,
+            "resolution": 5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0,
+            "supportedDevelopments": 4,
+            "unrelatedDetails": 0,
+            "unsupportedExplanations": 0,
+            "D0": 0.75,
+            "D1": 1,
+            "D2": 0,
+            "D3": 0,
+            "D2Share": 0,
+            "D2Per100": 0,
+            "repetitionCount": 0.75,
+            "distinctPropositions": 2,
+            "developed": 0,
+            "mentioned": 1,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 0.75,
+            "F0": 4,
+            "F1": 0,
+            "F2": 0,
+            "U": 2.6666666666666665
+          }
+        }
+      },
+      {
+        "subject": "kilogram-realization",
+        "richness": "constrained",
+        "differences": {
+          "opening": 0,
+          "development": 0,
+          "readability": 0.25,
+          "focus": -0.08333333333333304,
+          "ending": -0.08333333333333348,
+          "voice": 0.5,
+          "weighted": 0.07916666666666661,
+          "accepted": 0,
+          "words": 3.25,
+          "resolution": 0.5,
+          "clearlyResolves": 0,
+          "genericOpening": 0,
+          "redundantEnding": 0,
+          "supportedDevelopments": 0.25,
+          "unrelatedDetails": 0,
+          "unsupportedExplanations": 0,
+          "D0": -1.25,
+          "D1": 0.75,
+          "D2": 0.5,
+          "D3": 0,
+          "D2Share": 0.25,
+          "D2Per100": 0.5998016456470072,
+          "repetitionCount": -1.25,
+          "distinctPropositions": 0.75,
+          "developed": 0.5,
+          "mentioned": 0.75,
+          "unsupportedRelationships": 0,
+          "explanatorySteps": 0.5,
+          "F0": 0.41666666666666696,
+          "F1": -0.25,
+          "F2": 0,
+          "U": 0
+        },
+        "repetitionSd": {
+          "A": {
+            "weighted": 0.24958298553119881,
+            "development": 0,
+            "resolution": 0.5773502691896257,
+            "words": 5.916079783099616
+          },
+          "B": {
+            "weighted": 0.14433756729740643,
+            "development": 0,
+            "resolution": 0,
+            "words": 12.945398152754258
+          }
+        },
+        "A": {
+          "planned": 4,
+          "attempts": 4,
+          "valid": 4,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 3021,
+            "p90": 3269,
+            "p95": 3269
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "question-resolution": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "paragraph": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "factual": {
+              "attempts": 4,
+              "valid": 4
+            }
+          },
+          "factualComplete": 4,
+          "totals": {
+            "D0": 5,
+            "D1": 0,
+            "D2": 3,
+            "D3": 0,
+            "F0": 17,
+            "F1": 1,
+            "F2": 0,
+            "U": 0
+          },
+          "mean": {
+            "opening": 3,
+            "development": 2,
+            "readability": 4.75,
+            "focus": 4.75,
+            "ending": 2.75,
+            "voice": 3.5,
+            "weighted": 3.3875,
+            "accepted": 0,
+            "words": 64.5,
+            "resolution": 4.5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0.75,
+            "supportedDevelopments": 2,
+            "unrelatedDetails": 0,
+            "unsupportedExplanations": 0,
+            "D0": 1.25,
+            "D1": 0,
+            "D2": 0.75,
+            "D3": 0,
+            "D2Share": 0.375,
+            "D2Per100": 1.1986910148674854,
+            "repetitionCount": 1.25,
+            "distinctPropositions": 1.5,
+            "developed": 0.75,
+            "mentioned": 0,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 0.75,
+            "F0": 4.25,
+            "F1": 0.25,
+            "F2": 0,
+            "U": 0
+          }
+        },
+        "B": {
+          "planned": 4,
+          "attempts": 4,
+          "valid": 4,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 3471,
+            "p90": 3820,
+            "p95": 3820
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 4,
+              "valid": 3
+            },
+            "question-resolution": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "paragraph": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "factual": {
+              "attempts": 4,
+              "valid": 3
+            }
+          },
+          "factualComplete": 3,
+          "totals": {
+            "D0": 0,
+            "D1": 3,
+            "D2": 5,
+            "D3": 0,
+            "F0": 14,
+            "F1": 0,
+            "F2": 0,
+            "U": 0
+          },
+          "mean": {
+            "opening": 3,
+            "development": 2,
+            "readability": 5,
+            "focus": 4.666666666666667,
+            "ending": 2.6666666666666665,
+            "voice": 4,
+            "weighted": 3.466666666666667,
+            "accepted": 0,
+            "words": 67.75,
+            "resolution": 5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0.75,
+            "supportedDevelopments": 2.25,
+            "unrelatedDetails": 0,
+            "unsupportedExplanations": 0,
+            "D0": 0,
+            "D1": 0.75,
+            "D2": 1.25,
+            "D3": 0,
+            "D2Share": 0.625,
+            "D2Per100": 1.7984926605144926,
+            "repetitionCount": 0,
+            "distinctPropositions": 2.25,
+            "developed": 1.25,
+            "mentioned": 0.75,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 1.25,
+            "F0": 4.666666666666667,
+            "F1": 0,
+            "F2": 0,
+            "U": 0
+          }
+        }
+      },
+      {
+        "subject": "leap-second",
+        "richness": "constrained",
+        "differences": {
+          "opening": 0.25,
+          "development": 0.25,
+          "readability": 0,
+          "focus": 0,
+          "ending": 0.25,
+          "voice": 0,
+          "weighted": 0.13749999999999973,
+          "accepted": 0.25,
+          "words": 1.75,
+          "resolution": 0,
+          "clearlyResolves": 0,
+          "genericOpening": 0,
+          "redundantEnding": 0,
+          "supportedDevelopments": 0,
+          "unrelatedDetails": 0,
+          "unsupportedExplanations": 0,
+          "D0": -0.5,
+          "D1": 0.25,
+          "D2": 0.25,
+          "D3": 0,
+          "D2Share": 0.25,
+          "D2Per100": 0.44642857142857145,
+          "repetitionCount": -0.25,
+          "distinctPropositions": -0.75,
+          "developed": 0.25,
+          "mentioned": -1.5,
+          "unsupportedRelationships": 0,
+          "explanatorySteps": 0.5,
+          "F0": 0.25,
+          "F1": 0.25,
+          "F2": 0,
+          "U": -0.33333333333333326
+        },
+        "repetitionSd": {
+          "A": {
+            "weighted": 0.2749999999999997,
+            "development": 0.5,
+            "resolution": 0,
+            "words": 2.3804761428476167
+          },
+          "B": {
+            "weighted": 0,
+            "development": 0,
+            "resolution": 0,
+            "words": 2.217355782608345
+          }
+        },
+        "A": {
+          "planned": 4,
+          "attempts": 4,
+          "valid": 4,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 3405,
+            "p90": 3512,
+            "p95": 3512
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "question-resolution": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "paragraph": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "factual": {
+              "attempts": 4,
+              "valid": 3
+            }
+          },
+          "factualComplete": 3,
+          "totals": {
+            "D0": 2,
+            "D1": 3,
+            "D2": 0,
+            "D3": 0,
+            "F0": 12,
+            "F1": 0,
+            "F2": 0,
+            "U": 4
+          },
+          "mean": {
+            "opening": 3.75,
+            "development": 2.75,
+            "readability": 5,
+            "focus": 5,
+            "ending": 2.75,
+            "voice": 4,
+            "weighted": 3.8625,
+            "accepted": 0.75,
+            "words": 56.5,
+            "resolution": 5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0,
+            "supportedDevelopments": 4,
+            "unrelatedDetails": 0,
+            "unsupportedExplanations": 0,
+            "D0": 0.5,
+            "D1": 0.75,
+            "D2": 0,
+            "D3": 0,
+            "D2Share": 0,
+            "D2Per100": 0,
+            "repetitionCount": 0.5,
+            "distinctPropositions": 4,
+            "developed": 0,
+            "mentioned": 4,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 0,
+            "F0": 4,
+            "F1": 0,
+            "F2": 0,
+            "U": 1.3333333333333333
+          }
+        },
+        "B": {
+          "planned": 4,
+          "attempts": 4,
+          "valid": 4,
+          "contractFailures": 0,
+          "cliFailures": 0,
+          "latencyMs": {
+            "median": 3313,
+            "p90": 3653,
+            "p95": 3653
+          },
+          "reviews": {
+            "editorial": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "question-resolution": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "paragraph": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "factual": {
+              "attempts": 4,
+              "valid": 4
+            }
+          },
+          "factualComplete": 3,
+          "totals": {
+            "D0": 0,
+            "D1": 4,
+            "D2": 1,
+            "D3": 0,
+            "F0": 17,
+            "F1": 1,
+            "F2": 0,
+            "U": 4
+          },
+          "mean": {
+            "opening": 4,
+            "development": 3,
+            "readability": 5,
+            "focus": 5,
+            "ending": 3,
+            "voice": 4,
+            "weighted": 3.9999999999999996,
+            "accepted": 1,
+            "words": 58.25,
+            "resolution": 5,
+            "clearlyResolves": 1,
+            "genericOpening": 0,
+            "redundantEnding": 0,
+            "supportedDevelopments": 4,
+            "unrelatedDetails": 0,
+            "unsupportedExplanations": 0,
+            "D0": 0,
+            "D1": 1,
+            "D2": 0.25,
+            "D3": 0,
+            "D2Share": 0.25,
+            "D2Per100": 0.44642857142857145,
+            "repetitionCount": 0.25,
+            "distinctPropositions": 3.25,
+            "developed": 0.25,
+            "mentioned": 2.5,
+            "unsupportedRelationships": 0,
+            "explanatorySteps": 0.5,
+            "F0": 4.25,
+            "F1": 0.25,
+            "F2": 0,
+            "U": 1
+          }
+        }
+      }
+    ]
+  },
+  "rich": {
+    "A": {
+      "planned": 16,
+      "attempts": 16,
+      "valid": 16,
+      "contractFailures": 0,
+      "cliFailures": 0,
+      "latencyMs": {
+        "median": 3670,
+        "p90": 4471,
+        "p95": 4549
+      },
+      "reviews": {
+        "editorial": {
+          "attempts": 16,
+          "valid": 16
+        },
+        "question-resolution": {
+          "attempts": 16,
+          "valid": 16
+        },
+        "paragraph": {
+          "attempts": 16,
+          "valid": 16
+        },
+        "factual": {
+          "attempts": 16,
+          "valid": 15
+        }
+      },
+      "factualComplete": 15,
+      "totals": {
+        "D0": 7,
+        "D1": 9,
+        "D2": 14,
+        "D3": 0,
+        "F0": 80,
+        "F1": 2,
+        "F2": 1,
+        "U": 21
+      },
+      "mean": {
+        "opening": 3.125,
+        "development": 2.6875,
+        "readability": 4.625,
+        "focus": 4.625,
+        "ending": 2.75,
+        "voice": 3.625,
+        "weighted": 3.553124999999999,
+        "accepted": 0.375,
+        "words": 75.375,
+        "resolution": 5,
+        "clearlyResolves": 1,
+        "genericOpening": 0,
+        "redundantEnding": 0,
+        "supportedDevelopments": 4.0625,
+        "unrelatedDetails": 0.0625,
+        "unsupportedExplanations": 0,
+        "D0": 0.4375,
+        "D1": 0.5625,
+        "D2": 0.875,
+        "D3": 0,
+        "D2Share": 0.4375,
+        "D2Per100": 1.1227402687540373,
+        "repetitionCount": 0.4375,
+        "distinctPropositions": 5.9375,
+        "developed": 1.1875,
+        "mentioned": 1.5,
+        "unsupportedRelationships": 0,
+        "explanatorySteps": 1.25,
+        "F0": 5.333333333333333,
+        "F1": 0.13333333333333333,
+        "F2": 0.06666666666666667,
+        "U": 1.4
+      }
+    },
+    "B": {
+      "planned": 16,
+      "attempts": 16,
+      "valid": 16,
+      "contractFailures": 0,
+      "cliFailures": 0,
+      "latencyMs": {
+        "median": 4018,
+        "p90": 4944,
+        "p95": 4961
+      },
+      "reviews": {
+        "editorial": {
+          "attempts": 16,
+          "valid": 15
+        },
+        "question-resolution": {
+          "attempts": 16,
+          "valid": 16
+        },
+        "paragraph": {
+          "attempts": 16,
+          "valid": 16
+        },
+        "factual": {
+          "attempts": 16,
+          "valid": 13
+        }
+      },
+      "factualComplete": 13,
+      "totals": {
+        "D0": 6,
+        "D1": 14,
+        "D2": 10,
+        "D3": 0,
+        "F0": 76,
+        "F1": 2,
+        "F2": 0,
+        "U": 11
+      },
+      "mean": {
+        "opening": 3.466666666666667,
+        "development": 2.6,
+        "readability": 4.6,
+        "focus": 4.733333333333333,
+        "ending": 2.6666666666666665,
+        "voice": 3.7333333333333334,
+        "weighted": 3.613333333333333,
+        "accepted": 0.5333333333333333,
+        "words": 80.1875,
+        "resolution": 5,
+        "clearlyResolves": 1,
+        "genericOpening": 0,
+        "redundantEnding": 0,
+        "supportedDevelopments": 4.125,
+        "unrelatedDetails": 0,
+        "unsupportedExplanations": 0,
+        "D0": 0.375,
+        "D1": 0.875,
+        "D2": 0.625,
+        "D3": 0,
+        "D2Share": 0.3125,
+        "D2Per100": 0.7516429922412136,
+        "repetitionCount": 0.375,
+        "distinctPropositions": 5.125,
+        "developed": 0.9375,
+        "mentioned": 1.625,
+        "unsupportedRelationships": 0,
+        "explanatorySteps": 1.1875,
+        "F0": 5.846153846153846,
+        "F1": 0.15384615384615385,
+        "F2": 0,
+        "U": 0.8461538461538461
+      }
+    },
+    "differences": {
+      "opening": {
+        "mean": 0.35416666666666663,
+        "subjects": 4,
+        "ci95": [
+          0.25,
+          0.45833333333333326
+        ]
+      },
+      "development": {
+        "mean": -0.0625,
+        "subjects": 4,
+        "ci95": [
+          -0.375,
+          0.3125
+        ]
+      },
+      "readability": {
+        "mean": 0,
+        "subjects": 4,
+        "ci95": [
+          -0.1875,
+          0.1875
+        ]
+      },
+      "focus": {
+        "mean": 0.125,
+        "subjects": 4,
+        "ci95": [
+          0,
+          0.25
+        ]
+      },
+      "ending": {
+        "mean": -0.0625,
+        "subjects": 4,
+        "ci95": [
+          -0.25,
+          0.125
+        ]
+      },
+      "voice": {
+        "mean": 0.125,
+        "subjects": 4,
+        "ci95": [
+          0,
+          0.375
+        ]
+      },
+      "weighted": {
+        "mean": 0.08020833333333277,
+        "subjects": 4,
+        "ci95": [
+          -0.031250000000000666,
+          0.1916666666666662
+        ]
+      },
+      "accepted": {
+        "mean": 0.1875,
+        "subjects": 4,
+        "ci95": [
+          0,
+          0.375
+        ]
+      },
+      "words": {
+        "mean": 4.8125,
+        "subjects": 4,
+        "ci95": [
+          2.125,
+          7.8125
+        ]
+      },
+      "resolution": {
+        "mean": 0,
+        "subjects": 4,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "clearlyResolves": {
+        "mean": 0,
+        "subjects": 4,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "genericOpening": {
+        "mean": 0,
+        "subjects": 4,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "redundantEnding": {
+        "mean": 0,
+        "subjects": 4,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "supportedDevelopments": {
+        "mean": 0.0625,
+        "subjects": 4,
+        "ci95": [
+          -0.1875,
+          0.375
+        ]
+      },
+      "unrelatedDetails": {
+        "mean": -0.0625,
+        "subjects": 4,
+        "ci95": [
+          -0.1875,
+          0
+        ]
+      },
+      "unsupportedExplanations": {
+        "mean": 0,
+        "subjects": 4,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "D0": {
+        "mean": -0.0625,
+        "subjects": 4,
+        "ci95": [
+          -0.5,
+          0.375
+        ]
+      },
+      "D1": {
+        "mean": 0.3125,
+        "subjects": 4,
+        "ci95": [
+          -0.125,
+          0.75
+        ]
+      },
+      "D2": {
+        "mean": -0.25,
+        "subjects": 4,
+        "ci95": [
+          -0.5,
+          0
+        ]
+      },
+      "D3": {
+        "mean": 0,
+        "subjects": 4,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "D2Share": {
+        "mean": -0.125,
+        "subjects": 4,
+        "ci95": [
+          -0.25,
+          0
+        ]
+      },
+      "D2Per100": {
+        "mean": -0.3710972765128238,
+        "subjects": 4,
+        "ci95": [
+          -0.6785118390369601,
+          -0.06368271398868752
+        ]
+      },
+      "repetitionCount": {
+        "mean": -0.0625,
+        "subjects": 4,
+        "ci95": [
+          -0.5,
+          0.375
+        ]
+      },
+      "distinctPropositions": {
+        "mean": -0.8125,
+        "subjects": 4,
+        "ci95": [
+          -1.8125,
+          0.25
+        ]
+      },
+      "developed": {
+        "mean": -0.25,
+        "subjects": 4,
+        "ci95": [
+          -0.5,
+          0
+        ]
+      },
+      "mentioned": {
+        "mean": 0.125,
+        "subjects": 4,
+        "ci95": [
+          -0.875,
+          1.125
+        ]
+      },
+      "unsupportedRelationships": {
+        "mean": 0,
+        "subjects": 4,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "explanatorySteps": {
+        "mean": -0.0625,
+        "subjects": 4,
+        "ci95": [
+          -0.5,
+          0.25
+        ]
+      },
+      "F0": {
+        "mean": 0.22916666666666674,
+        "subjects": 4,
+        "ci95": [
+          -1,
+          1.2291666666666667
+        ]
+      },
+      "F1": {
+        "mean": 0,
+        "subjects": 4,
+        "ci95": [
+          -0.375,
+          0.375
+        ]
+      },
+      "F2": {
+        "mean": -0.0625,
+        "subjects": 4,
+        "ci95": [
+          -0.1875,
+          0
+        ]
+      },
+      "U": {
+        "mean": -0.27083333333333337,
+        "subjects": 4,
+        "ci95": [
+          -1,
+          0.1875
+        ]
+      }
+    },
+    "positiveEditorialSubjects": 2,
+    "lengthAdjustedEditorialDelta": 0.055320959364497005,
+    "withinSubjectLengthSlope": 0.005171402383134705
+  },
+  "constrained": {
+    "A": {
+      "planned": 8,
+      "attempts": 8,
+      "valid": 8,
+      "contractFailures": 0,
+      "cliFailures": 0,
+      "latencyMs": {
+        "median": 3260,
+        "p90": 3512,
+        "p95": 3512
+      },
+      "reviews": {
+        "editorial": {
+          "attempts": 8,
+          "valid": 8
+        },
+        "question-resolution": {
+          "attempts": 8,
+          "valid": 8
+        },
+        "paragraph": {
+          "attempts": 8,
+          "valid": 8
+        },
+        "factual": {
+          "attempts": 8,
+          "valid": 7
+        }
+      },
+      "factualComplete": 7,
+      "totals": {
+        "D0": 7,
+        "D1": 3,
+        "D2": 3,
+        "D3": 0,
+        "F0": 29,
+        "F1": 1,
+        "F2": 0,
+        "U": 4
+      },
+      "mean": {
+        "opening": 3.375,
+        "development": 2.375,
+        "readability": 4.875,
+        "focus": 4.875,
+        "ending": 2.75,
+        "voice": 3.75,
+        "weighted": 3.625,
+        "accepted": 0.375,
+        "words": 60.5,
+        "resolution": 4.75,
+        "clearlyResolves": 1,
+        "genericOpening": 0,
+        "redundantEnding": 0.375,
+        "supportedDevelopments": 3,
+        "unrelatedDetails": 0,
+        "unsupportedExplanations": 0,
+        "D0": 0.875,
+        "D1": 0.375,
+        "D2": 0.375,
+        "D3": 0,
+        "D2Share": 0.1875,
+        "D2Per100": 0.5993455074337427,
+        "repetitionCount": 0.875,
+        "distinctPropositions": 2.75,
+        "developed": 0.375,
+        "mentioned": 2,
+        "unsupportedRelationships": 0,
+        "explanatorySteps": 0.375,
+        "F0": 4.142857142857143,
+        "F1": 0.14285714285714285,
+        "F2": 0,
+        "U": 0.5714285714285714
+      }
+    },
+    "B": {
+      "planned": 8,
+      "attempts": 8,
+      "valid": 8,
+      "contractFailures": 0,
+      "cliFailures": 0,
+      "latencyMs": {
+        "median": 3471,
+        "p90": 3820,
+        "p95": 3820
+      },
+      "reviews": {
+        "editorial": {
+          "attempts": 8,
+          "valid": 7
+        },
+        "question-resolution": {
+          "attempts": 8,
+          "valid": 8
+        },
+        "paragraph": {
+          "attempts": 8,
+          "valid": 8
+        },
+        "factual": {
+          "attempts": 8,
+          "valid": 7
+        }
+      },
+      "factualComplete": 6,
+      "totals": {
+        "D0": 0,
+        "D1": 7,
+        "D2": 6,
+        "D3": 0,
+        "F0": 31,
+        "F1": 1,
+        "F2": 0,
+        "U": 4
+      },
+      "mean": {
+        "opening": 3.5714285714285716,
+        "development": 2.5714285714285716,
+        "readability": 5,
+        "focus": 4.857142857142857,
+        "ending": 2.857142857142857,
+        "voice": 4,
+        "weighted": 3.7714285714285714,
+        "accepted": 0.5714285714285714,
+        "words": 63,
+        "resolution": 5,
+        "clearlyResolves": 1,
+        "genericOpening": 0,
+        "redundantEnding": 0.375,
+        "supportedDevelopments": 3.125,
+        "unrelatedDetails": 0,
+        "unsupportedExplanations": 0,
+        "D0": 0,
+        "D1": 0.875,
+        "D2": 0.75,
+        "D3": 0,
+        "D2Share": 0.4375,
+        "D2Per100": 1.122460615971532,
+        "repetitionCount": 0.125,
+        "distinctPropositions": 2.75,
+        "developed": 0.75,
+        "mentioned": 1.625,
+        "unsupportedRelationships": 0,
+        "explanatorySteps": 0.875,
+        "F0": 4.428571428571429,
+        "F1": 0.14285714285714285,
+        "F2": 0,
+        "U": 0.5714285714285714
+      }
+    },
+    "differences": {
+      "opening": {
+        "mean": 0.125,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0.25
+        ]
+      },
+      "development": {
+        "mean": 0.125,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0.25
+        ]
+      },
+      "readability": {
+        "mean": 0.125,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0.25
+        ]
+      },
+      "focus": {
+        "mean": -0.04166666666666652,
+        "subjects": 2,
+        "ci95": [
+          -0.08333333333333304,
+          0
+        ]
+      },
+      "ending": {
+        "mean": 0.08333333333333326,
+        "subjects": 2,
+        "ci95": [
+          -0.08333333333333348,
+          0.25
+        ]
+      },
+      "voice": {
+        "mean": 0.25,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0.5
+        ]
+      },
+      "weighted": {
+        "mean": 0.10833333333333317,
+        "subjects": 2,
+        "ci95": [
+          0.07916666666666661,
+          0.13749999999999973
+        ]
+      },
+      "accepted": {
+        "mean": 0.125,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0.25
+        ]
+      },
+      "words": {
+        "mean": 2.5,
+        "subjects": 2,
+        "ci95": [
+          1.75,
+          3.25
+        ]
+      },
+      "resolution": {
+        "mean": 0.25,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0.5
+        ]
+      },
+      "clearlyResolves": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "genericOpening": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "redundantEnding": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "supportedDevelopments": {
+        "mean": 0.125,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0.25
+        ]
+      },
+      "unrelatedDetails": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "unsupportedExplanations": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "D0": {
+        "mean": -0.875,
+        "subjects": 2,
+        "ci95": [
+          -1.25,
+          -0.5
+        ]
+      },
+      "D1": {
+        "mean": 0.5,
+        "subjects": 2,
+        "ci95": [
+          0.25,
+          0.75
+        ]
+      },
+      "D2": {
+        "mean": 0.375,
+        "subjects": 2,
+        "ci95": [
+          0.25,
+          0.5
+        ]
+      },
+      "D3": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "D2Share": {
+        "mean": 0.25,
+        "subjects": 2,
+        "ci95": [
+          0.25,
+          0.25
+        ]
+      },
+      "D2Per100": {
+        "mean": 0.5231151085377893,
+        "subjects": 2,
+        "ci95": [
+          0.44642857142857145,
+          0.5998016456470072
+        ]
+      },
+      "repetitionCount": {
+        "mean": -0.75,
+        "subjects": 2,
+        "ci95": [
+          -1.25,
+          -0.25
+        ]
+      },
+      "distinctPropositions": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          -0.75,
+          0.75
+        ]
+      },
+      "developed": {
+        "mean": 0.375,
+        "subjects": 2,
+        "ci95": [
+          0.25,
+          0.5
+        ]
+      },
+      "mentioned": {
+        "mean": -0.375,
+        "subjects": 2,
+        "ci95": [
+          -1.5,
+          0.75
+        ]
+      },
+      "unsupportedRelationships": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "explanatorySteps": {
+        "mean": 0.5,
+        "subjects": 2,
+        "ci95": [
+          0.5,
+          0.5
+        ]
+      },
+      "F0": {
+        "mean": 0.3333333333333335,
+        "subjects": 2,
+        "ci95": [
+          0.25,
+          0.41666666666666696
+        ]
+      },
+      "F1": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          -0.25,
+          0.25
+        ]
+      },
+      "F2": {
+        "mean": 0,
+        "subjects": 2,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "U": {
+        "mean": -0.16666666666666663,
+        "subjects": 2,
+        "ci95": [
+          -0.33333333333333326,
+          0
+        ]
+      }
+    },
+    "positiveEditorialSubjects": 2,
+    "lengthAdjustedEditorialDelta": 0.12996496455074605,
+    "withinSubjectLengthSlope": -0.008652652486965156
+  }
+}

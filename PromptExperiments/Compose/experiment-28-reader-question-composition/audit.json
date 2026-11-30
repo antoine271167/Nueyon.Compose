@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "generation": 56,
+    "reviews": 224,
+    "validReviews": 216
+  },
+  "deliveryDefects": [
+    {
+      "phase": "holdout",
+      "condition": "A",
+      "id": "hubble-optics-r3",
+      "blindId": "f7b28e80-d374-4d08-82bb-551762a50c28"
+    },
+    {
+      "phase": "holdout",
+      "condition": "A",
+      "id": "cylinder-recording-r2",
+      "blindId": "0051ac92-b512-42e5-adff-fc718db3e3ad"
+    },
+    {
+      "phase": "holdout",
+      "condition": "B",
+      "id": "http-preconditions-r3",
+      "blindId": "43de9304-8925-4f64-b8e5-5d98dfb60c11"
+    }
+  ],
+  "sensitivity": [
+    {
+      "condition": "A",
+      "scored": 24,
+      "readable": 22,
+      "cleanOnlyMean": 3.597727272727272,
+      "cleanOnlyAcceptance": 0.4090909090909091,
+      "deliveredAcceptance": 0.375
+    },
+    {
+      "condition": "B",
+      "scored": 22,
+      "readable": 21,
+      "cleanOnlyMean": 3.657142857142856,
+      "cleanOnlyAcceptance": 0.5238095238095238,
+      "deliveredAcceptance": 0.5
+    }
+  ]
+}
