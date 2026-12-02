@@ -1,0 +1,15 @@
+{
+  "severity": "F1",
+  "findings": [
+    {
+      "severity": "F1",
+      "excerpt": "Try the same document with different providers and compare what each returns.",
+      "sourceQuote": null,
+      "narrativeQuote": "they can use the same API with one provider and then another to compare what each returns",
+      "origin": "compose",
+      "kind": "capability",
+      "explanation": "The narrative supports comparing provider outputs through the same API, but neither it nor the provided source evidence specifies that the comparison uses the same document. This added detail is unsupported but nonmaterial."
+    }
+  ],
+  "coverage": "Audited the title and all article claims about preview status, audience, shared flow, provider comparison, capabilities, and results against the authorized narrative and supplied source evidence."
+}

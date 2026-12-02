@@ -1,0 +1,20 @@
+{
+  "id": "document",
+  "phase": "development",
+  "category": ".NET",
+  "url": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/",
+  "title": "A common .NET document extraction interface",
+  "sourceTitle": "Introducing DocumentExtractionClient (preview): Extract documents in .NET - .NET Blog",
+  "published": "2026-11-24T18:05:00+00:00",
+  "audience": ".NET developers building document ingestion",
+  "status": "Preview",
+  "practical": "Extract a document with one provider, then compare what another provider returns through the same API. Use the announcement's C# samples.",
+  "limits": "Providers can differ in capabilities and results. The client and starter providers are in preview.",
+  "evidence": [
+    "Today we’re introducing a preview of DocumentExtractionClient in Microsoft.Extensions.DocumentExtraction, along with a set of starter providers in the .NET AI Community Toolkit. Whichever provider you choose, the flow is the same. You load a document, pick a provider, and extract its contents into a common structure. Providers include a PDF parser that runs in process, a vision model behind any IChatClient, and cloud services like Azure Content Understanding.",
+    "To help you get started, the .NET AI Community Toolkit includes a set of starter providers. Like DocumentExtractionClient, they’re in preview. PdfPig runs in process. The vision language model runs wherever your IChatClient does, locally or hosted. The rest are hosted services.",
+    "Don’t want to install anything? Open the samples repo in GitHub Codespaces. The dev container has .NET 11 and an Ollama sidecar with the models already pulled."
+  ],
+  "supplementarySource": null,
+  "exploration": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/"
+}

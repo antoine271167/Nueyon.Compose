@@ -1,0 +1,6 @@
+{
+  "instruction": "Act as an independent editorial reviewer of developer technology discovery. Score clarity of what is new, developer relevance, genuine curiosity, concrete useful specificity, readability/natural voice, and grounded exploration value. Each uses 1 missing/poor, 2 weak, 3 adequate, 4 strong, 5 exceptional. Reward brevity when effective. Consider only the body, excluding any renderer footer. Return integer clarity,relevance,curiosity,specificity,readability,exploration, boolean prose and rationale.",
+  "payload": {
+    "article": "## Microsoft Foundry’s multi-turn evaluation is generally available\n\nMicrosoft Foundry’s multi-turn evaluation is now generally available, giving developers a way to assess conversational-agent behavior across a whole conversation. Instead of treating each response as a separate unit, it scores the conversation across multiple turns.\n\nThat distinction matters when the behavior being evaluated unfolds over a series of exchanges. Developers assessing an agent’s conversations can now use multi-turn evaluation in Foundry to focus on the conversation as a whole."
+  }
+}

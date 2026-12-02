@@ -1,0 +1,26 @@
+{
+  "instruction": "Compare the format-neutral Narrative to the supplied source packet. Independently rate the source sufficiency before considering the Narrative: S1 substantive Article, S2 focused short Article, S3 concise explainer/update, S4 insufficient standalone material, SU uncertain. Return {sufficiency,centralPreserved:boolean,detailPreserved:boolean,faithful:boolean,limitations:[string],rationale:string}. Check dates, availability, caveats and developer benefit. Rate inherent source evidence rather than length.",
+  "payload": {
+    "source": {
+      "id": "document",
+      "phase": "development",
+      "category": ".NET",
+      "url": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/",
+      "title": "A common .NET document extraction interface",
+      "sourceTitle": "Introducing DocumentExtractionClient (preview): Extract documents in .NET - .NET Blog",
+      "published": "2026-11-24T18:05:00+00:00",
+      "audience": ".NET developers building document ingestion",
+      "status": "Preview",
+      "practical": "Extract a document with one provider, then compare what another provider returns through the same API. Use the announcement's C# samples.",
+      "limits": "Providers can differ in capabilities and results. The client and starter providers are in preview.",
+      "evidence": [
+        "Today we’re introducing a preview of DocumentExtractionClient in Microsoft.Extensions.DocumentExtraction, along with a set of starter providers in the .NET AI Community Toolkit. Whichever provider you choose, the flow is the same. You load a document, pick a provider, and extract its contents into a common structure. Providers include a PDF parser that runs in process, a vision model behind any IChatClient, and cloud services like Azure Content Understanding.",
+        "To help you get started, the .NET AI Community Toolkit includes a set of starter providers. Like DocumentExtractionClient, they’re in preview. PdfPig runs in process. The vision language model runs wherever your IChatClient does, locally or hosted. The rest are hosted services.",
+        "Don’t want to install anything? Open the samples repo in GitHub Codespaces. The dev container has .NET 11 and an Ollama sidecar with the models already pulled."
+      ],
+      "supplementarySource": null,
+      "exploration": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/"
+    },
+    "narrative": "### Selected Story\nThe story is about a preview .NET interface for extracting document contents through different providers using the same basic flow and a common output structure. For .NET developers building document ingestion, the key point is that they can use the same API with one provider and then another to compare what each returns, while the providers themselves may differ.\n\n### Story Progression\n- **Context:** Introduce DocumentExtractionClient and the starter providers as a preview for .NET document extraction.\n- **Development:** Explain the shared flow: load a document, select a provider, and extract its contents into a common structure. Use the announcement’s C# samples to make trying different providers concrete without cataloguing every option.\n- **Endpoint:** Center the takeaway on the common API across providers: developers can compare returned contents through the same flow, without assuming the providers have identical capabilities or results.\n\n### Critical Constraints\n- Keep the preview status clear; both DocumentExtractionClient and the starter providers are in preview.\n- Do not imply that providers produce identical results or have identical capabilities."
+  }
+}

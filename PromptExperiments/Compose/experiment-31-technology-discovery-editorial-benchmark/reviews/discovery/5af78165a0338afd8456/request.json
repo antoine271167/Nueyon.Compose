@@ -1,0 +1,6 @@
+{
+  "instruction": "Act as an independent editorial reviewer of developer technology discovery. Score clarity of what is new, developer relevance, genuine curiosity, concrete useful specificity, readability/natural voice, and grounded exploration value. Each uses 1 missing/poor, 2 weak, 3 adequate, 4 strong, 5 exceptional. Reward brevity when effective. Consider only the body, excluding any renderer footer. Return integer clarity,relevance,curiosity,specificity,readability,exploration, boolean prose and rationale.",
+  "payload": {
+    "article": "Visual Studio’s Change Groups uses GitHub Copilot to organize related changes in large pull requests into focused groups, with a summary and review guidance for each. Rather than opening files one by one to understand the shape of a pull request, reviewers can first see how its changes fit together.\n\nThat overview is useful when a pull request spans features, tests, refactoring, and supporting changes across many files. Change Groups surfaces that structure before reviewers open every file, giving them a way to orient themselves before diving into the details."
+  }
+}

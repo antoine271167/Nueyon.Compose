@@ -1,0 +1,12 @@
+{
+  "selectedIdea": {
+    "title": "Microsoft-maintained Agent Framework builder skills",
+    "description": "Microsoft-maintained Agent Framework builder skills",
+    "audience": ".NET and Python developers building with Microsoft Agent Framework and an Agent Skills-compatible coding agent",
+    "rationale": "A coding agent can use framework-specific guidance when choosing patterns and wiring tools, sessions, workflows or hosting. Start with the announcement's installer instructions for the appropriate language.",
+    "evidence": "We have added installable Microsoft Agent Framework builder skills for .NET and Python. They give coding agents Microsoft-maintained guidance for building and modifying Agent Framework applications, from choosing the right pattern to wiring tools, sessions, workflows, and hosting.\nUse a coding agent that supports the Agent Skills format. With GitHub CLI, install the .NET skill from main:\ngh skill install microsoft/agent-framework agent-framework-builder-dotnet@main\ngh skill install microsoft/agent-framework agent-framework-builder-python@main\nChoose one installer, and check its documentation for supported clients and scope: GitHub CLI or skills CLI. Your application still needs its SDK packages and model credentials."
+  },
+  "synthesis": {
+    "content": "# Selected facts\nMicrosoft-maintained Agent Framework builder skills\nInstallable skills announced November 4\nA coding agent can use framework-specific guidance when choosing patterns and wiring tools, sessions, workflows or hosting. Start with the announcement's installer instructions for the appropriate language.\n\n# Source evidence\nWe have added installable Microsoft Agent Framework builder skills for .NET and Python. They give coding agents Microsoft-maintained guidance for building and modifying Agent Framework applications, from choosing the right pattern to wiring tools, sessions, workflows, and hosting.\nUse a coding agent that supports the Agent Skills format. With GitHub CLI, install the .NET skill from main:\ngh skill install microsoft/agent-framework agent-framework-builder-dotnet@main\ngh skill install microsoft/agent-framework agent-framework-builder-python@main\nChoose one installer, and check its documentation for supported clients and scope: GitHub CLI or skills CLI. Your application still needs its SDK packages and model credentials.\n\n# Unknowns and limits\nThe application still needs SDK packages and model credentials. No measured improvement or delivery guarantee is established."
+  }
+}

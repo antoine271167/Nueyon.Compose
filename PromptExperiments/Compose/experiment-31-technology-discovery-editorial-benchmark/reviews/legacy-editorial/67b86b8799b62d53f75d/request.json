@@ -1,0 +1,6 @@
+{
+  "instruction": "Independently rate the finished Article using integer scores 1–5, where 1 is poor, 3 adequate, 5 excellent. Judge what the reader receives, without rewarding length alone. Score opening (specificity and interest), development (substance and progression), readability (clarity and flow), focus (coherence and selection), ending (closure and impact), voice (naturalness). Return a JSON object with opening, development, readability, focus, ending, voice and concise rationale. Use only the Article.",
+  "payload": {
+    "article": "## Microsoft announces Agent Framework builder skills for .NET and Python\n\nMicrosoft has announced installable builder skills that give coding agents framework-specific guidance for building and modifying Agent Framework applications in .NET and Python. They’re for developers using a coding agent that supports the Agent Skills format.\n\nThe skills can help an agent work with Agent Framework patterns, including choosing patterns and handling application setup. They add guidance; they don’t replace the application’s SDK packages or model credentials.\n\nIf your coding agent supports Agent Skills, explore the builder skill for your language as you work on an Agent Framework application."
+  }
+}

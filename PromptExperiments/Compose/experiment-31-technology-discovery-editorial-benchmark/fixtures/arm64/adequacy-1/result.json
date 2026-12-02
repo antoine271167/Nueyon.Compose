@@ -1,0 +1,11 @@
+{
+  "sufficiency": "S3",
+  "centralPreserved": true,
+  "detailPreserved": false,
+  "faithful": true,
+  "limitations": [
+    "Omits the 2026-11-05 publication date and that Arm64 migration was available in the upgrade agent at announcement.",
+    "Does not explicitly state that agent assistance alone does not establish runtime compatibility, though it says testing helps validate runtime behavior when matching hardware or CI is available."
+  ],
+  "rationale": "The source provides enough evidence for a concise feature explainer: the agent assesses migration blockers, plans changes, and helps update projects, with builds and conditional testing as validation steps. The Narrative preserves the developer benefit and core workflow without overstating compatibility, but leaves out availability and date details."
+}

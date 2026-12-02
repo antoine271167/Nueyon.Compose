@@ -1,0 +1,6 @@
+{
+  "instruction": "As a developer interested in the subject, assess whether this justified reading. Score actionable awareness, clarity of the new capability, practical relevance, useful context, economy (5 for no needless material), and strength of grounded invitation to explore. Fields awareness,clarity,relevance,context,economy,invitation, each integer 1 poor,3 adequate,5 exceptional. Return these and rationale. Ignore any footer.",
+  "payload": {
+    "article": "## A preview Python provider connects agents to Cosmos DB memory\n\nThe preview Python package for Microsoft Agent Framework includes `CosmosMemoryContextProvider`, which connects an agent to Cosmos DB memory. It is designed to retain and distill conversation turns, then recall derived memories across threads and sessions without requiring developers to write orchestration code for that flow.\n\nAn interactive chat walkthrough shows how to configure the provider and the services it requires. It covers authentication with `DefaultAzureCredential` and setup with a Cosmos DB account, a Microsoft Foundry project, and named chat and embedding deployments.\n\nFor developers exploring cross-session memory in an agent, the walkthrough offers a concrete place to examine the provider’s configuration."
+  }
+}

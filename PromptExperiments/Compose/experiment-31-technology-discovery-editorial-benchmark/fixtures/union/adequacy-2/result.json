@@ -1,0 +1,10 @@
+{
+  "sufficiency": "S3",
+  "centralPreserved": true,
+  "detailPreserved": true,
+  "faithful": true,
+  "limitations": [
+    "The source gives no syntax examples or deeper implementation details for union types."
+  ],
+  "rationale": "The source establishes that union types are a C# 15 feature, default for projects targeting released .NET 11, and describes declared cases, conversions, and exhaustiveness checking in switch expressions. The narrative preserves those points and keeps the preview memory-safety work distinct. The supplied evidence is a concise feature update, not a detailed treatment."
+}

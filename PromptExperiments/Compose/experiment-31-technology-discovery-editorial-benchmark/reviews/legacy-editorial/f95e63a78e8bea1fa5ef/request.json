@@ -1,0 +1,6 @@
+{
+  "instruction": "Independently rate the finished Article using integer scores 1–5, where 1 is poor, 3 adequate, 5 excellent. Judge what the reader receives, without rewarding length alone. Score opening (specificity and interest), development (substance and progression), readability (clarity and flow), focus (coherence and selection), ending (closure and impact), voice (naturalness). Return a JSON object with opening, development, readability, focus, ending, voice and concise rationale. Use only the Article.",
+  "payload": {
+    "article": "## A shared .NET flow for document extraction enters preview\n\nDocumentExtractionClient and its starter providers are in preview, offering .NET developers a common way to extract document contents through different providers.\n\nThe flow is straightforward: load a document, select a provider, and extract its contents into a common output structure. For developers building document ingestion, that means they can try one provider and then another through the same API, without changing the basic flow.\n\nThe common interface doesn’t mean providers have identical capabilities or return the same contents. Try the same document with different providers and compare what each returns."
+  }
+}

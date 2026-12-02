@@ -1,0 +1,12 @@
+{
+  "sufficiency": "S3",
+  "centralPreserved": true,
+  "detailPreserved": false,
+  "faithful": true,
+  "limitations": [
+    "The narrative omits the publication date (2026-11-24).",
+    "It omits the Codespaces setup: a dev container with .NET 11 and an Ollama sidecar with models already pulled.",
+    "It leaves out provider examples and distinctions, including in-process PdfPig, IChatClient-based vision models, and hosted services."
+  ],
+  "rationale": "The source provides enough evidence for a concise explainer: a preview common extraction API, a shared load-select-extract flow, and starter providers. The narrative preserves the developer benefit of comparing provider outputs through the same API and clearly retains the preview and provider-difference caveats. Its omissions reduce detail, but it does not make unsupported claims about dates, availability, or provider behavior."
+}

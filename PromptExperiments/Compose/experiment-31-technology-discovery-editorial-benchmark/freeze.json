@@ -1,0 +1,813 @@
+{
+  "sourceCommit": "d06ae64db2019bae108bf0458fb3077357976004",
+  "model": "gpt-6-luna",
+  "reps": {
+    "development": 3,
+    "holdout": 4
+  },
+  "timestamp": "2026-12-02T20:50:34.669Z",
+  "plan": [
+    {
+      "id": "document",
+      "phase": "development",
+      "category": ".NET",
+      "url": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/",
+      "rep": 1,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "226be41e021cb27bb436",
+        "B": "63c24d75ff1c260aa405",
+        "pair": "09c36cd800c088cab96e"
+      }
+    },
+    {
+      "id": "visual-studio",
+      "phase": "development",
+      "category": "developer productivity",
+      "url": "https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/",
+      "rep": 1,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "02ecb0ab5bcd02a674a6",
+        "B": "838f86dab9e4f7ddae56",
+        "pair": "5fed22e456fbd62cc507"
+      }
+    },
+    {
+      "id": "nuget",
+      "phase": "development",
+      "category": "package release engineering",
+      "url": "https://devblogs.microsoft.com/dotnet/nuget-staged-publishing/",
+      "rep": 1,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "ac5b81f32f390d915fbd",
+        "B": "c3394b265c10af0a1eaa",
+        "pair": "b7fe870479dd0d8817e0"
+      }
+    },
+    {
+      "id": "nuget",
+      "phase": "development",
+      "category": "package release engineering",
+      "url": "https://devblogs.microsoft.com/dotnet/nuget-staged-publishing/",
+      "rep": 2,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "69e163dfdbc3ea9a28f0",
+        "B": "9f75b0b76598642e1b95",
+        "pair": "c761e4d6a149438c63bf"
+      }
+    },
+    {
+      "id": "visual-studio",
+      "phase": "development",
+      "category": "developer productivity",
+      "url": "https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/",
+      "rep": 2,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "ef290e0a3f7c2d6ec46f",
+        "B": "5af78165a0338afd8456",
+        "pair": "a80e7a09bf0f19a84caa"
+      }
+    },
+    {
+      "id": "document",
+      "phase": "development",
+      "category": ".NET",
+      "url": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/",
+      "rep": 2,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "439ebf0c1e0b6ebeb3c9",
+        "B": "f95e63a78e8bea1fa5ef",
+        "pair": "c3b6b081b32e3d145671"
+      }
+    },
+    {
+      "id": "document",
+      "phase": "development",
+      "category": ".NET",
+      "url": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/",
+      "rep": 3,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "B",
+      "blind": {
+        "A": "f0bfa2a470937dc6ab7e",
+        "B": "5c0bf7bdd0f3d6530bc9",
+        "pair": "3ae678164136d385e101"
+      }
+    },
+    {
+      "id": "visual-studio",
+      "phase": "development",
+      "category": "developer productivity",
+      "url": "https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/",
+      "rep": 3,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "B",
+      "blind": {
+        "A": "50eed4f0148017de8411",
+        "B": "134f22400d3d3a3ce569",
+        "pair": "d5e87d9ffee35a62c4f7"
+      }
+    },
+    {
+      "id": "nuget",
+      "phase": "development",
+      "category": "package release engineering",
+      "url": "https://devblogs.microsoft.com/dotnet/nuget-staged-publishing/",
+      "rep": 3,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "B",
+      "blind": {
+        "A": "50a8b6cf8ca22cb3a30c",
+        "B": "82504c8611a18363d15a",
+        "pair": "8c9d970513d44eb4db02"
+      }
+    },
+    {
+      "id": "builder-skills",
+      "phase": "holdout",
+      "category": "AI agents",
+      "url": "https://devblogs.microsoft.com/agent-framework/give-your-coding-agent-a-head-start-with-microsoft-agent-framework-skills-for-net-and-python/",
+      "rep": 1,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "b4aaecf15bbac878df07",
+        "B": "66d92a91b189b51eaa22",
+        "pair": "5a1b8093a77fdd4609f7"
+      }
+    },
+    {
+      "id": "cosmos-memory",
+      "phase": "holdout",
+      "category": "AI agents",
+      "url": "https://devblogs.microsoft.com/cosmosdb/native-agent-memory-for-microsoft-agent-framework-powered-by-azure-cosmos-db/",
+      "rep": 1,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "ba160c66e7ed10b42b53",
+        "B": "1ae526e6bdd0d0186237",
+        "pair": "730ae0aae138166e3dbe"
+      }
+    },
+    {
+      "id": "union",
+      "phase": "holdout",
+      "category": "C#",
+      "url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
+      "rep": 1,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "B",
+      "blind": {
+        "A": "d8991d8405cbefac4736",
+        "B": "a87dd90a55ce40a2e0ab",
+        "pair": "b1b7fb24b0fd99732901"
+      }
+    },
+    {
+      "id": "maui",
+      "phase": "holdout",
+      "category": ".NET",
+      "url": "https://devblogs.microsoft.com/dotnet/dotnet-maui-moves-to-coreclr-in-dotnet-11/",
+      "rep": 1,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "0b11db0a84842bea2b32",
+        "B": "4f5ca429f66837b32200",
+        "pair": "e3cc1a9bfa049e30cd0a"
+      }
+    },
+    {
+      "id": "arm64",
+      "phase": "holdout",
+      "category": "developer productivity",
+      "url": "https://devblogs.microsoft.com/dotnet/modernize-dotnet-apps-for-windows-arm64/",
+      "rep": 1,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "9450742fe1f39c150a6e",
+        "B": "4e506242bb88bb3d0ffd",
+        "pair": "5f93e4c255236d1387be"
+      }
+    },
+    {
+      "id": "foundry-eval",
+      "phase": "holdout",
+      "category": "Azure AI",
+      "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+      "rep": 1,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "8870911e01c077fbc81e",
+        "B": "4fc98e8b17f09483ec35",
+        "pair": "b2644cf7e0e7df455ef9"
+      }
+    },
+    {
+      "id": "devops",
+      "phase": "holdout",
+      "category": "developer workflow integration",
+      "url": "https://devblogs.microsoft.com/devops/azure-devops-and-github-start-your-agentic-journey-where-you-are/",
+      "rep": 1,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "B",
+      "blind": {
+        "A": "09c76f0a5885af599320",
+        "B": "2d7fc7f0ede6ddc43122",
+        "pair": "91618a6ce95102a1a966"
+      }
+    },
+    {
+      "id": "devops",
+      "phase": "holdout",
+      "category": "developer workflow integration",
+      "url": "https://devblogs.microsoft.com/devops/azure-devops-and-github-start-your-agentic-journey-where-you-are/",
+      "rep": 2,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "B",
+      "blind": {
+        "A": "e8e9b88fe9063b93db2d",
+        "B": "088aac5c5036e3223fcf",
+        "pair": "8055846a68b6c6ebe320"
+      }
+    },
+    {
+      "id": "foundry-eval",
+      "phase": "holdout",
+      "category": "Azure AI",
+      "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+      "rep": 2,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "B",
+      "blind": {
+        "A": "1600688d650c44c6daa9",
+        "B": "724f63dfb6f989f02ceb",
+        "pair": "e47686cd70991f747bc1"
+      }
+    },
+    {
+      "id": "arm64",
+      "phase": "holdout",
+      "category": "developer productivity",
+      "url": "https://devblogs.microsoft.com/dotnet/modernize-dotnet-apps-for-windows-arm64/",
+      "rep": 2,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "c1e378909bafc2122d77",
+        "B": "272562399c22a3657d5f",
+        "pair": "27d764a36a1672022eb6"
+      }
+    },
+    {
+      "id": "maui",
+      "phase": "holdout",
+      "category": ".NET",
+      "url": "https://devblogs.microsoft.com/dotnet/dotnet-maui-moves-to-coreclr-in-dotnet-11/",
+      "rep": 2,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "B",
+      "blind": {
+        "A": "a72183af56c0759e55c1",
+        "B": "9b95b89ddb16a74807b3",
+        "pair": "84beac24acd9bd2dafa6"
+      }
+    },
+    {
+      "id": "union",
+      "phase": "holdout",
+      "category": "C#",
+      "url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
+      "rep": 2,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "73953b0ed98d37998a22",
+        "B": "225dac98178d7631f870",
+        "pair": "c0e38ff2c8e9cfc617a1"
+      }
+    },
+    {
+      "id": "cosmos-memory",
+      "phase": "holdout",
+      "category": "AI agents",
+      "url": "https://devblogs.microsoft.com/cosmosdb/native-agent-memory-for-microsoft-agent-framework-powered-by-azure-cosmos-db/",
+      "rep": 2,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "b465b30bb2b123a59d12",
+        "B": "07919462da768c1cc0a9",
+        "pair": "d9f9f91a5443caf4ea4e"
+      }
+    },
+    {
+      "id": "builder-skills",
+      "phase": "holdout",
+      "category": "AI agents",
+      "url": "https://devblogs.microsoft.com/agent-framework/give-your-coding-agent-a-head-start-with-microsoft-agent-framework-skills-for-net-and-python/",
+      "rep": 2,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "f6bcb4474147340be5e6",
+        "B": "67b86b8799b62d53f75d",
+        "pair": "2ded0a0378dc3137f347"
+      }
+    },
+    {
+      "id": "builder-skills",
+      "phase": "holdout",
+      "category": "AI agents",
+      "url": "https://devblogs.microsoft.com/agent-framework/give-your-coding-agent-a-head-start-with-microsoft-agent-framework-skills-for-net-and-python/",
+      "rep": 3,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "B",
+      "blind": {
+        "A": "cd981626e8d324bd2715",
+        "B": "3545070cef6d879f0008",
+        "pair": "f6e94f61c6266621d169"
+      }
+    },
+    {
+      "id": "cosmos-memory",
+      "phase": "holdout",
+      "category": "AI agents",
+      "url": "https://devblogs.microsoft.com/cosmosdb/native-agent-memory-for-microsoft-agent-framework-powered-by-azure-cosmos-db/",
+      "rep": 3,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "B",
+      "blind": {
+        "A": "e92f617905e87de8e75f",
+        "B": "f8ab65c60507f5531019",
+        "pair": "aff7cac5d27254fe346b"
+      }
+    },
+    {
+      "id": "union",
+      "phase": "holdout",
+      "category": "C#",
+      "url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
+      "rep": 3,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "d02b18754b6573890c4d",
+        "B": "c7fc5143f23345de6404",
+        "pair": "9f04b9986e8278fe4ff0"
+      }
+    },
+    {
+      "id": "maui",
+      "phase": "holdout",
+      "category": ".NET",
+      "url": "https://devblogs.microsoft.com/dotnet/dotnet-maui-moves-to-coreclr-in-dotnet-11/",
+      "rep": 3,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "9e41a74d7ac7dc8e3dd7",
+        "B": "8534ef91a7ddb12275e1",
+        "pair": "dc2f91f941cd5b292773"
+      }
+    },
+    {
+      "id": "arm64",
+      "phase": "holdout",
+      "category": "developer productivity",
+      "url": "https://devblogs.microsoft.com/dotnet/modernize-dotnet-apps-for-windows-arm64/",
+      "rep": 3,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "a6ecedfb72943ed1be2a",
+        "B": "5fd5b083d514ba29b5ae",
+        "pair": "5d3ac2e025269615b19d"
+      }
+    },
+    {
+      "id": "foundry-eval",
+      "phase": "holdout",
+      "category": "Azure AI",
+      "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+      "rep": 3,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "B",
+      "blind": {
+        "A": "107cf50f4344927c66fa",
+        "B": "ca3663068914a92627b8",
+        "pair": "7a80baf68dc5e4cfadd1"
+      }
+    },
+    {
+      "id": "devops",
+      "phase": "holdout",
+      "category": "developer workflow integration",
+      "url": "https://devblogs.microsoft.com/devops/azure-devops-and-github-start-your-agentic-journey-where-you-are/",
+      "rep": 3,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "215c36e4add84b7fdb59",
+        "B": "0d2b2fda00abc4887c03",
+        "pair": "0750f9df47e061bf075d"
+      }
+    },
+    {
+      "id": "devops",
+      "phase": "holdout",
+      "category": "developer workflow integration",
+      "url": "https://devblogs.microsoft.com/devops/azure-devops-and-github-start-your-agentic-journey-where-you-are/",
+      "rep": 4,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "B",
+      "blind": {
+        "A": "194529e0f31a9c3bc159",
+        "B": "0c07f10142e349bd05f9",
+        "pair": "74872c68d4fe78379283"
+      }
+    },
+    {
+      "id": "foundry-eval",
+      "phase": "holdout",
+      "category": "Azure AI",
+      "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+      "rep": 4,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "B",
+      "blind": {
+        "A": "0bda276d64296e3e04f6",
+        "B": "92661dc6ac1fd971d9fe",
+        "pair": "819a9d1cd0d3afc93802"
+      }
+    },
+    {
+      "id": "arm64",
+      "phase": "holdout",
+      "category": "developer productivity",
+      "url": "https://devblogs.microsoft.com/dotnet/modernize-dotnet-apps-for-windows-arm64/",
+      "rep": 4,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "09c3cb1dc4b07278980f",
+        "B": "e0f2932dc9bebfe9fcd7",
+        "pair": "7b9c58ad179fa7b7a4c4"
+      }
+    },
+    {
+      "id": "maui",
+      "phase": "holdout",
+      "category": ".NET",
+      "url": "https://devblogs.microsoft.com/dotnet/dotnet-maui-moves-to-coreclr-in-dotnet-11/",
+      "rep": 4,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "B",
+      "blind": {
+        "A": "93b8f2aebb2ab06c0906",
+        "B": "ae830ac6870cbb89cfe6",
+        "pair": "898a5e657c5099ee2bc0"
+      }
+    },
+    {
+      "id": "union",
+      "phase": "holdout",
+      "category": "C#",
+      "url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
+      "rep": 4,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "B",
+      "blind": {
+        "A": "353992b9c87371b21a1c",
+        "B": "077bd46f68f6e20ee8bc",
+        "pair": "c43d5f0439b60c4bbba0"
+      }
+    },
+    {
+      "id": "cosmos-memory",
+      "phase": "holdout",
+      "category": "AI agents",
+      "url": "https://devblogs.microsoft.com/cosmosdb/native-agent-memory-for-microsoft-agent-framework-powered-by-azure-cosmos-db/",
+      "rep": 4,
+      "order": [
+        "A",
+        "B"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "78b2af4c565d6a32727d",
+        "B": "42317ad3658ef8352377",
+        "pair": "b9d7ada58b3a1eae11d8"
+      }
+    },
+    {
+      "id": "builder-skills",
+      "phase": "holdout",
+      "category": "AI agents",
+      "url": "https://devblogs.microsoft.com/agent-framework/give-your-coding-agent-a-head-start-with-microsoft-agent-framework-skills-for-net-and-python/",
+      "rep": 4,
+      "order": [
+        "B",
+        "A"
+      ],
+      "left": "A",
+      "blind": {
+        "A": "b89638feb138486a6ee0",
+        "B": "01f468e9027ea20e606f",
+        "pair": "4abf8981968b6c45d00b"
+      }
+    }
+  ],
+  "hashes": {
+    "fixtures/arm64/adequacy-1/attempt.json": "0b2994849e9dd7d8393a6f8c5fca8c0b6a95fdaec2c467a81ccb9ce7d4984bf3",
+    "fixtures/arm64/adequacy-1/request.json": "ed5c74dd41dc54152a6932923f834a3dd850bd2565203b29f93919db8de89b75",
+    "fixtures/arm64/adequacy-1/result.json": "a26f126790ee82c674d3debe71ad99b0e8d165962da5f987c52704ee392c3e0e",
+    "fixtures/arm64/adequacy-2/attempt.json": "073335af1a4deb43b4118645d57801e346eb3371b8d6d376194a4d027043cd4a",
+    "fixtures/arm64/adequacy-2/request.json": "ed5c74dd41dc54152a6932923f834a3dd850bd2565203b29f93919db8de89b75",
+    "fixtures/arm64/adequacy-2/result.json": "b584776d9c0b3535b2514fc8940a0ac4a098bd38cf56ccc332094c90b8b04fe0",
+    "fixtures/arm64/compose.json": "2be3a98ee3b3cf35072b37fa82d395025f14453b6312e88c096726346230fcfa",
+    "fixtures/arm64/metadata.json": "39543e0933ad2eb2a1026371d48082028132b22f0e80a4aa8c85632b0b0f6609",
+    "fixtures/arm64/packet.json": "4f050a89057e76267b7ea41ff1a15e3448b1311e47d3e2006eeb88978f4c0bdf",
+    "fixtures/arm64/source.txt": "579b40c382e28a22137ed041f95c25190bccf3e6920b9e70bc1aa5bce0fafdd4",
+    "fixtures/arm64/upstream/attempt.json": "23f8b496646b1e50e93d689cd3b07ac3b0316fda8198eb2909141d7f3b951e5f",
+    "fixtures/arm64/upstream/request.json": "c74fd6aeb0d4df39cda26fd5adc705f138dcdda70facadda9fe9ae040344988a",
+    "fixtures/arm64/upstream/result.json": "9f122491125519237fab59dc4527eda2f70ad726a57dc006b1f8cae28eb717e5",
+    "fixtures/builder-skills/adequacy-1/attempt.json": "5b3dec7edcc3ca2ed22feb2474cb5d820a25b89d6305ea07ff2826ce96e54984",
+    "fixtures/builder-skills/adequacy-1/request.json": "64a44deb4cf88b25fe8d449f10cc34bda726e4ed1b19ffdead411fbf00ca8a4d",
+    "fixtures/builder-skills/adequacy-1/result.json": "3fad46a6f53d6c8efe863f3b3f615493d3774fa9d00de5db095814ea67b1fc72",
+    "fixtures/builder-skills/adequacy-2/attempt.json": "88331548e0fce7a3f8c63193deef86225473f6cacd2cdaabf8c39cc702131e45",
+    "fixtures/builder-skills/adequacy-2/request.json": "64a44deb4cf88b25fe8d449f10cc34bda726e4ed1b19ffdead411fbf00ca8a4d",
+    "fixtures/builder-skills/adequacy-2/result.json": "e2901205e1fcbe7eddcbaf1f5b6bc8b1e10e15a50dc5f7bca53178b310fd82c3",
+    "fixtures/builder-skills/compose.json": "ccb37eb592bc3ceba817e2e8abbaabbd198687d1ed86e31dd344251e2824166a",
+    "fixtures/builder-skills/metadata.json": "360f1069f8ed4dce1e60dc0428d77859151f754e06f3fd8fe2d2fd66065eaf35",
+    "fixtures/builder-skills/packet.json": "5634c6f672be6af9549ba4802aedfd8e1954e2fcda92364f7fa780a990fc7032",
+    "fixtures/builder-skills/source.txt": "a375b6f7aa96a267999df25fb8b34067acf0a1cf2d85388a3ad3fbecf8e430e7",
+    "fixtures/builder-skills/upstream/attempt.json": "baaaec0e0c2b6d1cb12dc2781dd2374026c5164991e8eafb11ef5eb61054515c",
+    "fixtures/builder-skills/upstream/request.json": "e49c613be697e9b5c1ef19d6f8894185d9c36b0581993511f05e5cac6199f393",
+    "fixtures/builder-skills/upstream/result.json": "d8a897e7b202f094c8c09fdd8b5b7e12d71a90d8ac6ea0888bf5f47aaafe61df",
+    "fixtures/cosmos-memory/adequacy-1/attempt.json": "ae8e232ebc546ccf53949df1873759fdfe1221ab59b3a02ab732526462f34788",
+    "fixtures/cosmos-memory/adequacy-1/request.json": "bb5c2dc9faffa6291db6f41348401750837ad961b28471403464a94c8b4495f9",
+    "fixtures/cosmos-memory/adequacy-1/result.json": "eda54745be1b720d1ee628ee91dc715bed1fa310345ee1e53ef41c43d589d269",
+    "fixtures/cosmos-memory/adequacy-2/attempt.json": "0c0017b9a5527642e6b6b7daabc0765a01ead4c115ab0cb9a66ab2e2b4f457e3",
+    "fixtures/cosmos-memory/adequacy-2/request.json": "bb5c2dc9faffa6291db6f41348401750837ad961b28471403464a94c8b4495f9",
+    "fixtures/cosmos-memory/adequacy-2/result.json": "d6a6078c1bc435a32975b8e63a0276f746ed60b790f05e754ee8662324a0dca6",
+    "fixtures/cosmos-memory/compose.json": "7292cf790c913cb13cd9996e73dc7354919b65fb5db4ab92cd19a018a33a748f",
+    "fixtures/cosmos-memory/metadata.json": "d6138fa4280db89d4c35d1f838287e446b574477050efa31774e8f0e7fdb1ced",
+    "fixtures/cosmos-memory/packet.json": "84c1d9cc735b5c49d848f4323f0bfe66ae46c13be60905129edfdd0085ab0521",
+    "fixtures/cosmos-memory/source.txt": "1ae6382b3011efd1528467bf608b1000fe074471b9cee34bb236ccfa8db57ed6",
+    "fixtures/cosmos-memory/upstream/attempt.json": "77aab26de34b7bd2db4249a113b53557463a5c328d6b68bb1150693e826f83c6",
+    "fixtures/cosmos-memory/upstream/request.json": "bc29aca69ef31ae1a1e64d70d657bf6a86839c45be268af8ebcf1cd2cd4193eb",
+    "fixtures/cosmos-memory/upstream/result.json": "b34199def1c950aa95e977c8864faf7b1a470a116660690a91bf17976f7cd052",
+    "fixtures/devops/adequacy-1/attempt.json": "99bbe4d6c82ae14ea899cfa7ee098e3adfcd36a20289ad72b57b5c40bb89f747",
+    "fixtures/devops/adequacy-1/request.json": "56b369e5b08fadacb56df05a8d8e873327981a419fa96c5034fda202bf163d8a",
+    "fixtures/devops/adequacy-1/result.json": "201c70bc5ad5739414f5fccbbc45774988c112bc6ff825c06e6ba2948a2e3e12",
+    "fixtures/devops/adequacy-2/attempt.json": "f4fda736413ec35425a82ee174e4c7f25ddbeb8ac8144c39c2f64562c9906a6b",
+    "fixtures/devops/adequacy-2/request.json": "56b369e5b08fadacb56df05a8d8e873327981a419fa96c5034fda202bf163d8a",
+    "fixtures/devops/adequacy-2/result.json": "348ca5f6c948f57a4438edd1bc86c07458bc16823908d2a741aa31b2e7ae1362",
+    "fixtures/devops/compose.json": "62a905f7761aba5e24f1d4a1586eab84022bfc3b35815dd541adb22c7fda10e0",
+    "fixtures/devops/metadata.json": "3569b2905ee784df5e2cf092f4ffb83d133686bc6e18c8781452039af5ca0c80",
+    "fixtures/devops/packet.json": "1a51c248280b5484bf9d5ba8b4d1aeb17f33579af7b2ecac7f08dc47a69f2a2b",
+    "fixtures/devops/source.txt": "7cd01f5aac5ff2f9cb0ab72518d528164f7dca0660bda5cd52bf4acc8776a02e",
+    "fixtures/devops/upstream/attempt.json": "0eda0e3973d2eeacbeeebcaeef314f6e18f59cfcc18039287ba85c66c6d717d8",
+    "fixtures/devops/upstream/request.json": "8a86a196ea2d955dcea7eb27099d77ed2bd4a286e66d43b03d800c0ec62f5225",
+    "fixtures/devops/upstream/result.json": "1e2cd9351287e369955d1ee8dfe09f6db14805bd449d0b9230385dc2e0356a9d",
+    "fixtures/document/adequacy-1/attempt.json": "b66cdb0901e431ae6fa60d9658d000204a246ae6b811aae9c4ce3872205a9ed4",
+    "fixtures/document/adequacy-1/request.json": "0a68a2f72009c872003b89a6c7ce181ed3efe83ed671edb475b6dfad70801876",
+    "fixtures/document/adequacy-1/result.json": "d5003eaf8c2b040a5fb1fc3a7dba6e32ed1c9eb3c53c8fe8bbf516dc7a77af42",
+    "fixtures/document/adequacy-2/attempt.json": "cdba4a71f99eca09e96bc6f1bc53489a0f28a03bc9b6e568b1f51f4c7ab71704",
+    "fixtures/document/adequacy-2/request.json": "0a68a2f72009c872003b89a6c7ce181ed3efe83ed671edb475b6dfad70801876",
+    "fixtures/document/adequacy-2/result.json": "acf82ab99b3bf8055ac9193bca5f1087f809da4d396484be77627e2850699f52",
+    "fixtures/document/compose.json": "25ef77866c792c69ae53932c1f86a4ab1889cff640323fca6b7bd62c258ff10f",
+    "fixtures/document/metadata.json": "9db7be69d4be0e055b912bf7b67b5ae27f23bc5c37b9b6bede3f526acb89182b",
+    "fixtures/document/packet.json": "f51207d7fdc28211857593f09141ee5c4786aaf0286572c86d5d34bdfecc8aa7",
+    "fixtures/document/source.txt": "79426d311677954ed9b092a70c6179b29143f05c9a27716bfa7ca8c1300d61b4",
+    "fixtures/document/upstream/attempt.json": "4bd5694c6f6f13003ec444e0c6e1449373d6217f95023eed73ecd53ab00a7637",
+    "fixtures/document/upstream/request.json": "5f63fdd33c3992e73ef9b4fc62b976786c67f2fe48a10d85635f1d531fe19ddb",
+    "fixtures/document/upstream/result.json": "4194fd544ca910285befad05f8e5cb50ea874b48a24678be9f7649bd324686c0",
+    "fixtures/foundry-eval/adequacy-1/attempt.json": "f1eb46effb9acfdc6465561bf43d55c45a02b077b4b5bffb310b1b185f34331d",
+    "fixtures/foundry-eval/adequacy-1/request.json": "db8fadf8636b07a9f8631c4462ebb1d9eb1b5afa355a8f1faf31ef57647def55",
+    "fixtures/foundry-eval/adequacy-1/result.json": "83f63bd9feef71ced48b5fbef50d3948ec7098aee2f47fd3c46f2106c7f32b1e",
+    "fixtures/foundry-eval/adequacy-2/attempt.json": "7480d22096c695d293c6ae08f27cd154b173017b11da9bd5f9a100156f3c833f",
+    "fixtures/foundry-eval/adequacy-2/request.json": "db8fadf8636b07a9f8631c4462ebb1d9eb1b5afa355a8f1faf31ef57647def55",
+    "fixtures/foundry-eval/adequacy-2/result.json": "71c7cfdfd9e418d0effcea4956735275b2c4559253bea6f29ef705a55c487019",
+    "fixtures/foundry-eval/compose.json": "3ea1cd626f9719459d74e6ea31d96af6b80512fed406ba0f622b779c57ff1dfb",
+    "fixtures/foundry-eval/metadata.json": "684d0fdb99802210ef635fd3de7093e48f3c8e7045c8f20cf5cadec4a7c9dc6a",
+    "fixtures/foundry-eval/packet.json": "c6bb029a9a9918957549b29a9bb4a38091b85493e08231d2d85a186ddf1fc382",
+    "fixtures/foundry-eval/source.txt": "fa1a51a48859eb7b9d0abe8fd81064f9f47cf56a2b4c2b33f599e2344db02c52",
+    "fixtures/foundry-eval/upstream/attempt.json": "4d46a3faae57aa27540aef426f38648ce9349c934a381d17e7b41dbff768652d",
+    "fixtures/foundry-eval/upstream/request.json": "48857a7e88cd19fff5e78bfcc920cb44b17873309730507aa74f4c0129854a47",
+    "fixtures/foundry-eval/upstream/result.json": "3778d149e1bcf8885e0e708b77a7709d45985058a83dc119590461cbd37c57fc",
+    "fixtures/maui/adequacy-1/attempt.json": "e87d5b4677d80957022b2ea727e4f22103dd382591652e8636067acb2ddd50df",
+    "fixtures/maui/adequacy-1/request.json": "cb309b09a60f2b7d356ce1ce7725765377d5481c0ab731b18c628b5a6685d367",
+    "fixtures/maui/adequacy-1/result.json": "430488ec3e4fade454e9615fb8c26d114a1611468282f13317045ff69dc2c90d",
+    "fixtures/maui/adequacy-2/attempt.json": "55a777ff7f515cf9fa679e04705f5cef932b28dcdc4ba11e5a57c650391897ee",
+    "fixtures/maui/adequacy-2/request.json": "cb309b09a60f2b7d356ce1ce7725765377d5481c0ab731b18c628b5a6685d367",
+    "fixtures/maui/adequacy-2/result.json": "06827a2e8d7d9ce6c72ce3e250c9c8ea65a70a1e9f7c41a2098a1a3ca0119544",
+    "fixtures/maui/compose.json": "417b75bb0d6f1b7779cf0ed11c296e83603556519db061748450683d2de3d1d7",
+    "fixtures/maui/metadata.json": "2f569ec8b1450d7f4136c6c9efd56a7f417dae67e0910c126dc83cb344d4011a",
+    "fixtures/maui/packet.json": "7ff98b78faf43aa8d3f1d90752c6e663681d67621ecc0a096808035db176d1ca",
+    "fixtures/maui/source.txt": "9915734d62bbe5514aaad2bd1d6ff0a4341e6affe2dbcdd8d2c1c95c1fbbc552",
+    "fixtures/maui/upstream/attempt.json": "ea034795818b9e613d23b64d9f10d41baa09ec750a9c99de74db173461bfc79f",
+    "fixtures/maui/upstream/request.json": "001e09657cf683aa615155185e43bc2fe17ecf4cc8d48736b3e7ad78d4e4da45",
+    "fixtures/maui/upstream/result.json": "67c624392fb3e1d204f3b596ce6d4d16f74adbdddfa86db3b88fc8c9b898de52",
+    "fixtures/nuget/adequacy-1/attempt.json": "ffab0144b3da70becee360b4765e4c23c02c1a0de2cd8991bd2697330eb80b29",
+    "fixtures/nuget/adequacy-1/request.json": "54e7050da3a691e9498e4fcb903c10fa966562b34152017a18c3ca680b8ff67a",
+    "fixtures/nuget/adequacy-1/result.json": "a5f74ca140499d109764dd636001ca684fb46406885432155c0757689fe75aca",
+    "fixtures/nuget/adequacy-2/attempt.json": "0bf11caf3cb7ce285fd3344b998a28a8c005212af4524d008da21f1da6f88600",
+    "fixtures/nuget/adequacy-2/request.json": "54e7050da3a691e9498e4fcb903c10fa966562b34152017a18c3ca680b8ff67a",
+    "fixtures/nuget/adequacy-2/result.json": "7d8a5de120ff6060c2c681cc8e648a842bc88b4ac8bc9a90cc7637330469e7d7",
+    "fixtures/nuget/compose.json": "aa27cfe64161d4141a26815ae1d234ed2c8ddcbd3777d910d0e899c43d271f4e",
+    "fixtures/nuget/metadata.json": "9d820cd3f9cedc5398c14b96397edac66289f2d11e8a6b6edfe4395915419994",
+    "fixtures/nuget/packet.json": "67a22b64f695fd2a7dd25b85fba091516c7d64a9b476fa23d5bf656123c56d7b",
+    "fixtures/nuget/source.txt": "e9d5a73aaef9c7a8539e72d476227536c09588e98c3acf1ea6d63b81b63f9582",
+    "fixtures/nuget/upstream/attempt.json": "96fd7035f324491bc1f79c412a5d4679078bb2f0a7ac448bc0576ed30d33cbbc",
+    "fixtures/nuget/upstream/request.json": "a603d8057c622dd5e891569b867459054c138c7c723e38861dffec4a59b64eb2",
+    "fixtures/nuget/upstream/result.json": "88e5070e1e7748d0505f6293cdc6d21ee89e7d6026cb0ebbaabeed3ae1473462",
+    "fixtures/union/adequacy-1/attempt.json": "392f28a0034ea3e88099d2935703a826927bcd2b35040874c15d0a1b7bb3af5b",
+    "fixtures/union/adequacy-1/request.json": "9cb019cd26509f331de5551be85ee318767906279e79798344677fce4221ccfe",
+    "fixtures/union/adequacy-1/result.json": "7cff8b44ee0c8610f90311feee01d9f9e6663d784e12048446c4179cff65c96d",
+    "fixtures/union/adequacy-2/attempt.json": "40961d1e1551ace2de09948be9a54ea27c5b254b7c0f474cd0ba464b709ab0c4",
+    "fixtures/union/adequacy-2/request.json": "9cb019cd26509f331de5551be85ee318767906279e79798344677fce4221ccfe",
+    "fixtures/union/adequacy-2/result.json": "9c5ab558b45237f796fdb6dd9a1cbfc3d291bc1f214bf192881a6ef63b469ef0",
+    "fixtures/union/compose.json": "18d215eed6afadf5e34923016caa04536304a7e3639d3e3091404d042a802bd0",
+    "fixtures/union/metadata.json": "248045b52bbd021ed576721d1f551cf29e828d0ac5f86b197eeb8fcae1ca2d1a",
+    "fixtures/union/packet.json": "fbd0f8d250b5e25fbeb0e90459b0673fb36f25e6a7aec0669073d814e8f2f58d",
+    "fixtures/union/source.txt": "5f3edb49891f5b15aab4d7cbed2d9967cbbb8dc45624b1e6f7d6f456fb85d1bc",
+    "fixtures/union/upstream/attempt.json": "11dc32a00dc68d59b23997a99c119a4b744d463aa2c95a1931874d224a9881ef",
+    "fixtures/union/upstream/request.json": "f98d656f244edc35a9bb4fcd7c97549dc37bad84dfa1e653209f4a08c4b00a97",
+    "fixtures/union/upstream/result.json": "bf904b3dbe052caff095460e693a0495fbfc2fb12e1ed9f2f053f693c521b006",
+    "fixtures/visual-studio/adequacy-1/attempt.json": "cb07803d168b04cb49196c7b5fd9a5e3ccabd9418fabd39f57c7c293ac2200f6",
+    "fixtures/visual-studio/adequacy-1/request.json": "d5bbc130ed72975846f1a19a2e6eee540232883f1a4ea950175ea2b934ba17ae",
+    "fixtures/visual-studio/adequacy-1/result.json": "ffc13a4df23dbb7f4875112dc9e1dde694001e24773dcb79ea23c33fd7003578",
+    "fixtures/visual-studio/adequacy-2/attempt.json": "d2d22980509a6564da2e6bbd753778e895ef9cef1bbcca6f1ff3951023b184e3",
+    "fixtures/visual-studio/adequacy-2/request.json": "d5bbc130ed72975846f1a19a2e6eee540232883f1a4ea950175ea2b934ba17ae",
+    "fixtures/visual-studio/adequacy-2/result.json": "f48f656933896e143a2ce2eb16bfdfbefa6f114a8085c57fc2bb5bd5bf775d52",
+    "fixtures/visual-studio/compose.json": "2d731d137fad5c425a16aab86c06c41d7ef151d2621b7388238931642125f294",
+    "fixtures/visual-studio/metadata.json": "2e41a8528c6e543a40d4272fbf0a8a045c2aaa8c686b8498c7bfeb3663d4fbe5",
+    "fixtures/visual-studio/packet.json": "4658097448ab6dcb4e76a50aa36f5ac35dd32b48dde72369ac45944e68847a55",
+    "fixtures/visual-studio/source.txt": "df09177159b197e2c99e3da1368b34c3fccf1f3b4c26589f70ca96d1340b82b9",
+    "fixtures/visual-studio/upstream/attempt.json": "2443d3f3beebe1fa82a824d2c3b52966939f800fd1c20b6cee9fc18358640e64",
+    "fixtures/visual-studio/upstream/request.json": "5533dddf5635dd25fd71d6ccffac7ab8d70e03fff2f84ec36a0aab8673d12f7f",
+    "fixtures/visual-studio/upstream/result.json": "e7d1fd172a2aaa32ce85705fd70b840b8d6ed3a2874970dc5eb75bbca3cae66a",
+    "prompts/A-production/Compose/Compose.article.user.prompt.md": "23bcf0510239905dff25c2b2414e5e8af10076dd0445393b3caf523c38a64278",
+    "prompts/A-production/Compose/Compose.linkedin.user.prompt.md": "86f4ebe7fe5ff11155911519830609a2f52cb720d572cf71662f878e64b113da",
+    "prompts/A-production/Compose/Compose.system.prompt.md": "d9ea52beb6dd9ada3cc16413492522d5d449e0b7ea41f23a71c9345dbabf171c",
+    "prompts/A-production/Idea/Idea.system.prompt.md": "252d8b75ec2a13e9a05fbf0cd3e047db5f22f7f8300bf768f9a615daed75c697",
+    "prompts/A-production/Idea/Idea.user.prompt.md": "59a7b36e5497ff1be1d29e0544f9a32686fe76bb09730ab29cf239c475693b26",
+    "prompts/A-production/Idea/IdeaValidation.system.prompt.md": "f5e3da8bff4d599be3c0d4622ab92afa38716309789cd5f80b124a2655765a3b",
+    "prompts/A-production/Narrative/Narrative.system.prompt.md": "7c64cfc915b184ba9876f67cbeae5007e38c4bf0a514c33a31bf0ee2cad4e9a1",
+    "prompts/A-production/Narrative/Narrative.user.prompt.md": "84f41abdffcbb355b9107caf6751fdaa945a76e60b91228aca2353c05c28330b",
+    "prompts/A-production/PromptDirectory.cs": "8d3973c6efc6e9105f23fb585e7bb3be62e62f28954432e2e5941e4f5bc170fe",
+    "prompts/A-production/PromptLoader.cs": "e44c1bf7cace2e5f39479efefa1a067fe0be7dcd215ad64a403cd2ff1a7b183b",
+    "prompts/A-production/Research/Research.system.prompt.md": "de155005b5f494e6b54c850c6315270c95bf51c2b21c46a9d38f495ceee0417f",
+    "prompts/A-production/Research/Research.user.prompt.md": "2373b036a4f538fb730589aae47b06cf8fc26134a1adb60c9e3597eced96d3ec",
+    "prompts/A-production/Research/ResearchValidation.system.prompt.md": "688c045400e0b7717ce153af28ba7ebc5f549c14263d6bc48da095800f589e76",
+    "prompts/A-production/Synthesis/Synthesis.system.prompt.md": "f14386a7497a903cb4aa3b2ec319c444b23d78c01f95def00d5f38088729122a",
+    "prompts/A-production/Synthesis/Synthesis.user.prompt.md": "faa98118bb17301b2837b021cfa053ca673bdd504ff077416804c5219f07dd1a",
+    "prompts/B-technology-discovery/Compose/Compose.article.user.prompt.md": "95bbc104f8167db1ff3eff40b941eb53d652aaf5a458aa5048a8d493870a23a6",
+    "prompts/B-technology-discovery/Compose/Compose.linkedin.user.prompt.md": "86f4ebe7fe5ff11155911519830609a2f52cb720d572cf71662f878e64b113da",
+    "prompts/B-technology-discovery/Compose/Compose.system.prompt.md": "d9ea52beb6dd9ada3cc16413492522d5d449e0b7ea41f23a71c9345dbabf171c",
+    "prompts/B-technology-discovery/Idea/Idea.system.prompt.md": "252d8b75ec2a13e9a05fbf0cd3e047db5f22f7f8300bf768f9a615daed75c697",
+    "prompts/B-technology-discovery/Idea/Idea.user.prompt.md": "59a7b36e5497ff1be1d29e0544f9a32686fe76bb09730ab29cf239c475693b26",
+    "prompts/B-technology-discovery/Idea/IdeaValidation.system.prompt.md": "f5e3da8bff4d599be3c0d4622ab92afa38716309789cd5f80b124a2655765a3b",
+    "prompts/B-technology-discovery/Narrative/Narrative.system.prompt.md": "7c64cfc915b184ba9876f67cbeae5007e38c4bf0a514c33a31bf0ee2cad4e9a1",
+    "prompts/B-technology-discovery/Narrative/Narrative.user.prompt.md": "84f41abdffcbb355b9107caf6751fdaa945a76e60b91228aca2353c05c28330b",
+    "prompts/B-technology-discovery/PromptDirectory.cs": "8d3973c6efc6e9105f23fb585e7bb3be62e62f28954432e2e5941e4f5bc170fe",
+    "prompts/B-technology-discovery/PromptLoader.cs": "e44c1bf7cace2e5f39479efefa1a067fe0be7dcd215ad64a403cd2ff1a7b183b",
+    "prompts/B-technology-discovery/Research/Research.system.prompt.md": "de155005b5f494e6b54c850c6315270c95bf51c2b21c46a9d38f495ceee0417f",
+    "prompts/B-technology-discovery/Research/Research.user.prompt.md": "2373b036a4f538fb730589aae47b06cf8fc26134a1adb60c9e3597eced96d3ec",
+    "prompts/B-technology-discovery/Research/ResearchValidation.system.prompt.md": "688c045400e0b7717ce153af28ba7ebc5f549c14263d6bc48da095800f589e76",
+    "prompts/B-technology-discovery/Synthesis/Synthesis.system.prompt.md": "f14386a7497a903cb4aa3b2ec319c444b23d78c01f95def00d5f38088729122a",
+    "prompts/B-technology-discovery/Synthesis/Synthesis.user.prompt.md": "faa98118bb17301b2837b021cfa053ca673bdd504ff077416804c5219f07dd1a",
+    "sources.cjs": "bc06a1fcf3a2c67a60bba3ca9522f7e9d3964bd2c2a50248b3cac21389c370b0",
+    "angles.json": "07bafa8996e3c02cc695d81e9a3d09826c1d3913a114ccda5d9de42f106c3b44",
+    "run.cjs": "5471540da050252dfccda646d3be45d19fa1d59a3a4bcc88f318a23ca4e90bc2",
+    "protocol.md": "b0f6b39ab745d80281a5f5ee69e35c2fd0c7099b7219fe8e74fc96979ddb9a0e",
+    "hypothesis.md": "f62fc1ed2b55d65d82edd8c8325185c86974892da2ac976058a2d1324fbed5de",
+    "model-configuration.json": "367e89981933b958ac7be7a1d159355053215360e2ed158d31b22b159df3961a",
+    "dataset-manifest.csv": "3b516ee0187544120981539754231ec7cc92c45f8ccf081e7947399259b6deb5",
+    "source-provenance.md": "47f5d4de427d6feedb09009754a814f291039a06bc2653c237be49902bc821a9",
+    "review-instructions.json": "91cfbb06e21e71aed70e9933625a412327f9b1cc2c3d49b0493c01d106741f4b",
+    "article-schema.json": "de084ddedbc01ee6c9bce27b26e133fa75f19d516e9f07b1a69fd7c0eb3c483a",
+    "source-commit.txt": "84e8038752dcf8175e1d912284ca0fbfd0807f10d6d22e848ab4105f84b2e358"
+  }
+}

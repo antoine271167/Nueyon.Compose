@@ -1,0 +1,18 @@
+{
+  "generation": {
+    "provider": "Production OpenAI ChatClient through .NET console CLI",
+    "alias": "gpt-6-luna",
+    "configuration": "Production defaults and configured credentials, credentials excluded",
+    "probe": "Production Compose CLI returned Article JSON"
+  },
+  "review": {
+    "provider": "GitHub Copilot CLI",
+    "alias": "gpt-6-luna",
+    "freshPerRequest": true,
+    "toolsDisabled": true,
+    "version": "GitHub Copilot CLI 1.0.119.\nRun 'copilot update' to check for updates."
+  },
+  "sdk": "10.0.404",
+  "initialBuild": "0 warnings, 0 errors",
+  "initialTests": "303 passed across application, infrastructure and host; domain discovered 0"
+}

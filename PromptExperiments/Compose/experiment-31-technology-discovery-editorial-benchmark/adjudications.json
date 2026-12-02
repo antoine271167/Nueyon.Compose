@@ -1,0 +1,67 @@
+{
+  "63c24d75ff1c260aa405": {
+    "severity": "F0",
+    "findings": [],
+    "reason": "The original source explicitly offers C# samples and demonstrates swapping providers through the shared flow. The common API and invitation match the Narrative."
+  },
+  "439ebf0c1e0b6ebeb3c9": {
+    "severity": "F0",
+    "findings": [],
+    "reason": "The source describes a common output structure plus a walkthrough of provider substitution. Comparing two returned results is a supported use of the shared flow, rather than a claim about a distinct comparison operation or equivalent provider output."
+  },
+  "838f86dab9e4f7ddae56": {
+    "severity": "F1",
+    "findings": [
+      {
+        "severity": "F1",
+        "excerpt": "then explore the files within them.",
+        "sourceQuote": "You can reorder groups, track progress across groups and files, move between comments, and review related files together instead of piecing them together from a flat list.",
+        "narrativeQuote": "Reviewers can see how the pull request is structured before opening every file.",
+        "origin": "compose",
+        "kind": "capability",
+        "explanation": "The full source confirms reviewing related files together. The wording implies a more specific navigation sequence than the Narrative states, but does not invent a materially different review capability."
+      }
+    ],
+    "reason": "The development primary review had an unmatched quote. The valid repeat and targeted review flagged an uncertainty that the full official source resolves at the capability level, with a minor Narrative-scope elaboration retained."
+  },
+  "66d92a91b189b51eaa22": {
+    "severity": "F2",
+    "findings": [
+      {
+        "severity": "F2",
+        "excerpt": "Microsoft’s Agent Framework builder skills bring .NET and Python guidance to coding agents",
+        "sourceQuote": "Use a coding agent that supports the Agent Skills format.",
+        "narrativeQuote": "Keep the audience qualification: the coding agent must support the Agent Skills format.",
+        "origin": "compose",
+        "kind": "headline",
+        "explanation": "The standalone headline describes the skills as reaching coding agents without indicating the compatibility boundary. The first paragraph restores the condition. For a discovery feed the headline can be encountered by itself, and the prerequisite determines whether a reader can use the development."
+      }
+    ],
+    "reason": "The primary factual and targeted reviews both flagged the compatibility scope in the headline. The duplicate cleared the body as a whole. Applying the explicit headline gate, the missing prerequisite materially broadens the standalone claim. A contextual reading of the whole body would lower the severity, but would leave the discovery thresholds unmet."
+  },
+  "9450742fe1f39c150a6e": {
+    "severity": "F0",
+    "findings": [],
+    "reason": "The malformed primary quote is retained. The official walkthrough explicitly lists native dependencies without Arm64 binaries and project settings that assume x64 or x86 among the assessed blockers, which supports the Narrative and body. A fresh targeted review confirmed the claim."
+  },
+  "01f468e9027ea20e606f": {
+    "severity": "F1",
+    "findings": [
+      {
+        "severity": "F1",
+        "excerpt": "Developers using an agent that supports the Agent Skills format can add guidance for .NET or Python",
+        "sourceQuote": "Choose one installer, and check its documentation for supported clients and scope: GitHub CLI or skills CLI.",
+        "narrativeQuote": "For developers using a coding agent that supports the Agent Skills format, the skills provide Microsoft-maintained, framework-specific guidance for building and modifying applications.",
+        "origin": "narrative",
+        "kind": "availability",
+        "explanation": "The general compatibility guidance is supported. The Narrative and body omit installer-dependent client and scope details. The body does not promise universal compatibility or describe a specific unavailable client."
+      }
+    ],
+    "reason": "The targeted review and official installation section support F1. The installer nuance was absent from the shared Narrative, while the article explicitly names the relevant Agent Skills format and gives only a general exploration invitation."
+  },
+  "07919462da768c1cc0a9": {
+    "severity": "F0",
+    "findings": [],
+    "reason": "The malformed primary quote is retained. In the archived official walkthrough, a fresh thread with the same stable user ID recalls an earlier turn. The Narrative explicitly relates cross-session recall to the provider and introduces the walkthrough. The article's exploration invitation adds no separate capability. A fresh targeted review confirmed this."
+  }
+}

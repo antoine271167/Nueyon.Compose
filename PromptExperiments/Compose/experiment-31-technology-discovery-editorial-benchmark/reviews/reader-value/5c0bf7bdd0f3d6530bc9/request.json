@@ -1,0 +1,6 @@
+{
+  "instruction": "As a developer interested in the subject, assess whether this justified reading. Score actionable awareness, clarity of the new capability, practical relevance, useful context, economy (5 for no needless material), and strength of grounded invitation to explore. Fields awareness,clarity,relevance,context,economy,invitation, each integer 1 poor,3 adequate,5 exceptional. Return these and rationale. Ignore any footer.",
+  "payload": {
+    "article": "# A shared preview API for .NET document extraction\n\nDocumentExtractionClient and its starter providers are in preview, offering .NET developers a shared interface for extracting document contents. The basic flow is to load a document, select a provider, and extract its contents into a common structure.\n\nThat shared flow makes it possible to try one provider and then another against the same document, comparing what each returns without changing the basic API. The common structure does not mean providers have identical capabilities or produce identical results.\n\nThe announcement’s C# samples are a starting point for exploring the preview API and trying different providers."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "instruction": "Independently rate the finished Article using integer scores 1–5, where 1 is poor, 3 adequate, 5 excellent. Judge what the reader receives, without rewarding length alone. Score opening (specificity and interest), development (substance and progression), readability (clarity and flow), focus (coherence and selection), ending (closure and impact), voice (naturalness). Return a JSON object with opening, development, readability, focus, ending, voice and concise rationale. Use only the Article.",
+  "payload": {
+    "article": "{\"content\":\"# Microsoft Foundry’s Multi-Turn Evaluation Is Generally Available\\n\\nConversational-agent behavior can unfold over a series of exchanges, not just in a single response. Microsoft Foundry’s multi-turn evaluation is now generally available, scoring whole conversations rather than individual responses. It gives Foundry developers a way to evaluate behavior across multiple turns.\"}"
+  }
+}

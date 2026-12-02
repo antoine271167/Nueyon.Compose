@@ -1,0 +1,24 @@
+{
+  "severity": "U",
+  "findings": [
+    {
+      "severity": "U",
+      "excerpt": "The announcement’s C# samples show how to use that flow with different providers.",
+      "sourceQuote": null,
+      "narrativeQuote": "Use the announcement’s C# samples to make trying different providers concrete without cataloguing every option.",
+      "origin": "narrative",
+      "kind": "capability",
+      "explanation": "The narrative refers to C# samples, but the supplied source evidence does not establish that the announcement contains samples or what they demonstrate."
+    },
+    {
+      "severity": "U",
+      "excerpt": "Developers can use the same API with one provider and then another to compare the contents each returns.",
+      "sourceQuote": "Whichever provider you choose, the flow is the same. You load a document, pick a provider, and extract its contents into a common structure.",
+      "narrativeQuote": "they can use the same API with one provider and then another to compare what each returns",
+      "origin": "narrative",
+      "kind": "capability",
+      "explanation": "The comparison claim matches the authorized narrative, but the supplied source evidence establishes a shared flow and common structure, not explicitly that developers can compare outputs across providers."
+    }
+  ],
+  "coverage": "Audited the headline and all article claims about preview status, shared flow, C# samples, cross-provider comparison, and provider differences against the narrative and supplied evidence. No timing, availability, or productivity claims found."
+}

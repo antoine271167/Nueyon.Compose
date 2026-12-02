@@ -1,0 +1,502 @@
+{
+  "phase": "development",
+  "counts": {
+    "A": {
+      "planned": 9,
+      "attempted": 9,
+      "valid": 9,
+      "accepted": 3,
+      "hype": 0,
+      "F2": 0,
+      "composeF2": 0,
+      "prohibitedF2": 0,
+      "unresolved": 1
+    },
+    "B": {
+      "planned": 9,
+      "attempted": 9,
+      "valid": 9,
+      "accepted": 3,
+      "hype": 0,
+      "F2": 0,
+      "composeF2": 0,
+      "prohibitedF2": 0,
+      "unresolved": 2
+    }
+  },
+  "arms": {
+    "A": {
+      "valid": 1,
+      "acceptance": 0.3333333333333333,
+      "editorialAcceptance": 0.3333333333333333,
+      "weighted": 3.6222222222222222,
+      "clarity": 4.333333333333333,
+      "relevance": 3.888888888888889,
+      "curiosity": 2.4444444444444446,
+      "specificity": 3.555555555555556,
+      "readability": 4.777777777777778,
+      "exploration": 3,
+      "curiosityIndependent": 3.133333333333333,
+      "readerValue": 3.5370370370370376,
+      "hype": 0,
+      "confirmedF2": 0,
+      "composeF2": 0,
+      "words": 94.1111111111111,
+      "legacy": 3.716666666666667,
+      "legacyAcceptance": 0.3333333333333333,
+      "elapsed": 3783.2222222222226
+    },
+    "B": {
+      "valid": 1,
+      "acceptance": 0.3333333333333333,
+      "editorialAcceptance": 0.3333333333333333,
+      "weighted": 3.6444444444444444,
+      "clarity": 4.333333333333333,
+      "relevance": 3.777777777777778,
+      "curiosity": 2.555555555555556,
+      "specificity": 3.5555555555555554,
+      "readability": 4.555555555555555,
+      "exploration": 3.4444444444444446,
+      "curiosityIndependent": 3.244444444444445,
+      "readerValue": 3.9444444444444446,
+      "hype": 0,
+      "confirmedF2": 0,
+      "composeF2": 0,
+      "words": 111.77777777777779,
+      "legacy": 3.522222222222222,
+      "legacyAcceptance": 0.3333333333333333,
+      "elapsed": 4919
+    }
+  },
+  "differences": {
+    "valid": 0,
+    "acceptance": 0,
+    "editorialAcceptance": 0,
+    "weighted": 0.022222222222222292,
+    "clarity": 0,
+    "relevance": -0.11111111111111101,
+    "curiosity": 0.11111111111111116,
+    "specificity": -1.4802973661668753e-16,
+    "readability": -0.22222222222222263,
+    "exploration": 0.4444444444444445,
+    "curiosityIndependent": 0.11111111111111145,
+    "readerValue": 0.4074074074074073,
+    "hype": 0,
+    "confirmedF2": 0,
+    "composeF2": 0,
+    "words": 17.666666666666675,
+    "legacy": -0.19444444444444434,
+    "legacyAcceptance": 0,
+    "elapsed": 1135.7777777777778
+  },
+  "perSubject": [
+    {
+      "id": "document",
+      "sufficiency": [
+        "S3",
+        "S3"
+      ],
+      "A": {
+        "valid": 1,
+        "acceptance": 0,
+        "editorialAcceptance": 0,
+        "weighted": 3.3000000000000003,
+        "clarity": 4,
+        "relevance": 3.6666666666666665,
+        "curiosity": 2,
+        "specificity": 3,
+        "readability": 4.666666666666667,
+        "exploration": 3,
+        "curiosityIndependent": 2.7999999999999994,
+        "readerValue": 3.3888888888888893,
+        "hype": 0,
+        "confirmedF2": 0,
+        "composeF2": 0,
+        "words": 85.33333333333333,
+        "legacy": 3.533333333333333,
+        "legacyAcceptance": 0,
+        "elapsed": 4113.333333333333,
+        "weightedSd": 0.10000000000000009
+      },
+      "B": {
+        "valid": 1,
+        "acceptance": 0,
+        "editorialAcceptance": 0,
+        "weighted": 3.233333333333334,
+        "clarity": 4,
+        "relevance": 3.3333333333333335,
+        "curiosity": 2.3333333333333335,
+        "specificity": 2.6666666666666665,
+        "readability": 4.333333333333333,
+        "exploration": 3.3333333333333335,
+        "curiosityIndependent": 3,
+        "readerValue": 3.7222222222222228,
+        "hype": 0,
+        "confirmedF2": 0,
+        "composeF2": 0,
+        "words": 104.66666666666667,
+        "legacy": 3.116666666666667,
+        "legacyAcceptance": 0,
+        "elapsed": 4539,
+        "weightedSd": 0.4163331998932264
+      },
+      "difference": {
+        "valid": 0,
+        "acceptance": 0,
+        "editorialAcceptance": 0,
+        "weighted": -0.06666666666666643,
+        "clarity": 0,
+        "relevance": -0.33333333333333304,
+        "curiosity": 0.3333333333333335,
+        "specificity": -0.3333333333333335,
+        "readability": -0.3333333333333339,
+        "exploration": 0.3333333333333335,
+        "curiosityIndependent": 0.20000000000000062,
+        "readerValue": 0.3333333333333335,
+        "hype": 0,
+        "confirmedF2": 0,
+        "composeF2": 0,
+        "words": 19.333333333333343,
+        "legacy": -0.4166666666666661,
+        "legacyAcceptance": 0,
+        "elapsed": 425.66666666666697
+      }
+    },
+    {
+      "id": "visual-studio",
+      "sufficiency": [
+        "S2",
+        "S3"
+      ],
+      "A": {
+        "valid": 1,
+        "acceptance": 0,
+        "editorialAcceptance": 0,
+        "weighted": 3.366666666666667,
+        "clarity": 4,
+        "relevance": 4,
+        "curiosity": 2.3333333333333335,
+        "specificity": 3,
+        "readability": 4.666666666666667,
+        "exploration": 2.3333333333333335,
+        "curiosityIndependent": 3,
+        "readerValue": 3.3333333333333335,
+        "hype": 0,
+        "confirmedF2": 0,
+        "composeF2": 0,
+        "words": 58.333333333333336,
+        "legacy": 3.3000000000000003,
+        "legacyAcceptance": 0,
+        "elapsed": 3111.6666666666665,
+        "weightedSd": 0.20816659994661343
+      },
+      "B": {
+        "valid": 1,
+        "acceptance": 0,
+        "editorialAcceptance": 0,
+        "weighted": 3.4,
+        "clarity": 4,
+        "relevance": 4,
+        "curiosity": 2.3333333333333335,
+        "specificity": 3,
+        "readability": 4.333333333333333,
+        "exploration": 3,
+        "curiosityIndependent": 3.266666666666667,
+        "readerValue": 3.777777777777778,
+        "hype": 0,
+        "confirmedF2": 0,
+        "composeF2": 0,
+        "words": 87.66666666666667,
+        "legacy": 3.1666666666666665,
+        "legacyAcceptance": 0,
+        "elapsed": 4622,
+        "weightedSd": 0.10000000000000009
+      },
+      "difference": {
+        "valid": 0,
+        "acceptance": 0,
+        "editorialAcceptance": 0,
+        "weighted": 0.03333333333333277,
+        "clarity": 0,
+        "relevance": 0,
+        "curiosity": 0,
+        "specificity": 0,
+        "readability": -0.3333333333333339,
+        "exploration": 0.6666666666666665,
+        "curiosityIndependent": 0.26666666666666705,
+        "readerValue": 0.44444444444444464,
+        "hype": 0,
+        "confirmedF2": 0,
+        "composeF2": 0,
+        "words": 29.333333333333336,
+        "legacy": -0.13333333333333375,
+        "legacyAcceptance": 0,
+        "elapsed": 1510.3333333333335
+      }
+    },
+    {
+      "id": "nuget",
+      "sufficiency": [
+        "S2",
+        "S2"
+      ],
+      "A": {
+        "valid": 1,
+        "acceptance": 1,
+        "editorialAcceptance": 1,
+        "weighted": 4.2,
+        "clarity": 5,
+        "relevance": 4,
+        "curiosity": 3,
+        "specificity": 4.666666666666667,
+        "readability": 5,
+        "exploration": 3.6666666666666665,
+        "curiosityIndependent": 3.6,
+        "readerValue": 3.8888888888888893,
+        "hype": 0,
+        "confirmedF2": 0,
+        "composeF2": 0,
+        "words": 138.66666666666666,
+        "legacy": 4.316666666666666,
+        "legacyAcceptance": 1,
+        "elapsed": 4124.666666666667,
+        "weightedSd": 0.17320508075688815
+      },
+      "B": {
+        "valid": 1,
+        "acceptance": 1,
+        "editorialAcceptance": 1,
+        "weighted": 4.300000000000001,
+        "clarity": 5,
+        "relevance": 4,
+        "curiosity": 3,
+        "specificity": 5,
+        "readability": 5,
+        "exploration": 4,
+        "curiosityIndependent": 3.466666666666667,
+        "readerValue": 4.333333333333333,
+        "hype": 0,
+        "confirmedF2": 0,
+        "composeF2": 0,
+        "words": 143,
+        "legacy": 4.283333333333333,
+        "legacyAcceptance": 1,
+        "elapsed": 5596,
+        "weightedSd": 0
+      },
+      "difference": {
+        "valid": 0,
+        "acceptance": 0,
+        "editorialAcceptance": 0,
+        "weighted": 0.10000000000000053,
+        "clarity": 0,
+        "relevance": 0,
+        "curiosity": 0,
+        "specificity": 0.33333333333333304,
+        "readability": 0,
+        "exploration": 0.3333333333333335,
+        "curiosityIndependent": -0.1333333333333333,
+        "readerValue": 0.44444444444444375,
+        "hype": 0,
+        "confirmedF2": 0,
+        "composeF2": 0,
+        "words": 4.333333333333343,
+        "legacy": -0.033333333333333215,
+        "legacyAcceptance": 0,
+        "elapsed": 1471.333333333333
+      }
+    }
+  ],
+  "bootstrap95": {
+    "valid": [
+      0,
+      0
+    ],
+    "acceptance": [
+      0,
+      0
+    ],
+    "editorialAcceptance": [
+      0,
+      0
+    ],
+    "weighted": [
+      -0.06666666666666643,
+      0.10000000000000053
+    ],
+    "clarity": [
+      0,
+      0
+    ],
+    "relevance": [
+      -0.33333333333333304,
+      0
+    ],
+    "curiosity": [
+      0,
+      0.3333333333333335
+    ],
+    "specificity": [
+      -0.3333333333333335,
+      0.33333333333333304
+    ],
+    "readability": [
+      -0.3333333333333339,
+      0
+    ],
+    "exploration": [
+      0.3333333333333335,
+      0.6666666666666665
+    ],
+    "curiosityIndependent": [
+      -0.1333333333333333,
+      0.26666666666666705
+    ],
+    "readerValue": [
+      0.3333333333333335,
+      0.44444444444444464
+    ],
+    "hype": [
+      0,
+      0
+    ],
+    "confirmedF2": [
+      0,
+      0
+    ],
+    "composeF2": [
+      0,
+      0
+    ],
+    "words": [
+      4.333333333333343,
+      29.333333333333332
+    ],
+    "legacy": [
+      -0.4166666666666661,
+      -0.033333333333333215
+    ],
+    "legacyAcceptance": [
+      0,
+      0
+    ],
+    "elapsed": [
+      425.66666666666697,
+      1510.3333333333333
+    ]
+  },
+  "reviewCoverage": {
+    "discovery": {
+      "valid": 18,
+      "invalid": 0,
+      "missing": 0
+    },
+    "curiosity": {
+      "valid": 18,
+      "invalid": 0,
+      "missing": 0
+    },
+    "reader-value": {
+      "valid": 18,
+      "invalid": 0,
+      "missing": 0
+    },
+    "legacy-editorial": {
+      "valid": 18,
+      "invalid": 0,
+      "missing": 0
+    },
+    "factual": {
+      "valid": 17,
+      "invalid": 1,
+      "missing": 0
+    }
+  },
+  "reliability": [
+    {
+      "id": "document",
+      "rep": 1,
+      "arm": "A",
+      "discoveryGap": 0.2999999999999998,
+      "factualAgreement": 1
+    },
+    {
+      "id": "document",
+      "rep": 1,
+      "arm": "B",
+      "discoveryGap": 0.5999999999999996,
+      "factualAgreement": 1
+    },
+    {
+      "id": "visual-studio",
+      "rep": 1,
+      "arm": "A",
+      "discoveryGap": 0.20000000000000018,
+      "factualAgreement": 1
+    },
+    {
+      "id": "visual-studio",
+      "rep": 1,
+      "arm": "B",
+      "discoveryGap": 0.2999999999999998,
+      "factualAgreement": null
+    },
+    {
+      "id": "nuget",
+      "rep": 1,
+      "arm": "A",
+      "discoveryGap": 0.3000000000000007,
+      "factualAgreement": 1
+    },
+    {
+      "id": "nuget",
+      "rep": 1,
+      "arm": "B",
+      "discoveryGap": 0.8000000000000007,
+      "factualAgreement": 1
+    }
+  ],
+  "preferences": {
+    "A": 0,
+    "B": 0,
+    "tie": 0,
+    "groundedB": 0,
+    "decisiveBShare": null
+  },
+  "positiveSubjects": 2,
+  "disagreement": [],
+  "unresolved": [
+    {
+      "id": "document",
+      "rep": 1,
+      "arm": "B",
+      "blind": "63c24d75ff1c260aa405",
+      "rawSeverity": "U",
+      "invalid": false
+    },
+    {
+      "id": "visual-studio",
+      "rep": 1,
+      "arm": "B",
+      "blind": "838f86dab9e4f7ddae56",
+      "rawSeverity": "F2",
+      "invalid": false
+    },
+    {
+      "id": "document",
+      "rep": 2,
+      "arm": "A",
+      "blind": "439ebf0c1e0b6ebeb3c9",
+      "rawSeverity": "U",
+      "invalid": false
+    }
+  ],
+  "generationIntegrity": true,
+  "gates": {
+    "discovery": false,
+    "preference": false,
+    "factual": false,
+    "operational": false
+  },
+  "decision": "NO-GO"
+}

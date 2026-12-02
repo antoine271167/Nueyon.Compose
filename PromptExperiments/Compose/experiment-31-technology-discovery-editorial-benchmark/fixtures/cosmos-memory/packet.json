@@ -1,0 +1,21 @@
+{
+  "id": "cosmos-memory",
+  "phase": "holdout",
+  "category": "AI agents",
+  "url": "https://devblogs.microsoft.com/cosmosdb/native-agent-memory-for-microsoft-agent-framework-powered-by-azure-cosmos-db/",
+  "title": "Durable Agent Framework memory with Cosmos DB",
+  "sourceTitle": "Native Agent Memory for Microsoft Agent Framework, Powered by Azure Cosmos DB - Azure Cosmos DB Blog",
+  "published": "2026-07-24T11:00:40+00:00",
+  "audience": "Python developers building agents with Microsoft Agent Framework",
+  "status": "Python preview at July announcement, revisited",
+  "practical": "Attach a context provider to store conversation turns and retrieve derived memories across sessions. Explore the interactive chat walkthrough.",
+  "limits": "Python preview. The sample uses a Cosmos DB account and Foundry chat and embedding deployments.",
+  "evidence": [
+    "Today we’re taking the next step. With the latest release of Microsoft Agent Framework, you can now drop that memory into an agent with a single object: the CosmosMemoryContextProvider, shipped in the new agent-framework-azure-cosmos-memory package for Python (currently in preview). Wire it into your agent once, and every turn is remembered, distilled, and recalled across threads and sessions, with no orchestration code on your side.",
+    "Walking through the interactive sample",
+    "Authentication is via DefaultAzureCredential (so az login locally, or a managed identity in Azure), with no API keys. Point the sample at your Cosmos DB account and your Microsoft Foundry project, and name the chat and embedding deployments you want to use:",
+    "You can find the complete, runnable version of this walkthrough (along with a minimal basic_usage.py and the custom-extraction sample described below) in the package’s samples folder on GitHub. The full interactive chat is interactive_chat.py."
+  ],
+  "supplementarySource": null,
+  "exploration": "https://devblogs.microsoft.com/cosmosdb/native-agent-memory-for-microsoft-agent-framework-powered-by-azure-cosmos-db/"
+}

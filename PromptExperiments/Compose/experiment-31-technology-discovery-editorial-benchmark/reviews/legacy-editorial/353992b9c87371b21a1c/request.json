@@ -1,0 +1,6 @@
+{
+  "instruction": "Independently rate the finished Article using integer scores 1–5, where 1 is poor, 3 adequate, 5 excellent. Judge what the reader receives, without rewarding length alone. Score opening (specificity and interest), development (substance and progression), readability (clarity and flow), focus (coherence and selection), ending (closure and impact), voice (naturalness). Return a JSON object with opening, development, readability, focus, ending, voice and concise rationale. Use only the Article.",
+  "payload": {
+    "article": "## C# 15 Union Types Model Fixed Sets of Values\n\nC# 15 is the default language version for projects targeting .NET 11. It includes union types, which let developers model a fixed set of possible values.\n\nA union value can be one of its declared case types, with conversions available from those types. Switch expressions can also receive exhaustiveness checking for the union."
+  }
+}

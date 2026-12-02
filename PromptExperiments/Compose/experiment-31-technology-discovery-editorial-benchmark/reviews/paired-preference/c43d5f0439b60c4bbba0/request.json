@@ -1,0 +1,7 @@
+{
+  "instruction": "Which publication would you rather encounter in a developer-focused news feed? Return {verdict,rationale,basis}, using verdict left-strong,left-slight,tie,right-slight,right-strong and basis usefulness,earned-curiosity,both,other. Explain clarity, relevance, concrete usefulness, genuine curiosity or credibility. Ignore any shared footer.",
+  "payload": {
+    "left": "C# 15 includes union types in the default language version for projects targeting .NET 11. They give developers a way to model a value that can be one of a fixed set of declared case types.\n\nConversions are available from those case types to the union, and switch expressions over a union can receive exhaustiveness checking. That makes the feature relevant when modeling a known set of possibilities and handling them in a switch expression: the set is represented in the type, and the switch can be checked for coverage.",
+    "right": "## C# 15 Union Types Model Fixed Sets of Values\n\nC# 15 is the default language version for projects targeting .NET 11. It includes union types, which let developers model a fixed set of possible values.\n\nA union value can be one of its declared case types, with conversions available from those types. Switch expressions can also receive exhaustiveness checking for the union."
+  }
+}

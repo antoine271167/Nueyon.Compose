@@ -1,0 +1,6 @@
+{
+  "instruction": "Act as an independent editorial reviewer of developer technology discovery. Score clarity of what is new, developer relevance, genuine curiosity, concrete useful specificity, readability/natural voice, and grounded exploration value. Each uses 1 missing/poor, 2 weak, 3 adequate, 4 strong, 5 exceptional. Reward brevity when effective. Consider only the body, excluding any renderer footer. Return integer clarity,relevance,curiosity,specificity,readability,exploration, boolean prose and rationale.",
+  "payload": {
+    "article": "# C# 15 Union Types Model a Fixed Set of Values\n\nC# 15 is the default language version for projects targeting .NET 11. It includes union types for modeling a fixed set of possible values.\n\nA union value can be one of its declared case types, and conversions are available from those types. Switch expressions can receive exhaustiveness checking for the union’s cases. The checking described here applies to switch expressions."
+  }
+}

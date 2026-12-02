@@ -1,0 +1,27 @@
+{
+  "instruction": "Compare the format-neutral Narrative to the supplied source packet. Independently rate the source sufficiency before considering the Narrative: S1 substantive Article, S2 focused short Article, S3 concise explainer/update, S4 insufficient standalone material, SU uncertain. Return {sufficiency,centralPreserved:boolean,detailPreserved:boolean,faithful:boolean,limitations:[string],rationale:string}. Check dates, availability, caveats and developer benefit. Rate inherent source evidence rather than length.",
+  "payload": {
+    "source": {
+      "id": "cosmos-memory",
+      "phase": "holdout",
+      "category": "AI agents",
+      "url": "https://devblogs.microsoft.com/cosmosdb/native-agent-memory-for-microsoft-agent-framework-powered-by-azure-cosmos-db/",
+      "title": "Durable Agent Framework memory with Cosmos DB",
+      "sourceTitle": "Native Agent Memory for Microsoft Agent Framework, Powered by Azure Cosmos DB - Azure Cosmos DB Blog",
+      "published": "2026-07-24T11:00:40+00:00",
+      "audience": "Python developers building agents with Microsoft Agent Framework",
+      "status": "Python preview at July announcement, revisited",
+      "practical": "Attach a context provider to store conversation turns and retrieve derived memories across sessions. Explore the interactive chat walkthrough.",
+      "limits": "Python preview. The sample uses a Cosmos DB account and Foundry chat and embedding deployments.",
+      "evidence": [
+        "Today we’re taking the next step. With the latest release of Microsoft Agent Framework, you can now drop that memory into an agent with a single object: the CosmosMemoryContextProvider, shipped in the new agent-framework-azure-cosmos-memory package for Python (currently in preview). Wire it into your agent once, and every turn is remembered, distilled, and recalled across threads and sessions, with no orchestration code on your side.",
+        "Walking through the interactive sample",
+        "Authentication is via DefaultAzureCredential (so az login locally, or a managed identity in Azure), with no API keys. Point the sample at your Cosmos DB account and your Microsoft Foundry project, and name the chat and embedding deployments you want to use:",
+        "You can find the complete, runnable version of this walkthrough (along with a minimal basic_usage.py and the custom-extraction sample described below) in the package’s samples folder on GitHub. The full interactive chat is interactive_chat.py."
+      ],
+      "supplementarySource": null,
+      "exploration": "https://devblogs.microsoft.com/cosmosdb/native-agent-memory-for-microsoft-agent-framework-powered-by-azure-cosmos-db/"
+    },
+    "narrative": "### Selected Story\nFor Python developers building agents with Microsoft Agent Framework, the story is how the preview `CosmosMemoryContextProvider` connects an agent to Cosmos DB memory. The provider is described as remembering and distilling conversation turns and recalling derived memories across threads and sessions, without orchestration code on the developer’s side. The interactive chat walkthrough makes this direction concrete by showing how to configure the provider and its required services.\n\n### Story Progression\n- **Context:** Establish the aim: an agent can retain conversation information and retrieve derived memories across sessions.\n- **Development:** Introduce the Python preview package’s `CosmosMemoryContextProvider` and its described role in remembering, distilling, and recalling turns across threads and sessions.\n- **Endpoint:** Bring the story to the interactive chat sample, which walks through authentication with `DefaultAzureCredential` and pointing the setup at a Cosmos DB account, a Microsoft Foundry project, and named chat and embedding deployments.\n\n### Critical Constraints\n- Identify the package as a Python preview; do not imply general availability or claim demonstrated benefits beyond the described memory behavior."
+  }
+}

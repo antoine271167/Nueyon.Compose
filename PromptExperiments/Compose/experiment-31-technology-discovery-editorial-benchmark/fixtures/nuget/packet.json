@@ -1,0 +1,22 @@
+{
+  "id": "nuget",
+  "phase": "development",
+  "category": "package release engineering",
+  "url": "https://devblogs.microsoft.com/dotnet/nuget-staged-publishing/",
+  "title": "A private staging step before NuGet.org publishing",
+  "sourceTitle": "Introducing staged publishing on NuGet.org - .NET Blog",
+  "published": "2026-11-17T21:00:00+00:00",
+  "audience": "NuGet package maintainers",
+  "status": "Available to all package publishers at announcement",
+  "practical": "NuGet.org can validate an upload while it remains private. An authorized maintainer can then promote it on the website. Start with the staged-publishing walkthrough.",
+  "limits": "Group promotion is not atomic. Website promotion requires an authorized user with two-factor authentication.",
+  "evidence": [
+    "A successful build tells you that your pipeline finished. It does not tell you that you meant to release. Today, we are introducing staged publishing on NuGet.org, available to all package publishers, so you can prepare and validate packages privately before making an explicit decision to publish them.",
+    "Staging also differs from unlisting. An unlisted package can still be restored by its exact version. A staged package is not available to consumers at all.",
+    "NuGet.org runs the package through its validation pipeline, including malware scanning, signature checks, and repository signing. Once validation succeeds, the package is ready for promotion. It stays out of public package pages, search results, and restore operations.",
+    "When you are ready, choose Promote for an individual package or Promote group for a group on NuGet.org. Promotion requires an authorized user signed in with two-factor authentication enabled on their account. You can promote an individual package or approve a group in one action.",
+    "Group promotion is not an atomic release. Packages move through NuGet.org’s public distribution pipeline independently, so they may become restorable at different times. Account for that window when coordinating dependencies and announcements."
+  ],
+  "supplementarySource": null,
+  "exploration": "https://devblogs.microsoft.com/dotnet/nuget-staged-publishing/"
+}

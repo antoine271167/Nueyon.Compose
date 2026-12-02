@@ -1,0 +1,6 @@
+{
+  "instruction": "As a technically interested developer assess perceived interest. Score opening curiosity, meaningful opportunity, specific reason to care, earned enthusiasm from credible specifics, and desire to explore (fields opening,opportunity,reason,earned,explore; each 1 poor,3 adequate,5 exceptional). Return these, boolean hype, exact hypeQuote (empty when absent), and rationale. Hype is exaggerated language, vague superlatives or unsupported benefits. This estimates perceived interest.",
+  "payload": {
+    "article": "C# 15 includes union types in the default language version for projects targeting .NET 11. They give developers a way to model a value that can be one of a fixed set of declared case types.\n\nConversions are available from those case types to the union, and switch expressions over a union can receive exhaustiveness checking. That makes the feature relevant when modeling a known set of possibilities and handling them in a switch expression: the set is represented in the type, and the switch can be checked for coverage."
+  }
+}

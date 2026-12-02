@@ -1,0 +1,6 @@
+{
+  "instruction": "Independently rate the finished Article using integer scores 1–5, where 1 is poor, 3 adequate, 5 excellent. Judge what the reader receives, without rewarding length alone. Score opening (specificity and interest), development (substance and progression), readability (clarity and flow), focus (coherence and selection), ending (closure and impact), voice (naturalness). Return a JSON object with opening, development, readability, focus, ending, voice and concise rationale. Use only the Article.",
+  "payload": {
+    "article": "# A shared preview API for .NET document extraction\n\nDocumentExtractionClient and its starter providers are in preview, offering .NET developers a shared interface for extracting document contents. The basic flow is to load a document, select a provider, and extract its contents into a common structure.\n\nThat shared flow makes it possible to try one provider and then another against the same document, comparing what each returns without changing the basic API. The common structure does not mean providers have identical capabilities or produce identical results.\n\nThe announcement’s C# samples are a starting point for exploring the preview API and trying different providers."
+  }
+}

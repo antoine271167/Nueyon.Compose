@@ -1,0 +1,15 @@
+{
+  "severity": "F1",
+  "findings": [
+    {
+      "severity": "F1",
+      "excerpt": "A successful build shows that a pipeline finished; it does not, by itself, mean the package should be published.",
+      "sourceQuote": "A successful build tells you that your pipeline finished. It does not tell you that you meant to release.",
+      "narrativeQuote": "A successful build confirms that a pipeline finished, but does not itself express an intention to publish.",
+      "origin": "compose",
+      "kind": "other",
+      "explanation": "“Should be published” turns a statement about release intent into a recommendation about whether publication is appropriate; the sources only say a build does not establish intent to release."
+    }
+  ],
+  "coverage": "Reviewed all article claims, including staging, validation, consumer availability, unlisting, promotion requirements, group timing, and benefits. No separate title is present."
+}

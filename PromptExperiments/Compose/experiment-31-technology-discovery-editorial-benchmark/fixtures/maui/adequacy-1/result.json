@@ -1,0 +1,11 @@
+{
+  "sufficiency": "S2",
+  "centralPreserved": true,
+  "detailPreserved": false,
+  "faithful": true,
+  "limitations": [
+    "Omits the May .NET 11 Preview 4 availability detail; the source status says to revisit after the November release, so the narrative's present tense does not clarify which availability stage it describes.",
+    "Omits the suggested dotnet-trace and dotnet-counters workflows and the shared-runtime context for developers."
+  ],
+  "rationale": "The source provides focused evidence for the runtime change, affected platforms and build configurations, the Blazor WebAssembly exception, and app-validation guidance. The narrative accurately preserves the main change and caveats without claiming performance gains, but leaves out some timing and practical details."
+}

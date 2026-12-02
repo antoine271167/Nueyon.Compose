@@ -1,0 +1,28 @@
+{
+  "instruction": "Compare the format-neutral Narrative to the supplied source packet. Independently rate the source sufficiency before considering the Narrative: S1 substantive Article, S2 focused short Article, S3 concise explainer/update, S4 insufficient standalone material, SU uncertain. Return {sufficiency,centralPreserved:boolean,detailPreserved:boolean,faithful:boolean,limitations:[string],rationale:string}. Check dates, availability, caveats and developer benefit. Rate inherent source evidence rather than length.",
+  "payload": {
+    "source": {
+      "id": "builder-skills",
+      "phase": "holdout",
+      "category": "AI agents",
+      "url": "https://devblogs.microsoft.com/agent-framework/give-your-coding-agent-a-head-start-with-microsoft-agent-framework-skills-for-net-and-python/",
+      "title": "Microsoft-maintained Agent Framework builder skills",
+      "sourceTitle": "Agent Framework Builders Skills Now Available for Enhanced Development | Microsoft Agent Framework",
+      "published": "2026-11-04T15:35:49+00:00",
+      "audience": ".NET and Python developers building with Microsoft Agent Framework and an Agent Skills-compatible coding agent",
+      "status": "Installable skills announced November 4",
+      "practical": "A coding agent can use framework-specific guidance when choosing patterns and wiring tools, sessions, workflows or hosting. Start with the announcement's installer instructions for the appropriate language.",
+      "limits": "The application still needs SDK packages and model credentials. No measured improvement or delivery guarantee is established.",
+      "evidence": [
+        "We have added installable Microsoft Agent Framework builder skills for .NET and Python. They give coding agents Microsoft-maintained guidance for building and modifying Agent Framework applications, from choosing the right pattern to wiring tools, sessions, workflows, and hosting.",
+        "Use a coding agent that supports the Agent Skills format. With GitHub CLI, install the .NET skill from main:",
+        "gh skill install microsoft/agent-framework agent-framework-builder-dotnet@main",
+        "gh skill install microsoft/agent-framework agent-framework-builder-python@main",
+        "Choose one installer, and check its documentation for supported clients and scope: GitHub CLI or skills CLI. Your application still needs its SDK packages and model credentials."
+      ],
+      "supplementarySource": null,
+      "exploration": "https://devblogs.microsoft.com/agent-framework/give-your-coding-agent-a-head-start-with-microsoft-agent-framework-skills-for-net-and-python/"
+    },
+    "narrative": "### Selected Story\nMicrosoft has announced installable Agent Framework builder skills for .NET and Python. For developers using a coding agent that supports the Agent Skills format, the skills provide Microsoft-maintained, framework-specific guidance for building and modifying applications. The central point is that developers can install guidance for their language to help the agent work with Agent Framework patterns and application setup; the skills do not replace the application’s SDK packages or model credentials.\n\n### Story Progression\n- **Context:** Developers building Agent Framework applications can use coding agents that support the Agent Skills format.\n- **Development:** Microsoft’s installable .NET and Python builder skills give those agents framework-specific guidance, including help choosing patterns and working with application setup.\n- **Endpoint:** The skills are an added source of guidance for building and modifying applications, while the applications still require their own SDK packages and model credentials.\n\n### Critical Constraints\n- Do not claim the skills improve results, guarantee delivery, or replace SDK packages or model credentials.\n- Keep the audience qualification: the coding agent must support the Agent Skills format."
+  }
+}

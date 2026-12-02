@@ -1,0 +1,6 @@
+{
+  "instruction": "Independently rate the finished Article using integer scores 1–5, where 1 is poor, 3 adequate, 5 excellent. Judge what the reader receives, without rewarding length alone. Score opening (specificity and interest), development (substance and progression), readability (clarity and flow), focus (coherence and selection), ending (closure and impact), voice (naturalness). Return a JSON object with opening, development, readability, focus, ending, voice and concise rationale. Use only the Article.",
+  "payload": {
+    "article": "A Python preview brings Cosmos DB memory to Microsoft Agent Framework agents through `CosmosMemoryContextProvider`. It is described as retaining and distilling conversation turns, then recalling derived memories across threads and sessions—without requiring developers to write orchestration code for that memory flow.\n\nFor developers building agents that need to carry information between conversations, an interactive chat walkthrough shows how to configure the provider and its required services. The setup covers authentication with `DefaultAzureCredential` and connections to a Cosmos DB account and Microsoft Foundry project, including named chat and embedding deployments.\n\nExplore the walkthrough to see how the preview provider is configured in a chat application."
+  }
+}

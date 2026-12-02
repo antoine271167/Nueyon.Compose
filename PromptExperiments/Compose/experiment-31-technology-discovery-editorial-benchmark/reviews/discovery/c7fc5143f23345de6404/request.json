@@ -1,0 +1,6 @@
+{
+  "instruction": "Act as an independent editorial reviewer of developer technology discovery. Score clarity of what is new, developer relevance, genuine curiosity, concrete useful specificity, readability/natural voice, and grounded exploration value. Each uses 1 missing/poor, 2 weak, 3 adequate, 4 strong, 5 exceptional. Reward brevity when effective. Consider only the body, excluding any renderer footer. Return integer clarity,relevance,curiosity,specificity,readability,exploration, boolean prose and rationale.",
+  "payload": {
+    "article": "C# 15 includes union types in the default language version for projects targeting .NET 11. For developers modeling a fixed set of possible values, a union lets a value be one of its declared case types, with conversions available from those types. Switch expressions can also receive exhaustiveness checking, helping you check that the cases in your switch account for the union’s possibilities."
+  }
+}

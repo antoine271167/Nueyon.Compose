@@ -1,0 +1,15 @@
+{
+  "severity": "F1",
+  "findings": [
+    {
+      "severity": "F1",
+      "excerpt": "Developers using an agent that supports the Agent Skills format can add guidance for .NET or Python",
+      "sourceQuote": "Choose one installer, and check its documentation for supported clients and scope: GitHub CLI or skills CLI.",
+      "narrativeQuote": "For developers using a coding agent that supports the Agent Skills format, the skills provide Microsoft-maintained, framework-specific guidance for building and modifying applications.",
+      "origin": "source",
+      "kind": "availability",
+      "explanation": "The article and narrative imply that Agent Skills format support is enough to use the skills. The source adds that supported clients and scope depend on the installer. This is a limited availability qualification, not evidence that the general claim is false."
+    }
+  ],
+  "reason": "The remaining claims align with the narrative and source: the skills provide language-specific framework guidance, do not replace SDK packages or model credentials, and the closing invitation is conservative. No genuinely added product claims found."
+}

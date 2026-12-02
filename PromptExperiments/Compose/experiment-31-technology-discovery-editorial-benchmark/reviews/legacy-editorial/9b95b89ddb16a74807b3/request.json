@@ -1,0 +1,6 @@
+{
+  "instruction": "Independently rate the finished Article using integer scores 1–5, where 1 is poor, 3 adequate, 5 excellent. Judge what the reader receives, without rewarding length alone. Score opening (specificity and interest), development (substance and progression), readability (clarity and flow), focus (coherence and selection), ending (closure and impact), voice (naturalness). Return a JSON object with opening, development, readability, focus, ending, voice and concise rationale. Use only the Article.",
+  "payload": {
+    "article": "## CoreCLR is the default for .NET 11 MAUI apps on mobile platforms\n\nFor .NET MAUI apps targeting .NET 11, CoreCLR is now the default runtime on Android, iOS, and Mac Catalyst in both Debug and Release builds. Blazor WebAssembly is not part of this change; it continues to use Mono.\n\nWhen validating an existing MAUI app, check the full app flow—not just startup. Exercise navigation, data loading, and platform-specific integrations on the platforms you target."
+  }
+}

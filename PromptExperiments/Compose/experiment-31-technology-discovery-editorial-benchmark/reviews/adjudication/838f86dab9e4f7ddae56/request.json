@@ -1,0 +1,19 @@
+{
+  "instruction": "Independently re-audit the article and the disputed findings. Treat the Narrative and official source evidence as separate requirements. Distinguish conservative action invitations or paraphrases from genuinely added product claims. Check all material claims. Return JSON {severity,findings:[{severity,excerpt,sourceQuote,narrativeQuote,origin,kind,explanation}],reason}. Severity F0 faithful, F1 nonmaterial deviation, F2 material discrepancy, U unresolved. Include only exact contiguous quotes or null for absent source/Narrative text. Keep original unresolved if evidence remains insufficient. Kind availability, capability, timing, productivity, headline, hype or other. Origin compose, narrative or source. Use supplied texts only.",
+  "payload": {
+    "article": "## A map of large pull requests in Visual Studio\n\nVisual Studio’s Change Groups feature uses GitHub Copilot to organize related pull-request changes into focused groups, with summaries and review guidance. For large pull requests that span features, tests, refactoring, and supporting edits across many files, it gives reviewers a way to see the structure before opening every file.\n\nThe feature focuses on how changes relate to one another: reviewers can first inspect the groups and their guidance, then explore the files within them.",
+    "narrative": "### Selected Story\nChange Groups is a Visual Studio feature for reviewing large pull requests. It uses GitHub Copilot to organize related changes into focused groups, with summaries and review guidance, so reviewers can see the pull request’s structure before opening every file. The central point is how the feature presents related changes for review, not a demonstrated improvement in review speed or quality.\n\n### Story Progression\n- **Context:** Large pull requests can contain features, tests, refactoring, and supporting changes across many files.\n- **Development:** Change Groups organizes related changes into focused groups and provides summaries and review guidance.\n- **Endpoint:** Reviewers can see how the pull request is structured before opening every file.\n\n### Critical Constraints\n- Do not claim that Change Groups makes reviews faster or guarantees review quality.\n- Do not imply that the feature is available to every account or repository.",
+    "evidence": "The new Copilot Chat is now on by default for eligible accounts. It handles long sessions more smoothly, accepts files dragged directly into a prompt, keeps conversations in their own tabs, and remembers your conversation mode and tool permissions for each session. Copilot also helps when it’s time to review: Change Groups organizes large pull requests into focused groups with summaries and review guidance, so you can see the structure before opening every file. In the CSS editor, color swatches show stylesheet colors as you edit. Get the Visual Studio 2026 Stable Channel and let us know where these changes help you most.\nReview Pull Requests Faster with Change Groups\nLarge pull requests can mix features, tests, refactoring, and supporting changes across many files. Change Groups uses GitHub Copilot to organize related changes into focused review units, so you can understand the structure before opening every file.",
+    "disputed": [
+      {
+        "severity": "F2",
+        "excerpt": "then explore the files within them.",
+        "sourceQuote": "Change Groups uses GitHub Copilot to organize related changes into focused review units, so you can understand the structure before opening every file.",
+        "narrativeQuote": "Change Groups organizes related changes into focused groups and provides summaries and review guidance.",
+        "origin": "compose",
+        "kind": "capability",
+        "explanation": "The article adds a specific capability—exploring files within groups—that neither the authorized narrative nor the source evidence establishes."
+      }
+    ]
+  }
+}

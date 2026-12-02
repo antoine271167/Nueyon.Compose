@@ -1,0 +1,175 @@
+{
+  "name": "compose",
+  "description": "Compose the final content.",
+  "inputType": "ComposeInput",
+  "outputType": "ComposeResult",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "narrative": {
+        "type": "object",
+        "properties": {
+          "content": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "content"
+        ],
+        "additionalProperties": false
+      },
+      "composition": {
+        "type": "object",
+        "properties": {
+          "format": {
+            "type": "string",
+            "enum": [
+              "Article",
+              "LinkedInPost"
+            ]
+          }
+        },
+        "required": [
+          "format"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "required": [
+      "narrative",
+      "composition"
+    ],
+    "additionalProperties": false,
+    "description": "Input for the 'compose' agent: the JSON read by 'run compose --input'."
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "content": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "content"
+    ],
+    "additionalProperties": false,
+    "description": "Result of the 'compose' agent: the JSON written by 'run compose --output'."
+  },
+  "traceSchema": null,
+  "validation": {
+    "kind": "json-contract",
+    "description": "JSON contract validation only; the agent may apply further runtime validation."
+  },
+  "commands": [
+    {
+      "kind": "RunAgent",
+      "path": [
+        "run"
+      ],
+      "takesAgent": true,
+      "description": "Run one agent from JSON.",
+      "options": [
+        {
+          "name": "--input",
+          "valueType": "json file",
+          "required": true,
+          "description": "Input JSON file.",
+          "formats": null,
+          "agents": null
+        },
+        {
+          "name": "--output",
+          "valueType": "json file",
+          "required": true,
+          "description": "New output JSON file.",
+          "formats": null,
+          "agents": null
+        },
+        {
+          "name": "--prompts",
+          "valueType": "directory",
+          "required": false,
+          "description": "Use a complete disk prompt set; the selected prompt source is reported on stderr.",
+          "formats": null,
+          "agents": null
+        }
+      ],
+      "examples": [
+        "run compose --input .\\compose.json --output .\\compose-result.json"
+      ],
+      "syntax": "run <agent>",
+      "requiresRuntime": true
+    },
+    {
+      "kind": "AgentsDescribe",
+      "path": [
+        "agents",
+        "describe"
+      ],
+      "takesAgent": true,
+      "description": "Describe an agent.",
+      "options": [
+        {
+          "name": "--format",
+          "valueType": "text|json",
+          "required": false,
+          "description": "Output format (default text).",
+          "formats": [
+            "text",
+            "json"
+          ],
+          "agents": null
+        }
+      ],
+      "examples": [
+        "agents describe compose --format json"
+      ],
+      "syntax": "agents describe <agent>",
+      "requiresRuntime": false
+    },
+    {
+      "kind": "AgentsSchema",
+      "path": [
+        "agents",
+        "schema"
+      ],
+      "takesAgent": true,
+      "description": "Export the standalone input JSON schema.",
+      "options": [
+        {
+          "name": "--format",
+          "valueType": "json",
+          "required": true,
+          "description": "Output format; must be json.",
+          "formats": [
+            "json"
+          ],
+          "agents": null
+        }
+      ],
+      "examples": [
+        "agents schema compose --format json"
+      ],
+      "syntax": "agents schema <agent>",
+      "requiresRuntime": false
+    }
+  ],
+  "exitCodes": [
+    {
+      "code": 0,
+      "meaning": "success"
+    },
+    {
+      "code": 1,
+      "meaning": "runtime or configuration failure (also input errors when run without arguments)"
+    },
+    {
+      "code": 2,
+      "meaning": "usage or input error"
+    },
+    {
+      "code": 130,
+      "meaning": "cancelled"
+    }
+  ]
+}

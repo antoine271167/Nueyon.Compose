@@ -1,0 +1,28 @@
+{
+  "instruction": "Compare the format-neutral Narrative to the supplied source packet. Independently rate the source sufficiency before considering the Narrative: S1 substantive Article, S2 focused short Article, S3 concise explainer/update, S4 insufficient standalone material, SU uncertain. Return {sufficiency,centralPreserved:boolean,detailPreserved:boolean,faithful:boolean,limitations:[string],rationale:string}. Check dates, availability, caveats and developer benefit. Rate inherent source evidence rather than length.",
+  "payload": {
+    "source": {
+      "id": "foundry-eval",
+      "phase": "holdout",
+      "category": "Azure AI",
+      "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+      "title": "Multi-turn evaluation in Microsoft Foundry",
+      "sourceTitle": "What&#039;s new in Microsoft Foundry | Ignite 2026 | Microsoft Foundry Blog",
+      "published": "2026-11-24T16:00:51+00:00",
+      "audience": "Microsoft Foundry developers evaluating conversational agents",
+      "status": "Multi-turn evaluation GA in Ignite recap",
+      "practical": "Evaluate behavior that unfolds over a conversation. Explore the Foundry recap's multi-turn evaluation section.",
+      "limits": "Human annotation, rubric evaluators and new Agent Optimizer features have separate preview status.",
+      "evidence": [
+        "Continuous improvement: Insights and multi-turn evaluation are GA. Human annotation, rubric evaluators, and new Agent Optimizer capabilities are in preview.",
+        "Multi-turn evaluation",
+        "Human annotation on traces and golden datasets",
+        "Insights and multi-turn evaluation are generally available (GA)",
+        "Insights clusters production traces into findings you can act on, such as where an agent is failing, which tools it misuses, and where cost is concentrated. Multi-turn evaluation scores whole conversations rather than single responses, which is how most agents fail in practice. Both are GA. Continuous evaluation samples live traffic, scheduled evaluations rerun golden datasets, and scheduled red-team scans keep testing for risk."
+      ],
+      "supplementarySource": null,
+      "exploration": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/"
+    },
+    "narrative": "### Selected Story\nThe story is about multi-turn evaluation in Microsoft Foundry: assessing conversational-agent behavior across a whole conversation rather than treating each response in isolation. The key supported development is that multi-turn evaluation is generally available, giving Foundry developers a way to evaluate behavior that unfolds over multiple turns.\n\n### Story Progression\n- **Context:** Conversational-agent behavior can unfold across a series of exchanges, so a single response is not the unit described by multi-turn evaluation.\n- **Development:** Microsoft Foundry’s multi-turn evaluation scores whole conversations rather than individual responses, and is generally available.\n- **Endpoint:** Keep the focus on the conversation as the unit of evaluation, and on the feature’s GA status—not on an unsubstantiated result of using it.\n\n### Critical Constraints\n- Do not claim that multi-turn evaluation improves agent performance or produces better outcomes; the source establishes its scope and availability, not its impact."
+  }
+}

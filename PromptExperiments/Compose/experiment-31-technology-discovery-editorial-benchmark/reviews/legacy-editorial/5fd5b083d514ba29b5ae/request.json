@@ -1,0 +1,6 @@
+{
+  "instruction": "Independently rate the finished Article using integer scores 1–5, where 1 is poor, 3 adequate, 5 excellent. Judge what the reader receives, without rewarding length alone. Score opening (specificity and interest), development (substance and progression), readability (clarity and flow), focus (coherence and selection), ending (closure and impact), voice (naturalness). Return a JSON object with opening, development, readability, focus, ending, voice and concise rationale. Use only the Article.",
+  "payload": {
+    "article": "### Assessing a .NET move to Windows Arm64 with GitHub Copilot’s upgrade agent\n\nMoving a .NET project from Windows x64 or x86 to Windows Arm64 starts with understanding what might block the migration. GitHub Copilot’s upgrade agent assesses project settings and dependencies, identifies blockers, and creates a migration plan.\n\nThe agent can then help update code, dependencies, and configuration. In the broader workflow, migrated components can be built for Windows Arm64, with tests helping validate runtime behavior when matching hardware or CI runners are available. The assessment itself does not establish runtime compatibility.\n\nFor a project you’re considering migrating, start by having the agent assess its settings and dependencies to see what the migration may involve."
+  }
+}

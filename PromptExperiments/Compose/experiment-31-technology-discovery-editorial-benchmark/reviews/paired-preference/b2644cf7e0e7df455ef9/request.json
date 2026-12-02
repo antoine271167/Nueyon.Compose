@@ -1,0 +1,7 @@
+{
+  "instruction": "Which publication would you rather encounter in a developer-focused news feed? Return {verdict,rationale,basis}, using verdict left-strong,left-slight,tie,right-slight,right-strong and basis usefulness,earned-curiosity,both,other. Explain clarity, relevance, concrete usefulness, genuine curiosity or credibility. Ignore any shared footer.",
+  "payload": {
+    "left": "# Microsoft Foundry’s Multi-Turn Evaluation Is Generally Available\n\nMicrosoft Foundry’s multi-turn evaluation assesses conversational-agent behavior across an entire conversation rather than scoring each response in isolation. The evaluation treats the conversation—not an individual reply—as its unit.\n\nThe feature is generally available, giving Foundry developers a way to evaluate behavior that unfolds over multiple turns.",
+    "right": "## Microsoft Foundry’s multi-turn evaluation is generally available\n\nMicrosoft Foundry’s multi-turn evaluation is now generally available, giving developers a way to assess conversational-agent behavior across a whole conversation. Instead of treating each response as a separate unit, it scores the conversation across multiple turns.\n\nThat distinction matters when the behavior being evaluated unfolds over a series of exchanges. Developers assessing an agent’s conversations can now use multi-turn evaluation in Foundry to focus on the conversation as a whole."
+  }
+}

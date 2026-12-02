@@ -1,0 +1,6 @@
+{
+  "instruction": "Independently rate the finished Article using integer scores 1–5, where 1 is poor, 3 adequate, 5 excellent. Judge what the reader receives, without rewarding length alone. Score opening (specificity and interest), development (substance and progression), readability (clarity and flow), focus (coherence and selection), ending (closure and impact), voice (naturalness). Return a JSON object with opening, development, readability, focus, ending, voice and concise rationale. Use only the Article.",
+  "payload": {
+    "article": "Visual Studio’s Change Groups uses GitHub Copilot to organize related changes in large pull requests into focused groups, with a summary and review guidance for each. Rather than opening files one by one to understand the shape of a pull request, reviewers can first see how its changes fit together.\n\nThat overview is useful when a pull request spans features, tests, refactoring, and supporting changes across many files. Change Groups surfaces that structure before reviewers open every file, giving them a way to orient themselves before diving into the details."
+  }
+}

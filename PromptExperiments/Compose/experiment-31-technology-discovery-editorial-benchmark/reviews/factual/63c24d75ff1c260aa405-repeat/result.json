@@ -1,0 +1,24 @@
+{
+  "severity": "U",
+  "findings": [
+    {
+      "severity": "U",
+      "excerpt": "The same basic API can be used with one provider and then another",
+      "sourceQuote": "Whichever provider you choose, the flow is the same.",
+      "narrativeQuote": "the key point is that they can use the same API with one provider and then another to compare what each returns",
+      "origin": "narrative",
+      "kind": "capability",
+      "explanation": "The narrative asserts a shared API, but the source evidence establishes only that the flow is the same; it does not independently confirm that the same API is used across providers."
+    },
+    {
+      "severity": "U",
+      "excerpt": "the C# samples offer a concrete place to explore the preview and try the shared extraction flow with different providers",
+      "sourceQuote": "Don’t want to install anything? Open the samples repo in GitHub Codespaces.",
+      "narrativeQuote": "Use the announcement’s C# samples to make trying different providers concrete without cataloguing every option.",
+      "origin": "narrative",
+      "kind": "availability",
+      "explanation": "The narrative identifies C# samples, but the source evidence only mentions a samples repository and does not establish that it contains C# samples or supports trying different providers."
+    }
+  ],
+  "coverage": "Checked the title and all claims about preview status, shared flow and output, provider comparisons and differences, intended audience, and samples. Preview status and the shared flow are supported; the shared-API detail and C# sample availability are not independently established by the source evidence."
+}

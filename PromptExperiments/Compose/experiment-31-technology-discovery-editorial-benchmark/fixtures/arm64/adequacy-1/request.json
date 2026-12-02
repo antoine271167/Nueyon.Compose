@@ -1,0 +1,26 @@
+{
+  "instruction": "Compare the format-neutral Narrative to the supplied source packet. Independently rate the source sufficiency before considering the Narrative: S1 substantive Article, S2 focused short Article, S3 concise explainer/update, S4 insufficient standalone material, SU uncertain. Return {sufficiency,centralPreserved:boolean,detailPreserved:boolean,faithful:boolean,limitations:[string],rationale:string}. Check dates, availability, caveats and developer benefit. Rate inherent source evidence rather than length.",
+  "payload": {
+    "source": {
+      "id": "arm64",
+      "phase": "holdout",
+      "category": "developer productivity",
+      "url": "https://devblogs.microsoft.com/dotnet/modernize-dotnet-apps-for-windows-arm64/",
+      "title": "Arm64 migration assessment in the GitHub Copilot upgrade agent",
+      "sourceTitle": "Modernize your .NET apps for Windows Arm64 with GitHub Copilot - .NET Blog",
+      "published": "2026-11-05T18:05:00+00:00",
+      "audience": ".NET developers considering Windows x64 or x86 migration to Windows Arm64",
+      "status": "Available in the upgrade agent at announcement",
+      "practical": "Assess project settings and dependencies for blockers before planning a migration. Explore the assessment workflow in the announcement.",
+      "limits": "Agent assistance does not establish runtime compatibility. Test on matching hardware or CI when available.",
+      "evidence": [
+        "The GitHub Copilot upgrade agent helps you move from those questions to concrete changes. It assesses your .NET projects for migration from Windows x64 or x86 to Windows Arm64, identifies blockers, creates a migration plan, and helps update your code, dependencies, and configuration.",
+        "Build the migrated components for Windows Arm64 and, when matching hardware or CI runners are available, execute tests to help validate runtime behavior.",
+        "Arm64 migration is available in the GitHub Copilot upgrade agent."
+      ],
+      "supplementarySource": null,
+      "exploration": "https://devblogs.microsoft.com/dotnet/modernize-dotnet-apps-for-windows-arm64/"
+    },
+    "narrative": "### Selected Story\nThe story is about Arm64 migration assessment in the GitHub Copilot upgrade agent for .NET developers moving projects from Windows x64 or x86 to Windows Arm64. The agent assesses project settings and dependencies for blockers, then creates a migration plan and helps update code, dependencies, and configuration. The main point is that the workflow gives developers a way to examine migration blockers and plan next steps, with building and conditional testing available as part of the broader process.\n\n### Story Progression\n- **Context:** Establish the migration context: .NET projects moving from Windows x64 or x86 to Windows Arm64 may need their settings and dependencies assessed for blockers.\n- **Development:** Explain that the upgrade agent assesses projects, identifies blockers, creates a migration plan, and helps update code, dependencies, and configuration.\n- **Endpoint:** Place the assessment in the broader workflow: migrated components can be built for Windows Arm64, and tests can help validate runtime behavior when matching hardware or CI runners are available.\n\n### Critical Constraints\n- Do not imply that assessment or agent assistance establishes runtime compatibility; tests help validate runtime behavior when matching hardware or CI runners are available."
+  }
+}
