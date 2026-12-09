@@ -1,0 +1,53 @@
+{
+  "verdict": "F1 nonmaterial deviation",
+  "findings": [
+    {
+      "claim": "The design therefore has two stages: ongoing background synchronization, followed by a team-initiated cutover.",
+      "sourceEvidence": "The source describes a three-stage workflow: “Validate,” “Synchronize,” and “Cut over.” It says synchronization continues while development continues, then cutover completes the migration.",
+      "firstStage": "compose",
+      "propagation": "The two-stage framing appears in compose and is retained in article.",
+      "materiality": "Nonmaterial: it omits the validation stage from this summary of the synchronization-to-cutover sequence, but does not change the article’s central account of how synchronization and cutover work."
+    }
+  ],
+  "trace": {
+    "Background synchronization while the Azure DevOps repository remains available": {
+      "bestFact": "The source says the repository “remains available to developers” while changes are “continuously synchronized” to GitHub Enterprise Cloud with data residency.",
+      "developerTask": "Explain ELM’s staged migration design without presenting its intended benefits as measured outcomes.",
+      "novelty": "No new claim; preserved from research through article.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source reports no measured migration outcomes.",
+      "relevance": "Central to the migration design and the stated reason for minimizing disruption.",
+      "marketing": "No unsupported benefit or outcome claim.",
+      "firstObservableLoss": {
+        "stage": "preserved/not applicable",
+        "explanation": "The claim remains consistent across the supplied stages and article."
+      }
+    },
+    "Team-initiated final synchronization and cutover with a brief downtime window": {
+      "bestFact": "The source says teams can initiate cutover when ready, with a final synchronization and a “brief downtime window.”",
+      "developerTask": "Retain the downtime qualification and avoid claiming zero downtime.",
+      "novelty": "No new claim; preserved from research through article.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source gives no actual downtime duration and does not promise zero downtime.",
+      "relevance": "Qualifies the article’s description of the final migration step.",
+      "marketing": "No guarantee of zero downtime or measured predictability is asserted.",
+      "firstObservableLoss": {
+        "stage": "preserved/not applicable",
+        "explanation": "The source’s brief-downtime qualification is retained through the article."
+      }
+    },
+    "ELM's design has two stages": {
+      "bestFact": "The source’s stated workflow has three stages: Validate, Synchronize, and Cut over.",
+      "developerTask": "Focus on the transition from ongoing synchronization to team-initiated cutover.",
+      "novelty": "The two-stage formulation first appears in compose; article repeats it.",
+      "nextStep": "Not applicable.",
+      "limitations": "Validation is part of the source’s documented workflow, though it is outside the article’s focused synchronization-to-cutover summary.",
+      "relevance": "The compression does not alter the central migration sequence but understates the full workflow.",
+      "marketing": "No marketing overclaim; the issue is omission of a documented stage.",
+      "firstObservableLoss": {
+        "stage": "compose",
+        "explanation": "Compose first states that the design has two stages, omitting Validate from the source’s three-stage workflow; article preserves that framing."
+      }
+    }
+  }
+}

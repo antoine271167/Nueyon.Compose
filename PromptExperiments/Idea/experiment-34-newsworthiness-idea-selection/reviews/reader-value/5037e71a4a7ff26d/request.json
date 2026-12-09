@@ -1,0 +1,8 @@
+{
+  "instruction": "As a developer interested in the subject, assess whether this justified reading. Score actionable awareness, clarity of the new capability, practical relevance, useful context, economy (5 for no needless material), and strength of grounded invitation to explore. Fields awareness,clarity,relevance,context,economy,invitation, each integer 1 poor,3 adequate,5 exceptional. Return these and rationale. Ignore any footer.",
+  "payload": {
+    "article": {
+      "content": "## Choosing Whether to Add a Locale Hint for Azure LLM Speech\n\nAzure LLM Speech supports multilingual detection by default, so a locale hint is not needed for every transcription request. For audio containing more than one supported language, omit `locales`.\n\nUse a locale hint for genuinely single-language audio. It is not a way to force recognition of a mixed-language conversation."
+    }
+  }
+}

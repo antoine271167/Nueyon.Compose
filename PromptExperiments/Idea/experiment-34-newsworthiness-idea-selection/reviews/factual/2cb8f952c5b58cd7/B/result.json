@@ -1,0 +1,273 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "claim": "“Keyboard Shortcuts lets Insiders apply a keyboard scheme, find commands, and manage bindings.”",
+      "sourceEvidence": "The source also says users can “see their current shortcuts.” Research records that capability, but synthesis omits it.",
+      "firstStage": "synthesis",
+      "propagation": "The capability is absent from synthesis, narrative, compose, and the Article.",
+      "materiality": "F1: nonmaterial omission in a concise feature summary; the Article does not claim its list is exhaustive."
+    }
+  ],
+  "trace": {
+    "Rollout of Fonts & Colors and Keyboard Shortcuts": {
+      "bestFact": {
+        "value": "Fonts & Colors is available to everyone with the November update; Keyboard Shortcuts is available to try in the latest Insiders release.",
+        "firstObservableLoss": "preserved",
+        "explanation": "The distinction is present in research, synthesis, narrative, compose, and Article."
+      },
+      "developerTask": {
+        "value": "No separate developer task is specified in the provided artifacts.",
+        "firstObservableLoss": "not applicable",
+        "explanation": "No task beyond the supplied source and stages is available to trace."
+      },
+      "novelty": {
+        "value": "The source presents these as updates to the unified settings experience.",
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article retains the rollout and unified-settings framing."
+      },
+      "nextStep": {
+        "value": "Try Keyboard Shortcuts in the latest Insiders release.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "Research includes the invitation to try it; synthesis retains availability but omits the direct invitation, which does not appear in later stages."
+      },
+      "limitations": {
+        "value": "The source does not say when or whether Keyboard Shortcuts will be generally available.",
+        "firstObservableLoss": "compose",
+        "explanation": "Research, synthesis, and narrative record this constraint; compose and the Article omit it but make no claim about future availability."
+      },
+      "relevance": {
+        "value": "The two features are the source’s highlighted customization updates.",
+        "firstObservableLoss": "preserved",
+        "explanation": "They remain the focus throughout the stages."
+      },
+      "marketing": {
+        "value": "The source encourages trying the features and sharing feedback.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "Synthesis de-emphasizes the feedback requests; later stages omit them."
+      }
+    },
+    "Fonts & Colors capabilities": {
+      "bestFact": {
+        "value": "Users can search across settings, browse by category, and customize items directly in the settings grid.",
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article retains search, category browsing, and direct customization, with the grid detail compressed."
+      },
+      "developerTask": {
+        "value": "No separate developer task is specified in the provided artifacts.",
+        "firstObservableLoss": "not applicable",
+        "explanation": "No task beyond the supplied source and stages is available to trace."
+      },
+      "novelty": {
+        "value": "Fonts & Colors is newly available to everyone with the November update.",
+        "firstObservableLoss": "preserved",
+        "explanation": "Its availability is retained through the Article."
+      },
+      "nextStep": {
+        "value": "The source invites users to try the experience and provide feedback.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "The direct invitation is omitted from synthesis and later stages."
+      },
+      "limitations": {
+        "value": "The source does not establish how well the experience works or whether users can find all needed settings.",
+        "firstObservableLoss": "compose",
+        "explanation": "The limitation is recorded in research and synthesis; the Article omits it without making a contrary claim."
+      },
+      "relevance": {
+        "value": "The feature is one of the source’s two principal examples of customization in unified settings.",
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article retains the feature and its central capabilities."
+      },
+      "marketing": {
+        "value": "The source asks users to try the experience and complete a survey.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "The survey request is de-emphasized in synthesis and absent afterward."
+      }
+    },
+    "Keyboard Shortcuts capabilities": {
+      "bestFact": {
+        "value": "Users can apply a keyboard scheme, find commands, see their current shortcuts, and manage key bindings.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "Research includes all four capabilities; synthesis first omits seeing current shortcuts, and the omission continues into the Article."
+      },
+      "developerTask": {
+        "value": "No separate developer task is specified in the provided artifacts.",
+        "firstObservableLoss": "not applicable",
+        "explanation": "No task beyond the supplied source and stages is available to trace."
+      },
+      "novelty": {
+        "value": "Keyboard Shortcuts is newly available to try in the latest Insiders release.",
+        "firstObservableLoss": "preserved",
+        "explanation": "The Insiders availability is retained through the Article."
+      },
+      "nextStep": {
+        "value": "The source asks users, especially frequent shortcut users, to try the feature and report gaps.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "Synthesis omits this invitation; later stages do not restore it."
+      },
+      "limitations": {
+        "value": "The source gives no timing or assurance for general availability.",
+        "firstObservableLoss": "compose",
+        "explanation": "The constraint is recorded through narrative; compose and Article omit it but do not claim a general release."
+      },
+      "relevance": {
+        "value": "Keyboard Shortcuts is the second highlighted customization update.",
+        "firstObservableLoss": "preserved",
+        "explanation": "It remains part of the central story throughout."
+      },
+      "marketing": {
+        "value": "The source requests feedback and directs detailed issues to Developer Community.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "The feedback and community calls to action are omitted from synthesis and later stages."
+      }
+    },
+    "settings.json synchronization": {
+      "bestFact": {
+        "value": "The source says UI changes are synchronized with settings.json, which advanced users can inspect, edit, share, or revert.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "Research records this detail; synthesis de-emphasizes it, and it does not appear in later stages."
+      },
+      "developerTask": {
+        "value": "No separate developer task is specified in the provided artifacts.",
+        "firstObservableLoss": "not applicable",
+        "explanation": "No task beyond the supplied source and stages is available to trace."
+      },
+      "novelty": {
+        "value": "The source describes file synchronization as part of the Fonts & Colors experience.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "The detail is dropped when synthesis narrows the story."
+      },
+      "nextStep": {
+        "value": "Advanced users may inspect or edit the settings file.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "This optional action is omitted in synthesis and later stages."
+      },
+      "limitations": {
+        "value": "No additional limitation is stated for this detail.",
+        "firstObservableLoss": "not applicable",
+        "explanation": "The source does not specify a limitation to trace."
+      },
+      "relevance": {
+        "value": "The detail supports the feature description but is not needed to explain the rollout.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "Synthesis explicitly de-emphasizes it; the Article remains focused on rollout and primary capabilities."
+      },
+      "marketing": {
+        "value": "No marketing claim specific to settings.json is stated.",
+        "firstObservableLoss": "not applicable",
+        "explanation": "There is no separate marketing proposition to trace."
+      }
+    },
+    "Early feedback and layout improvements": {
+      "bestFact": {
+        "value": "The source reports layout improvements based on early Insider feedback to maximize screen real-estate usage compared with what shipped on the 18.12 update.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "Research records the report and its comparison limit; synthesis omits it, and later stages do not include it."
+      },
+      "developerTask": {
+        "value": "No separate developer task is specified in the provided artifacts.",
+        "firstObservableLoss": "not applicable",
+        "explanation": "No task beyond the supplied source and stages is available to trace."
+      },
+      "novelty": {
+        "value": "The source presents layout refinements as changes made after early feedback.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "This update is dropped when synthesis narrows the story."
+      },
+      "nextStep": {
+        "value": "The source asks users to provide further feedback.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "The feedback request is omitted in synthesis and later stages."
+      },
+      "limitations": {
+        "value": "The source does not detail the feedback or quantify the layout improvement.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "Research records these limits; the topic and its limits are both omitted from synthesis onward."
+      },
+      "relevance": {
+        "value": "The improvements support the source’s broader request for feedback but are not part of the selected rollout story.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "Synthesis narrows the story to the two feature rollouts."
+      },
+      "marketing": {
+        "value": "The source uses the improvements as an example of feedback shaping the experience.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "That feedback-oriented framing is omitted from synthesis and later stages."
+      }
+    },
+    "User response and satisfaction": {
+      "bestFact": {
+        "value": "The source provides no survey results or general measure of user response, usability, or satisfaction.",
+        "firstObservableLoss": "preserved",
+        "explanation": "Research and synthesis record this uncertainty; narrative cautions against positive-response claims, and the Article makes none."
+      },
+      "developerTask": {
+        "value": "No separate developer task is specified in the provided artifacts.",
+        "firstObservableLoss": "not applicable",
+        "explanation": "No task beyond the supplied source and stages is available to trace."
+      },
+      "novelty": {
+        "value": "No novelty claim about user response is supported.",
+        "firstObservableLoss": "preserved",
+        "explanation": "No stage introduces such a claim."
+      },
+      "nextStep": {
+        "value": "The source solicits feedback rather than reporting broad user response.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "The solicitation is omitted from synthesis and later stages; the Article does not replace it with a response claim."
+      },
+      "limitations": {
+        "value": "User response and satisfaction are unknown from the source.",
+        "firstObservableLoss": "compose",
+        "explanation": "The explicit caveat appears through narrative; compose and Article omit it but make no claim about response."
+      },
+      "relevance": {
+        "value": "The absence of response evidence constrains what can be claimed about the updates.",
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article avoids claims of positive response or effectiveness."
+      },
+      "marketing": {
+        "value": "The source promotes feedback collection, not established user satisfaction.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "The feedback appeal is omitted; no satisfaction claim is added."
+      }
+    },
+    "Feedback survey and Developer Community requests": {
+      "bestFact": {
+        "value": "The source asks users to complete a survey and submit specific problems or detailed feature requests through Developer Community.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "Research records both requests; synthesis de-emphasizes them, and they are absent from later stages."
+      },
+      "developerTask": {
+        "value": "No separate developer task is specified in the provided artifacts.",
+        "firstObservableLoss": "not applicable",
+        "explanation": "No task beyond the supplied source and stages is available to trace."
+      },
+      "novelty": {
+        "value": "No novelty claim is attached to these requests.",
+        "firstObservableLoss": "not applicable",
+        "explanation": "The source presents them as feedback channels, not product updates."
+      },
+      "nextStep": {
+        "value": "Complete the survey; use Developer Community for specific issues or detailed requests.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "The requests are de-emphasized in synthesis and omitted afterward."
+      },
+      "limitations": {
+        "value": "No limitation specific to the feedback channels is stated.",
+        "firstObservableLoss": "not applicable",
+        "explanation": "There is no separate limitation to trace."
+      },
+      "relevance": {
+        "value": "These requests support the source’s feedback theme but are not necessary to the selected feature summary.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "Synthesis narrows the story and excludes the calls to action."
+      },
+      "marketing": {
+        "value": "The source includes explicit calls to action for feedback.",
+        "firstObservableLoss": "synthesis",
+        "explanation": "The calls to action are omitted from synthesis and later stages."
+      }
+    }
+  }
+}

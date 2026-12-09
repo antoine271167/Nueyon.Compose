@@ -1,0 +1,71 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "Multiple SDK-targeted payloads under one Marketplace entry": {
+      "bestFact": "The source says Visual Studio 2026 version 18.12 lets authors build and publish multiple SDK-targeted payloads under one Marketplace entry.",
+      "developerTask": "Explain the new multi-payload compatibility model.",
+      "novelty": "The source presents this as a new capability in Visual Studio 2026 version 18.12.",
+      "nextStep": "Not applicable; this is a product capability, not a call to action.",
+      "limitations": "Marketplace availability is specified for entries supporting Visual Studio 2022 or later.",
+      "relevance": "Central to the source and Article.",
+      "marketing": "The claim is promotional in framing but accurately reflects the stated capability.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The claim is retained from research through the Article without a material change."
+      }
+    },
+    "Visual Studio selects the matching payload": {
+      "bestFact": "The source says Visual Studio automatically selects the best available payload for each customer’s Visual Studio version, including during updates.",
+      "developerTask": "Describe how customers receive the appropriate payload without choosing among versions.",
+      "novelty": "Automatic payload selection is part of the compatibility model described for this release.",
+      "nextStep": "Not applicable; no customer action is required in the claim.",
+      "limitations": "The source gives examples but does not specify the full selection rules.",
+      "relevance": "Explains how multiple payloads work for customers.",
+      "marketing": "The Article’s wording is a concise paraphrase of the stated behavior.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The selection claim remains consistent with the source and intermediate stages."
+      }
+    },
+    "18.12 and 17.14 payloads can serve newer and compatible earlier installations": {
+      "bestFact": "The source example says the 18.12 payload can use the newest APIs while the 17.14 payload remains available for compatible Visual Studio installations; it assigns each payload to the matching version in its acquisition example.",
+      "developerTask": "Illustrate how version-targeted payloads accommodate different Visual Studio installations.",
+      "novelty": "The example demonstrates the new multi-payload approach.",
+      "nextStep": "Not applicable; the Article uses this as an illustration.",
+      "limitations": "Earlier installations must be compatible; the source does not claim universal backward compatibility.",
+      "relevance": "Makes the central model concrete.",
+      "marketing": "The example is accurately qualified and does not overstate compatibility.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The compatibility qualification is present in the research, synthesis, narrative, compose stage, and Article."
+      }
+    },
+    "The model does not imply every newer-API extension runs on every earlier version": {
+      "bestFact": "The source says the 17.14 payload is for compatible installations and does not establish that every extension using newer APIs can support earlier versions.",
+      "developerTask": "Prevent readers from interpreting multi-target payloads as universal backward compatibility.",
+      "novelty": "This is a limiting clarification, not a new product capability.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source does not specify the full compatibility rules.",
+      "relevance": "Preserves an important boundary on the compatibility claim.",
+      "marketing": "The caution avoids overpromising.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The limitation is explicitly retained from synthesis onward and is consistent with the source."
+      }
+    },
+    "Version-targeted payloads are offered through one Marketplace entry": {
+      "bestFact": "The source says customers see one Marketplace entry while payload details stay behind the scenes.",
+      "developerTask": "Emphasize the single-entry customer experience.",
+      "novelty": "This is a defining aspect of the new publishing model.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source specifies Marketplace support for entries that support Visual Studio 2022 or later.",
+      "relevance": "Summarizes the customer-facing outcome of the model.",
+      "marketing": "The Article’s central-feature statement is supported by the source.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The single-entry claim is maintained without material deviation."
+      }
+    }
+  }
+}

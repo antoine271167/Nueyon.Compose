@@ -1,0 +1,8 @@
+{
+  "instruction": "Act as an independent editorial reviewer of developer technology discovery. Score clarity of what is new, developer relevance, genuine curiosity, concrete useful specificity, readability/natural voice, and grounded exploration value. Each uses 1 missing/poor, 2 weak, 3 adequate, 4 strong, 5 exceptional. Reward brevity when effective. Consider only the body, excluding any renderer footer. Return integer clarity,relevance,curiosity,specificity,readability,exploration, boolean prose and rationale. Use readability as the voice score and include boolean hype (unsupported marketing) and rationale. Judge for working .NET/C# developers.",
+  "payload": {
+    "article": {
+      "content": "{\"content\":\"## Running Pi and OpenCode in Foundry Hosted-Agent Sessions\\n\\nA demonstrated setup for running Pi and OpenCode in Foundry hosted-agent sessions gives each session its own sandbox and home folder. For model access, an adapter passes the agent’s Entra identity to the harness.\\n\\nIn the tested setup, a file was available in the session where it was created and after that session resumed, but it was not available in a new session. This describes the observed file behavior in that setup; it does not establish isolation across other configurations or provide an independent security evaluation.\\n\\nThe pattern requires neither a gateway nor a rewrite of the harness, but it does require an adapter and harness-specific configuration.\"}"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "candidates": [
+    {
+      "title": "A successful build is not a release approval",
+      "description": "Explain how NuGet.org staged publishing separates automated package preparation from an authorized maintainer’s decision to publish.",
+      "audience": " .NET library maintainers and release engineers",
+      "rationale": "This reframes publishing as a deliberate release boundary while preserving existing push workflows for teams that opt in selectively.",
+      "evidence": "Staged uploads are validated but remain unavailable to consumers until promoted on NuGet.org; existing `dotnet nuget push` workflows continue to work. Promotion requires an authorized maintainer using an authenticated website session with 2FA enabled, but the post explicitly says this is not a fresh 2FA challenge for each promotion."
+    },
+    {
+      "title": "Limit what a compromised publishing credential can do",
+      "description": "Show how staging-only credentials can let CI submit packages for review without granting it the normal push path to publish them directly.",
+      "audience": " .NET teams responsible for package supply-chain security and CI/CD",
+      "rationale": "The post describes staging as a separate approval boundary that can reduce the impact of a compromised pipeline credential, without treating staging as proof that an artifact is trustworthy.",
+      "evidence": "A staging-only API key can upload staged packages but cannot use the normal push path; the post recommends pairing staging with Trusted Publishing. Staged content still needs review, and teams must continue protecting build systems and maintainer accounts."
+    },
+    {
+      "title": "Plan coordinated NuGet releases around independent package availability",
+      "description": "Explore what staging groups help coordinate—and why a group promotion is not a simultaneous release.",
+      "audience": " .NET maintainers shipping multiple related packages",
+      "rationale": "A release-level view can help teams check package IDs, versions, and validation status before promotion, while making distribution timing an explicit part of release planning.",
+      "evidence": "Groups collect related staged packages and can be promoted in one action after validation issues are addressed. Packages enter the public distribution pipeline independently and may become restorable at different times; staging also provides no private restore feed."
+    }
+  ]
+}

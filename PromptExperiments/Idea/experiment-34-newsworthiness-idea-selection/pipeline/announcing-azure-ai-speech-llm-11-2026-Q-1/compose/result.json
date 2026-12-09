@@ -1,0 +1,3 @@
+{
+  "content": "## Choosing Whether to Add a Locale Hint for Azure LLM Speech\n\nAzure LLM Speech supports multilingual detection by default, so a locale hint is not needed for every transcription request. For audio containing more than one supported language, omit \u0060locales\u0060.\n\nUse a locale hint for genuinely single-language audio. It is not a way to force recognition of a mixed-language conversation."
+}

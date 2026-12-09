@@ -1,0 +1,42 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "exactArticleClaim": "A live virtual workshop offers a setting to explore those questions.",
+      "sourceEvidence": "The source says, “That’s where an instructor-led virtual workshop can offer something special.”",
+      "firstStage": "compose",
+      "propagation": "The narrative preserves the possibility (“can let”); compose changes it to “offers,” and the Article repeats that wording.",
+      "materiality": "Nonmaterial: it slightly strengthens a potential benefit into a definite one, without changing the article’s central point."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "firstObservableLoss": "compose",
+      "explanation": "The core idea—that workshops can help people explore reasoning and alternatives—is preserved, with only the modal strengthening noted above."
+    },
+    "developerTask": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "The .NET modernization and Azure decision-making examples are omitted after synthesis identifies them as illustrative and optional."
+    },
+    "novelty": {
+      "firstObservableLoss": "not applicable",
+      "explanation": "Neither the source nor the Article makes a novelty claim."
+    },
+    "nextStep": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "The source’s training-calendar and subscriber-portal calls to action are not carried into the focused narrative."
+    },
+    "limitations": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The Article frames the benefit as an intended learning experience and does not claim measured outcomes or comparative effectiveness."
+    },
+    "relevance": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The Article remains focused on developers considering technical choices and trade-offs."
+    },
+    "marketing": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "VSLive! program details and the Visual Studio subscriber discount are omitted; the Article makes no contrary claim, but no longer conveys the source’s promotional offer."
+    }
+  }
+}

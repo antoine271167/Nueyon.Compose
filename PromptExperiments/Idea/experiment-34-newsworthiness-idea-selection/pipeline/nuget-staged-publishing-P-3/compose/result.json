@@ -1,0 +1,3 @@
+{
+  "content": "# Staged Publishing Separates Validation from Publication\n\nNuGet.org staged publishing lets package publishers upload a package for validation without making it available to consumers. While staged, the package does not appear on public package pages or in search, and it cannot be restored.\n\nTo make the package public, an authorized user must promote it on the NuGet.org website. The user\u2019s account must have two-factor authentication enabled. This separates package preparation and validation from the decision to publish: staging keeps that final action with a person."
+}

@@ -1,0 +1,12 @@
+{
+  "selectedIdea": {
+    "title": "Keep binaries and generated content from inflating Git history",
+    "description": "Explain how committing binaries and inconsistently ordering generated text can make Azure Repos repositories grow faster, and point readers to the new optimization guide.",
+    "audience": ".NET and C# developers maintaining repositories in Azure Repos",
+    "rationale": "Connects two concrete repository-growth examples in the source to guidance for checking repository health and finding contributors to growth.",
+    "evidence": "The source says binaries delta-compress less effectively and inconsistent ordering of generated text can lead Git to store extra data. It does not specify .NET-specific tools or quantify the impact."
+  },
+  "research": {
+    "content": "### Facts\r\n\r\n1. The post says binaries are more likely than source files to differ substantially between versions, making delta compression less effective and causing the repository to grow faster. (“Committing binaries directly to your repository”)\n2. The post says generated text that adds or removes a small amount of data can make Git store extra data for an otherwise small update when the data is not ordered consistently. (“Reordering generated content”)\n3. The post announces published Azure Repos guidance, “Optimize repository performance.” It says the guide covers checking repository health, finding contributors to growth, and reducing data transferred during clones and fetches. (“To help you understand and address issues like these”)\n4. Separately, the post says default `git clone <repo-url>` downloads data for all remote branches; a large file on one developer’s branch can slow cloning for others even if that branch is never merged into `main`. (“Downloading more data than you need”)\n5. The source gives no quantified growth or performance impact for the binary or generated-content examples. (No quantities specified in the examples.)\r\n\r\n### Unknowns\r\n\r\n- The source does not identify .NET or C# developers, or specify .NET-specific tools or workflows; that audience framing is not verified by this post.\n- It does not quantify how much either example increases repository size, or establish that either effect occurs in every repository using binaries or generated text.\n- The post describes the guide’s topics but does not provide its detailed procedures or report measured outcomes from applying them."
+  }
+}

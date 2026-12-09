@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nStaged publishing separates package preparation and validation from the decision to make a package public. A staged package can enter NuGet.org validation while remaining unavailable on public package pages, in search, and through restore until an authorized user promotes it on the NuGet.org website. The reader should understand the checkpoint as a release design that keeps publication as a separate, human action—not as a guarantee that errors will be caught or prevented.\n\n### Story Progression\n- **Context:** Package publishers may upload a staged package for NuGet.org validation without making it available to consumers.\n- **Development:** The package remains private during validation; making it public requires promotion on the NuGet.org website by an authorized user whose account has two-factor authentication enabled.\n- **Endpoint:** The distinction is between preparing and validating a package and deciding to publish it: staging retains that final publication decision for a person.\n\n### Critical Constraints\n- Do not claim that the checkpoint catches mistakes, prevents unwanted releases, or guarantees an error-free release."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "exactArticleClaim": "“Binary changes can be less amenable to delta compression, while inconsistent ordering in generated text can lead Git to store extra data.”",
+      "sourceEvidence": "The source says binaries are more likely than source files to differ substantially between versions, making delta compression less effective. For generated text that adds or removes a small amount of data, inconsistent ordering can make Git store extra data for what would otherwise be a small update.",
+      "firstStage": "narrative",
+      "propagation": "The narrative drops the small-update qualifier; compose and article retain the broader wording.",
+      "materiality": "Nonmaterial broadening: the claim remains qualified with “can” and does not materially alter the described growth mechanism."
+    },
+    {
+      "exactArticleClaim": "“The guide covers identifying contributors to repository growth and reducing clone and fetch transfers.”",
+      "sourceEvidence": "The source says the guide covers checking repository health, finding what contributes to growth, and reducing data transferred during clones and fetches.",
+      "firstStage": "narrative",
+      "propagation": "Research and synthesis include health checks; synthesis marks them secondary. The narrative, compose, and article omit them.",
+      "materiality": "Nonmaterial omission: the article retains the guide’s growth and transfer coverage but leaves out one additional guide topic."
+    }
+  ],
+  "trace": {
+    "stored-data growth from binaries and generated content": {
+      "bestFact": {
+        "status": "preserved",
+        "explanation": "The source describes both mechanisms; the article retains both, with the generated-content qualifier noted in findings."
+      },
+      "developerTask": {
+        "status": "not applicable",
+        "explanation": "The source reports guidance, not a development task or implementation sequence."
+      },
+      "novelty": {
+        "status": "preserved",
+        "explanation": "The distinction between stored-data growth and client transfer remains central."
+      },
+      "nextStep": {
+        "status": "not applicable",
+        "explanation": "No specific action beyond consulting the guide is presented as a required next step."
+      },
+      "limitations": {
+        "status": "not applicable",
+        "explanation": "The article makes no repository-specific or quantified performance claim that would require stating the source’s measurement caveat."
+      },
+      "relevance": {
+        "status": "preserved",
+        "explanation": "The article remains focused on Azure Repos repository performance."
+      },
+      "marketing": {
+        "status": "not applicable",
+        "explanation": "No promotional benefit or guaranteed outcome is claimed."
+      },
+      "firstObservableLoss": {
+        "stage": "narrative",
+        "explanation": "The small-update qualifier for generated text is present in synthesis but absent from the narrative onward."
+      }
+    },
+    "default clone downloads all remote branches": {
+      "bestFact": {
+        "status": "preserved",
+        "explanation": "The article states that the default git clone downloads data for all remote branches."
+      },
+      "developerTask": {
+        "status": "not applicable",
+        "explanation": "The source does not describe a development task."
+      },
+      "novelty": {
+        "status": "preserved",
+        "explanation": "The article keeps clone transfer distinct from stored-data growth."
+      },
+      "nextStep": {
+        "status": "not applicable",
+        "explanation": "No operational recommendation is asserted."
+      },
+      "limitations": {
+        "status": "preserved",
+        "explanation": "The article confines the all-branches statement to default git clone and does not extend it to fetch behavior."
+      },
+      "relevance": {
+        "status": "preserved",
+        "explanation": "The claim is directly relevant to repository performance."
+      },
+      "marketing": {
+        "status": "not applicable",
+        "explanation": "No promotional claim is made."
+      },
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The claim appears in research and remains in synthesis, narrative, compose, and article."
+      }
+    },
+    "guide scope": {
+      "bestFact": {
+        "status": "partially preserved",
+        "explanation": "The article retains growth analysis and reduced clone/fetch transfers; it omits repository health checks."
+      },
+      "developerTask": {
+        "status": "not applicable",
+        "explanation": "The source describes what the guide covers, not a task performed by a developer."
+      },
+      "novelty": {
+        "status": "preserved",
+        "explanation": "The article presents repository growth and client transfers as distinct concerns."
+      },
+      "nextStep": {
+        "status": "preserved",
+        "explanation": "The guide is identified as addressing those concerns, without claiming outcomes."
+      },
+      "limitations": {
+        "status": "preserved",
+        "explanation": "The article makes no quantified improvement or repository-specific result claim."
+      },
+      "relevance": {
+        "status": "preserved",
+        "explanation": "The guidance remains framed around Azure Repos performance."
+      },
+      "marketing": {
+        "status": "not applicable",
+        "explanation": "The article does not promise results or make promotional claims."
+      },
+      "firstObservableLoss": {
+        "stage": "narrative",
+        "explanation": "Health-check coverage is still present in synthesis, though marked secondary, and is omitted from the narrative onward."
+      }
+    }
+  }
+}

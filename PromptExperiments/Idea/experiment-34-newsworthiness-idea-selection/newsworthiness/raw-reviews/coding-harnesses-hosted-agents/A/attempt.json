@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 7885,
+  "stdout": "{\n  \"scores\": {\n    \"novelty\": 3,\n    \"relevance\": 3,\n    \"significance\": 3,\n    \"capability\": 4,\n    \"distinctiveness\": 3,\n    \"explorability\": 4,\n    \"confidence\": 4\n  },\n  \"category\": \"N2\",\n  \"rationale\": \"A practical, detailed pattern for running Pi and OpenCode in isolated Foundry hosted-agent sessions, using per-agent Entra identity and persistent home folders. Useful to cloud and AI-tool developers, though the examples are Python-based and the post demonstrates an existing service rather than announcing a new capability. Performance results are limited to six calls per harness.\",\n  \"releaseContext\": \"Published 2026-12-08. The post demonstrates and recaps tests of coding harnesses on Foundry hosted agents; it does not establish a product release or availability date. The reported tests ran December 3 and 6, 2026.\",\n  \"releaseDate\": null,\n  \"evidence\": [\n    \"no gateway and no rewrite\",\n    \"Each session gets its own sandbox\",\n    \"One first call 35 seconds after create returned a 500\"\n  ],\n  \"evidenceQuality\": \"Official-source walkthrough with concrete configuration and test details; performance evidence is anecdotal and limited.\",\n  \"topicAppeal\": 3,\n  \"confidence\": \"high\"\n}\n\n",
+  "stderr": ""
+}

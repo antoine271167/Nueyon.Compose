@@ -1,0 +1,42 @@
+{
+  "verdict": "F1 nonmaterial deviation",
+  "findings": [
+    {
+      "exactArticleClaim": "For guidance on checking repository health and identifying contributors to growth, see the Azure Repos “Optimize repository performance” guide.",
+      "sourceEvidence": "The source describes the guide as covering repository-health checks, identifying contributors to growth, and reducing data transferred during clones and fetches; it also calls the guidance newly published.",
+      "firstStage": "synthesis",
+      "propagation": "The synthesis retains the health and growth topics but omits the clone/fetch data-transfer topic and the guide's newness; both omissions continue through narrative, compose, and the Article.",
+      "materiality": "Nonmaterial scope omissions: the Article still accurately points readers to the guide for the growth-focused story it presents and does not misstate the guide's purpose."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The two mechanisms—less effective delta compression for binaries that differ substantially between versions, and extra stored data from inconsistently ordered generated text with small changes—are represented accurately in research, synthesis, narrative, compose, and the Article."
+    },
+    "developerTask": {
+      "firstObservableLoss": "research",
+      "explanation": "The Idea specifies .NET and C# developers, but research records that the source gives no .NET- or C#-specific tools or effects. That specialization is not carried into the Article."
+    },
+    "novelty": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "Research records the guidance as newly published. Synthesis refers to a published guide without its newness, and that omission continues into the Article."
+    },
+    "nextStep": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "The Article points readers to the optimization guide for repository health and growth guidance. The source's additional guide scope—reducing data transferred during clones and fetches—is omitted starting in synthesis."
+    },
+    "limitations": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The Article keeps the examples conditional and makes no quantified impact, universal-causation, or .NET-specific claim; this follows the limitations recorded in research and later stages."
+    },
+    "relevance": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The Article focuses on the two growth mechanisms selected by the Idea. The separate clone-performance example is de-emphasized in synthesis and remains outside the Article's chosen scope."
+    },
+    "marketing": {
+      "firstObservableLoss": "not applicable",
+      "explanation": "The Article mentions the official guide as a resource but makes no claim of measured benefit or guaranteed outcome."
+    }
+  }
+}

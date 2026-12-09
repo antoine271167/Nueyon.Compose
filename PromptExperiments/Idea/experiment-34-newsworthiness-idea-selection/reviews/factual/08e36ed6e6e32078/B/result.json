@@ -1,0 +1,69 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "exactArticleClaim": "It does not establish that a container completely replicates the managed Azure service, or remove the need to validate the application in Azure before deployment.",
+      "sourceEvidence": "“The container is for development and testing—not production or a complete replica of the managed service. Validate your application in Azure before deploying.”",
+      "firstStage": "compose",
+      "propagation": "The compose wording softens the source’s explicit statement that the container is not a complete replica into a statement that complete replication has not been established; the article carries that wording forward. The Azure-validation caveat is preserved.",
+      "materiality": "Nonmaterial deviation: the article still cautions against assuming complete replication and retains the validation requirement, but states the limitation less directly."
+    }
+  ],
+  "trace": {
+    "CI isolation": {
+      "bestFact": "The source recommends disposable databases in CI so teams can test real queries, constraints, and transactions without sharing state across test runs.",
+      "developerTask": "Frame the article around isolated Azure SQL container integration tests in CI.",
+      "novelty": "Source-grounded summary; no novel implementation claim.",
+      "nextStep": "Use an isolated database for each run.",
+      "limitations": "The source presents guidance, not a report of a particular pipeline’s results.",
+      "relevance": "Directly supports the supplied idea and audience.",
+      "marketing": "No unsupported product-performance claim.",
+      "firstObservableLossStage": "preserved / not applicable",
+      "explanation": "Research, synthesis, narrative, compose, and article retain the isolation recommendation."
+    },
+    "CI setup sequence": {
+      "bestFact": "The source says to start an isolated database, wait for a successful SQL connection, load deterministic test data, and run integration tests.",
+      "developerTask": "Present the source’s CI sequence clearly.",
+      "novelty": "Restates source guidance.",
+      "nextStep": "Wait for connectivity and load deterministic data before running tests.",
+      "limitations": "The source does not specify a .NET-specific pipeline or code.",
+      "relevance": "Provides the article’s practical setup guidance.",
+      "marketing": "No unsupported claim of measured improvement.",
+      "firstObservableLossStage": "preserved / not applicable",
+      "explanation": "The sequence is preserved through the supplied stages and article."
+    },
+    "Test coverage examples": {
+      "bestFact": "The source lists transaction boundaries, constraints, and data integrity among behaviors applications can exercise.",
+      "developerTask": "Give a few examples of database behaviors CI tests can cover.",
+      "novelty": "Examples come directly from the source.",
+      "nextStep": "Use these as illustrative test targets.",
+      "limitations": "The article does not claim the examples are exhaustive.",
+      "relevance": "Supports the stated purpose of integration testing.",
+      "marketing": "No unsupported claim that the tests guarantee correctness.",
+      "firstObservableLossStage": "preserved / not applicable",
+      "explanation": "The selected examples are supported by the source and retained."
+    },
+    "Image pinning": {
+      "bestFact": "The source recommends pinning the image version or digest to keep CI runs repeatable.",
+      "developerTask": "Include the repeatability recommendation.",
+      "novelty": "Source-grounded recommendation.",
+      "nextStep": "Pin the image version or digest.",
+      "limitations": "The source does not prescribe where in the CI sequence to pin it.",
+      "relevance": "Relevant to the article’s CI focus.",
+      "marketing": "No unsupported reproducibility guarantee.",
+      "firstObservableLossStage": "preserved / not applicable",
+      "explanation": "The recommendation and its stated purpose are preserved."
+    },
+    "Managed-service limitation": {
+      "bestFact": "The source explicitly says the container is not a complete replica of the managed service and requires Azure validation before deployment.",
+      "developerTask": "Retain the source’s scope and deployment caveats.",
+      "novelty": "Source-grounded caveat.",
+      "nextStep": "Validate the application in Azure before deployment.",
+      "limitations": "The article retains the validation advice but weakens the explicit non-replica statement.",
+      "relevance": "Important qualification for interpreting CI test results.",
+      "marketing": "The article does not claim parity with the managed service.",
+      "firstObservableLossStage": "compose",
+      "explanation": "The supplied research and synthesis state that the container is not a complete replica; compose first reframes this as complete replication not being established, and the article preserves that phrasing."
+    }
+  }
+}

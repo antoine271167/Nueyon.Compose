@@ -1,0 +1,8 @@
+{
+  "instruction": "Act as an independent editorial reviewer of developer technology discovery. Score clarity of what is new, developer relevance, genuine curiosity, concrete useful specificity, readability/natural voice, and grounded exploration value. Each uses 1 missing/poor, 2 weak, 3 adequate, 4 strong, 5 exceptional. Reward brevity when effective. Consider only the body, excluding any renderer footer. Return integer clarity,relevance,curiosity,specificity,readability,exploration, boolean prose and rationale. Use readability as the voice score and include boolean hype (unsupported marketing) and rationale. Judge for working .NET/C# developers.",
+  "payload": {
+    "article": {
+      "content": "## Two Dimensions of Git Performance in Azure Repos\n\nThe Azure Repos guide treats Git performance as two related but distinct concerns: data stored in a repository and data transferred to a client. Binary changes and inconsistently ordered generated text can contribute to stored-data growth.\n\nClone transfers present a separate concern. By default, a clone downloads data for all remote branches, so a large file on a branch can slow cloning even if that branch is never merged into `main`. The guide covers repository health checks, ways to identify contributors to repository growth, and ways to reduce data transferred during clones and fetches."
+    }
+  }
+}

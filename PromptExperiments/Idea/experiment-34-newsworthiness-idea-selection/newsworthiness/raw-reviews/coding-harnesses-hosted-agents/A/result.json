@@ -1,0 +1,23 @@
+{
+  "scores": {
+    "novelty": 3,
+    "relevance": 3,
+    "significance": 3,
+    "capability": 4,
+    "distinctiveness": 3,
+    "explorability": 4,
+    "confidence": 4
+  },
+  "category": "N2",
+  "rationale": "A practical, detailed pattern for running Pi and OpenCode in isolated Foundry hosted-agent sessions, using per-agent Entra identity and persistent home folders. Useful to cloud and AI-tool developers, though the examples are Python-based and the post demonstrates an existing service rather than announcing a new capability. Performance results are limited to six calls per harness.",
+  "releaseContext": "Published 2026-12-08. The post demonstrates and recaps tests of coding harnesses on Foundry hosted agents; it does not establish a product release or availability date. The reported tests ran December 3 and 6, 2026.",
+  "releaseDate": null,
+  "evidence": [
+    "no gateway and no rewrite",
+    "Each session gets its own sandbox",
+    "One first call 35 seconds after create returned a 500"
+  ],
+  "evidenceQuality": "Official-source walkthrough with concrete configuration and test details; performance evidence is anecdotal and limited.",
+  "topicAppeal": 3,
+  "confidence": "high"
+}

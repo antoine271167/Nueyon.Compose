@@ -1,0 +1,39 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "Build tooling produces a payload for each targeted Visual Studio version": {
+      "bestFact": "The source says the build tooling accepts multiple target framework monikers and produces a payload for each; its example targets vs17_14 and vs18_12.",
+      "developerTask": "Target multiple Visual Studio versions in the project file.",
+      "novelty": "The 18.12 model supports multiple SDK-targeted payloads.",
+      "nextStep": "Not stated in the Article.",
+      "limitations": "The source gives the 17.14/18.12 example; it does not claim every target combination is supported.",
+      "relevance": "Explains how authors create version-specific payloads.",
+      "marketing": "No material marketing claim.",
+      "firstObservableLoss": "Preserved",
+      "explanation": "The Article accurately condenses the source build-tooling example; no deviation is introduced in the provided stages."
+    },
+    "Visual Studio selects the matching payload on installation and update": {
+      "bestFact": "The source says Visual Studio 17.14 receives the 17.14-SDK payload and Visual Studio 18.12 receives the 18.12-SDK payload, and that the same selection logic applies when the extension is updated.",
+      "developerTask": "Publish payloads for the Visual Studio versions the extension supports.",
+      "novelty": "Automatic payload selection is part of the compatibility model described for Visual Studio 2026 version 18.12.",
+      "nextStep": "Not stated in the Article.",
+      "limitations": "The source example does not specify selection behavior for other targets or when no exact target is available.",
+      "relevance": "Connects author-side multi-targeting to the customer installation and update experience.",
+      "marketing": "No material marketing claim.",
+      "firstObservableLoss": "Preserved",
+      "explanation": "The Article's matching-version and update claims are supported by the source's acquisition example and update statement."
+    },
+    "The 18.12 payload can use newer APIs while the 17.14 payload remains available for compatible installations": {
+      "bestFact": "The source says the 18.12 payload can use the newest APIs and the 17.14 payload remains available for compatible Visual Studio installations.",
+      "developerTask": "Adopt newer APIs while retaining a payload for compatible earlier installations.",
+      "novelty": "The multi-payload model allows different SDK-targeted payloads under one Marketplace entry.",
+      "nextStep": "Not stated in the Article.",
+      "limitations": "The source does not claim every extension or API is compatible across versions.",
+      "relevance": "States the compatibility benefit for extension authors.",
+      "marketing": "No material marketing claim.",
+      "firstObservableLoss": "Preserved",
+      "explanation": "The Article retains the source's compatibility qualification and does not generalize it to all extensions or APIs."
+    }
+  }
+}

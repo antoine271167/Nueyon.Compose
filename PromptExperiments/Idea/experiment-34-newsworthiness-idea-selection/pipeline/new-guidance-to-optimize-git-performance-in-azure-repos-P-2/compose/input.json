@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nThe Azure Repos guide frames Git performance around two distinct concerns: what repository contents add to stored data, and what a clone transfers from remote branches. Binary changes and inconsistently ordered generated text can contribute to stored-data growth, while the default clone downloads data for all remote branches, including branches a user may not need. The reader should understand that these are related performance concerns, not the same problem; the guide covers repository health, growth contributors, and reducing clone and fetch transfers.\n\n### Story Progression\n- **Context:** Git performance can involve both the data stored in a repository and the data transferred to a client.\n- **Development:** Binary changes and inconsistent ordering in generated text can contribute to stored-data growth. Separately, the default clone downloads data for all remote branches, so a large file on a branch can slow cloning even if that branch is never merged into `main`.\n- **Endpoint:** The Azure Repos guide addresses both sides by covering repository health checks, ways to find growth contributors, and reducing data transferred during clones and fetches.\n\n### Critical Constraints\n- Keep stored-data growth distinct from clone or fetch transfers; do not imply that one causes the other.\n- Do not claim the guide produces measured performance improvements or that its guidance applies to every repository."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

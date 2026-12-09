@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nExplain how two kinds of repository content can lead Git to store more data: binaries that differ substantially between versions are less effectively delta-compressed, while inconsistent ordering in generated text can make small additions or removals result in extra stored data. The reader should understand these as distinct, conditional examples of repository growth, then be directed to the Azure Repos “Optimize repository performance” guide for guidance on checking repository health and identifying contributors to growth.\n\n### Story Progression\n- **Context:** Repository growth can depend on how Git stores changes between versions, not just on the amount of source code.\n- **Development:** Contrast the two examples: binaries are less likely than source files to differ only slightly between versions, reducing delta-compression effectiveness; with generated text, inconsistent ordering can lead to extra stored data even when the update involves only small additions or removals.\n- **Endpoint:** Bring the examples together as two distinct ways repository content can contribute to growth, and point readers to the Azure Repos guide for further repository-growth guidance.\n\n### Critical Constraints\n- Keep both examples qualified: do not imply that all binaries or all generated-text changes increase repository size in these ways.\n- Do not claim a measured size, growth rate, performance impact, or .NET- or C#-specific effect; the examples concern Git repositories generally.\n- Present the guide as a resource for checking repository health and identifying contributors to growth, not as evidence of a particular benefit."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

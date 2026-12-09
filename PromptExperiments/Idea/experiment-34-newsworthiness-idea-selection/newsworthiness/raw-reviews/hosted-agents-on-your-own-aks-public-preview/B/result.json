@@ -1,0 +1,23 @@
+{
+  "scores": {
+    "novelty": 4,
+    "relevance": 4,
+    "significance": 3,
+    "capability": 4,
+    "distinctiveness": 4,
+    "explorability": 4,
+    "confidence": 4
+  },
+  "category": "N1",
+  "rationale": "A newly announced hosting option lets teams run Foundry-managed hosted-agent compute on their own AKS cluster, addressing a stated infrastructure-control need. The defined use case and concrete operational tradeoffs make it relevant, though its preview limits and narrower audience temper significance.",
+  "releaseContext": "The source announces public preview availability. It gives an official publication date of 2026-12-07, but does not establish an exact release or availability date; Foundry billing is said to begin sometime during preview.",
+  "releaseDate": null,
+  "evidence": [
+    "deployed to your own AKS cluster, in public preview",
+    "same APIs, azd flow and endpoint",
+    "memory snapshots aren’t supported"
+  ],
+  "evidenceQuality": "Strong detail on deployment, prerequisites, responsibilities, and preview limitations; claims are from the official announcement and are not independently corroborated.",
+  "topicAppeal": 4,
+  "confidence": "high"
+}

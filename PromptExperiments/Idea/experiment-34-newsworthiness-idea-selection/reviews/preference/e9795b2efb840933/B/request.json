@@ -1,0 +1,11 @@
+{
+  "instruction": "Which Article would you prefer to encounter in a developer-focused news feed? Return {preference: strong-left, slight-left, tie, slight-right, or strong-right; reason: string}. Base the choice on stronger proposition, relevance, concrete usefulness, curiosity, clarity and credibility.",
+  "payload": {
+    "left": {
+      "content": "## Choosing Whether to Add a Locale Hint for Azure LLM Speech\n\nAzure LLM Speech supports multilingual detection by default, so a locale hint is not needed for every transcription request. For audio containing more than one supported language, omit `locales`.\n\nUse a locale hint for genuinely single-language audio. It is not a way to force recognition of a mixed-language conversation."
+    },
+    "right": {
+      "content": "## LLM Speech Expands Coverage to 103 Languages\n\nMicrosoft’s 11-2026 LLM Speech release expands stated language coverage from 50 languages to 103 across 166 locales. It also describes support for using long-tail languages in the same transcription workflow customers use for languages such as English, Spanish, or Hindi.\n\nThe expanded coverage is connected to an existing workflow for education, public-sector, and global contact-center customers. Availability is limited to regions where LLM Speech is offered, through enhanced mode on the fast transcription API.\n\nThe release more than doubles LLM Speech’s stated language coverage while placing long-tail languages within the same workflow direction."
+    }
+  }
+}

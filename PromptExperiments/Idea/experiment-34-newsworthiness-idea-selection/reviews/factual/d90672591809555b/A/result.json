@@ -1,0 +1,34 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "bestFact": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The Article preserves the central distinction: ELM moves repository data while Azure Pipelines and Azure Boards can remain in use."
+    },
+    "developerTask": {
+      "firstObservableLossStage": "narrative",
+      "explanation": "The idea names C# and .NET developers as the audience; the Article does not mention them. This is an audience-specific omission, not a source-fidelity error."
+    },
+    "novelty": {
+      "firstObservableLossStage": "narrative",
+      "explanation": "The Article omits the announcement that ELM is generally available and the preview-era cutover changes. The selected story focuses on migration scope; this omission does not make its claims inaccurate."
+    },
+    "nextStep": {
+      "firstObservableLossStage": "synthesis",
+      "explanation": "The source's documentation link and invitation to get started are outside the selected story and do not appear in the Article."
+    },
+    "limitations": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The Article accurately states that pipeline definitions and work items do not migrate, and avoids claiming that every pipeline configuration can be rewired. Other exclusions are omitted, consistent with the synthesis's stated scope."
+    },
+    "relevance": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The Article retains the idea's focus on what moves versus which Azure DevOps services can remain in use."
+    },
+    "marketing": {
+      "firstObservableLossStage": "narrative",
+      "explanation": "The Article omits the source's promotional framing, customer thanks, and general-availability announcement; these are not needed for its selected informational angle."
+    }
+  }
+}

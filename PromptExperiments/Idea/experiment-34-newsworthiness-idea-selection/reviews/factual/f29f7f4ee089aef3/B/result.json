@@ -1,0 +1,63 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "claim": "“The design therefore has two stages: ongoing background synchronization, followed by a team-initiated cutover.”",
+      "sourceEvidence": "The source describes a three-stage workflow: “Validate,” “Synchronize,” and “Cut over.” Validation confirms the source repository is ready for migration.",
+      "firstStage": "synthesis",
+      "propagation": "The research stage records all three workflow stages. Synthesis de-emphasizes validation; the narrative and composed article then describe synchronization and cutover as the design’s two stages.",
+      "materiality": "Nonmaterial in this focused summary, but the wording can imply that the complete ELM workflow has only two stages."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "status": "preserved",
+      "firstObservableLoss": {
+        "stage": "not applicable",
+        "explanation": "The central fact—that the Azure DevOps repository remains available while changes sync, followed by a team-initiated final sync and cutover—is supported in research and retained in the article."
+      }
+    },
+    "developerTask": {
+      "status": "not applicable",
+      "firstObservableLoss": {
+        "stage": "not applicable",
+        "explanation": "The source and article do not state a developer task or instruction."
+      }
+    },
+    "novelty": {
+      "status": "omitted",
+      "firstObservableLoss": {
+        "stage": "research",
+        "explanation": "The source announces general availability and Git LFS support; these are not captured in the research artifact. The scheduled-cutover change is captured in research but explicitly de-emphasized in synthesis."
+      }
+    },
+    "nextStep": {
+      "status": "omitted",
+      "firstObservableLoss": {
+        "stage": "research",
+        "explanation": "The source directs readers to the ELM documentation to review prerequisites and get started; that call to action is not captured in the research artifact."
+      }
+    },
+    "limitations": {
+      "status": "preserved",
+      "firstObservableLoss": {
+        "stage": "not applicable",
+        "explanation": "The article retains the brief downtime qualification and explicitly avoids implying zero downtime."
+      }
+    },
+    "relevance": {
+      "status": "preserved",
+      "firstObservableLoss": {
+        "stage": "not applicable",
+        "explanation": "The article stays focused on the migration design relevant to teams moving repository data while development continues."
+      }
+    },
+    "marketing": {
+      "status": "preserved",
+      "firstObservableLoss": {
+        "stage": "not applicable",
+        "explanation": "The article makes no unsupported claims of achieved predictability, reduced disruption, or measured migration outcomes."
+      }
+    }
+  }
+}

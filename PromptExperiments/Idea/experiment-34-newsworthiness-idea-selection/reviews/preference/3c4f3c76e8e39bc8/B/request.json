@@ -1,0 +1,11 @@
+{
+  "instruction": "Which Article would you prefer to encounter in a developer-focused news feed? Return {preference: strong-left, slight-left, tie, slight-right, or strong-right; reason: string}. Base the choice on stronger proposition, relevance, concrete usefulness, curiosity, clarity and credibility.",
+  "payload": {
+    "left": {
+      "content": "## ELM’s Staged Repository Migration Design\n\nELM’s design for migrating repository data from Azure DevOps to GitHub Enterprise Cloud with data residency separates synchronization from cutover. During the background synchronization period, the Azure DevOps repository remains available to developers, and changes continue to synchronize.\n\nAfter the initial synchronization is complete, teams can initiate the cutover when they are ready. This includes a final synchronization and a brief downtime window.\n\nThe design therefore has two stages: ongoing background synchronization, followed by a team-initiated cutover. Downtime is part of that final cutover; the design does not promise zero downtime."
+    },
+    "right": {
+      "content": "{\"content\":\"# Moving Azure DevOps Repositories to GitHub Enterprise Cloud\\n\\nELM supports a repository-focused move from Azure DevOps to GitHub Enterprise Cloud with data residency. Repository history and selected Git metadata can move without requiring Azure Pipelines or Azure Boards to stop being used.\\n\\nThe migration can include Git LFS files and pull-request metadata, and branch policies can be converted to GitHub rulesets. Pipeline definitions and work items, however, do not migrate. Azure Pipelines can continue running, and Azure Boards can remain in use. ELM can also assist with rewiring Azure Pipelines to the migrated repository; not every configuration is necessarily rewired.\\n\\nThe scope is repository data—not every Azure DevOps service or its data. ELM supports moving repositories while Azure Pipelines and Azure Boards remain usable.\"}"
+    }
+  }
+}

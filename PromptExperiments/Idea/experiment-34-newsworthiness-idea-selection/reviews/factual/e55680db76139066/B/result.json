@@ -1,0 +1,39 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "Build tooling targets multiple Visual Studio versions and produces a payload for each": {
+      "bestFact": "The source says the example targets vs17_14;vs18_12 and produces a payload for each target.",
+      "developerTask": "Explain how multi-target builds support extensions for multiple Visual Studio versions.",
+      "novelty": "No additional novelty claim.",
+      "nextStep": "Not included; not needed for this claim.",
+      "limitations": "The article does not generalize beyond the stated multi-target behavior.",
+      "relevance": "Directly supports the article’s setup.",
+      "marketing": "No promotional claim.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The synthesis, narrative, compose, and article retain the source’s build-tooling point."
+    },
+    "In the 17.14 and 18.12 example, Visual Studio selects the matching payload at install and update": {
+      "bestFact": "The source says Visual Studio 17.14 receives the 17.14-SDK payload and Visual Studio 18.12 receives the 18.12-SDK payload, and applies the same selection logic when the extension is updated.",
+      "developerTask": "Explain payload selection for customers, including updates.",
+      "novelty": "No additional novelty claim.",
+      "nextStep": "Not included; not needed for this claim.",
+      "limitations": "The article keeps the claim within the stated 17.14 and 18.12 example.",
+      "relevance": "This is the article’s central point.",
+      "marketing": "No promotional claim.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The article accurately retains the example and update behavior from the source and upstream stages."
+    },
+    "The 18.12 payload can use newer APIs while the 17.14 payload remains available for compatible installations": {
+      "bestFact": "The source says the 18.12 payload can use the newest APIs while the 17.14 payload remains available for compatible Visual Studio installations.",
+      "developerTask": "Explain how authors can adopt newer APIs while retaining an earlier target.",
+      "novelty": "No additional novelty claim.",
+      "nextStep": "Not included; not needed for this claim.",
+      "limitations": "The compatibility qualification is retained; the article does not claim all APIs or extensions work across versions.",
+      "relevance": "Explains the benefit of the described payload arrangement.",
+      "marketing": "No promotional claim.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The article preserves the source’s qualified claim through the upstream stages."
+    }
+  }
+}

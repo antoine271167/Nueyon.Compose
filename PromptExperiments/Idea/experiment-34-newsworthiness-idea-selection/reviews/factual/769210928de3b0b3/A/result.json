@@ -1,0 +1,27 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "exactArticleClaim": "ELM’s Two-Stage Repository Migration",
+      "sourceEvidence": "The source describes a three-step workflow: “Validate: Confirm that the source repository is ready for migration”; “Synchronize: Migrate repository data and continuously sync changes while development continues”; and “Cut over: Initiate the final synchronization and complete the migration when the team is ready.”",
+      "firstStage": "compose",
+      "propagation": "The two-stage framing appears in compose and is retained in article. The narrative describes synchronization and cutover, while synthesis explicitly de-emphasizes readiness validation.",
+      "materiality": "Nonmaterial: the article accurately presents the two central migration phases but omits the source’s separate readiness-validation step."
+    }
+  ],
+  "trace": {
+    "migration while development continues, followed by team-initiated cutover": {
+      "bestFact": "The source says the Azure DevOps repository remains available while changes sync in the background; after initial synchronization, customers can initiate cutover with a final synchronization and brief downtime.",
+      "developerTask": "Explain ELM’s staged migration and its intended reduction of disruption.",
+      "novelty": "The source’s central workflow proposition; the article does not cover the general-availability announcement or preview changes.",
+      "nextStep": "No correction needed; optionally include readiness validation if describing the complete workflow.",
+      "limitations": "The source does not quantify downtime or report measured outcomes; minimal disruption and predictability are goals, not guarantees.",
+      "relevance": "Directly relevant to the article’s stated focus.",
+      "marketing": "The article appropriately attributes predictability and reduced disruption to ELM’s intent, not proven results.",
+      "firstObservableLoss": {
+        "stage": "compose",
+        "explanation": "The headline frames the workflow as two-stage, omitting the source’s distinct validation step; that framing carries into the article."
+      }
+    }
+  }
+}

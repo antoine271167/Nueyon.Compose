@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Move coding-harness demos from a laptop into per-session hosted sandboxes",
+    "description": "The post presents Foundry hosted agents as a way to run containerized coding harnesses for multiple users, addressing questions about where sessions run, whose identity they use, and whether users\u2019 files stay separate. It says the approach needs no gateway or harness rewrite, though it does require an adapter and harness-specific configuration.",
+    "audience": "Platform teams evaluating how to host coding harnesses such as Pi or OpenCode, and developers building on Foundry hosted agents.",
+    "rationale": "This directly answers the deployment problem raised at the start of the source and gives a concrete pattern rather than only describing a capability.",
+    "evidence": "The source says each hosted-agent session gets its own sandbox and home folder, and that the harness calls the model using the agent\u2019s Entra identity. It demonstrates Pi and OpenCode through a Python adapter and says the setup needs no gateway or rewrite. The broader suitability for other harnesses is not established; the source advises checking their authentication."
+  },
+  {
+    "title": "Session isolation and persistence are useful boundaries, not a substitute for careful permissions",
+    "description": "The examples show session B unable to read session A\u2019s files, while a session\u2019s home folder preserves files and conversation state across stop and resume. The source also warns that both harnesses ran bash without approval prompts and that uploaded OpenCode configuration can override the adapter\u2019s config. This suggests the sandbox boundary matters, but the post does not establish that every risk is contained by it.",
+    "audience": "Teams responsible for configuring hosted coding-agent sessions, identities, and uploaded files.",
+    "rationale": "It highlights a central operational distinction in the examples: state is intentionally persistent within a session, while files are not shared across sessions, and permissions still need attention.",
+    "evidence": "The source reports that session B could not see session A\u2019s files, that Pi conversation state and OpenCode session IDs are kept under $HOME, and that $HOME survives stop and resume. It warns readers to keep agent identity roles narrow and, with untrusted uploaders, to keep harness configuration outside $HOME. The source does not claim these measures provide comprehensive security."
+  },
+  {
+    "title": "The adapter is small, but harness configuration and token handling remain specific",
+    "description": "A shared adapter pattern handles a headless turn and obtains a fresh Entra token, but Pi and OpenCode use different configuration conventions and command lines. The source\u2019s practical lesson is that avoiding a gateway or rewrite does not mean there is no integration work: versions and provider settings need testing.",
+    "audience": "Developers integrating command-line coding harnesses with Foundry models.",
+    "rationale": "This distinguishes the reusable part of the approach from the harness-specific work that can affect whether it functions correctly.",
+    "evidence": "The source describes the azure-ai-agentserver-responses adapter, a token obtained before each turn, and separate Pi and OpenCode configurations. It advises pinning and testing harness versions; it reports that OpenCode needed @ai-sdk/openai because a generic package sent max_tokens, which the model rejects. It does not demonstrate that all harnesses can use the same integration."
+  },
+  {
+    "title": "The timing table is a narrow demonstration, not a general speed comparison",
+    "description": "In the reported six-call test, Pi\u2019s measured times were lower than OpenCode\u2019s, including an 88.4-second first OpenCode call to a new agent. Those figures show what happened in this setup, but they do not establish that one harness is generally faster.",
+    "audience": "Readers comparing the two tested harnesses or interpreting the post\u2019s performance measurements.",
+    "rationale": "The numbers are concrete and potentially easy to overgeneralize; their test conditions and stated limitation are important context.",
+    "evidence": "The source says the calls used gpt-5-mini in East US 2, identifies OpenCode 1.19.6, and notes that the 88-second OpenCode result was its first call to a new agent. It also says the current Pi package was rerun on a hosted agent with the same six results. It gives no broader benchmark across models, workloads, or environments."
+  }
+]

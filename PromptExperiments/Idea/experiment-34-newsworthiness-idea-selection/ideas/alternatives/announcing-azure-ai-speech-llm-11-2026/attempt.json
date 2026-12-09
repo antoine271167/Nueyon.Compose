@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 7877,
+  "stdout": "{\"candidates\":[{\"title\":\"Configure multilingual transcription requests for mixed-language audio\",\"description\":\"An implementation-focused guide to choosing whether to include a locale hint when calling Azure LLM Speech from a .NET application, and combining transcription with options such as diarization, phrase lists, and profanity filtering.\",\"audience\":\"C# developers building audio transcription workflows with Azure Speech\",\"rationale\":\"The source describes concrete request configuration and explains how locale hints affect multilingual detection, making this a practical topic without requiring .NET-specific API claims.\",\"evidence\":\"The service detects multiple supported languages by default when the locales field is omitted; locale hints are useful for genuinely single-language audio, not for forcing recognition of mixed-language audio. The documented options apply to the fast transcription API in enhanced mode; SDK-specific syntax is not provided.\"},{\"title\":\"What the automatic LLM Speech model update means for existing integrations\",\"description\":\"Explain the scope of the service-managed 11-2026 rollout and what developers should verify when relying on Azure LLM Speech transcription in existing applications.\",\"audience\":\"C# developers maintaining applications that use Azure LLM Speech\",\"rationale\":\"The announcement states that the model update requires no code changes, while its availability and API scope give developers concrete boundaries to keep in mind.\",\"evidence\":\"Existing LLM Speech integrations move to 11-2026 automatically with no code changes. The release is available through the fast transcription API in enhanced mode, in regions where LLM Speech is offered; the source does not describe application-specific validation or SDK changes.\"}]}\n\n",
+  "stderr": ""
+}

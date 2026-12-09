@@ -1,0 +1,84 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "Benchmark scope: one app, Pixel 5 and iPhone 15 Pro, measuring startup, package size, and navigation": {
+      "bestFact": "The source describes these devices and measurements in “What changed at runtime” and “Measurement scope.”",
+      "developerTask": "Use the Barista Notes results to explain how benchmark comparisons depend on settings, routes, and measurement scope.",
+      "novelty": "No novelty claim is made.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source limits the results to this app, these devices, and the specified measurements.",
+      "relevance": "Preserved in research, synthesis, narrative, compose, and article.",
+      "marketing": "No promotional claim is made.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The article retains the app and device scope and the three measured categories."
+      }
+    },
+    "Full composite ReadyToRun startup medians favored platform UI": {
+      "bestFact": "The source reports 615 ms versus 1,233 ms on Android and 367 ms versus 569 ms on iOS.",
+      "developerTask": "Show the startup comparison with its build settings and scope attached.",
+      "novelty": "No novelty claim is made.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source characterizes these as configuration-specific results for the tested devices, not a universal ranking.",
+      "relevance": "Preserved in research, synthesis, narrative, compose, and article.",
+      "marketing": "No product endorsement is made.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The article keeps the full ReadyToRun condition and tested-device scope."
+      }
+    },
+    "Android defaults changed the package-size comparison": {
+      "bestFact": "With full ReadyToRun, platform UI was 31.74 MiB versus MAUI at 45.64 MiB; with each app’s defaults, MAUI was 28.84 MiB versus platform UI at 31.74 MiB.",
+      "developerTask": "Show that results depend on build settings.",
+      "novelty": "No novelty claim is made.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source notes differing Android defaults and profile coverage.",
+      "relevance": "Preserved in research, synthesis, narrative, compose, and article.",
+      "marketing": "No claim that platform UI is always smaller is made.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The article says Android defaults changed the comparison and does not imply a universal package-size result."
+      }
+    },
+    "Package sizes include app-specific dependencies, fixture, and probes; they are not app-store estimates or isolated framework sizes": {
+      "bestFact": "The source says the packages include fixture and probes, are not store-download estimates, and that differing dependencies contribute to size; it does not isolate MAUI Controls’ size.",
+      "developerTask": "Keep benchmark caveats with headline results.",
+      "novelty": "No novelty claim is made.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source does not isolate framework size.",
+      "relevance": "Preserved in research, synthesis, narrative, compose, and article.",
+      "marketing": "The article avoids download-size or isolated framework-size claims.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The article retains these package-size caveats."
+      }
+    },
+    "Navigation medians differed by route": {
+      "bestFact": "The source reports route-specific medians and says navigation measurements include data loading, view construction, navigation, and frame scheduling.",
+      "developerTask": "Make clear that navigation results depend on the measured route.",
+      "novelty": "No novelty claim is made.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source cautions that these timings do not isolate framework overhead.",
+      "relevance": "Preserved in research, synthesis, narrative, compose, and article.",
+      "marketing": "No generalized performance claim is made.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The article retains the route-dependent interpretation without inventing route figures."
+      }
+    },
+    "The results do not establish a universal ranking of .NET MAUI and platform UI": {
+      "bestFact": "The source limits its findings to one app, two devices, and specified configurations and routes.",
+      "developerTask": "Explain what the benchmark documents without generalizing its results.",
+      "novelty": "No novelty claim is made.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source explicitly identifies limits to generalization.",
+      "relevance": "Preserved in research, synthesis, narrative, compose, and article.",
+      "marketing": "The article makes no universal superiority claim.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The article explicitly says the results do not establish a universal ranking."
+      }
+    }
+  }
+}

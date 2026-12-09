@@ -1,0 +1,42 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "exactArticleClaim": "The Azure Repos “Optimize repository performance” guide offers guidance on checking repository health and finding contributors to growth.",
+      "sourceEvidence": "The source announces “new guidance” and says the guide covers checking repository health, finding contributors to growth, and reducing data transferred during clones and fetches.",
+      "firstStage": "narrative",
+      "propagation": "The narrative describes the guide as further guidance but drops that it is newly published; compose and the Article retain that framing.",
+      "materiality": "Nonmaterial omission: the Article still identifies the guide and accurately summarizes two of its topics, without contradicting the source."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The binary delta-compression and inconsistently ordered generated-content mechanisms are supported by the source and retained through research, synthesis, narrative, compose, and Article."
+    },
+    "developerTask": {
+      "firstObservableLossStage": "not applicable",
+      "explanation": "The Article makes no .NET- or C#-specific claim and prescribes no unsupported developer workflow."
+    },
+    "novelty": {
+      "firstObservableLossStage": "narrative",
+      "explanation": "Research and synthesis retain that the source announces published guidance. The narrative calls it further guidance without preserving its newly published status; compose and Article follow that framing."
+    },
+    "nextStep": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The Article points readers to the named optimization guide and accurately mentions checking repository health and finding contributors to growth."
+    },
+    "limitations": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The Article uses conditional language (“can,” “may”) and does not quantify impact or imply the effects occur in every repository."
+    },
+    "relevance": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The Article focuses on the two repository-growth mechanisms selected in the idea and supported by the source."
+    },
+    "marketing": {
+      "firstObservableLossStage": "research",
+      "explanation": "The source's invitation to comment is not carried into the research summary or later stages. It is an optional promotional call to action, not material to the Article's selected explanation."
+    }
+  }
+}

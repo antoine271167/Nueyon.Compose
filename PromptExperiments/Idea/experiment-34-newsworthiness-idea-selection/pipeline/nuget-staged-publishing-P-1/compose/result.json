@@ -1,0 +1,3 @@
+{
+  "content": "## Staged Publishing on NuGet.org\n\nNuGet.org\u2019s staged publishing flow separates preparing a package from making it public. Publishers can use automated pipelines to upload a package for validation without immediately publishing it.\n\nEven after validation succeeds, the staged package remains unavailable on public package pages, in search, and through restore. An authorized user must then promote it through the NuGet.org website.\n\nAutomation can prepare the release, but publication remains a separate, explicit checkpoint: an authorized maintainer controls when the package becomes public."
+}

@@ -1,0 +1,53 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "exactClaim": "Visual Studio 2026 version 18.12 supports publishing multiple SDK-targeted extension payloads under a single Marketplace entry.",
+      "sourceEvidence": "The source says authors can publish multiple SDK-targeted payloads under one Marketplace entry, and specifies that multiple payloads are available for Marketplace entries that support Visual Studio 2022 or later.",
+      "firstStage": "compose",
+      "propagation": "The source eligibility qualifier is absent from compose and the Article. The Article otherwise accurately summarizes the feature.",
+      "materiality": "Nonmaterial scope omission: the Article does not explicitly claim that every Marketplace entry is eligible, and its example concerns Visual Studio 17.14 and 18.12."
+    }
+  ],
+  "trace": {
+    "single-entry multi-payload publishing": {
+      "bestFact": "Visual Studio 2026 version 18.12 lets authors publish multiple SDK-targeted payloads under one Marketplace entry.",
+      "developerTask": "Explain the new compatibility model.",
+      "novelty": "Accurately states the central change.",
+      "nextStep": "Not applicable; no action is prescribed in the Article.",
+      "limitations": "The source limits availability to Marketplace entries supporting Visual Studio 2022 or later; this qualifier is omitted.",
+      "relevance": "Central to the source and Article.",
+      "marketing": "No unsupported outcome or adoption claim.",
+      "firstObservableLoss": {
+        "stage": "compose",
+        "explanation": "The supplied compose text omits the Marketplace eligibility qualifier; the Article carries that omission forward."
+      }
+    },
+    "17.14/18.12 payload selection": {
+      "bestFact": "The source example says Visual Studio 17.14 receives the 17.14 payload and Visual Studio 18.12 receives the 18.12 payload; the installer applies selection during updates as well.",
+      "developerTask": "Make the version-targeting model concrete.",
+      "novelty": "The Article accurately presents the example, but does not mention update selection.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source describes this as an example and does not specify every selection case.",
+      "relevance": "Relevant illustration of automatic selection.",
+      "marketing": "No unsupported claim.",
+      "firstObservableLoss": {
+        "stage": "preserved/not applicable",
+        "explanation": "The Article preserves the example and does not assert behavior beyond matching the installation."
+      }
+    },
+    "new APIs with compatible earlier installations": {
+      "bestFact": "The source presents the model as enabling newer APIs while retaining payloads for compatible earlier Visual Studio installations; this is a stated purpose, not a measured result.",
+      "developerTask": "Center the narrative on modernization without abandoning compatible earlier installations.",
+      "novelty": "The Article accurately conveys the stated design purpose.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source does not establish compatibility for every extension or every earlier installation.",
+      "relevance": "Core benefit described by the source.",
+      "marketing": "The Article frames this as a design intent and does not claim proven results.",
+      "firstObservableLoss": {
+        "stage": "preserved/not applicable",
+        "explanation": "The Article retains the compatible-installations qualification and does not present the benefit as measured."
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "As a technically interested developer assess perceived interest. Score opening curiosity, meaningful opportunity, specific reason to care, earned enthusiasm from credible specifics, and desire to explore (fields opening,opportunity,reason,earned,explore; each 1 poor,3 adequate,5 exceptional). Return these, boolean hype, exact hypeQuote (empty when absent), and rationale. Hype is exaggerated language, vague superlatives or unsupported benefits. This estimates perceived interest.",
+  "payload": {
+    "article": {
+      "content": "# Two Ways Repository Content Can Contribute to Growth\n\nRepository growth can depend on how Git stores changes between versions, not just on how much source code a repository contains.\n\nBinaries that differ substantially between versions are less effectively delta-compressed than files whose changes are small. Generated text can contribute to growth in a different way: when its ordering is inconsistent, even small additions or removals may result in extra stored data.\n\nThese are distinct, conditional examples—not claims that all binary or generated-text changes increase repository size in these ways. For guidance on checking repository health and identifying contributors to growth, see the Azure Repos “Optimize repository performance” guide."
+    }
+  }
+}

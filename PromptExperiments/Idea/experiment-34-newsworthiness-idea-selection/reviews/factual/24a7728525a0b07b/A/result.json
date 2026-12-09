@@ -1,0 +1,42 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "exactArticleClaim": "Binary changes and inconsistently ordered generated text can contribute to stored-data growth.",
+      "sourceEvidence": "The source limits its generated-text example to text that adds or removes a small amount of data with each change; inconsistent ordering can make Git store extra data for an otherwise small update. It separately says binaries are less amenable to delta compression and grow the repository faster.",
+      "firstStage": "narrative",
+      "propagation": "The research and synthesis stages retain the small-update qualification. The narrative drops it, and compose and article carry forward the broader wording.",
+      "materiality": "Nonmaterial overgeneralization: the claim preserves the source’s direction but omits the condition on the generated-text example."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "firstObservableLoss": "narrative",
+      "explanation": "The article preserves the core distinction between stored-data growth and clone transfers, but the narrative first drops the small-update qualification for generated text."
+    },
+    "developerTask": {
+      "firstObservableLoss": "preserved / not applicable",
+      "explanation": "The article retains the guide’s stated scope: checking repository health, identifying growth contributors, and reducing clone and fetch transfers."
+    },
+    "novelty": {
+      "firstObservableLoss": "narrative",
+      "explanation": "Research and synthesis describe the guide as new; the narrative and later stages call it the Azure Repos guide without retaining that it is newly published."
+    },
+    "nextStep": {
+      "firstObservableLoss": "research",
+      "explanation": "The source invites readers to comment about repository performance challenges and solutions, but that call to action is absent from the research content and later stages."
+    },
+    "limitations": {
+      "firstObservableLoss": "preserved / not applicable",
+      "explanation": "The article makes no claim of measured improvement or universal applicability; it uses conditional language for the performance effects."
+    },
+    "relevance": {
+      "firstObservableLoss": "preserved / not applicable",
+      "explanation": "The article remains focused on the Azure Repos guide and the repository-performance concerns described by the source."
+    },
+    "marketing": {
+      "firstObservableLoss": "not applicable",
+      "explanation": "The source contains no substantive marketing-performance claim, and the article adds none."
+    }
+  }
+}

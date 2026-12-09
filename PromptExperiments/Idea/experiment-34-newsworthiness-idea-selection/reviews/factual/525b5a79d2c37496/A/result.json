@@ -1,0 +1,49 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "exactArticleClaim": "Visual Studio 2026 version 18.12 supports publishing multiple SDK-targeted extension payloads under a single Marketplace entry.",
+      "sourceEvidence": "The source says Marketplace supports multiple payloads under one extension entry, and specifies that this is available for entries that support Visual Studio 2022 or later.",
+      "firstStage": "synthesis",
+      "propagation": "The eligibility condition appears in research, but is absent from synthesis, narrative, compose, and the Article.",
+      "materiality": "Nonmaterial scope omission: the Article does not explicitly claim that entries for earlier Visual Studio versions are eligible."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "proposition": "One Marketplace entry can offer multiple SDK-targeted payloads, with Visual Studio selecting a matching payload.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "Present in the source and retained through research, synthesis, narrative, compose, and the Article."
+    },
+    "developerTask": {
+      "proposition": "Authors can configure multiple target framework monikers to build payloads for different SDK versions; documentation provides detailed instructions.",
+      "firstObservableLossStage": "synthesis",
+      "explanation": "Research records the build-tooling detail and documentation; synthesis explicitly de-emphasizes build mechanics, and they remain absent afterward."
+    },
+    "novelty": {
+      "proposition": "The source describes the first new 18.x SDK versions in more than a year and mentions new APIs for common controls and unified settings.",
+      "firstObservableLossStage": "research",
+      "explanation": "These source details do not appear in the research artifact or later stages."
+    },
+    "nextStep": {
+      "proposition": "The source links to documentation for building and publishing multiple payloads, and invites feedback through an issue link.",
+      "firstObservableLossStage": "research",
+      "explanation": "Neither documentation link nor feedback instruction is captured in the research artifact or later stages."
+    },
+    "limitations": {
+      "proposition": "Marketplace multi-payload availability is limited to entries supporting Visual Studio 2022 or later; earlier-version payloads are for compatible installations.",
+      "firstObservableLossStage": "synthesis",
+      "explanation": "Research records both qualifications. The compatibility qualification is retained, but the Marketplace eligibility limit is dropped in synthesis and remains absent afterward."
+    },
+    "relevance": {
+      "proposition": "The central change is version-targeted payloads under one entry, enabling newer APIs alongside payloads for compatible earlier installations.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The central point and compatibility caveat are consistently retained through the Article."
+    },
+    "marketing": {
+      "proposition": "The source closes with promotional language encouraging extension building and describing the model as ready.",
+      "firstObservableLossStage": "research",
+      "explanation": "The closing promotional appeal is not included in the research artifact or later stages; its omission does not alter the Article's factual claims."
+    }
+  }
+}

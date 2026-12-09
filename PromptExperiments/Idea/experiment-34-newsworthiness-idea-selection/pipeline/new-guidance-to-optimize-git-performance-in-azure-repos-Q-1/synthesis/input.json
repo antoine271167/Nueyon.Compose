@@ -1,0 +1,12 @@
+{
+  "selectedIdea": {
+    "title": "Keep binaries and generated content from inflating Git history",
+    "description": "Explain how committing binaries and inconsistently ordering generated text can make Azure Repos repositories grow faster, and point readers to the new optimization guide.",
+    "audience": ".NET and C# developers maintaining repositories in Azure Repos",
+    "rationale": "Connects two concrete repository-growth examples in the source to guidance for checking repository health and finding contributors to growth.",
+    "evidence": "The source says binaries delta-compress less effectively and inconsistent ordering of generated text can lead Git to store extra data. It does not specify .NET-specific tools or quantify the impact."
+  },
+  "research": {
+    "content": "### Facts\r\n\r\n1. The post says binaries committed directly to a repository are more likely than source files to differ substantially between versions, making delta compression less effective and causing the repository to grow faster. (Opening examples: “Committing binaries directly to your repository”)\n2. For generated text that adds or removes a small amount of data per change, the post says inconsistent ordering leads Git to store extra data for what would otherwise be a small update. (Opening examples: “Reordering generated content”)\n3. The post says new guidance for Azure Repos, “Optimize repository performance,” covers checking repository health, finding contributors to growth, and reducing data transferred during clones and fetches. (Guide announcement)\n4. Separately, the post says default `git clone <repo-url>` downloads data for all remote branches, so a large file on one developer’s branch can slow other developers’ clones even if that branch is never merged into `main`. (Opening examples: “Downloading more data than you need”)\r\n\r\n### Unknowns\r\n\r\n- The post gives no quantitative estimate of repository growth, compression change, or performance impact for either example.\n- It does not identify .NET- or C#-specific tools or workflows; its guidance is presented for Azure Repos generally.\n- The post points to the optimization guide but does not provide its detailed checks or recommendations in this source."
+  }
+}

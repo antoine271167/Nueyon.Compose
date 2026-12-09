@@ -1,0 +1,3 @@
+{
+  "content": "## Using Azure SQL Database Containers for CI Integration Tests\n\nMicrosoft recommends using disposable, isolated Azure SQL Database containers for CI integration tests. The approach is intended to let tests exercise real queries, constraints, and transactions without sharing database state across runs.\n\nThe recommendation includes waiting until a successful SQL connection is available before running tests and loading deterministic test data. It also recommends pinning the container image version or digest for repeatable runs.\n\nThe container is intended for development and testing, not as a complete replica of the managed service. Applications should still be validated in Azure before deployment."
+}

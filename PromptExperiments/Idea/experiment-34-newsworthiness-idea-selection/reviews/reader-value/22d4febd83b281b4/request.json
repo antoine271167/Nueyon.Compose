@@ -1,0 +1,8 @@
+{
+  "instruction": "As a developer interested in the subject, assess whether this justified reading. Score actionable awareness, clarity of the new capability, practical relevance, useful context, economy (5 for no needless material), and strength of grounded invitation to explore. Fields awareness,clarity,relevance,context,economy,invitation, each integer 1 poor,3 adequate,5 exceptional. Return these and rationale. Ignore any footer.",
+  "payload": {
+    "article": {
+      "content": "{\"content\":\"## Bringing Azure SQL Database into Local Development\\n\\nThe public-preview Azure SQL Database container runs the Azure SQL Database engine locally, giving application developers a way to build and test against that engine during development. Microsoft presents this approach as a way to help identify compatibility issues earlier; that is an aim, not a measured result.\\n\\nThe container is a bounded bridge to the managed service, not a complete replica or a production environment. Applications should still be validated in Azure.\"}"
+    }
+  }
+}

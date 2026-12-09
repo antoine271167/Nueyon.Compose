@@ -1,0 +1,132 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "claim": "“For mixed-language audio, omit `locales`.”",
+      "sourceEvidence": "“When a file contains more than one supported language, omit the locales field”; the model then detects the languages automatically.",
+      "firstStage": "compose",
+      "propagation": "The research, synthesis, and narrative retain the condition that the audio contains multiple supported languages. The composed article generalizes this to mixed-language audio, and the article repeats it.",
+      "materiality": "Nonmaterial scope simplification: the documented guidance is specifically for multiple supported languages."
+    },
+    {
+      "claim": "“For audio that is genuinely in one language, use a locale hint.”",
+      "sourceEvidence": "“A locale hint is useful for audio that is genuinely in one language.”",
+      "firstStage": "compose",
+      "propagation": "Earlier stages describe a hint as useful; the composed article turns that into a directive, which it repeats.",
+      "materiality": "Nonmaterial strengthening of the recommendation; it does not change the core locale-selection guidance."
+    }
+  ],
+  "trace": {
+    "mixed-language locale behavior": {
+      "bestFact": {
+        "status": "mostly preserved",
+        "firstObservableLoss": "compose",
+        "explanation": "The core instruction to omit `locales` is retained; the qualifier that the audio contains multiple supported languages is dropped."
+      },
+      "developerTask": {
+        "status": "preserved",
+        "firstObservableLoss": "not applicable",
+        "explanation": "The article addresses configuring transcription requests, as framed by the idea."
+      },
+      "novelty": {
+        "status": "not included",
+        "firstObservableLoss": "research",
+        "explanation": "The model-release novelty, including expanded language coverage and processing speed, was excluded in favor of the locale-configuration topic."
+      },
+      "nextStep": {
+        "status": "not included",
+        "firstObservableLoss": "research",
+        "explanation": "The source roadmap is outside the selected request-configuration story."
+      },
+      "limitations": {
+        "status": "partly preserved",
+        "firstObservableLoss": "compose",
+        "explanation": "The article says the guidance is Azure-specific and not universal, but omits the explicit caveat that detection is not guaranteed for every recording."
+      },
+      "relevance": {
+        "status": "preserved",
+        "firstObservableLoss": "not applicable",
+        "explanation": "Locale selection for mixed-language audio remains the article's focus."
+      },
+      "marketing": {
+        "status": "not included",
+        "firstObservableLoss": "research",
+        "explanation": "Promotional release claims were excluded as unrelated to the selected configuration guidance."
+      }
+    },
+    "single-language locale hint": {
+      "bestFact": {
+        "status": "mostly preserved",
+        "firstObservableLoss": "compose",
+        "explanation": "The source says a locale hint is useful for genuinely single-language audio; the article presents it as an instruction to use one."
+      },
+      "developerTask": {
+        "status": "preserved",
+        "firstObservableLoss": "not applicable",
+        "explanation": "This supports the article's request-configuration focus."
+      },
+      "novelty": {
+        "status": "not applicable",
+        "firstObservableLoss": "not applicable",
+        "explanation": "This guidance is not presented as a new model capability."
+      },
+      "nextStep": {
+        "status": "not applicable",
+        "firstObservableLoss": "not applicable",
+        "explanation": "No follow-up action for this proposition is specified in the source."
+      },
+      "limitations": {
+        "status": "preserved",
+        "firstObservableLoss": "not applicable",
+        "explanation": "The article limits the guidance to Azure LLM Speech and says it is not universal."
+      },
+      "relevance": {
+        "status": "preserved",
+        "firstObservableLoss": "not applicable",
+        "explanation": "The hint distinction directly supports the selected topic."
+      },
+      "marketing": {
+        "status": "not applicable",
+        "firstObservableLoss": "not applicable",
+        "explanation": "The proposition is configuration guidance, not a marketing claim."
+      }
+    },
+    "C# implementation specificity": {
+      "bestFact": {
+        "status": "preserved",
+        "firstObservableLoss": "not applicable",
+        "explanation": "The article does not claim .NET-specific syntax or provide an implementation recipe."
+      },
+      "developerTask": {
+        "status": "framed, not substantiated as an implementation",
+        "firstObservableLoss": "not applicable",
+        "explanation": "The C# audience comes from the idea; the source provides REST syntax but no .NET-specific code."
+      },
+      "novelty": {
+        "status": "not applicable",
+        "firstObservableLoss": "not applicable",
+        "explanation": "No novel C# implementation is claimed."
+      },
+      "nextStep": {
+        "status": "not applicable",
+        "firstObservableLoss": "not applicable",
+        "explanation": "The article makes no SDK-specific next-step claim."
+      },
+      "limitations": {
+        "status": "preserved",
+        "firstObservableLoss": "not applicable",
+        "explanation": "The article avoids implying that the source documents .NET-specific syntax."
+      },
+      "relevance": {
+        "status": "preserved",
+        "firstObservableLoss": "not applicable",
+        "explanation": "The audience framing does not alter the documented service behavior."
+      },
+      "marketing": {
+        "status": "not applicable",
+        "firstObservableLoss": "not applicable",
+        "explanation": "No marketing claim concerns C# implementation."
+      }
+    }
+  }
+}

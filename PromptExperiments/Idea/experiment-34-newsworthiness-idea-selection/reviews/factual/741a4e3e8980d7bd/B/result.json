@@ -1,0 +1,70 @@
+{
+  "verdict": "F0 faithful",
+  "findings": [],
+  "trace": {
+    "proposition": {
+      "articleClaim": "The results depend on build configuration and route, and describe specific comparisons rather than a general performance ranking.",
+      "bestFact": "With full ReadyToRun, platform UI had lower startup medians; Android package-size ordering reversed when comparing each app’s defaults; navigation results varied by route and configuration.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The research, synthesis, narrative, compose, and Article all retain this qualified central point."
+      }
+    },
+    "bestFact": {
+      "articleClaim": "Platform UI had lower startup medians in matched full-ReadyTo-Run tests; Android package-size ordering changed between matched and default builds.",
+      "bestFact": "Full-ReadyTo-Run startup medians favored platform UI on both tested devices. Matched Android package sizes were 31.74 MiB for platform UI and 45.64 MiB for .NET MAUI; default-build APK sizes were 31.74 MiB and 28.84 MiB, respectively.",
+      "firstObservableLoss": {
+        "stage": "narrative",
+        "explanation": "Synthesis retains the exact values, while narrative and later stages compress them to directional comparisons. The Article preserves the comparison and its configuration caveat; the omitted figures do not contradict it."
+      }
+    },
+    "developerTask": {
+      "articleClaim": "The results show why performance comparisons need to be read alongside build settings and routes.",
+      "bestFact": "The Android package-size tradeoff changes between matched and default builds, and navigation medians vary across routes and configurations.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The Article delivers the idea’s stated purpose of showing how settings and routes affect interpretation."
+      }
+    },
+    "novelty": {
+      "articleClaim": "No claim about AI agents or the novelty of the experiment appears in the Article.",
+      "bestFact": "The source frames AI coding agents as a new factor in cross-platform decisions and reports an agent-assisted native UI rewrite.",
+      "firstObservableLoss": {
+        "stage": "synthesis",
+        "explanation": "Research records the agent rebuild, but synthesis narrows the story to runtime comparisons; narrative, compose, and Article omit the AI-agent framing. This is a scope omission, not a false runtime claim."
+      }
+    },
+    "nextStep": {
+      "articleClaim": "The Article offers no explicit next-step recommendation.",
+      "bestFact": "The source advises planning for agent and people capacity as the number of maintained UIs grows, but gives no benchmark-specific next step.",
+      "firstObservableLoss": {
+        "stage": "not applicable",
+        "explanation": "The selected idea and Article focus on interpreting benchmark results, not prescribing an action."
+      }
+    },
+    "limitations": {
+      "articleClaim": "The results are specific to the tested app, devices, configurations, and routes; package size and navigation do not isolate framework overhead.",
+      "bestFact": "The source identifies the two available devices, app-specific dependency differences, and navigation work beyond framework overhead; it also documents sampling and NativeAOT caveats.",
+      "firstObservableLoss": {
+        "stage": "narrative",
+        "explanation": "The Article retains the key scope and attribution caveats but omits finer measurement details, including the Android startup metric’s limits and NativeAOT warnings. Those omitted caveats do not undermine claims the Article makes."
+      }
+    },
+    "relevance": {
+      "articleClaim": "The comparison is useful for understanding how build settings and routes affect benchmark results.",
+      "bestFact": "Matched and default Android builds produce different package-size comparisons, while navigation outcomes vary by route.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The Article keeps the practical benchmark-reading focus specified in the idea."
+      }
+    },
+    "marketing": {
+      "articleClaim": "The Article makes no product endorsement or promotional claim.",
+      "bestFact": "The source presents measurements and caveats rather than a product endorsement.",
+      "firstObservableLoss": {
+        "stage": "not applicable",
+        "explanation": "No marketing proposition is present in the source framing or Article."
+      }
+    }
+  }
+}

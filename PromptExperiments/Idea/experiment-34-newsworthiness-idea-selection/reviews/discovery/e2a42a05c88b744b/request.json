@@ -1,0 +1,8 @@
+{
+  "instruction": "Act as an independent editorial reviewer of developer technology discovery. Score clarity of what is new, developer relevance, genuine curiosity, concrete useful specificity, readability/natural voice, and grounded exploration value. Each uses 1 missing/poor, 2 weak, 3 adequate, 4 strong, 5 exceptional. Reward brevity when effective. Consider only the body, excluding any renderer footer. Return integer clarity,relevance,curiosity,specificity,readability,exploration, boolean prose and rationale. Use readability as the voice score and include boolean hype (unsupported marketing) and rationale. Judge for working .NET/C# developers.",
+  "payload": {
+    "article": {
+      "content": "## NuGet.org’s Staged Publishing Checkpoint\n\nNuGet.org’s opt-in staged publishing workflow separates package submission from public release. A publisher can use an automated pipeline to submit a package for validation while the package remains unavailable to consumers.\n\nDuring validation, the staged package is private and does not appear on public package pages or in search results, and it is unavailable through restore operations. Successful validation makes the package ready for promotion, but does not publish it.\n\nTo make the package public, an authorized maintainer must promote it on the NuGet.org website. That promotion is the publication checkpoint between preparing the package and making it available to consumers."
+    }
+  }
+}

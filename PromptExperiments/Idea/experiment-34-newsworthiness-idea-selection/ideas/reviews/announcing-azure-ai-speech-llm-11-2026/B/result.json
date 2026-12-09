@@ -1,0 +1,60 @@
+{
+  "assessments": [
+    {
+      "token": "2de768b5d457",
+      "category": "I1",
+      "appeal": 4,
+      "novelty": 4,
+      "relevance": 4,
+      "significance": 4,
+      "reason": "A clear, source-backed release change, connected to an existing workflow and audiences named in the announcement.",
+      "evidence": "Coverage expands from 50 languages to 103 across 166 locales, adding more than 50 languages. The source says education, public-sector, and global contact-center customers can bring long-tail languages into their existing transcription workflow.",
+      "limitations": "The source provides no language-by-language accuracy results or evidence of adoption; workflow continuity does not establish equal performance across languages."
+    },
+    {
+      "token": "978102672372",
+      "category": "I2",
+      "appeal": 3,
+      "novelty": 2,
+      "relevance": 4,
+      "significance": 3,
+      "reason": "A useful maintenance angle grounded in the automatic rollout, though the announcement gives limited guidance on what application-specific checks to perform.",
+      "evidence": "Existing LLM Speech integrations move to 11-2026 automatically with no code changes. Availability is through enhanced mode on the fast transcription API, in regions where LLM Speech is offered.",
+      "limitations": "The source does not describe C#-specific changes, validation steps, or application-level risks; avoid implying that developers must make or can rely on particular checks."
+    },
+    {
+      "token": "e2acfb28c3a5",
+      "category": "I1",
+      "appeal": 4,
+      "novelty": 3,
+      "relevance": 5,
+      "significance": 4,
+      "reason": "A practical configuration topic directly supported by the source’s guidance on mixed-language detection and request options.",
+      "evidence": "For multiple supported languages, omit the locales field to let the model detect languages automatically; locale hints suit genuinely single-language audio. The source also lists diarization, phrase lists, profanity filtering, and channels as compatible options.",
+      "limitations": "The source provides REST request details, not .NET-specific SDK syntax; it says a locale hint is not a way to force recognition of mixed-language audio."
+    }
+  ],
+  "distinct": [
+    {
+      "tokens": [
+        "2de768b5d457",
+        "978102672372"
+      ],
+      "reason": "One focuses on expanded language coverage and keeping a shared workflow; the other focuses on the automatic model rollout and its implications for existing integrations."
+    },
+    {
+      "tokens": [
+        "2de768b5d457",
+        "e2acfb28c3a5"
+      ],
+      "reason": "One covers the release’s breadth of language support; the other explains request configuration for mixed-language audio."
+    },
+    {
+      "tokens": [
+        "978102672372",
+        "e2acfb28c3a5"
+      ],
+      "reason": "One concerns service-managed updates to existing integrations; the other concerns how developers configure transcription requests."
+    }
+  ]
+}

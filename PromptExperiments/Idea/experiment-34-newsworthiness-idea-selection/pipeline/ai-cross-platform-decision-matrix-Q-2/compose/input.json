@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nThe Barista Notes benchmark compares .NET MAUI and platform UI, but its results do not amount to one overall framework verdict. The comparisons change with build configuration and navigation route, while the measurements include work beyond the UI framework. Readers should understand the headline figures in the context of how each comparison was configured and measured.\n\n### Story Progression\n- **Context:** Introduce the Barista Notes results as app-specific comparisons of .NET MAUI and platform UI, with startup, package size, and navigation measured under particular setups.\n- **Development:** In matched full-ReadyToRun builds, platform UI had lower startup medians and smaller packages on both tested devices. The Android default-build comparison reverses the package-size result, while navigation medians vary by route and configuration.\n- **Endpoint:** The comparisons are conditional on setup and measurement scope—not a single ranking of the UI approaches. Package size includes app-specific dependencies, and navigation timings include work beyond framework navigation.\n\n### Critical Constraints\n- Keep startup comparisons within each platform; the iOS and Android timings use different measurement endpoints. Do not describe Android startup as time to fully interactive.\n- Distinguish the matched full-ReadyToRun results from the Android default-build comparison, which uses different ReadyToRun settings and profile coverage.\n- Do not generalize these results beyond the tested app, devices, configurations, and routes, or claim that they isolate UI-framework performance."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

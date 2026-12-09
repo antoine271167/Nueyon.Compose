@@ -1,0 +1,34 @@
+{
+  "verdict": "F0 faithful",
+  "findings": [],
+  "trace": {
+    "bestFact": {
+      "firstObservableLossStage": "not applicable",
+      "explanation": "The central fact is preserved from research through the article: a staged package remains unavailable to consumers until an authorized maintainer promotes it. The article also correctly says successful validation alone does not publish it."
+    },
+    "developerTask": {
+      "firstObservableLossStage": "not applicable",
+      "explanation": "The Idea is to separate release preparation from the decision to publish. The synthesis, narrative, compose, and article retain that focus."
+    },
+    "novelty": {
+      "firstObservableLossStage": "research",
+      "explanation": "The source announces staged publishing as newly introduced and available to all package publishers. The research captures the opt-in workflow but not that launch and availability detail; it remains absent afterward. The article still accurately describes the feature and does not imply it is unavailable."
+    },
+    "nextStep": {
+      "firstObservableLossStage": "research",
+      "explanation": "The source's invitation to try staging and share feedback is not captured in the research or later stages. This call to action is outside the article's selected explanatory focus."
+    },
+    "limitations": {
+      "firstObservableLossStage": "synthesis",
+      "explanation": "Research records the caveat that staging is not a guarantee of mistake-free releases, and the narrative carries it as a constraint. The compose and article do not state that caveat explicitly, but make no guarantee or overclaim. Operational details such as account two-factor authentication and non-atomic group promotion are de-emphasized in the synthesis and are not needed to qualify the article's claims."
+    },
+    "relevance": {
+      "firstObservableLossStage": "not applicable",
+      "explanation": "The article stays relevant to package publishers by explaining the release checkpoint and the separation between automated submission and public availability."
+    },
+    "marketing": {
+      "firstObservableLossStage": "synthesis",
+      "explanation": "The source's closing promotional language about the care behind releases is not selected for the narrative. The article remains factual and does not add unsupported benefits."
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "audience": "Working .NET and C# developers, including developers of cloud applications and users of AI-assisted coding tools.",
+  "weights": {
+    "novelty": 0.2,
+    "relevance": 0.2,
+    "significance": 0.2,
+    "capability": 0.15,
+    "distinctiveness": 0.1,
+    "explorability": 0.1,
+    "confidence": 0.05
+  },
+  "scale": "1 little or no source-backed support, 2 limited, 3 meaningful in a defined use case, 4 clear and strong, 5 exceptional with concrete support. Apply per dimension.",
+  "classes": {
+    "N1": "Clear new or newly relevant capability with a compelling supported reason to care.",
+    "N2": "Relevant and useful with limited novelty, significance, or distinction.",
+    "N3": "Limited standalone discovery value, including routine or administrative changes, or guidance without a new capability.",
+    "NU": "Insufficient evidence or disputed relevance."
+  }
+}

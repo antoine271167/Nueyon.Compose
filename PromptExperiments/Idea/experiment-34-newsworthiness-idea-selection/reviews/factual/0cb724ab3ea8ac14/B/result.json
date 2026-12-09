@@ -1,0 +1,61 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "migration scope": {
+      "bestFact": "ELM migrates Azure DevOps repositories to GitHub Enterprise Cloud with data residency; the source lists repository data and selected related metadata, not a full Azure DevOps migration.",
+      "developerTask": "Explore repository migration while Azure DevOps services remain in use.",
+      "novelty": "The article presents ELM's repository-focused scope without claiming a broader platform migration.",
+      "nextStep": "Not stated in the article; not required for this proposition.",
+      "limitations": "The source limits the supported destination to GitHub Enterprise Cloud with data residency.",
+      "relevance": "Directly addresses the distinction between moving repositories and replacing Azure DevOps services.",
+      "marketing": "No unsupported benefit or performance claim.",
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The scope is consistent in the research, synthesis, narrative, compose, and article artifacts."
+    },
+    "repository history and pull-request metadata": {
+      "bestFact": "ELM supports migrating commit history and pull request metadata, comments, and user history.",
+      "developerTask": "Describe what repository-related material ELM supports moving.",
+      "novelty": "The article condenses supported migration items without adding unsupported categories.",
+      "nextStep": "Not stated in the article; not required for this proposition.",
+      "limitations": "The source also lists branches, tags, LFS files, and converted branch policies, which the article does not enumerate.",
+      "relevance": "These are central examples of what moves.",
+      "marketing": "No unsupported migration claim.",
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The article's narrower summary is supported by the source; omitted supported items do not contradict it."
+    },
+    "work items and pipeline definitions do not migrate": {
+      "bestFact": "The source explicitly says ELM does not migrate work items or pipeline definitions.",
+      "developerTask": "Clarify the boundary between repository migration and other Azure DevOps data or services.",
+      "novelty": "The article retains both exclusions.",
+      "nextStep": "Not stated in the article; not required for this proposition.",
+      "limitations": "The exclusions apply to ELM migration, not necessarily to other migration approaches.",
+      "relevance": "Prevents readers from mistaking continued service use for migration of associated data or definitions.",
+      "marketing": "No unsupported claim.",
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The distinction is preserved through the supplied stages and article."
+    },
+    "Azure Boards and Azure Pipelines can remain in use": {
+      "bestFact": "The source says teams can continue using Azure Boards and that Azure Pipelines can be rewired to use the migrated GitHub repository.",
+      "developerTask": "Explain how teams can keep using Azure DevOps services while moving repository source control.",
+      "novelty": "The article accurately summarizes continued use and pipeline rewiring.",
+      "nextStep": "Not stated in the article; not required for this proposition.",
+      "limitations": "The source describes rewiring pipelines, not migrating pipeline definitions; the article states this separately.",
+      "relevance": "Directly supports the article's focus on moving repositories without replacing these services.",
+      "marketing": "No unsupported claim that the services or their definitions migrate.",
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The article preserves the source's distinction between continued service use and migration of work items or pipeline definitions."
+    },
+    "repository migration is compatible with continued service use": {
+      "bestFact": "The source describes moving repositories to GitHub while continuing to use Azure Boards and Azure Pipelines where appropriate.",
+      "developerTask": "Clarify that repository migration need not be a full Azure DevOps transition.",
+      "novelty": "This is a supported synthesis of the source's repository migration and continued-use statements.",
+      "nextStep": "Not stated in the article; not required for this proposition.",
+      "limitations": "Continued use does not mean work items or pipeline definitions migrate.",
+      "relevance": "This is the article's central takeaway.",
+      "marketing": "No claim of seamlessness, superiority, or guaranteed outcomes.",
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The conclusion follows from the source and retains the explicit migration boundary."
+    }
+  }
+}

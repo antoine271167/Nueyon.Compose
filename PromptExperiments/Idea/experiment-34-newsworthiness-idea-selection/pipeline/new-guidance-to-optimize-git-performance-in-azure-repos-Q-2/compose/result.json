@@ -1,0 +1,3 @@
+{
+  "content": "## How repository content can contribute to growth\n\nRepository growth in Azure Repos can be affected by the content stored and how it changes between versions. Two patterns to consider are binaries that differ substantially across versions and generated text with inconsistent ordering.\n\nWhen binary files change substantially between versions, delta compression may be less effective. With generated text, inconsistent ordering can mean that a small addition or removal leads Git to store extra data.\n\nThese are distinct ways content patterns can contribute to repository growth. The Azure Repos \u201COptimize repository performance\u201D guide offers guidance on checking repository health and finding contributors to growth."
+}

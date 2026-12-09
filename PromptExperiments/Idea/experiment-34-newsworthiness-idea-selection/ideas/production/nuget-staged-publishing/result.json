@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Separate release preparation from the decision to publish",
+    "description": "Staged publishing lets a pipeline upload packages for NuGet.org validation while keeping them unavailable to consumers until an authorized maintainer promotes them. The central shift is from upload-triggered publication to an explicit release checkpoint; the source does not claim that this guarantees a mistake-free release.",
+    "audience": "NuGet.org package publishers and maintainers who prepare releases through automated pipelines.",
+    "rationale": "This is the feature\u2019s defining change: automation can prepare artifacts, while a person retains the publication decision. Staging is opt-in, so teams can apply it to selected releases without replacing existing push workflows.",
+    "evidence": "The source states that staged packages remain private through validation and are absent from public pages, search, and restore operations until promotion. Promotion is a NuGet.org website action by an authorized user with two-factor authentication enabled; the source clarifies this is not a fresh two-factor challenge for every promotion. It does not establish that human review will catch errors or prevent every unwanted release."
+  },
+  {
+    "title": "Staging-only credentials limit what a compromised pipeline key can do",
+    "description": "The source describes a security boundary in which a staging-only API key can submit packages for review but cannot publish them through the normal push path. This limits the credential\u2019s stated publishing authority, but does not make submitted content trustworthy or replace protection of build systems and maintainer accounts.",
+    "audience": "Teams configuring package-publishing credentials, especially those handling security fixes or automated releases.",
+    "rationale": "This is a concrete security implication beyond release coordination: teams can separate artifact submission from approval. The distinction matters because the source presents staging as an additional boundary, not as a complete security solution.",
+    "evidence": "The source says staging-only API keys and staging-only Trusted Publishing policies can restrict automation to staging. It states that a compromised pipeline credential could submit content for review but could not directly release packages to consumers, and advises reviewing unexpected uploads and continuing to protect build systems and maintainer accounts. It does not quantify the reduction in risk or claim that compromise becomes harmless."
+  },
+  {
+    "title": "A release group is not an atomic release",
+    "description": "Staging groups provide a release-level view of related packages and allow one group-promotion action, but packages still enter public distribution independently and may become restorable at different times. Teams coordinating interdependent packages therefore need to account for a window of uneven availability; group approval does not mean simultaneous release.",
+    "audience": "Maintainers coordinating feature releases, large updates, or packages with dependencies that need to ship alongside them.",
+    "rationale": "The distinction between approving a set together and distributing it together is an important operational caveat. It keeps the feature\u2019s group workflow from being mistaken for an atomic deployment guarantee.",
+    "evidence": "The source says groups collect packages under one staging owner and that a group can be promoted in one action. It explicitly says group promotion is not atomic, packages move through the public distribution pipeline independently, and teams should plan for the distribution window. It gives no duration for that window."
+  },
+  {
+    "title": "Staging is a review window, not a private test feed or permanent store",
+    "description": "NuGet.org validates staged packages, but staging does not provide a private restore feed, and staged content expires if it is not promoted. The workflow is therefore for holding and reviewing release artifacts\u2014not for testing packages or keeping them indefinitely.",
+    "audience": "Package publishers planning release preparation and validation workflows.",
+    "rationale": "These limits clarify where staging fits in a release process and prevent conflating validation on NuGet.org with testing dependencies or long-term storage.",
+    "evidence": "The source states that staged packages go through validation, including malware scanning, signature checks, and repository signing, but that staging offers no private restore feed, even to the owner. It recommends testing with a local or private feed first and says staged content expires if not promoted. It does not specify an expiration duration."
+  },
+  {
+    "title": "CLI support starts with uploads; review and promotion remain on NuGet.org",
+    "description": "The .NET 11 RC2 SDK supports basic staging uploads, including uploads to a group, but the source directs publishers to the website to review validation and promote packages. Listing and group-management commands are described only as future roadmap examples, with no promised final syntax or release date.",
+    "audience": "Developers and release engineers using the .NET CLI to publish NuGet packages.",
+    "rationale": "This sets a practical boundary for teams considering how much of the staging workflow they can automate today, while distinguishing available functionality from proposed commands.",
+    "evidence": "The source provides \u0060dotnet package stage push\u0060 examples for individual and group uploads, and says accepted uploads do not mean validation is complete or that a package is public. It says promotion remains a NuGet.org website action; listing and group-management commands are future examples, not a promise of syntax or release date. It does not state when those commands will ship."
+  }
+]

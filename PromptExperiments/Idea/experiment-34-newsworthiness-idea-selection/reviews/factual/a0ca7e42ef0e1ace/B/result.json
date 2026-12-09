@@ -1,0 +1,54 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "Staged publishing separates preparation from publication": {
+      "articleClaim": "NuGet.org’s staged publishing flow separates preparing a package from making it public.",
+      "bestFact": "The source describes a place to stop after validation: staged packages stay private until an authorized maintainer promotes them.",
+      "developerTask": "The supplied synthesis and narrative identify this separation as the central insight.",
+      "novelty": "The source presents staged publishing as a newly introduced NuGet.org feature; the article adds no unsupported novelty claim.",
+      "nextStep": "The source suggests trying staging with one package or a small release group.",
+      "limitations": "Staging is opt-in; the article does not mention that existing push workflows can continue unchanged.",
+      "relevance": "This is the article’s central proposition and matches the source.",
+      "marketing": "Neutral description; no unsupported benefit or guarantee is claimed.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The proposition appears in research, synthesis, narrative, compose, and article without material change."
+    },
+    "Automated pipelines can upload packages for validation without immediately publishing them": {
+      "articleClaim": "Publishers can use automated pipelines to upload a package for validation without immediately publishing it.",
+      "bestFact": "The source says packages can be uploaded for validation while remaining private pending promotion.",
+      "developerTask": "The supplied narrative calls for explaining that automation can prepare the package while publication is a separate action.",
+      "novelty": "This summarizes the source’s staged-upload workflow, not a new claim.",
+      "nextStep": "The source recommends testing artifacts and dependencies on a local or private feed before staging.",
+      "limitations": "The article omits that staging itself does not provide a private restore feed.",
+      "relevance": "The workflow description is accurate and supports the central proposition.",
+      "marketing": "No inflated claim about automation or release quality.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The supplied research, synthesis, narrative, compose, and article retain this distinction."
+    },
+    "Validated staged packages remain unavailable until website promotion": {
+      "articleClaim": "Even after validation succeeds, the staged package remains unavailable on public package pages, in search, and through restore. An authorized user must then promote it through the NuGet.org website.",
+      "bestFact": "The source says successfully validated packages stay out of public pages, search, and restore operations, and promotion is performed on the website by an authorized user.",
+      "developerTask": "The supplied narrative explicitly selects this as the development of the central story.",
+      "novelty": "Faithful summary of the documented validation and promotion flow.",
+      "nextStep": "The source advises reviewing validation status and the intended package IDs and versions before promotion.",
+      "limitations": "The article omits the two-factor-authentication requirement and the distinction between an enabled account setting and a fresh challenge.",
+      "relevance": "Directly substantiates the article’s release checkpoint.",
+      "marketing": "Factual; it does not imply validation makes a package trustworthy.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The claim is present in the research, synthesis, narrative, compose, and article; the omitted authentication detail does not contradict it."
+    },
+    "Publication remains a separate decision for an authorized maintainer": {
+      "articleClaim": "Automation can prepare the release, but publication remains a separate, explicit checkpoint: an authorized maintainer controls when the package becomes public.",
+      "bestFact": "The source says an authorized maintainer decides when to promote and describes promotion as the action that makes the package public.",
+      "developerTask": "The supplied synthesis and narrative emphasize the human publication decision and caution against presenting it as a guarantee.",
+      "novelty": "This is the source’s stated release-boundary concept, not an additional claim.",
+      "nextStep": "The source recommends reviewing staged content before promotion and monitoring promotion progress afterward.",
+      "limitations": "The source notes that distribution follows promotion and can take time; group packages may become restorable at different times. The article does not claim simultaneous availability.",
+      "relevance": "The wording is supported by the source’s description of choosing the release moment and promoting through the website.",
+      "marketing": "No claim that human review guarantees correctness or prevents every unwanted release.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The proposition is retained through the supplied stages. The article’s concise timing language does not materially conflict with the source’s distribution caveat."
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "unified_settings_origin_and_purpose": {
+      "bestFact": "The source says Visual Studio 2026 introduced a new settings experience intended to make settings easier to find, understand, and change in a consistent, unified experience.",
+      "developerTask": "Preserve the stated origin and intended purpose without presenting the intended benefit as a measured result.",
+      "novelty": "The source frames the new settings experience as a continuing development effort; it does not claim that this article introduces the overall experience.",
+      "nextStep": "Not applicable; this is background context.",
+      "limitations": "The source states the intended purpose, not evidence that users have found settings easier to use.",
+      "relevance": "Provides context for the two customization areas in the Article.",
+      "marketing": "The Article retains the intended purpose and does not claim a proven usability improvement.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The Article retains the Visual Studio 2026 origin and describes the purpose as intended."
+      }
+    },
+    "Fonts_and_Colors_availability_and_capabilities": {
+      "bestFact": "Fonts & Colors is available to everyone with the Visual Studio November update; the source describes search, category browsing, and direct customization in the settings grid.",
+      "developerTask": "Keep the general availability timing accurate and distinguish it from the Insiders feature.",
+      "novelty": "The source presents Fonts & Colors as the first major customization update and says it is now available to everyone.",
+      "nextStep": "Not applicable; availability is stated in the source.",
+      "limitations": "The Article omits the detailed controls and settings.json synchronization.",
+      "relevance": "Availability is central to the rollout summary; the omitted implementation details are not needed to communicate it.",
+      "marketing": "The Article makes no additional performance or user-response claim.",
+      "firstObservableLoss": {
+        "stage": "synthesis",
+        "explanation": "The synthesis marks detailed capabilities and settings.json implementation as unnecessary to the rollout narrative; the Article preserves the availability claim."
+      }
+    },
+    "Keyboard_Shortcuts_availability_and_capabilities": {
+      "bestFact": "Keyboard Shortcuts is available to try in the latest Visual Studio Insiders release; the source describes applying a keyboard scheme, finding commands, viewing shortcuts, and managing key bindings.",
+      "developerTask": "Do not imply general availability; preserve the distinction between Insiders and availability to everyone.",
+      "novelty": "The source presents Keyboard Shortcuts as the next customization area entering the unified settings platform.",
+      "nextStep": "The source invites users to try it in the latest Insiders release and provide feedback.",
+      "limitations": "The source does not give a date for general availability. The Article omits the detailed shortcut-management capabilities and feedback request.",
+      "relevance": "Its availability stage is central to the rollout summary; the omitted details do not change that status.",
+      "marketing": "The Article does not suggest that Keyboard Shortcuts is generally available or that users have validated its benefits.",
+      "firstObservableLoss": {
+        "stage": "synthesis",
+        "explanation": "The synthesis de-emphasizes detailed capabilities and feedback solicitation; the Article preserves the Insiders-only status."
+      }
+    },
+    "feedback_driven_layout_improvements": {
+      "bestFact": "The source reports layout improvements based on early Insiders feedback, intended to maximize screen real-state usage compared with what shipped on the 18.12 update.",
+      "developerTask": "If included, retain the attribution to early feedback and do not invent timing or measured impact.",
+      "novelty": "The source presents the improvements as already made in response to early feedback.",
+      "nextStep": "The source invites further feedback through a survey and Developer Community.",
+      "limitations": "The source gives no measurements of screen-space gains and does not specify when the improvements shipped.",
+      "relevance": "Secondary to the Article's concise rollout focus.",
+      "marketing": "The Article omits the claim and therefore does not overstate its impact.",
+      "firstObservableLoss": {
+        "stage": "synthesis",
+        "explanation": "The synthesis explicitly de-emphasizes layout changes and feedback requests; they are also absent from the narrative, compose stage, and Article."
+      }
+    },
+    "user_response_and_experience_outcomes": {
+      "bestFact": "The source asks users for feedback on whether they can find and change settings, and does not report results establishing that the experience is easier to use.",
+      "developerTask": "Do not turn the stated purpose or request for feedback into a demonstrated outcome.",
+      "novelty": "The source seeks feedback on the overall experience and asks what should improve next.",
+      "nextStep": "The source directs general feedback to a survey and specific problems or detailed requests to Developer Community.",
+      "limitations": "No measured or reported user-response results are provided.",
+      "relevance": "This constraint guards against overstating the update's impact.",
+      "marketing": "The Article accurately presents ease of use as an intention, not a proven result.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The narrative and compose stages retain the constraint against claiming demonstrated improvement; the Article follows it."
+      }
+    }
+  }
+}

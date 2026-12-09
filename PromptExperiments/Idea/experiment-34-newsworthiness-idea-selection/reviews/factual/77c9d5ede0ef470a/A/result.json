@@ -1,0 +1,47 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "exactArticleClaim": "The “Optimize repository performance” guide addresses both concerns.",
+      "sourceEvidence": "The source identifies it as new guidance for Azure Repos and says it covers repository health, growth contributors, and reducing data transferred during clones and fetches.",
+      "firstStage": "synthesis",
+      "propagation": "The research stage preserves that the guidance is new and for Azure Repos. The synthesis drops those details; they remain absent from narrative, compose, and article.",
+      "materiality": "Nonmaterial omission: the article accurately summarizes the guide’s topics, but omits the announcement’s Azure Repos context and that the guidance is new."
+    }
+  ],
+  "trace": {
+    "repository-content growth from binaries and generated text": {
+      "bestFact": "The source says binary changes are more likely to differ substantially between versions, making delta compression less effective and repository growth faster; inconsistent ordering in generated text can make Git store extra data for a small update.",
+      "developerTask": "No separate developer task is stated in the provided artifacts.",
+      "novelty": "No novelty claim is made.",
+      "nextStep": "No reader action is prescribed.",
+      "limitations": "The source gives no repository-specific measurements or effect sizes; the article makes no quantified performance claim.",
+      "relevance": "Explains how repository contents can contribute to growth.",
+      "marketing": "No performance outcome or product claim is made.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The research, synthesis, narrative, compose, and article retain the distinction and both examples, with accurate paraphrasing."
+    },
+    "clone data for remote branches": {
+      "bestFact": "The source says a default `git clone <repo-url>` downloads data for all remote branches, and a large file on a developer’s branch can slow cloning for others even if that branch is never merged into `main`.",
+      "developerTask": "No separate developer task is stated in the provided artifacts.",
+      "novelty": "No novelty claim is made.",
+      "nextStep": "No reader action is prescribed.",
+      "limitations": "The source gives no repository-specific measurements or effect sizes; the article makes no quantified performance claim.",
+      "relevance": "Distinguishes client data transfer from repository contents and growth.",
+      "marketing": "No performance outcome or product claim is made.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The all-remote-branches default and the possibility that a branch is never merged are retained through the article."
+    },
+    "scope of the Optimize repository performance guide": {
+      "bestFact": "The source says the guide covers checking repository health, identifying contributors to growth, and reducing data transferred during clones and fetches.",
+      "developerTask": "No separate developer task is stated in the provided artifacts.",
+      "novelty": "The source calls the guidance new; this detail is omitted starting in synthesis.",
+      "nextStep": "No reader action is prescribed.",
+      "limitations": "The source describes the guide’s coverage, not results from applying it. The article does not claim results.",
+      "relevance": "Connects the article’s two performance concerns to the guide.",
+      "marketing": "The article makes no claim that the guide improves performance.",
+      "firstObservableLossStage": "synthesis",
+      "explanation": "Research identifies the guide as new guidance for Azure Repos. Synthesis retains the guide’s scope but omits that context; narrative, compose, and article carry forward the omission."
+    }
+  }
+}

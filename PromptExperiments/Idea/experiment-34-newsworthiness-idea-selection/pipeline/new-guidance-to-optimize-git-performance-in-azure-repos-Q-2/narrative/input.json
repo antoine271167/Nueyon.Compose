@@ -1,0 +1,12 @@
+{
+  "selectedIdea": {
+    "title": "Keep binaries and generated content from inflating Git history",
+    "description": "Explain how committing binaries and inconsistently ordering generated text can make Azure Repos repositories grow faster, and point readers to the new optimization guide.",
+    "audience": ".NET and C# developers maintaining repositories in Azure Repos",
+    "rationale": "Connects two concrete repository-growth examples in the source to guidance for checking repository health and finding contributors to growth.",
+    "evidence": "The source says binaries delta-compress less effectively and inconsistent ordering of generated text can lead Git to store extra data. It does not specify .NET-specific tools or quantify the impact."
+  },
+  "synthesis": {
+    "content": "### Central insight\nThe post identifies two content patterns that can make an Azure Repos repository grow faster: binaries that differ substantially between versions are less effectively delta-compressed, while inconsistently ordered generated text can lead Git to store extra data even for a small update.\n\n### Evidence\n1. The post says binaries are more likely than source files to differ substantially between versions, making delta compression less effective and causing faster repository growth.\n2. It says small additions or removals in generated text can make Git store extra data when the content is not ordered consistently.\n3. The post announces the Azure Repos guide “Optimize repository performance,” which covers checking repository health, finding contributors to growth, and reducing data transferred during clones and fetches.\n\n### What the narrative should emphasize\nCenter the story on the two documented storage mechanisms in Evidence 1–2. Evidence 3 can serve as a brief pointer to the guide, but need not expand into a guide overview. Explain the post’s examples and guidance rather than prescribing a universal approach to repository maintenance.\n\n### What should be de-emphasized\nThe separate example about `git clone` downloading all remote branches is a different repository-growth issue and is unnecessary to explain the selected story. Avoid adding .NET-specific tools or workflows, which the source does not discuss.\n\n### Gaps and uncertainty\nThe post does not quantify the impact of either example or establish that the effects occur in every repository using binaries or generated text. It also does not document .NET- or C#-specific applicability."
+  }
+}

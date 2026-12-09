@@ -1,0 +1,11 @@
+{
+  "instruction": "Which Article would you prefer to encounter in a developer-focused news feed? Return {preference: strong-left, slight-left, tie, slight-right, or strong-right; reason: string}. Base the choice on stronger proposition, relevance, concrete usefulness, curiosity, clarity and credibility.",
+  "payload": {
+    "left": {
+      "content": "## One Visual Studio Marketplace Entry, Multiple SDK Targets\n\nVisual Studio 2026 version 18.12 supports publishing multiple SDK-targeted extension payloads under a single Marketplace entry. This model is for extensions that target different Visual Studio versions, including versions with different SDK targets.\n\nIn the documented example, one Marketplace entry contains payloads for Visual Studio 17.14 and 18.12. When the extension is installed, the installer selects the payload that matches that Visual Studio installation.\n\nThe model is designed to let an extension include a payload that uses newer APIs while retaining one for compatible earlier installations—all through a single Marketplace entry."
+    },
+    "right": {
+      "content": "## Version-Targeted Payloads in Visual Studio Extensions\n\nVisual Studio extensions can include separate payloads built for different SDK targets, with each target producing a corresponding payload. In the 17.14 and 18.12 example, the 18.12 payload can use the newest APIs, while the 17.14 payload remains available for compatible installations.\n\nVisual Studio selects the payload that matches a customer’s installed version. The same version-based selection applies when an extension is updated, determining which target-specific payload the customer receives."
+    }
+  }
+}

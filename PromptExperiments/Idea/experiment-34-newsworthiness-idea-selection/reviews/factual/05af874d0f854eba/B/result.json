@@ -1,0 +1,66 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "local_engine_and_compatibility_aim": {
+      "bestFact": {
+        "stage": "preserved/not applicable",
+        "explanation": "The source says the container brings the Azure SQL Database engine into local development and is intended to help identify compatibility issues earlier. The Article preserves this as a stated aim, not a measured result."
+      },
+      "developerTask": {
+        "stage": "preserved/not applicable",
+        "explanation": "The Article retains the local development use case."
+      },
+      "novelty": {
+        "stage": "preserved/not applicable",
+        "explanation": "Public preview and the local Azure SQL Database engine are retained."
+      },
+      "nextStep": {
+        "stage": "preserved/not applicable",
+        "explanation": "The source's direction toward Azure remains represented by the validation guidance."
+      },
+      "limitations": {
+        "stage": "preserved/not applicable",
+        "explanation": "The Article distinguishes the stated compatibility aim from comparative evidence."
+      },
+      "relevance": {
+        "stage": "preserved/not applicable",
+        "explanation": "The central local-to-Azure development story is retained."
+      },
+      "marketing": {
+        "stage": "preserved/not applicable",
+        "explanation": "The benefit is attributed as Microsoft's aim rather than presented as a proven outcome."
+      }
+    },
+    "development_testing_boundary": {
+      "bestFact": {
+        "stage": "preserved/not applicable",
+        "explanation": "The source says the container is for development and testing, not production or a complete replica of the managed service."
+      },
+      "developerTask": {
+        "stage": "preserved/not applicable",
+        "explanation": "The Article accurately limits the container's stated use."
+      },
+      "novelty": {
+        "stage": "preserved/not applicable",
+        "explanation": "No separate novelty claim is made."
+      },
+      "nextStep": {
+        "stage": "preserved/not applicable",
+        "explanation": "The Article says applications should still be validated in Azure, consistent with the source."
+      },
+      "limitations": {
+        "stage": "preserved/not applicable",
+        "explanation": "Both the non-production and incomplete-replica caveats are retained."
+      },
+      "relevance": {
+        "stage": "preserved/not applicable",
+        "explanation": "The boundary is central to the source's local-to-Azure framing."
+      },
+      "marketing": {
+        "stage": "preserved/not applicable",
+        "explanation": "The Article does not overstate equivalence with the managed service."
+      }
+    }
+  }
+}

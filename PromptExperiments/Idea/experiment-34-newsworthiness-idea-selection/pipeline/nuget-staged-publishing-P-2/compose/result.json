@@ -1,0 +1,3 @@
+{
+  "content": "## NuGet.org\u2019s Staged Publishing Checkpoint\n\nNuGet.org\u2019s opt-in staged publishing workflow separates package submission from public release. A publisher can use an automated pipeline to submit a package for validation while the package remains unavailable to consumers.\n\nDuring validation, the staged package is private and does not appear on public package pages or in search results, and it is unavailable through restore operations. Successful validation makes the package ready for promotion, but does not publish it.\n\nTo make the package public, an authorized maintainer must promote it on the NuGet.org website. That promotion is the publication checkpoint between preparing the package and making it available to consumers."
+}

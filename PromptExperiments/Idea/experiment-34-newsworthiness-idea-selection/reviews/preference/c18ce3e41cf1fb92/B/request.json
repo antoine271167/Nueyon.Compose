@@ -1,0 +1,11 @@
+{
+  "instruction": "Which Article would you prefer to encounter in a developer-focused news feed? Return {preference: strong-left, slight-left, tie, slight-right, or strong-right; reason: string}. Base the choice on stronger proposition, relevance, concrete usefulness, curiosity, clarity and credibility.",
+  "payload": {
+    "left": {
+      "content": "# Isolated Database Environments for CI Integration Tests\n\nCI integration tests can use isolated, disposable database environments to exercise real queries, constraints, and transactions without sharing database state across runs. The approach is guidance for testing against Azure SQL Database behavior, not evidence of improved test outcomes.\n\nA suggested setup is to start an isolated database, wait until a SQL connection succeeds, load deterministic test data, and then run the tests. Pinning the image version or digest is also recommended for repeatable runs.\n\nThe container is a development and testing environment, not a complete replica of Azure SQL Database. The application should still be validated in Azure before deployment."
+    },
+    "right": {
+      "content": "# A Local Development Container for Azure SQL Database\n\nA public-preview container lets developers run the Azure SQL Database engine locally. Microsoft’s stated aim is to bring the engine’s behavior closer to the local development environment so developers can identify compatibility issues earlier. This is an intended use, not a reported comparative result.\n\nThe container is a development and testing environment, not a complete replica of the managed service or a production environment. Local testing does not replace validating applications in Azure."
+    }
+  }
+}

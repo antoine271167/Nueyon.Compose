@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nThe story explains two ways repository contents can add to Git history: binaries may differ substantially between versions and delta-compress less effectively, while inconsistent ordering in generated text can make Git store extra data for otherwise small updates. It then points Azure Repos users to the “Optimize repository performance” guide for checking repository health, identifying contributors to growth, and reducing data transferred during clones and fetches.\n\n### Story Progression\n- **Context:** Repository contents can affect how much data Git stores across versions; frame the story for developers maintaining repositories in Azure Repos.\n- **Development:** Develop the two distinct examples: binaries may be less effectively delta-compressed when versions differ substantially, and inconsistent ordering in generated text can add stored data even when updates are small.\n- **Endpoint:** Direct readers to the Azure Repos “Optimize repository performance” guide as a resource for checking repository health, finding contributors to growth, and reducing data transferred during clones and fetches.\n\n### Critical Constraints\n- Present these as the two examples described, not as universal effects; do not quantify their impact.\n- Do not imply the guide provides .NET- or C#-specific tools or workflows."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

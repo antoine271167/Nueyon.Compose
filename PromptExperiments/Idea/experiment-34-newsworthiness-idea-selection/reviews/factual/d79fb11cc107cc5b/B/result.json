@@ -1,0 +1,49 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "exactArticleClaim": "Visual Studio 2026 version 18.12 supports publishing multiple SDK-targeted extension payloads under a single Marketplace entry.",
+      "sourceEvidence": "“Multiple payloads are available for Marketplace entries that support Visual Studio 2022 or later.”",
+      "firstStage": "narrative",
+      "propagation": "The eligibility qualification appears in research and synthesis, but not narrative, compose, or article.",
+      "materiality": "Nonmaterial scope omission; the article does not state the eligibility restriction."
+    },
+    {
+      "exactArticleClaim": "Visual Studio selects the matching payload for each installation",
+      "sourceEvidence": "“The installer automatically selects the best available payload for each customer’s version of Visual Studio.” The source’s 17.14/18.12 example pairs each version with its corresponding payload.",
+      "firstStage": "narrative",
+      "propagation": "Narrative changes “best available” to “matching”; compose and article retain that wording.",
+      "materiality": "Nonmaterial loss of qualification: “matching” may imply an exact-version payload is always available, while the source says Visual Studio selects the best available one."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "firstObservableLoss": "not applicable",
+      "explanation": "The core fact is preserved: version 18.12 enables multiple SDK-targeted payloads under one Marketplace entry, with Visual Studio selecting a payload."
+    },
+    "developerTask": {
+      "firstObservableLoss": "narrative",
+      "explanation": "Research and synthesis include that authors declare multiple SDKs and target framework monikers in the project file. Narrative, compose, and article retain multi-target build capability but omit this concrete author action."
+    },
+    "novelty": {
+      "firstObservableLoss": "not applicable",
+      "explanation": "The new single-entry, multiple-payload model and its version 18.12 context are preserved."
+    },
+    "nextStep": {
+      "firstObservableLoss": "research",
+      "explanation": "The official source links to build and publishing documentation and invites issue reports or feedback; these actions are not captured in the research or later stages."
+    },
+    "limitations": {
+      "firstObservableLoss": "narrative",
+      "explanation": "Research and synthesis preserve the Marketplace eligibility limit of entries supporting Visual Studio 2022 or later. Narrative, compose, and article omit it. The article does retain the qualification that earlier installations must be compatible."
+    },
+    "relevance": {
+      "firstObservableLoss": "not applicable",
+      "explanation": "The article stays focused on the compatibility model relevant to extension authors and users of extensions."
+    },
+    "marketing": {
+      "firstObservableLoss": "not applicable",
+      "explanation": "The article makes no adoption, measured-outcome, or reliability claims beyond the described capabilities."
+    }
+  }
+}

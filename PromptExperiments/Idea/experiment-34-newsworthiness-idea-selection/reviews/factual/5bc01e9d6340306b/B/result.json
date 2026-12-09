@@ -1,0 +1,34 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "bestFact": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The Article accurately presents both source mechanisms: binaries that differ substantially can be less effectively delta-compressed, and inconsistent ordering of generated text can lead Git to store extra data for a small update."
+    },
+    "developerTask": {
+      "firstObservableLossStage": "research",
+      "explanation": "The Idea targets .NET and C# developers, but the research stage identifies that audience as unsupported by the source. The Article does not carry forward .NET- or C#-specific claims."
+    },
+    "novelty": {
+      "firstObservableLossStage": "narrative",
+      "explanation": "The source calls the Azure Repos guidance newly published. The narrative and Article name the guide but omit that it is new; this does not make any Article claim inaccurate."
+    },
+    "nextStep": {
+      "firstObservableLossStage": "narrative",
+      "explanation": "The source also says the guide covers reducing data transferred during clones and fetches. The narrative narrows the guide reference to repository health and growth contributors, and the Article follows that scope without implying those are the guide's only topics."
+    },
+    "limitations": {
+      "firstObservableLossStage": "not applicable",
+      "explanation": "The Article does not quantify the effects or claim they occur in every repository, consistent with the source's lack of quantified or universal claims."
+    },
+    "relevance": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The two content patterns and guide reference are relevant to repository growth, the Article's stated focus. Unsupported audience specificity is not presented."
+    },
+    "marketing": {
+      "firstObservableLossStage": "not applicable",
+      "explanation": "The Article makes no promotional or performance-outcome claims beyond accurately describing the guide's stated topics."
+    }
+  }
+}

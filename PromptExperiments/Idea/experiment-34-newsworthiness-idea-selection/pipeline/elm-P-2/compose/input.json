@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nThe story is about ELM’s staged migration design for moving repository data from Azure DevOps to GitHub Enterprise Cloud with data residency. The Azure DevOps repository remains available while changes synchronize in the background; after the initial synchronization, teams can initiate a final synchronization and cutover that includes a brief downtime window. The central point is that the transition is structured around ongoing synchronization followed by a team-initiated cutover.\n\n### Story Progression\n- **Context:** ELM addresses repository migration from Azure DevOps to GitHub Enterprise Cloud with data residency, while the Azure DevOps repository remains available to developers.\n- **Development:** Changes synchronize continuously during that period. Once the initial synchronization is complete, teams can initiate cutover when ready, including a final synchronization and brief downtime window.\n- **Endpoint:** The migration design separates background synchronization from the final cutover; the brief downtime is part of that cutover, not a promise of zero downtime.\n\n### Critical Constraints\n- Describe this as ELM’s documented design; do not claim it guarantees more predictable migrations or minimal disruption as a demonstrated outcome.\n- Do not claim zero downtime or specify a downtime duration beyond the source’s description of the window as brief."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

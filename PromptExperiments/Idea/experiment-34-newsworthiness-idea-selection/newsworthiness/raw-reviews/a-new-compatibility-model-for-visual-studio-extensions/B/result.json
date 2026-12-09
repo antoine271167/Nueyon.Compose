@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "novelty": 4,
+    "relevance": 3,
+    "significance": 4,
+    "capability": 5,
+    "distinctiveness": 4,
+    "explorability": 4,
+    "confidence": 4
+  },
+  "category": "N1",
+  "rationale": "A concrete compatibility capability for Visual Studio extension authors: they can target newer APIs while retaining payloads for earlier supported versions, with Marketplace and installer handling selection. Strong editorial value for extension developers, though narrower relevance to the broader .NET audience.",
+  "releaseContext": "The post announces the model with Visual Studio 2026 version 18.12 and says authors can publish matching payloads to Marketplace. It does not establish an exact release or availability date. The stated publication date is 2026-11-30, not a release date.",
+  "releaseDate": null,
+  "evidence": [
+    "build and publish multiple SDK-targeted payloads under one Marketplace entry",
+    "automatically selects the payload that fits each customer’s installation"
+  ],
+  "evidenceQuality": "Official source with specific workflow details and examples; availability timing is not precisely dated.",
+  "topicAppeal": 4,
+  "confidence": "high"
+}

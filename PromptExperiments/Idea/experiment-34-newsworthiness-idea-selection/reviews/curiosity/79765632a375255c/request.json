@@ -1,0 +1,8 @@
+{
+  "instruction": "As a technically interested developer assess perceived interest. Score opening curiosity, meaningful opportunity, specific reason to care, earned enthusiasm from credible specifics, and desire to explore (fields opening,opportunity,reason,earned,explore; each 1 poor,3 adequate,5 exceptional). Return these, boolean hype, exact hypeQuote (empty when absent), and rationale. Hype is exaggerated language, vague superlatives or unsupported benefits. This estimates perceived interest.",
+  "payload": {
+    "article": {
+      "content": "## Two Dimensions of Git Performance in Azure Repos\n\nThe Azure Repos guide treats Git performance as two related but distinct concerns: data stored in a repository and data transferred to a client. Binary changes and inconsistently ordered generated text can contribute to stored-data growth.\n\nClone transfers present a separate concern. By default, a clone downloads data for all remote branches, so a large file on a branch can slow cloning even if that branch is never merged into `main`. The guide covers repository health checks, ways to identify contributors to repository growth, and ways to reduce data transferred during clones and fetches."
+    }
+  }
+}

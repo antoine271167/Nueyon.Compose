@@ -1,0 +1,8 @@
+{
+  "instruction": "Act as an independent editorial reviewer of developer technology discovery. Score clarity of what is new, developer relevance, genuine curiosity, concrete useful specificity, readability/natural voice, and grounded exploration value. Each uses 1 missing/poor, 2 weak, 3 adequate, 4 strong, 5 exceptional. Reward brevity when effective. Consider only the body, excluding any renderer footer. Return integer clarity,relevance,curiosity,specificity,readability,exploration, boolean prose and rationale. Use readability as the voice score and include boolean hype (unsupported marketing) and rationale. Judge for working .NET/C# developers.",
+  "payload": {
+    "article": {
+      "content": "## ELM’s Two-Stage Repository Migration\n\nELM supports migration from Azure DevOps repositories to GitHub Enterprise Cloud with data residency through a staged process.\n\nFirst, repository data synchronizes in the background while the Azure DevOps repository remains available to developers. Customers then initiate a final synchronization and cutover, with a brief downtime window reserved for that final stage.\n\nELM’s intended approach is to make migration more predictable and minimize disruption; these are goals, not guaranteed or measured outcomes."
+    }
+  }
+}

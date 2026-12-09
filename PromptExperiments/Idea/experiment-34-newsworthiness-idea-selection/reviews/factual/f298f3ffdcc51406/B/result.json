@@ -1,0 +1,43 @@
+{
+  "verdict": "F2 material error",
+  "findings": [
+    {
+      "type": "material omission",
+      "articleClaim": "The intended learning experience goes beyond following a technical demonstration: it gives participants an opportunity to examine the reasoning and trade-offs around technical choices.",
+      "sourceEvidence": "The official article describes specific upcoming VSLive! training programs and says eligible Visual Studio subscribers can receive event discounts of up to $900 off standard pricing. It directs readers to the Subscriber Portal to claim a discount code and to the training calendar to find a program.",
+      "firstStage": "research",
+      "propagation": "The research facts omit the subscriber discount and portal call to action. Later stages narrow the narrative to the learning experience, and the final Article omits VSLive!, the offers, and the next steps.",
+      "materiality": "The omission removes the source article's specific subscriber benefit and actionable purpose, leaving a generic discussion of live workshops."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The source says workshops let participants see an instructor's approach, understand the reasoning behind decisions, and ask about alternatives; the Article retains this central point."
+    },
+    "developerTask": {
+      "firstObservableLossStage": "synthesis",
+      "explanation": "The source grounds the discussion in assessing .NET modernization and Azure design trade-offs. Synthesis explicitly treats these examples as omissible, and the Article removes them while retaining the broader task of exploring technical choices."
+    },
+    "novelty": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The distinction between documentation explaining how technology works and workshops enabling discussion of reasoning and alternatives remains in the Article."
+    },
+    "nextStep": {
+      "firstObservableLossStage": "research",
+      "explanation": "The source directs readers to the Subscriber Portal to review the benefit and claim a code, then to the training calendar. Neither action appears in the research facts or Article."
+    },
+    "limitations": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The source reports no measured outcomes. The Article frames the benefit as an intended learning experience and does not claim demonstrated effectiveness."
+    },
+    "relevance": {
+      "firstObservableLossStage": "synthesis",
+      "explanation": "The source's concrete .NET and Azure scenarios are dropped at synthesis; the Article keeps the general relevance to developers evaluating technical choices."
+    },
+    "marketing": {
+      "firstObservableLossStage": "research",
+      "explanation": "The research facts omit the VSLive! subscriber discount of up to $900 and its eligibility and redemption details. The Article also omits the named programs and promotional framing."
+    }
+  }
+}

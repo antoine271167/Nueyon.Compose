@@ -1,0 +1,8 @@
+{
+  "instruction": "As a technically interested developer assess perceived interest. Score opening curiosity, meaningful opportunity, specific reason to care, earned enthusiasm from credible specifics, and desire to explore (fields opening,opportunity,reason,earned,explore; each 1 poor,3 adequate,5 exceptional). Return these, boolean hype, exact hypeQuote (empty when absent), and rationale. Hype is exaggerated language, vague superlatives or unsupported benefits. This estimates perceived interest.",
+  "payload": {
+    "article": {
+      "content": "{\"content\":\"## Running Pi and OpenCode in Foundry Hosted-Agent Sessions\\n\\nA demonstrated setup for running Pi and OpenCode in Foundry hosted-agent sessions gives each session its own sandbox and home folder. For model access, an adapter passes the agent’s Entra identity to the harness.\\n\\nIn the tested setup, a file was available in the session where it was created and after that session resumed, but it was not available in a new session. This describes the observed file behavior in that setup; it does not establish isolation across other configurations or provide an independent security evaluation.\\n\\nThe pattern requires neither a gateway nor a rewrite of the harness, but it does require an adapter and harness-specific configuration.\"}"
+    }
+  }
+}

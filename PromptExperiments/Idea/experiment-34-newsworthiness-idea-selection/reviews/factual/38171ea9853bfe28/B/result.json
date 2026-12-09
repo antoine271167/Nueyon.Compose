@@ -1,0 +1,50 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "Pi and OpenCode can run in Foundry hosted-agent sessions through a Python adapter": {
+      "bestFact": "The source says the author ran Pi and OpenCode this way and describes a Python adapter for each harness.",
+      "developerTask": "Describe the demonstrated hosted-agent setup.",
+      "novelty": "No new claim beyond the source.",
+      "nextStep": "Not applicable; this is a description, not a recommendation.",
+      "limitations": "The source demonstrates Pi and OpenCode, not all harnesses.",
+      "relevance": "Central to the article.",
+      "marketing": "No material promotional overstatement.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The claim is consistent with the source and retained through the provided stages."
+    },
+    "The setup does not require a gateway or harness rewrite, but requires an adapter and harness-specific configuration": {
+      "bestFact": "The source says “no gateway and no rewrite,” and specifies an adapter plus harness-specific command and provider configuration.",
+      "developerTask": "Clarify what changes are and are not required.",
+      "novelty": "No new claim beyond the source.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source describes this for the demonstrated harnesses.",
+      "relevance": "Preserves an important qualification to the setup claim.",
+      "marketing": "The qualification avoids implying a zero-configuration setup.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The distinction is explicit in the article and supported by the source."
+    },
+    "The harness receives a token for the hosted agent’s Microsoft Entra identity": {
+      "bestFact": "The source says each hosted agent has its own Entra identity; the adapter obtains a token and hands it to the harness.",
+      "developerTask": "Identify the model-call identity.",
+      "novelty": "No new claim beyond the source.",
+      "nextStep": "Not applicable.",
+      "limitations": "The article does not claim this is the end user’s identity.",
+      "relevance": "Explains the identity used in the demonstrated pattern.",
+      "marketing": "No material promotional overstatement.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The article attributes the identity to the hosted agent, matching the source."
+    },
+    "Session B could not find a file written in Session A; Session A could read it after resuming": {
+      "bestFact": "The source reports a new-session read returning “No such file or directory” and a resumed-session read returning “blue-heron 42.”",
+      "developerTask": "Use the reported file check to illustrate session separation and persistence.",
+      "novelty": "No new claim beyond the reported test.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source presents this as an observed test, not proof of isolation against every access path or threat.",
+      "relevance": "Makes the per-session behavior concrete.",
+      "marketing": "The article limits the conclusion to the observed behavior.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The article accurately summarizes the reported test and retains its bounded framing."
+    }
+  }
+}

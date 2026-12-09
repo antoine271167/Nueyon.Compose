@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nGit performance involves two related but distinct concerns: how much data repository contents add to storage, and how much data clients transfer when cloning. Binary changes can be less amenable to delta compression, and inconsistently ordered generated text can lead Git to store extra data; separately, a default clone downloads data for all remote branches. The “Optimize repository performance” guide addresses both repository growth and clone and fetch transfers, making that distinction the central idea for readers to understand.\n\n### Story Progression\n- **Context:** Git performance can involve the data stored in a repository as well as the data downloaded by clients.\n- **Development:** Binary changes and inconsistent ordering in generated text can contribute to repository growth, while a default clone downloads data for all remote branches, including branches that may never be merged into `main`.\n- **Endpoint:** The guide covers checking repository health, identifying contributors to growth, and reducing data transferred during clones and fetches—addressing both sides of the distinction.\n\n### Critical Constraints\n- Do not claim that applying the guide improves performance or quantify any gains.\n- Do not imply that repository growth and clone transfers are the same issue or that one causes the other."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

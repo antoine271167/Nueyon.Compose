@@ -1,0 +1,50 @@
+{
+  "decision": "INSUFFICIENT EVIDENCE",
+  "productionPromotion": false,
+  "humanValidation": "UNAVAILABLE",
+  "sourcePattern": false,
+  "strongerIdeaEligible": 1,
+  "exploratoryEligible": 7,
+  "gates": {
+    "A": {
+      "agreement": true,
+      "weightedDisagreement": true,
+      "domains": true,
+      "qualityDelta": 0.050000000000000266,
+      "curiosityDelta": -0.41666666666666696,
+      "qualityThreshold": false,
+      "curiosityThreshold": false,
+      "hypeAndLengthAudit": "See operator interpretation"
+    },
+    "B": {
+      "minimumPairs": false,
+      "eligiblePairs": 1
+    },
+    "C": {
+      "quality": false,
+      "curiosity": false,
+      "acceptance": false,
+      "positive": true,
+      "preference": true,
+      "fidelity": true
+    },
+    "D": {
+      "unresolved": 0,
+      "confirmedF2": 2,
+      "confirmedF2ByStage": {
+        "synthesis": 1,
+        "research": 1
+      },
+      "exploratoryF2": 1,
+      "noObservedAlternativeF2": false,
+      "allDeliveredAudited": true
+    },
+    "E": {
+      "missingAttemptRecords": 0,
+      "generated": 54,
+      "planned": 54,
+      "verifiedFreeze": true
+    }
+  },
+  "reason": "The observational contrast does not establish a robust source-selection result and the stronger-Idea cohort is too small."
+}

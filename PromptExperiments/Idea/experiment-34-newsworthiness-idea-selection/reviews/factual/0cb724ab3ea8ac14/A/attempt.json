@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 17108,
+  "stdout": "{\n  \"verdict\": \"F0\",\n  \"findings\": [],\n  \"trace\": {\n    \"bestFact\": {\n      \"firstObservableLossStage\": \"preserved/not applicable\",\n      \"explanation\": \"The article preserves the core scope distinction: repository data and pull-request metadata move, while work items and pipeline definitions do not.\"\n    },\n    \"developerTask\": {\n      \"firstObservableLossStage\": \"preserved/not applicable\",\n      \"explanation\": \"The article follows the idea of explaining how repositories can move while Azure DevOps services remain in use.\"\n    },\n    \"novelty\": {\n      \"firstObservableLossStage\": \"synthesis\",\n      \"explanation\": \"The source announces general availability and describes preview changes, but synthesis selects the narrower migration-scope story. This omission does not misstate the selected story.\"\n    },\n    \"nextStep\": {\n      \"firstObservableLossStage\": \"research\",\n      \"explanation\": \"The source’s documentation link and get-started prompt are not retained in the research facts or article; they are outside the selected scope.\"\n    },\n    \"limitations\": {\n      \"firstObservableLossStage\": \"preserved/not applicable\",\n      \"explanation\": \"The article accurately states that work items and pipeline definitions do not migrate. It does not imply other excluded items migrate.\"\n    },\n    \"relevance\": {\n      \"firstObservableLossStage\": \"preserved/not applicable\",\n      \"explanation\": \"The article stays focused on repository migration and continued use of Azure Boards and Azure Pipelines.\"\n    },\n    \"marketing\": {\n      \"firstObservableLossStage\": \"preserved/not applicable\",\n      \"explanation\": \"The article makes no unsupported promises about migration benefits, disruption, or outcomes.\"\n    }\n  }\n}\n\n",
+  "stderr": ""
+}

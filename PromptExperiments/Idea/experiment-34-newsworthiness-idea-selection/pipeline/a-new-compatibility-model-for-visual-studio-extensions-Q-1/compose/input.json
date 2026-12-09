@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nFor C# extension developers, Visual Studio can distribute multiple SDK-targeted payloads for an extension, with the installer selecting the payload corresponding to the customer’s Visual Studio version. In the 17.14 and 18.12 example, the 18.12 payload can use newer APIs while a 17.14 payload remains available for compatible installations; the same selection applies when the extension is updated. The central point is how distinct target payloads connect an author’s SDK targets to the payload selected for installation or update.\n\n### Story Progression\n- **Context:** An extension can have separate payloads built for its declared SDK target frameworks, rather than relying on a single payload for every Visual Studio version.\n- **Development:** In the 17.14/18.12 example, the newer-targeted payload can use the newest APIs, while the 17.14-targeted payload remains available for compatible installations; Visual Studio selects the corresponding payload during installation and update.\n- **Endpoint:** The example shows how multi-payload publishing lets Visual Studio match the selected extension payload to the customer’s version in both cases.\n\n### Critical Constraints\n- Do not imply that every extension or API is compatible across Visual Studio versions; the example applies to compatible installations and supported APIs."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

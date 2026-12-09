@@ -1,0 +1,41 @@
+{
+  "verdict": "F0 faithful",
+  "findings": [],
+  "trace": {
+    "bestFact": {
+      "proposition": "Disposable, isolated Azure SQL Database containers let CI tests exercise database behavior without sharing state across runs.",
+      "firstObservableLoss": "preserved",
+      "explanation": "The Article retains the source’s central point: disposable CI databases test real queries, constraints, and transactions without sharing state across runs."
+    },
+    "developerTask": {
+      "proposition": "Show .NET developers how to use disposable containers for CI integration tests.",
+      "firstObservableLoss": "synthesis",
+      "explanation": "The .NET-specific audience is generalized to CI integration testing. The research notes that the source gives no .NET-specific pipeline or code, and the Article does not claim to provide one."
+    },
+    "novelty": {
+      "proposition": "A novel product or capability claim.",
+      "firstObservableLoss": "not applicable",
+      "explanation": "The source announces public preview, but the Article makes no separate novelty claim."
+    },
+    "nextStep": {
+      "proposition": "Validate the application in Azure before deployment.",
+      "firstObservableLoss": "preserved",
+      "explanation": "The Article retains the source’s instruction to validate in Azure before deployment."
+    },
+    "limitations": {
+      "proposition": "The container is for development and testing, not a complete replica of the managed Azure service.",
+      "firstObservableLoss": "preserved",
+      "explanation": "The Article states both limitations consistently with the source."
+    },
+    "relevance": {
+      "proposition": "Focus on isolated CI integration testing and repeatability.",
+      "firstObservableLoss": "preserved",
+      "explanation": "The Article covers the source’s CI guidance: isolate the database, wait for a successful connection, load deterministic data, run tests, and pin the image for repeatability."
+    },
+    "marketing": {
+      "proposition": "The container provides a production-ready or complete Azure replica.",
+      "firstObservableLoss": "not applicable",
+      "explanation": "The Article makes no such claim; it explicitly preserves the source’s caveat."
+    }
+  }
+}

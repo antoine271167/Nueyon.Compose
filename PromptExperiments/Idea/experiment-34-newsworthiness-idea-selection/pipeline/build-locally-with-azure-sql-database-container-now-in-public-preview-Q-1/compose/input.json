@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nThe story is about using isolated, disposable Azure SQL Database instances for CI integration tests: each run can exercise real queries, constraints, and transactions without sharing database state with other runs. The central point is a practical testing direction, not a demonstrated improvement in test outcomes; the container is a development and testing environment, with Azure validation still needed before deployment.\n\n### Story Progression\n- **Context:** Establish that the focus is CI integration testing against Azure SQL Database, where tests can exercise database behavior rather than share state across runs.\n- **Development:** Explain the suggested setup: start an isolated database, wait for a successful SQL connection, load deterministic test data, and run the tests; pinning the image version or digest is recommended for repeatable runs.\n- **Endpoint:** Clarify the scope of the approach: the container supports development and testing but is not a complete replica, so the application should also be validated in Azure before deployment.\n\n### Critical Constraints\n- Present the setup as guidance, not as proof of improved repeatability or test outcomes.\n- Do not claim that the container reproduces every Azure SQL Database behavior or configuration."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

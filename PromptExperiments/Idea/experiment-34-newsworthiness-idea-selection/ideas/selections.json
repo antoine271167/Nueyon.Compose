@@ -1,0 +1,2015 @@
+[
+  {
+    "id": "build-locally-with-azure-sql-database-container-now-in-public-preview",
+    "category": "N1",
+    "P": {
+      "id": "P",
+      "idea": {
+        "title": "A local Azure SQL engine narrows the dev-to-Azure gap—but does not erase it",
+        "description": "The public-preview container brings the Azure SQL Database engine into local development, with the stated aim of helping developers build against the same engine and find compatibility issues earlier. The source also draws a firm boundary: the container is for development and testing, not production or a complete replica of the managed service.",
+        "audience": "Application developers building for Azure SQL Database.",
+        "rationale": "The central story is a closer local-to-Azure development loop, balanced by a clear warning not to treat local testing as a substitute for validation in Azure.",
+        "evidence": "Fact: Microsoft says the container runs the Azure SQL Database engine locally and can help identify compatibility issues earlier; it also says the container is not for production or a complete replica, and advises validating in Azure. Inference: the offer is a bounded bridge between local development and Azure. Unknown: which specific behaviors may differ from the managed service."
+      },
+      "token": "707dd61e5908"
+    },
+    "Q": {
+      "id": "Q1",
+      "idea": {
+        "title": "Run isolated Azure SQL integration tests in CI",
+        "description": "Show how a .NET team can use disposable Azure SQL Database containers to test application queries, transactions, constraints, and data integrity in CI.",
+        "audience": ".NET developers and teams maintaining integration-test pipelines",
+        "rationale": "The source specifically recommends isolated databases for CI and calls out testing real database behaviors without sharing state across test runs.",
+        "evidence": "The source recommends waiting for a successful SQL connection, loading deterministic test data, and pinning the image version or digest for repeatable runs. It positions the container as a development and testing tool, not a complete replica; validate the application in Azure before deployment."
+      },
+      "token": "477016c77489"
+    },
+    "stronger": false,
+    "candidates": [
+      {
+        "id": "Q1",
+        "idea": {
+          "title": "Run isolated Azure SQL integration tests in CI",
+          "description": "Show how a .NET team can use disposable Azure SQL Database containers to test application queries, transactions, constraints, and data integrity in CI.",
+          "audience": ".NET developers and teams maintaining integration-test pipelines",
+          "rationale": "The source specifically recommends isolated databases for CI and calls out testing real database behaviors without sharing state across test runs.",
+          "evidence": "The source recommends waiting for a successful SQL connection, loading deterministic test data, and pinning the image version or digest for repeatable runs. It positions the container as a development and testing tool, not a complete replica; validate the application in Azure before deployment."
+        },
+        "token": "477016c77489"
+      },
+      {
+        "id": "P",
+        "idea": {
+          "title": "A local Azure SQL engine narrows the dev-to-Azure gap—but does not erase it",
+          "description": "The public-preview container brings the Azure SQL Database engine into local development, with the stated aim of helping developers build against the same engine and find compatibility issues earlier. The source also draws a firm boundary: the container is for development and testing, not production or a complete replica of the managed service.",
+          "audience": "Application developers building for Azure SQL Database.",
+          "rationale": "The central story is a closer local-to-Azure development loop, balanced by a clear warning not to treat local testing as a substitute for validation in Azure.",
+          "evidence": "Fact: Microsoft says the container runs the Azure SQL Database engine locally and can help identify compatibility issues earlier; it also says the container is not for production or a complete replica, and advises validating in Azure. Inference: the offer is a bounded bridge between local development and Azure. Unknown: which specific behaviors may differ from the managed service."
+        },
+        "token": "707dd61e5908"
+      },
+      {
+        "id": "Q0",
+        "idea": {
+          "title": "Use Azure SQL Database containers for local .NET development",
+          "description": "Explore how .NET developers can connect existing applications to a local Azure SQL Database container using familiar tools such as Microsoft.Data.SqlClient and EF Core.",
+          "audience": ".NET developers building applications with Azure SQL Database",
+          "rationale": "The source describes local, offline-capable development without an Azure subscription and names both Microsoft.Data.SqlClient and EF Core as supported options.",
+          "evidence": "The container runs the Azure SQL Database engine and supports local development on x64 or ARM64. It requires a Linux-container environment; Windows command examples must run inside WSL. It is for development and testing, not production or a complete replica of the managed service."
+        },
+        "token": "a224451d5c14"
+      }
+    ],
+    "validAlternatives": [
+      "477016c77489",
+      "a224451d5c14"
+    ],
+    "reviews": [
+      {
+        "assessments": [
+          {
+            "token": "477016c77489",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "A practical, well-supported angle for .NET teams that want realistic, isolated database integration tests in CI.",
+            "evidence": "The source recommends disposable isolated databases in CI, testing real queries, constraints, and transactions, loading deterministic data, waiting for SQL readiness, and pinning the image for repeatability.",
+            "limitations": "The source does not provide .NET-specific CI configuration or claim the container fully replicates Azure SQL; validate in Azure before deployment."
+          },
+          {
+            "token": "707dd61e5908",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 4,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "Captures the central compatibility benefit while making the important limitation part of the proposition.",
+            "evidence": "The source says the local container runs the Azure SQL Database engine and can help identify compatibility issues earlier; it also says the container is not a complete replica and advises Azure validation.",
+            "limitations": "The source does not specify which behaviors differ from the managed service, so avoid implying the local-to-Azure gap is eliminated."
+          },
+          {
+            "token": "a224451d5c14",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 2,
+            "relevance": 5,
+            "significance": 3,
+            "reason": "A relevant, supported introduction to local Azure SQL development for .NET, though the general setup angle is less distinctive.",
+            "evidence": "The source names Microsoft.Data.SqlClient and EF Core, describes local development without an Azure subscription, and supports x64 and ARM64.",
+            "limitations": "Requires a Linux-container environment; Windows command examples must run in WSL. The container is for development and testing, not production or a complete managed-service replica."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "477016c77489",
+              "707dd61e5908"
+            ],
+            "reason": "One focuses on repeatable, isolated CI integration tests; the other focuses on the bounded compatibility benefit of using the Azure SQL engine locally."
+          },
+          {
+            "tokens": [
+              "477016c77489",
+              "a224451d5c14"
+            ],
+            "reason": "One is specifically about CI testing practices; the other is about connecting and developing an existing .NET application locally."
+          },
+          {
+            "tokens": [
+              "707dd61e5908",
+              "a224451d5c14"
+            ],
+            "reason": "One frames the local engine as a limited bridge to Azure and emphasizes compatibility caveats; the other focuses on .NET tools and the local development workflow."
+          }
+        ]
+      },
+      {
+        "assessments": [
+          {
+            "token": "477016c77489",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "A practical CI-focused angle for .NET teams, grounded in the source’s guidance on isolated databases, deterministic data, readiness checks, and repeatability.",
+            "evidence": "The source recommends disposable databases for CI integration tests of real queries, constraints, and transactions, and advises waiting for a successful SQL connection and pinning the image version or digest.",
+            "limitations": "The source does not provide .NET-specific CI configuration or a complete test-pipeline example. The container is not a complete replica of the managed service, so Azure validation remains necessary."
+          },
+          {
+            "token": "707dd61e5908",
+            "category": "I2",
+            "appeal": 4,
+            "novelty": 2,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "A clear, balanced framing of the source’s central promise and its important caveat; useful, though close to the article’s own message.",
+            "evidence": "The source says the container runs the Azure SQL Database engine locally to help identify compatibility issues earlier, but is not a complete replica and requires validation in Azure.",
+            "limitations": "The source does not specify which managed-service behaviors differ, so the proposition should not imply that local testing guarantees compatibility."
+          },
+          {
+            "token": "a224451d5c14",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 2,
+            "relevance": 5,
+            "significance": 3,
+            "reason": "A relevant, supported local-development topic for .NET developers, but the source presents this as a general workflow rather than a detailed .NET guide.",
+            "evidence": "The source names Microsoft.Data.SqlClient and EF Core, and describes local development without an Azure subscription, including offline use after downloading the image.",
+            "limitations": "A Linux-container environment is required; Windows command examples must run inside WSL. The source does not provide .NET-specific connection or configuration instructions, and the container is not for production or a complete replica."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "477016c77489",
+              "707dd61e5908"
+            ],
+            "reason": "The first focuses on isolated CI integration testing; the second frames local-to-Azure compatibility and its limits."
+          },
+          {
+            "tokens": [
+              "477016c77489",
+              "a224451d5c14"
+            ],
+            "reason": "The first is about disposable CI test databases; the second is about connecting existing .NET applications for local development."
+          },
+          {
+            "tokens": [
+              "707dd61e5908",
+              "a224451d5c14"
+            ],
+            "reason": "The first examines the bounded compatibility bridge to Azure; the second focuses on the practical local .NET development workflow."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a-new-compatibility-model-for-visual-studio-extensions",
+    "category": "N1",
+    "P": {
+      "id": "P",
+      "idea": {
+        "title": "New APIs without leaving older Visual Studio versions behind",
+        "description": "Visual Studio 2026 version 18.12 lets extension authors publish multiple SDK-targeted payloads under one Marketplace entry. The stated design is to let authors use newer APIs while keeping payloads available for compatible earlier installations; Visual Studio selects the matching payload.",
+        "audience": "Visual Studio extension authors and developers who use Visual Studio extensions.",
+        "rationale": "This is the central change described: it brings API modernization and support for multiple Visual Studio versions into one compatibility model, rather than requiring customers to choose among extension versions.",
+        "evidence": "The source says authors can build and publish multiple SDK-targeted payloads under one Marketplace entry, and gives 17.14 and 18.12 as an example. It says the installer selects the payload for each installation. The compatibility benefit is the stated purpose; the source does not report adoption or measured outcomes."
+      },
+      "token": "62a6a5e7cf25"
+    },
+    "Q": {
+      "id": "Q2",
+      "idea": {
+        "title": "Let Visual Studio choose the compatible extension payload",
+        "description": "Explain how Visual Studio selects and updates an extension payload to match the customer’s installed version, and what that means for authors targeting newer APIs.",
+        "audience": "C# extension developers maintaining compatibility across Visual Studio releases.",
+        "rationale": "The selection behavior connects multi-target builds to the customer experience and supports authors adopting newer APIs without dropping earlier supported installations.",
+        "evidence": "The source gives the 17.14 and 18.12 SDK example: each Visual Studio version receives its matching payload, and the same selection logic applies on update. It does not claim that every API or extension is compatible across versions."
+      },
+      "token": "2f050efe4138"
+    },
+    "stronger": false,
+    "candidates": [
+      {
+        "id": "Q2",
+        "idea": {
+          "title": "Let Visual Studio choose the compatible extension payload",
+          "description": "Explain how Visual Studio selects and updates an extension payload to match the customer’s installed version, and what that means for authors targeting newer APIs.",
+          "audience": "C# extension developers maintaining compatibility across Visual Studio releases.",
+          "rationale": "The selection behavior connects multi-target builds to the customer experience and supports authors adopting newer APIs without dropping earlier supported installations.",
+          "evidence": "The source gives the 17.14 and 18.12 SDK example: each Visual Studio version receives its matching payload, and the same selection logic applies on update. It does not claim that every API or extension is compatible across versions."
+        },
+        "token": "2f050efe4138"
+      },
+      {
+        "id": "Q0",
+        "idea": {
+          "title": "One VSIX project, multiple Visual Studio SDK targets",
+          "description": "How to declare multiple Visual Studio SDK targets in a project file and build a separate extension payload for each target.",
+          "audience": "C# developers building Visual Studio extensions for more than one Visual Studio version.",
+          "rationale": "The updated tooling makes multi-version targeting a project-file change, with each target producing its own payload.",
+          "evidence": "The source shows `TargetFrameworks` set to `vs17_14;vs18_12` and says this produces two payloads. It describes the feature with Visual Studio 2026 version 18.12; it does not provide a complete migration guide."
+        },
+        "token": "4db6b29309ad"
+      },
+      {
+        "id": "P",
+        "idea": {
+          "title": "New APIs without leaving older Visual Studio versions behind",
+          "description": "Visual Studio 2026 version 18.12 lets extension authors publish multiple SDK-targeted payloads under one Marketplace entry. The stated design is to let authors use newer APIs while keeping payloads available for compatible earlier installations; Visual Studio selects the matching payload.",
+          "audience": "Visual Studio extension authors and developers who use Visual Studio extensions.",
+          "rationale": "This is the central change described: it brings API modernization and support for multiple Visual Studio versions into one compatibility model, rather than requiring customers to choose among extension versions.",
+          "evidence": "The source says authors can build and publish multiple SDK-targeted payloads under one Marketplace entry, and gives 17.14 and 18.12 as an example. It says the installer selects the payload for each installation. The compatibility benefit is the stated purpose; the source does not report adoption or measured outcomes."
+        },
+        "token": "62a6a5e7cf25"
+      },
+      {
+        "id": "Q1",
+        "idea": {
+          "title": "Multiple extension payloads, one Marketplace listing",
+          "description": "A practical look at publishing SDK-targeted VSIX payloads together while keeping a single Marketplace entry for customers.",
+          "audience": "Visual Studio extension authors who publish through Marketplace.",
+          "rationale": "The publishing model lets authors manage payloads for different SDK versions in one entry, while customers install from that entry without choosing a payload.",
+          "evidence": "The source says Marketplace supports multiple payloads under one extension entry, for entries supporting Visual Studio 2022 or later. Payload details remain behind the scenes."
+        },
+        "token": "8dcca1d4bc6e"
+      }
+    ],
+    "validAlternatives": [
+      "2f050efe4138",
+      "4db6b29309ad",
+      "8dcca1d4bc6e"
+    ],
+    "reviews": [
+      {
+        "assessments": [
+          {
+            "token": "2f050efe4138",
+            "category": "I2",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "A practical, customer-facing explanation of how multi-payload compatibility works, including updates.",
+            "evidence": "The source says Visual Studio selects the payload matching the installed version and applies the same logic when the extension is updated; it gives 17.14 and 18.12 as examples.",
+            "limitations": "The example does not establish that every extension or API is compatible across versions."
+          },
+          {
+            "token": "4db6b29309ad",
+            "category": "I2",
+            "appeal": 4,
+            "novelty": 4,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "A concrete build-tooling change with an immediately useful project-file example for extension authors.",
+            "evidence": "The source shows `TargetFrameworks` set to `vs17_14;vs18_12` and says the build produces a payload for each target.",
+            "limitations": "The source does not provide a complete migration guide or establish that every existing project can adopt the change without other work."
+          },
+          {
+            "token": "62a6a5e7cf25",
+            "category": "I1",
+            "appeal": 5,
+            "novelty": 4,
+            "relevance": 5,
+            "significance": 5,
+            "reason": "This captures the central compatibility proposition: authors can use newer APIs while offering payloads for compatible earlier installations through one Marketplace entry.",
+            "evidence": "The source describes publishing multiple SDK-targeted payloads under one entry and gives the 17.14/18.12 example, with automatic payload selection for each installation.",
+            "limitations": "The stated compatibility benefit is the design goal, not a measured outcome; compatibility still depends on the APIs and payloads supported by each target."
+          },
+          {
+            "token": "8dcca1d4bc6e",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 3,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A clearly supported publishing detail, useful to authors managing releases, though narrower than the overall compatibility change.",
+            "evidence": "Marketplace supports multiple payloads under one extension entry, keeps payload details behind the scenes, and supports entries for Visual Studio 2022 or later.",
+            "limitations": "This angle focuses on listing and publishing mechanics rather than build changes or the full compatibility benefit."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "2f050efe4138",
+              "4db6b29309ad"
+            ],
+            "reason": "One explains runtime payload selection and updates; the other focuses on project-file targeting and build output."
+          },
+          {
+            "tokens": [
+              "2f050efe4138",
+              "62a6a5e7cf25"
+            ],
+            "reason": "One isolates the selection behavior; the other presents the broader compatibility model and its API-modernization benefit."
+          },
+          {
+            "tokens": [
+              "2f050efe4138",
+              "8dcca1d4bc6e"
+            ],
+            "reason": "One covers installer selection; the other covers Marketplace publishing and the single listing."
+          },
+          {
+            "tokens": [
+              "4db6b29309ad",
+              "62a6a5e7cf25"
+            ],
+            "reason": "One is a build-tooling how-to angle; the other is the overall compatibility proposition."
+          },
+          {
+            "tokens": [
+              "4db6b29309ad",
+              "8dcca1d4bc6e"
+            ],
+            "reason": "One addresses building separate target payloads; the other addresses publishing them together in Marketplace."
+          },
+          {
+            "tokens": [
+              "62a6a5e7cf25",
+              "8dcca1d4bc6e"
+            ],
+            "reason": "One frames the end-to-end compatibility benefit; the other narrows in on the Marketplace listing experience."
+          }
+        ]
+      },
+      {
+        "assessments": [
+          {
+            "token": "2f050efe4138",
+            "category": "I2",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "Explains the practical link between multi-target payloads and what customers receive, including updates.",
+            "evidence": "The source says Visual Studio selects the payload matching the installed version and applies the same logic when the extension is updated; it gives the 17.14/18.12 example.",
+            "limitations": "The example does not establish that every extension or API is compatible across versions, nor detail how selection works for other combinations."
+          },
+          {
+            "token": "4db6b29309ad",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 4,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A concrete, developer-facing build-tooling change with an example, though its scope is narrower than the overall compatibility model.",
+            "evidence": "The source shows `TargetFrameworks` set to `vs17_14;vs18_12` and says the build produces a payload for each target.",
+            "limitations": "The post does not provide a complete migration guide or establish that a single project file is the only required change in every setup."
+          },
+          {
+            "token": "62a6a5e7cf25",
+            "category": "I1",
+            "appeal": 5,
+            "novelty": 4,
+            "relevance": 5,
+            "significance": 5,
+            "reason": "Captures the central compatibility proposition: authors can adopt newer APIs while offering payloads for compatible earlier Visual Studio installations, without customers choosing among versions.",
+            "evidence": "The source states that multiple SDK-targeted payloads can be published under one Marketplace entry and that Visual Studio selects the matching payload; it illustrates this with 17.14 and 18.12.",
+            "limitations": "The compatibility benefit is the stated design and purpose, not a measured outcome; support for earlier installations depends on offering a compatible payload."
+          },
+          {
+            "token": "8dcca1d4bc6e",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 3,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A clear, useful publishing angle for Marketplace extension authors, focused on managing versions behind one customer-facing listing.",
+            "evidence": "The source says Marketplace supports multiple payloads under one extension entry, with details hidden from customers, for entries supporting Visual Studio 2022 or later.",
+            "limitations": "It does not explain the upload workflow in detail, and the stated availability has the Visual Studio 2022-or-later qualification."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "2f050efe4138",
+              "4db6b29309ad"
+            ],
+            "reason": "One focuses on payload selection and updates at install time; the other focuses on declaring SDK targets and producing payloads at build time."
+          },
+          {
+            "tokens": [
+              "2f050efe4138",
+              "62a6a5e7cf25"
+            ],
+            "reason": "One centers on the install-and-update selection behavior; the other presents the broader compatibility benefit of using newer APIs while retaining earlier-version support."
+          },
+          {
+            "tokens": [
+              "2f050efe4138",
+              "8dcca1d4bc6e"
+            ],
+            "reason": "One covers Visual Studio's payload selection; the other covers Marketplace's single-listing publishing model."
+          },
+          {
+            "tokens": [
+              "4db6b29309ad",
+              "62a6a5e7cf25"
+            ],
+            "reason": "One is a focused project-file and build-tooling explanation; the other is the broader compatibility proposition and its author-facing benefit."
+          },
+          {
+            "tokens": [
+              "4db6b29309ad",
+              "8dcca1d4bc6e"
+            ],
+            "reason": "One concerns building target-specific payloads; the other concerns publishing them together under one Marketplace entry."
+          },
+          {
+            "tokens": [
+              "62a6a5e7cf25",
+              "8dcca1d4bc6e"
+            ],
+            "reason": "One frames the overall compatibility model and modernization benefit; the other isolates the Marketplace listing experience."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nuget-staged-publishing",
+    "category": "N1",
+    "P": {
+      "id": "P",
+      "idea": {
+        "title": "Separate release preparation from the decision to publish",
+        "description": "Staged publishing lets a pipeline upload packages for NuGet.org validation while keeping them unavailable to consumers until an authorized maintainer promotes them. The central shift is from upload-triggered publication to an explicit release checkpoint; the source does not claim that this guarantees a mistake-free release.",
+        "audience": "NuGet.org package publishers and maintainers who prepare releases through automated pipelines.",
+        "rationale": "This is the feature’s defining change: automation can prepare artifacts, while a person retains the publication decision. Staging is opt-in, so teams can apply it to selected releases without replacing existing push workflows.",
+        "evidence": "The source states that staged packages remain private through validation and are absent from public pages, search, and restore operations until promotion. Promotion is a NuGet.org website action by an authorized user with two-factor authentication enabled; the source clarifies this is not a fresh two-factor challenge for every promotion. It does not establish that human review will catch errors or prevent every unwanted release."
+      },
+      "token": "ba14ceea72ee"
+    },
+    "Q": null,
+    "stronger": false,
+    "candidates": [
+      {
+        "id": "Q0",
+        "idea": {
+          "title": "A successful build is not a release approval",
+          "description": "Explain how NuGet.org staged publishing separates automated package preparation from an authorized maintainer’s decision to publish.",
+          "audience": " .NET library maintainers and release engineers",
+          "rationale": "This reframes publishing as a deliberate release boundary while preserving existing push workflows for teams that opt in selectively.",
+          "evidence": "Staged uploads are validated but remain unavailable to consumers until promoted on NuGet.org; existing `dotnet nuget push` workflows continue to work. Promotion requires an authorized maintainer using an authenticated website session with 2FA enabled, but the post explicitly says this is not a fresh 2FA challenge for each promotion."
+        },
+        "token": "0106f9f6784c"
+      },
+      {
+        "id": "Q2",
+        "idea": {
+          "title": "Plan coordinated NuGet releases around independent package availability",
+          "description": "Explore what staging groups help coordinate—and why a group promotion is not a simultaneous release.",
+          "audience": " .NET maintainers shipping multiple related packages",
+          "rationale": "A release-level view can help teams check package IDs, versions, and validation status before promotion, while making distribution timing an explicit part of release planning.",
+          "evidence": "Groups collect related staged packages and can be promoted in one action after validation issues are addressed. Packages enter the public distribution pipeline independently and may become restorable at different times; staging also provides no private restore feed."
+        },
+        "token": "692e0b208c90"
+      },
+      {
+        "id": "P",
+        "idea": {
+          "title": "Separate release preparation from the decision to publish",
+          "description": "Staged publishing lets a pipeline upload packages for NuGet.org validation while keeping them unavailable to consumers until an authorized maintainer promotes them. The central shift is from upload-triggered publication to an explicit release checkpoint; the source does not claim that this guarantees a mistake-free release.",
+          "audience": "NuGet.org package publishers and maintainers who prepare releases through automated pipelines.",
+          "rationale": "This is the feature’s defining change: automation can prepare artifacts, while a person retains the publication decision. Staging is opt-in, so teams can apply it to selected releases without replacing existing push workflows.",
+          "evidence": "The source states that staged packages remain private through validation and are absent from public pages, search, and restore operations until promotion. Promotion is a NuGet.org website action by an authorized user with two-factor authentication enabled; the source clarifies this is not a fresh two-factor challenge for every promotion. It does not establish that human review will catch errors or prevent every unwanted release."
+        },
+        "token": "ba14ceea72ee"
+      },
+      {
+        "id": "Q1",
+        "idea": {
+          "title": "Limit what a compromised publishing credential can do",
+          "description": "Show how staging-only credentials can let CI submit packages for review without granting it the normal push path to publish them directly.",
+          "audience": " .NET teams responsible for package supply-chain security and CI/CD",
+          "rationale": "The post describes staging as a separate approval boundary that can reduce the impact of a compromised pipeline credential, without treating staging as proof that an artifact is trustworthy.",
+          "evidence": "A staging-only API key can upload staged packages but cannot use the normal push path; the post recommends pairing staging with Trusted Publishing. Staged content still needs review, and teams must continue protecting build systems and maintainer accounts."
+        },
+        "token": "f7c109b459d7"
+      }
+    ],
+    "validAlternatives": [
+      "692e0b208c90",
+      "f7c109b459d7"
+    ],
+    "reviews": [
+      {
+        "assessments": [
+          {
+            "token": "0106f9f6784c",
+            "category": "I3",
+            "appeal": 4,
+            "novelty": 2,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "A clear, useful framing of staged publishing, but it substantially duplicates ba14ceea72ee’s central proposition.",
+            "evidence": "Staged uploads are validated but remain unavailable to consumers until an authorized maintainer promotes them; staging is opt-in and existing push workflows continue to work.",
+            "limitations": "Promotion requires an authorized user with 2FA enabled, but not a fresh 2FA challenge for each promotion. The checkpoint does not guarantee that review catches mistakes."
+          },
+          {
+            "token": "692e0b208c90",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 4,
+            "relevance": 4,
+            "significance": 4,
+            "reason": "Offers a concrete release-planning angle: groups aid review, but promotion does not make related packages available simultaneously.",
+            "evidence": "Groups collect related staged packages and can be promoted in one action after validation issues are addressed. Packages enter public distribution independently and may become restorable at different times.",
+            "limitations": "A staging group is not an atomic release, and staged content has no private restore feed. Teams must account for independent availability and test artifacts elsewhere first."
+          },
+          {
+            "token": "ba14ceea72ee",
+            "category": "I1",
+            "appeal": 5,
+            "novelty": 3,
+            "relevance": 5,
+            "significance": 5,
+            "reason": "Accurately captures the defining workflow change and its practical boundary for package publishers.",
+            "evidence": "Staged packages stay out of public pages, search, and restore until promotion. Staging is opt-in; promotion is a NuGet.org website action by an authorized user with 2FA enabled.",
+            "limitations": "The human checkpoint does not guarantee error-free review, and 2FA enabled does not mean a fresh challenge for each promotion."
+          },
+          {
+            "token": "f7c109b459d7",
+            "category": "I1",
+            "appeal": 5,
+            "novelty": 4,
+            "relevance": 5,
+            "significance": 5,
+            "reason": "A practical supply-chain security angle grounded in the distinction between submitting a package for review and publishing it directly.",
+            "evidence": "A staging-only API key can upload staged packages but cannot use the normal push path to publish directly. The source recommends Trusted Publishing and says staged content still needs review.",
+            "limitations": "Staging does not establish artifact trust or protect a compromised build system or maintainer account; unexpected uploads still require investigation."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "0106f9f6784c",
+              "692e0b208c90"
+            ],
+            "reason": "The first focuses on the human publication checkpoint; the second on coordinating multi-package availability and its timing limits."
+          },
+          {
+            "tokens": [
+              "0106f9f6784c",
+              "f7c109b459d7"
+            ],
+            "reason": "The first frames release approval generally; the second focuses on limiting the publishing authority of compromised pipeline credentials."
+          },
+          {
+            "tokens": [
+              "692e0b208c90",
+              "ba14ceea72ee"
+            ],
+            "reason": "One examines group coordination and independent distribution timing; the other explains the general separation of preparation from publication."
+          },
+          {
+            "tokens": [
+              "692e0b208c90",
+              "f7c109b459d7"
+            ],
+            "reason": "Group release planning and credential-compromise containment are separate operational concerns."
+          },
+          {
+            "tokens": [
+              "ba14ceea72ee",
+              "f7c109b459d7"
+            ],
+            "reason": "The general approval checkpoint is distinct from the security-specific benefit of staging-only credentials."
+          }
+        ]
+      },
+      {
+        "assessments": [
+          {
+            "token": "0106f9f6784c",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 2,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "A clear, audience-relevant framing of staging’s central purpose: a successful build can prepare a package, but publication remains a deliberate maintainer decision.",
+            "evidence": "Staged uploads are validated and remain unavailable to consumers until an authorized maintainer promotes them on NuGet.org. Staging is opt-in; existing push workflows continue to work.",
+            "limitations": "Promotion requires an authorized user with 2FA enabled, but not a fresh 2FA challenge for each promotion. The checkpoint does not guarantee a mistake-free release."
+          },
+          {
+            "token": "692e0b208c90",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 4,
+            "relevance": 4,
+            "significance": 4,
+            "reason": "A useful, specific angle for teams shipping related packages: groups aid review, but do not make package availability simultaneous.",
+            "evidence": "Groups collect related staged packages and can be promoted in one action after validation issues are addressed. Packages enter public distribution independently and may become restorable at different times.",
+            "limitations": "Staging groups provide a release-level view, not a private restore feed or atomic release; teams must account for independent availability."
+          },
+          {
+            "token": "ba14ceea72ee",
+            "category": "I3",
+            "appeal": 4,
+            "novelty": 2,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "Accurately captures the defining feature, but substantially repeats the release-approval proposition in 0106f9f6784c rather than offering a distinct editorial angle.",
+            "evidence": "Staged packages stay unavailable to consumers until an authorized user promotes them on NuGet.org; staging can be adopted selectively without replacing existing push workflows.",
+            "limitations": "The human checkpoint does not guarantee errors will be caught. 2FA must be enabled, but the source does not claim a fresh challenge for each promotion."
+          },
+          {
+            "token": "f7c109b459d7",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 4,
+            "relevance": 5,
+            "significance": 5,
+            "reason": "A practical supply-chain security angle for teams operating package pipelines, with appropriately bounded claims about credential compromise.",
+            "evidence": "Staging-only credentials can submit packages for review but cannot use the normal push path to publish directly. The post recommends Trusted Publishing and continued artifact and account review.",
+            "limitations": "Staging does not make uploaded content trustworthy or protect compromised build systems and maintainer accounts; publication still depends on the separate maintainer approval boundary."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "0106f9f6784c",
+              "692e0b208c90"
+            ],
+            "reason": "One focuses on the human publication checkpoint; the other on coordinating multi-package releases and their independent availability."
+          },
+          {
+            "tokens": [
+              "0106f9f6784c",
+              "f7c109b459d7"
+            ],
+            "reason": "One frames the release decision; the other focuses on limiting the publication capability of compromised pipeline credentials."
+          },
+          {
+            "tokens": [
+              "692e0b208c90",
+              "ba14ceea72ee"
+            ],
+            "reason": "One concerns package-group coordination and distribution timing; the other concerns the general separation of preparation from publication."
+          },
+          {
+            "tokens": [
+              "692e0b208c90",
+              "f7c109b459d7"
+            ],
+            "reason": "One addresses multi-package release coordination; the other addresses CI credential scope and supply-chain risk."
+          },
+          {
+            "tokens": [
+              "ba14ceea72ee",
+              "f7c109b459d7"
+            ],
+            "reason": "One describes the general release checkpoint; the other focuses on staging-only credentials as a security boundary."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "announcing-azure-ai-speech-llm-11-2026",
+    "category": "N1",
+    "P": {
+      "id": "P",
+      "idea": {
+        "title": "More than twice the language coverage, in the existing transcription workflow",
+        "description": "LLM Speech 11-2026 expands support from 50 languages to 103 across 166 locales, adding languages across several regions, including some new to Azure Speech. The source says these languages can be brought into the same transcription workflow customers already use.",
+        "audience": "Education, public-sector, and global contact-center teams, as identified in the source.",
+        "rationale": "The scale of the expansion is the release’s clearest change, and its relevance is tied to using one workflow for both widely supported and long-tail languages.",
+        "evidence": "States: Coverage rose from 50 languages in 09-2026 to 103 languages across 166 locales; the release adds more than 50 languages and names Hausa, Yoruba, Tajik, Turkmen, Malagasy, Fijian, and Tok Pisin among those new to Azure Speech. The source says customers in education, the public sector, and global contact centers can bring long-tail languages into an existing workflow. Inference: This may make broader language coverage available without switching transcription workflows. Unknown: The source does not provide language-by-language accuracy results or customer adoption data."
+      },
+      "token": "2de768b5d457"
+    },
+    "Q": {
+      "id": "Q0",
+      "idea": {
+        "title": "Configure multilingual transcription requests for mixed-language audio",
+        "description": "An implementation-focused guide to choosing whether to include a locale hint when calling Azure LLM Speech from a .NET application, and combining transcription with options such as diarization, phrase lists, and profanity filtering.",
+        "audience": "C# developers building audio transcription workflows with Azure Speech",
+        "rationale": "The source describes concrete request configuration and explains how locale hints affect multilingual detection, making this a practical topic without requiring .NET-specific API claims.",
+        "evidence": "The service detects multiple supported languages by default when the locales field is omitted; locale hints are useful for genuinely single-language audio, not for forcing recognition of mixed-language audio. The documented options apply to the fast transcription API in enhanced mode; SDK-specific syntax is not provided."
+      },
+      "token": "e2acfb28c3a5"
+    },
+    "stronger": false,
+    "candidates": [
+      {
+        "id": "P",
+        "idea": {
+          "title": "More than twice the language coverage, in the existing transcription workflow",
+          "description": "LLM Speech 11-2026 expands support from 50 languages to 103 across 166 locales, adding languages across several regions, including some new to Azure Speech. The source says these languages can be brought into the same transcription workflow customers already use.",
+          "audience": "Education, public-sector, and global contact-center teams, as identified in the source.",
+          "rationale": "The scale of the expansion is the release’s clearest change, and its relevance is tied to using one workflow for both widely supported and long-tail languages.",
+          "evidence": "States: Coverage rose from 50 languages in 09-2026 to 103 languages across 166 locales; the release adds more than 50 languages and names Hausa, Yoruba, Tajik, Turkmen, Malagasy, Fijian, and Tok Pisin among those new to Azure Speech. The source says customers in education, the public sector, and global contact centers can bring long-tail languages into an existing workflow. Inference: This may make broader language coverage available without switching transcription workflows. Unknown: The source does not provide language-by-language accuracy results or customer adoption data."
+        },
+        "token": "2de768b5d457"
+      },
+      {
+        "id": "Q1",
+        "idea": {
+          "title": "What the automatic LLM Speech model update means for existing integrations",
+          "description": "Explain the scope of the service-managed 11-2026 rollout and what developers should verify when relying on Azure LLM Speech transcription in existing applications.",
+          "audience": "C# developers maintaining applications that use Azure LLM Speech",
+          "rationale": "The announcement states that the model update requires no code changes, while its availability and API scope give developers concrete boundaries to keep in mind.",
+          "evidence": "Existing LLM Speech integrations move to 11-2026 automatically with no code changes. The release is available through the fast transcription API in enhanced mode, in regions where LLM Speech is offered; the source does not describe application-specific validation or SDK changes."
+        },
+        "token": "978102672372"
+      },
+      {
+        "id": "Q0",
+        "idea": {
+          "title": "Configure multilingual transcription requests for mixed-language audio",
+          "description": "An implementation-focused guide to choosing whether to include a locale hint when calling Azure LLM Speech from a .NET application, and combining transcription with options such as diarization, phrase lists, and profanity filtering.",
+          "audience": "C# developers building audio transcription workflows with Azure Speech",
+          "rationale": "The source describes concrete request configuration and explains how locale hints affect multilingual detection, making this a practical topic without requiring .NET-specific API claims.",
+          "evidence": "The service detects multiple supported languages by default when the locales field is omitted; locale hints are useful for genuinely single-language audio, not for forcing recognition of mixed-language audio. The documented options apply to the fast transcription API in enhanced mode; SDK-specific syntax is not provided."
+        },
+        "token": "e2acfb28c3a5"
+      }
+    ],
+    "validAlternatives": [
+      "978102672372",
+      "e2acfb28c3a5"
+    ],
+    "reviews": [
+      {
+        "assessments": [
+          {
+            "token": "2de768b5d457",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 5,
+            "significance": 5,
+            "reason": "A clearly supported release change with direct relevance to teams serving users across many languages; the single-workflow angle adds practical value beyond the coverage figures.",
+            "evidence": "Coverage expands from 50 languages to 103 across 166 locales, and the source explicitly names education, public-sector, and global contact-center teams as potential users of long-tail languages in their existing workflow.",
+            "limitations": "The source provides no language-by-language accuracy results or adoption data, and does not establish that every existing workflow needs no changes beyond the service-managed model update."
+          },
+          {
+            "token": "978102672372",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 3,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "The automatic rollout is useful operational context for maintainers, but the proposed verification angle goes beyond the announcement's concrete guidance.",
+            "evidence": "The source says existing integrations move to 11-2026 automatically with no code changes, and specifies enhanced mode on the fast transcription API and availability in regions where LLM Speech is offered.",
+            "limitations": "It gives no application-specific validation checklist or SDK-change details; avoid implying developers must perform particular checks or that all deployments use the same API path."
+          },
+          {
+            "token": "e2acfb28c3a5",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "A practical, well-supported request-configuration topic for developers building multilingual transcription, with clear guidance on locale hints and related options.",
+            "evidence": "The source says multilingual detection is the default when the locales field is omitted, recommends locale hints for genuinely single-language audio, and lists diarization, phrase lists, profanity filtering, and channels as compatible options.",
+            "limitations": "The source provides REST request examples, not .NET-specific SDK syntax; it cautions against using a locale hint to force recognition of mixed-language audio."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "2de768b5d457",
+              "978102672372"
+            ],
+            "reason": "One focuses on expanded language coverage and its use in existing workflows; the other focuses on the operational implications of an automatic model rollout."
+          },
+          {
+            "tokens": [
+              "2de768b5d457",
+              "e2acfb28c3a5"
+            ],
+            "reason": "One is about the breadth and practical reach of supported languages; the other is about configuring requests for multilingual audio."
+          },
+          {
+            "tokens": [
+              "978102672372",
+              "e2acfb28c3a5"
+            ],
+            "reason": "One concerns service-managed model updates and integration scope; the other concerns request-level language detection and transcription options."
+          }
+        ]
+      },
+      {
+        "assessments": [
+          {
+            "token": "2de768b5d457",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 4,
+            "relevance": 4,
+            "significance": 4,
+            "reason": "A clear, source-backed release change, connected to an existing workflow and audiences named in the announcement.",
+            "evidence": "Coverage expands from 50 languages to 103 across 166 locales, adding more than 50 languages. The source says education, public-sector, and global contact-center customers can bring long-tail languages into their existing transcription workflow.",
+            "limitations": "The source provides no language-by-language accuracy results or evidence of adoption; workflow continuity does not establish equal performance across languages."
+          },
+          {
+            "token": "978102672372",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 2,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A useful maintenance angle grounded in the automatic rollout, though the announcement gives limited guidance on what application-specific checks to perform.",
+            "evidence": "Existing LLM Speech integrations move to 11-2026 automatically with no code changes. Availability is through enhanced mode on the fast transcription API, in regions where LLM Speech is offered.",
+            "limitations": "The source does not describe C#-specific changes, validation steps, or application-level risks; avoid implying that developers must make or can rely on particular checks."
+          },
+          {
+            "token": "e2acfb28c3a5",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "A practical configuration topic directly supported by the source’s guidance on mixed-language detection and request options.",
+            "evidence": "For multiple supported languages, omit the locales field to let the model detect languages automatically; locale hints suit genuinely single-language audio. The source also lists diarization, phrase lists, profanity filtering, and channels as compatible options.",
+            "limitations": "The source provides REST request details, not .NET-specific SDK syntax; it says a locale hint is not a way to force recognition of mixed-language audio."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "2de768b5d457",
+              "978102672372"
+            ],
+            "reason": "One focuses on expanded language coverage and keeping a shared workflow; the other focuses on the automatic model rollout and its implications for existing integrations."
+          },
+          {
+            "tokens": [
+              "2de768b5d457",
+              "e2acfb28c3a5"
+            ],
+            "reason": "One covers the release’s breadth of language support; the other explains request configuration for mixed-language audio."
+          },
+          {
+            "tokens": [
+              "978102672372",
+              "e2acfb28c3a5"
+            ],
+            "reason": "One concerns service-managed updates to existing integrations; the other concerns how developers configure transcription requests."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ai-cross-platform-decision-matrix",
+    "category": "N2",
+    "P": {
+      "id": "P",
+      "idea": {
+        "title": "AI makes a second UI cheaper to build, not effortless to own",
+        "description": "In this experiment, agents produced a full UIKit and Android Views rewrite with under four hours of the author’s time spent prompting and validating. But adding a feature to both implementations took about 1.4 times the worker model time of adding it to .NET MAUI, and the author says the second UI still brought platform-specific fixes and verification. The evidence suggests AI changes the build side of the cross-platform decision more than it removes the costs of maintaining multiple UIs; it does not establish how those tradeoffs generalize to other teams or apps.",
+        "audience": "Teams reevaluating cross-platform technology choices, particularly .NET mobile teams considering platform-specific UIs.",
+        "rationale": "This is the source’s central decision-making insight: the cost matrix changes, but a second UI is not simply free once agents can write it.",
+        "evidence": "The rewrite ran over about three elapsed days, with under four hours of the author’s prompting and validation and 58 aggregate model hours; the source says no reliable dollar cost can be established from the usage report. For one later feature, platform UI used 121.2 worker model minutes versus 87.6 for .NET MAUI and received 19 defect and technical feedback items versus 13. Later parity reviews and fixes were outside the rewrite totals. This is one app and one experiment, not a universal cost comparison."
+      },
+      "token": "00a78ae6587a"
+    },
+    "Q": {
+      "id": "Q1",
+      "idea": {
+        "title": "How to read a .NET MAUI versus platform-UI benchmark",
+        "description": "Use the Barista Notes results to show how startup, package size, and navigation comparisons depend on build settings, routes, and measurement scope.",
+        "audience": "Developers assessing mobile performance or preparing app-specific .NET benchmarks.",
+        "rationale": "The results are more useful when their configurations and caveats accompany the headline figures.",
+        "evidence": "With full ReadyToRun on both, the measured platform UI builds had lower startup medians on the tested iPhone 15 Pro and Pixel 5; package size and navigation were also measured. Android defaults changed the package-size tradeoff, and navigation comparisons varied by route. Limits: one app, two devices, specific configurations and routes; package size includes app-specific dependencies, and the measurements do not isolate framework overhead."
+      },
+      "token": "8691cf74d2ec"
+    },
+    "stronger": false,
+    "candidates": [
+      {
+        "id": "P",
+        "idea": {
+          "title": "AI makes a second UI cheaper to build, not effortless to own",
+          "description": "In this experiment, agents produced a full UIKit and Android Views rewrite with under four hours of the author’s time spent prompting and validating. But adding a feature to both implementations took about 1.4 times the worker model time of adding it to .NET MAUI, and the author says the second UI still brought platform-specific fixes and verification. The evidence suggests AI changes the build side of the cross-platform decision more than it removes the costs of maintaining multiple UIs; it does not establish how those tradeoffs generalize to other teams or apps.",
+          "audience": "Teams reevaluating cross-platform technology choices, particularly .NET mobile teams considering platform-specific UIs.",
+          "rationale": "This is the source’s central decision-making insight: the cost matrix changes, but a second UI is not simply free once agents can write it.",
+          "evidence": "The rewrite ran over about three elapsed days, with under four hours of the author’s prompting and validation and 58 aggregate model hours; the source says no reliable dollar cost can be established from the usage report. For one later feature, platform UI used 121.2 worker model minutes versus 87.6 for .NET MAUI and received 19 defect and technical feedback items versus 13. Later parity reviews and fixes were outside the rewrite totals. This is one app and one experiment, not a universal cost comparison."
+        },
+        "token": "00a78ae6587a"
+      },
+      {
+        "id": "Q2",
+        "idea": {
+          "title": "Platform-specific UI is still a C# option in the .NET stack",
+          "description": "Explain how teams can keep shared C# code while choosing .NET MAUI Controls for a shared UI or UIKit and Android Views for platform-specific interfaces, without framing the choice as leaving .NET.",
+          "audience": "C# developers planning cross-platform app architecture or revisiting an existing .NET MAUI investment.",
+          "rationale": "The source describes platform UI as another layer available within .NET, while the app continues to use MAUI for Mac Catalyst and Windows.",
+          "evidence": "The experiment rebuilt iOS and Android interfaces with .NET for iOS and .NET for Android over a shared class library; the original MAUI app continued shipping Mac Catalyst and Windows versions. Limits: it compared MAUI Controls with UIKit and Android Views in C#, not SwiftUI, Jetpack Compose, Blazor Hybrid, or drawn UI; the source still recommends MAUI Controls as a starting point for most apps."
+        },
+        "token": "53f4fd1e3780"
+      },
+      {
+        "id": "Q1",
+        "idea": {
+          "title": "How to read a .NET MAUI versus platform-UI benchmark",
+          "description": "Use the Barista Notes results to show how startup, package size, and navigation comparisons depend on build settings, routes, and measurement scope.",
+          "audience": "Developers assessing mobile performance or preparing app-specific .NET benchmarks.",
+          "rationale": "The results are more useful when their configurations and caveats accompany the headline figures.",
+          "evidence": "With full ReadyToRun on both, the measured platform UI builds had lower startup medians on the tested iPhone 15 Pro and Pixel 5; package size and navigation were also measured. Android defaults changed the package-size tradeoff, and navigation comparisons varied by route. Limits: one app, two devices, specific configurations and routes; package size includes app-specific dependencies, and the measurements do not isolate framework overhead."
+        },
+        "token": "8691cf74d2ec"
+      },
+      {
+        "id": "Q0",
+        "idea": {
+          "title": "AI makes a second .NET mobile UI cheaper to prototype—not free to own",
+          "description": "Examine how coding agents change the cost comparison between one shared .NET MAUI UI and separate UIKit and Android Views UIs, with verification and maintenance treated as part of the decision.",
+          "audience": "C# teams evaluating .NET MAUI against platform-specific mobile interfaces.",
+          "rationale": "The experiment separates the fast first rewrite from the ongoing work of implementing and validating changes across two UIs.",
+          "evidence": "The rewrite’s first pass took under four hours of the author’s time across about three elapsed days, with 58 aggregate model hours. For one later feature, platform UI used 121.2 worker model minutes versus 87.6 for MAUI and drew 19 defect or technical feedback items versus 13. A coordinator used 616 minutes, more than the 209 minutes for both implementation workers combined. Limits: one app and one feature comparison; the recorded model usage does not establish a reliable dollar cost."
+        },
+        "token": "96087802287f"
+      }
+    ],
+    "validAlternatives": [
+      "53f4fd1e3780",
+      "8691cf74d2ec"
+    ],
+    "reviews": [
+      {
+        "assessments": [
+          {
+            "token": "00a78ae6587a",
+            "category": "I1",
+            "appeal": 5,
+            "novelty": 4,
+            "relevance": 5,
+            "significance": 5,
+            "reason": "The central takeaway is clear and compelling: agents lower the cost of building another UI, but do not remove the work of maintaining and verifying it. The contrast between a quick first pass and ongoing ownership earns curiosity for teams weighing architecture choices.",
+            "evidence": "The rewrite took under four hours of the author's time for prompting and validation. For one feature, platform UI used 121.2 worker model minutes versus 87.6 for MAUI and drew 19 defect or technical feedback items versus 13. The source also reports later parity fixes outside the rewrite totals.",
+            "limitations": "One app and one experiment; the source does not establish a reliable dollar cost or generalize the tradeoff to other teams and apps."
+          },
+          {
+            "token": "53f4fd1e3780",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 2,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A clear, useful architecture clarification for C# teams, though less novel than the cost findings. It helps frame platform-specific UI as an option within .NET rather than a departure from it.",
+            "evidence": "The iOS and Android rewrites used .NET for iOS and .NET for Android over a shared class library, while the app continued using MAUI for Mac Catalyst and Windows. The source explains how MAUI handlers connect to UIKit and Android Views.",
+            "limitations": "The measured comparison was MAUI Controls versus UIKit and Android Views in C#, not SwiftUI, Jetpack Compose, Blazor Hybrid, or drawn UI. The source still recommends MAUI Controls as a starting point for most apps."
+          },
+          {
+            "token": "8691cf74d2ec",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 4,
+            "relevance": 4,
+            "significance": 4,
+            "reason": "A practical, evidence-rich angle for developers who need to interpret performance claims rather than generalize from headline numbers. Configuration and route-dependent results make the comparison meaningfully nuanced.",
+            "evidence": "The source reports startup, package-size, and navigation results on an iPhone 15 Pro and Pixel 5, with build settings and measurement scopes stated. Android defaults changed the package-size tradeoff, and navigation medians varied by route.",
+            "limitations": "The measurements cover one app, two devices, and specific configurations and routes. Package size includes app-specific dependencies, and navigation timings do not isolate framework overhead."
+          },
+          {
+            "token": "96087802287f",
+            "category": "I3",
+            "appeal": 4,
+            "novelty": 1,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "Well supported and relevant, but substantively repeats the first proposition: a fast AI-assisted rewrite does not make owning a second UI free. Its added coordinator-time detail reinforces the same takeaway rather than establishing a distinct editorial proposition.",
+            "evidence": "The rewrite took under four hours of the author's time across about three elapsed days, with 58 aggregate model hours. For one feature, platform UI used 121.2 worker minutes versus 87.6 for MAUI and drew 19 feedback items versus 13; the coordinator used 616 minutes versus 209 for both implementation workers combined.",
+            "limitations": "One app and one feature comparison; the model-usage figures do not establish a reliable dollar cost."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "00a78ae6587a",
+              "53f4fd1e3780"
+            ],
+            "reason": "The first concerns AI's effect on the build-versus-maintain tradeoff; the second clarifies that platform-specific UI remains an option within the .NET stack."
+          },
+          {
+            "tokens": [
+              "00a78ae6587a",
+              "8691cf74d2ec"
+            ],
+            "reason": "The first is about AI-assisted implementation and ownership costs; the second is about interpreting runtime benchmark results and their caveats."
+          },
+          {
+            "tokens": [
+              "53f4fd1e3780",
+              "8691cf74d2ec"
+            ],
+            "reason": "One explains architectural options within .NET; the other focuses on performance measurements, configurations, and their limits."
+          },
+          {
+            "tokens": [
+              "53f4fd1e3780",
+              "96087802287f"
+            ],
+            "reason": "The platform-UI proposition is about stack compatibility and architecture; the AI-cost proposition is about the economics of building and maintaining multiple UIs."
+          },
+          {
+            "tokens": [
+              "8691cf74d2ec",
+              "96087802287f"
+            ],
+            "reason": "The benchmark-reading proposition concerns runtime comparisons; the AI-cost proposition concerns agent effort and ongoing UI ownership."
+          }
+        ]
+      },
+      {
+        "assessments": [
+          {
+            "token": "00a78ae6587a",
+            "category": "I1",
+            "appeal": 5,
+            "novelty": 4,
+            "relevance": 5,
+            "significance": 5,
+            "reason": "Captures the source’s central finding: agents made a second UI practical to build, but implementation and verification still cost more.",
+            "evidence": "The first rewrite took under four hours of the author’s time; for one later feature, platform UI used 121.2 worker model minutes versus 87.6 for MAUI and drew 19 feedback items versus 13.",
+            "limitations": "One app and one feature comparison; model usage does not establish a reliable dollar cost or generalize to other teams."
+          },
+          {
+            "token": "53f4fd1e3780",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 3,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A useful architectural clarification for .NET teams: platform-specific interfaces can remain within a shared-C# .NET approach.",
+            "evidence": "The app used .NET for iOS and .NET for Android over a shared library, while retaining MAUI for Mac Catalyst and Windows.",
+            "limitations": "The comparison covers MAUI Controls versus UIKit and Android Views in C#, not other UI options; the source still recommends MAUI Controls as a starting point for most apps."
+          },
+          {
+            "token": "8691cf74d2ec",
+            "category": "I2",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 4,
+            "significance": 4,
+            "reason": "A practical framing for interpreting the benchmark without overgeneralizing headline performance results.",
+            "evidence": "Results varied with ReadyToRun settings and navigation route; measurements used specified devices, configurations, and app implementations.",
+            "limitations": "One app, two devices, and specific routes and configurations; package size includes app-specific dependencies, and timings do not isolate framework overhead."
+          },
+          {
+            "token": "96087802287f",
+            "category": "I3",
+            "appeal": 4,
+            "novelty": 2,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "Supported and relevant, but substantively repeats the proposition in 00a78ae6587a: agents lower the cost of building another UI without removing ownership costs.",
+            "evidence": "The source reports under four hours of author time for the rewrite, higher worker model time and feedback for one feature, and substantial coordination time.",
+            "limitations": "One app and one feature comparison; model usage does not establish a reliable dollar cost."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "00a78ae6587a",
+              "53f4fd1e3780"
+            ],
+            "reason": "The first concerns AI’s effect on build and ownership costs; the second explains platform UI as an option within .NET."
+          },
+          {
+            "tokens": [
+              "00a78ae6587a",
+              "8691cf74d2ec"
+            ],
+            "reason": "The first concerns ongoing costs of multiple UIs; the second concerns interpreting runtime benchmark results."
+          },
+          {
+            "tokens": [
+              "53f4fd1e3780",
+              "8691cf74d2ec"
+            ],
+            "reason": "One is an architectural framing of platform UI within .NET; the other is guidance on benchmark interpretation."
+          },
+          {
+            "tokens": [
+              "53f4fd1e3780",
+              "96087802287f"
+            ],
+            "reason": "The platform-UI-in-.NET proposition differs from the AI build-versus-ownership cost proposition."
+          },
+          {
+            "tokens": [
+              "8691cf74d2ec",
+              "96087802287f"
+            ],
+            "reason": "The benchmark-interpretation proposition differs from the AI build-versus-ownership cost proposition."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coding-harnesses-hosted-agents",
+    "category": "N2",
+    "P": {
+      "id": "P",
+      "idea": {
+        "title": "Move coding-harness demos from a laptop into per-session hosted sandboxes",
+        "description": "The post presents Foundry hosted agents as a way to run containerized coding harnesses for multiple users, addressing questions about where sessions run, whose identity they use, and whether users’ files stay separate. It says the approach needs no gateway or harness rewrite, though it does require an adapter and harness-specific configuration.",
+        "audience": "Platform teams evaluating how to host coding harnesses such as Pi or OpenCode, and developers building on Foundry hosted agents.",
+        "rationale": "This directly answers the deployment problem raised at the start of the source and gives a concrete pattern rather than only describing a capability.",
+        "evidence": "The source says each hosted-agent session gets its own sandbox and home folder, and that the harness calls the model using the agent’s Entra identity. It demonstrates Pi and OpenCode through a Python adapter and says the setup needs no gateway or rewrite. The broader suitability for other harnesses is not established; the source advises checking their authentication."
+      },
+      "token": "2947f5d52a0c"
+    },
+    "Q": null,
+    "stronger": false,
+    "candidates": [
+      {
+        "id": "Q0",
+        "idea": {
+          "title": "Run coding harnesses in isolated hosted-agent sessions",
+          "description": "The post demonstrates running Pi and OpenCode in Foundry hosted agents, with a separate sandbox and home folder per session and an agent-specific Entra identity for model access.",
+          "audience": "C#/.NET teams evaluating hosted environments for coding agents",
+          "rationale": "Offers a concrete deployment pattern for teams considering how to isolate agent sessions and authorize model access without an AI gateway.",
+          "evidence": "The author reports that one session could not read another session’s files and that the harness called a Foundry OpenAI-compatible endpoint using its agent’s Entra identity. Examples use Python adapters and Pi/OpenCode; the post does not demonstrate a .NET implementation."
+        },
+        "token": "0775bd768f10"
+      },
+      {
+        "id": "P",
+        "idea": {
+          "title": "Move coding-harness demos from a laptop into per-session hosted sandboxes",
+          "description": "The post presents Foundry hosted agents as a way to run containerized coding harnesses for multiple users, addressing questions about where sessions run, whose identity they use, and whether users’ files stay separate. It says the approach needs no gateway or harness rewrite, though it does require an adapter and harness-specific configuration.",
+          "audience": "Platform teams evaluating how to host coding harnesses such as Pi or OpenCode, and developers building on Foundry hosted agents.",
+          "rationale": "This directly answers the deployment problem raised at the start of the source and gives a concrete pattern rather than only describing a capability.",
+          "evidence": "The source says each hosted-agent session gets its own sandbox and home folder, and that the harness calls the model using the agent’s Entra identity. It demonstrates Pi and OpenCode through a Python adapter and says the setup needs no gateway or rewrite. The broader suitability for other harnesses is not established; the source advises checking their authentication."
+        },
+        "token": "2947f5d52a0c"
+      },
+      {
+        "id": "Q1",
+        "idea": {
+          "title": "Treat hosted-agent state and credentials as separate concerns",
+          "description": "The post’s operational guidance distinguishes persistent conversation state in $HOME from short-lived Entra tokens fetched before each turn, and flags risks when uploaded files can override harness configuration.",
+          "audience": ".NET developers and platform engineers integrating coding agents with hosted services",
+          "rationale": "These concrete integration details can inform reviews of session persistence, credential handling, and configuration boundaries, even when the adapter is built in another language.",
+          "evidence": "Pi and OpenCode examples retain session state under $HOME; the post recommends a fresh token per turn and keeping configuration outside $HOME when uploads are untrusted. Guidance is specific to the described harnesses and hosted-agent setup."
+        },
+        "token": "efa9e59da299"
+      }
+    ],
+    "validAlternatives": [
+      "efa9e59da299"
+    ],
+    "reviews": [
+      {
+        "assessments": [
+          {
+            "token": "0775bd768f10",
+            "category": "I3",
+            "appeal": 2,
+            "novelty": 2,
+            "relevance": 3,
+            "significance": 3,
+            "reason": "A clear, supported deployment idea, but it substantially overlaps the broader hosted-sandbox proposition. The Python examples and Pi/OpenCode focus limit direct .NET implementation value.",
+            "evidence": "The source describes per-session sandboxes and home folders, plus an agent-specific Entra identity for calling a Foundry endpoint; it reports that one session could not read another’s files.",
+            "limitations": "The demonstrated adapter is Python, and the post does not show a .NET harness or establish that the pattern works unchanged for other harnesses."
+          },
+          {
+            "token": "2947f5d52a0c",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 3,
+            "relevance": 3,
+            "significance": 4,
+            "reason": "A practical framing of the central deployment problem, with enough detail to prompt platform teams to evaluate hosted agents. Curiosity is earned by the multi-user isolation and identity questions, though direct .NET guidance is limited.",
+            "evidence": "The source says sessions receive separate sandboxes and home folders, use agent Entra identities, and demonstrates Pi and OpenCode with a Python adapter. It also clarifies that an adapter and harness-specific configuration are needed.",
+            "limitations": "The examples are not .NET-specific; the no-rewrite claim is qualified by the adapter requirement, and suitability for other harnesses depends on their authentication."
+          },
+          {
+            "token": "efa9e59da299",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 4,
+            "relevance": 3,
+            "significance": 3,
+            "reason": "A distinct, useful operational angle on persistence, token lifetime, and configuration boundaries. The concrete cautions are clear and actionable, though specific to the described hosted-agent setup rather than .NET development generally.",
+            "evidence": "The source recommends fetching a fresh Entra token per turn, retaining harness session state under $HOME, and keeping configuration outside $HOME when uploads are untrusted because an uploaded opencode.json can override it.",
+            "limitations": "Details concern Pi/OpenCode and the described adapter; the source does not establish equivalent behavior or configuration risks for .NET harnesses."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "0775bd768f10",
+              "efa9e59da299"
+            ],
+            "reason": "The first concerns the overall hosted-session deployment pattern; the latter focuses on state persistence, token handling, and configuration risk."
+          },
+          {
+            "tokens": [
+              "2947f5d52a0c",
+              "efa9e59da299"
+            ],
+            "reason": "The deployment proposition addresses multi-user hosting and isolation, while the operational proposition addresses lifecycle and security details within a session."
+          }
+        ]
+      },
+      {
+        "assessments": [
+          {
+            "token": "0775bd768f10",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 2,
+            "relevance": 2,
+            "significance": 3,
+            "reason": "A concrete, supported deployment pattern for isolating coding-agent sessions and authorizing model access; its usefulness to .NET/C# developers is mostly adjacent because the examples are not in .NET.",
+            "evidence": "The post demonstrates separate hosted-agent sandboxes and home folders, plus agent-specific Entra identity for calling a Foundry endpoint. It reports that one session could not read another session’s files.",
+            "limitations": "The adapter examples use Python with Pi and OpenCode, not .NET. The post does not establish that arbitrary harnesses support this authentication pattern or that session isolation alone provides comprehensive security."
+          },
+          {
+            "token": "2947f5d52a0c",
+            "category": "I3",
+            "appeal": 3,
+            "novelty": 2,
+            "relevance": 2,
+            "significance": 3,
+            "reason": "The deployment proposition is supported and practical, but substantially overlaps the first candidate; it is not a distinct editorial angle.",
+            "evidence": "The source describes hosted sessions with separate sandboxes and home folders, agent Entra identity, and a Python adapter for Pi and OpenCode. It says no gateway or harness rewrite is needed, while still requiring an adapter and harness-specific configuration.",
+            "limitations": "Examples are not .NET, and the post does not establish suitability for other harnesses; it specifically advises checking their authentication support."
+          },
+          {
+            "token": "efa9e59da299",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 3,
+            "relevance": 3,
+            "significance": 4,
+            "reason": "Focused operational guidance on state, token lifetime, and configuration boundaries offers actionable review considerations, with moderate transferability to .NET integrations.",
+            "evidence": "The post says Pi and OpenCode retain session state under $HOME, recommends fetching a fresh Entra token per turn, and warns that uploaded files can override OpenCode configuration in $HOME.",
+            "limitations": "The details are tied to the described harnesses and hosted-agent setup; there is no .NET implementation or broader security analysis. The post’s isolation result does not by itself establish protection against other risks from running commands without approval prompts."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "0775bd768f10",
+              "efa9e59da299"
+            ],
+            "reason": "The first focuses on deployment architecture, session isolation, and model identity; the second focuses on operational state persistence, token handling, and configuration boundaries."
+          },
+          {
+            "tokens": [
+              "2947f5d52a0c",
+              "efa9e59da299"
+            ],
+            "reason": "The first focuses on moving harnesses into hosted per-session sandboxes; the second focuses on managing state, credentials, and configuration within that setup."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elm",
+    "category": "N2",
+    "P": {
+      "id": "P",
+      "idea": {
+        "title": "Migrate repositories while development continues",
+        "description": "ELM’s central proposition is a staged migration: repository data is synchronized to GitHub Enterprise Cloud while the Azure DevOps repository remains available, followed by a team-initiated final synchronization and brief downtime window. The source presents this as a way to make migration more predictable and minimize disruption, not as a guarantee of zero downtime.",
+        "audience": "Organizations planning enterprise-scale moves from Azure Repos to GitHub Enterprise Cloud with data residency, especially teams with repositories that cannot readily be taken offline for an extended period.",
+        "rationale": "This communicates how ELM is intended to address the disruption and coordination challenges described in the post: synchronization proceeds while development continues, with downtime reserved for final cutover. The source does not report measured migration outcomes or downtime durations.",
+        "evidence": "The source says ELM validates, synchronizes repository data and continuously syncs changes while development continues, then lets teams initiate cutover with a final synchronization and a brief downtime window. It describes the goal as more predictable migration with minimal disruption. Whether a particular migration achieves that goal, and its actual downtime, are not specified."
+      },
+      "token": "e1edbac4557b"
+    },
+    "Q": {
+      "id": "Q1",
+      "idea": {
+        "title": "Move repositories without moving every Azure DevOps service",
+        "description": "Explore how ELM supports moving repository history, LFS files, pull request metadata, and branch policies while teams can continue using Azure Pipelines and Azure Boards.",
+        "audience": "C# and .NET developers whose source control, builds, and planning currently involve Azure DevOps.",
+        "rationale": "Clarifying what moves and what can remain helps teams understand the scope of a repository migration without assuming a full platform transition.",
+        "evidence": "ELM supports repositories, commit history, branches, tags, Git LFS, converted branch policies, pull request metadata, and coordinated multi-repository migrations. Work items, pipeline definitions, releases, wikis, test artifacts, and Azure Artifacts do not migrate; Azure Pipelines and Azure Boards can continue to be used."
+      },
+      "token": "9c13321920fd"
+    },
+    "stronger": false,
+    "candidates": [
+      {
+        "id": "Q0",
+        "idea": {
+          "title": "A staged path from Azure Repos to GitHub Enterprise Cloud",
+          "description": "Explain ELM’s validate, synchronize, and cutover stages, including how teams can keep developing during synchronization and initiate cutover when ready.",
+          "audience": "C# and .NET developers working in Azure Repos at organizations considering a repository migration.",
+          "rationale": "The staged workflow and direct control over cutover are practical details for developers preparing for a repository move.",
+          "evidence": "ELM continuously syncs changes while the Azure DevOps repository remains available, then performs a final synchronization at cutover. It supports GitHub Enterprise Cloud with data residency, not standard GitHub Enterprise Cloud."
+        },
+        "token": "58ffbfd4c364"
+      },
+      {
+        "id": "Q1",
+        "idea": {
+          "title": "Move repositories without moving every Azure DevOps service",
+          "description": "Explore how ELM supports moving repository history, LFS files, pull request metadata, and branch policies while teams can continue using Azure Pipelines and Azure Boards.",
+          "audience": "C# and .NET developers whose source control, builds, and planning currently involve Azure DevOps.",
+          "rationale": "Clarifying what moves and what can remain helps teams understand the scope of a repository migration without assuming a full platform transition.",
+          "evidence": "ELM supports repositories, commit history, branches, tags, Git LFS, converted branch policies, pull request metadata, and coordinated multi-repository migrations. Work items, pipeline definitions, releases, wikis, test artifacts, and Azure Artifacts do not migrate; Azure Pipelines and Azure Boards can continue to be used."
+        },
+        "token": "9c13321920fd"
+      },
+      {
+        "id": "P",
+        "idea": {
+          "title": "Migrate repositories while development continues",
+          "description": "ELM’s central proposition is a staged migration: repository data is synchronized to GitHub Enterprise Cloud while the Azure DevOps repository remains available, followed by a team-initiated final synchronization and brief downtime window. The source presents this as a way to make migration more predictable and minimize disruption, not as a guarantee of zero downtime.",
+          "audience": "Organizations planning enterprise-scale moves from Azure Repos to GitHub Enterprise Cloud with data residency, especially teams with repositories that cannot readily be taken offline for an extended period.",
+          "rationale": "This communicates how ELM is intended to address the disruption and coordination challenges described in the post: synchronization proceeds while development continues, with downtime reserved for final cutover. The source does not report measured migration outcomes or downtime durations.",
+          "evidence": "The source says ELM validates, synchronizes repository data and continuously syncs changes while development continues, then lets teams initiate cutover with a final synchronization and a brief downtime window. It describes the goal as more predictable migration with minimal disruption. Whether a particular migration achieves that goal, and its actual downtime, are not specified."
+        },
+        "token": "e1edbac4557b"
+      }
+    ],
+    "validAlternatives": [
+      "9c13321920fd"
+    ],
+    "reviews": [
+      {
+        "assessments": [
+          {
+            "token": "58ffbfd4c364",
+            "category": "I3",
+            "appeal": 3,
+            "novelty": 2,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A useful workflow summary, but it substantially overlaps the other migration-while-developing proposition.",
+            "evidence": "ELM validates repositories, continuously synchronizes changes while Azure Repos remains available, then performs a final synchronization at team-initiated cutover.",
+            "limitations": "Only GitHub Enterprise Cloud with data residency is supported; cutover still has a brief downtime window."
+          },
+          {
+            "token": "9c13321920fd",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "Clearly conveys migration scope and the practical option to keep using Azure DevOps services, a distinct concern for teams planning a gradual move.",
+            "evidence": "The source lists migrated repository content and exclusions, and says Azure Pipelines and Azure Boards can continue to be used.",
+            "limitations": "Pipeline definitions and other listed services do not migrate; Azure Pipelines may need rewiring. ELM targets GitHub Enterprise Cloud with data residency."
+          },
+          {
+            "token": "e1edbac4557b",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "Strong, carefully qualified explanation of ELM’s main benefit and migration sequence for teams concerned about disruption.",
+            "evidence": "The source describes continuous synchronization while development continues, followed by team-initiated final synchronization and a brief downtime window; it frames reduced disruption as a goal.",
+            "limitations": "The source gives no measured outcomes or specific downtime durations, and does not guarantee zero downtime. Support is limited to GitHub Enterprise Cloud with data residency."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "58ffbfd4c364",
+              "9c13321920fd"
+            ],
+            "reason": "One focuses on synchronization and cutover; the other on what migrates and which Azure DevOps services can remain in use."
+          },
+          {
+            "tokens": [
+              "9c13321920fd",
+              "e1edbac4557b"
+            ],
+            "reason": "One explains migration scope and service continuity; the other explains the staged migration and its intended reduction of disruption."
+          }
+        ]
+      },
+      {
+        "assessments": [
+          {
+            "token": "58ffbfd4c364",
+            "category": "I2",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 4,
+            "significance": 4,
+            "reason": "A clear, practical overview of the migration stages and when teams control cutover. Useful to developers planning a move, though the workflow is a product capability rather than a new .NET development technique.",
+            "evidence": "ELM validates repositories, continuously synchronizes changes while the Azure DevOps repository remains available, and performs a final synchronization after the team initiates cutover. It supports GitHub Enterprise Cloud with data residency.",
+            "limitations": "Does not support standard GitHub Enterprise Cloud. The source does not specify actual downtime for a particular migration."
+          },
+          {
+            "token": "9c13321920fd",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 4,
+            "relevance": 4,
+            "significance": 4,
+            "reason": "The migration boundaries and ability to retain selected Azure DevOps services are concrete planning details that help teams assess scope without assuming an all-at-once move.",
+            "evidence": "ELM migrates repositories, history, LFS files, pull request metadata, and converted branch policies; Azure Pipelines and Azure Boards can remain in use. Work items, pipeline definitions, releases, wikis, test artifacts, and Azure Artifacts do not migrate.",
+            "limitations": "The source describes continued use of Azure Pipelines and Azure Boards, not migration of their definitions or work items. Relevance depends on the team's current Azure DevOps setup."
+          },
+          {
+            "token": "e1edbac4557b",
+            "category": "I1",
+            "appeal": 5,
+            "novelty": 3,
+            "relevance": 4,
+            "significance": 5,
+            "reason": "This captures the announcement's central benefit for teams concerned about extended freezes: development can continue during synchronization, with cutover initiated when the team is ready.",
+            "evidence": "The source says changes are continuously synchronized while the Azure DevOps repository remains available, followed by a team-initiated final synchronization and a brief downtime window; minimizing disruption and improving predictability are stated goals.",
+            "limitations": "This is not a guarantee of zero downtime or a reported migration outcome; actual downtime and results for a particular repository are unspecified. ELM supports only GitHub Enterprise Cloud with data residency."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "58ffbfd4c364",
+              "9c13321920fd"
+            ],
+            "reason": "The first focuses on the staged migration workflow and cutover control; the second focuses on what migrates and which Azure DevOps services can remain."
+          },
+          {
+            "tokens": [
+              "9c13321920fd",
+              "e1edbac4557b"
+            ],
+            "reason": "The second focuses on migration scope and service coexistence, while the third focuses on maintaining development during synchronization and minimizing cutover disruption."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "customize-visual-studio-with-our-latest-settings-updates",
+    "category": "N2",
+    "P": {
+      "id": "P",
+      "idea": {
+        "title": "Visual Studio’s unified settings experience is expanding into everyday customization",
+        "description": "Fonts & Colors is now available to everyone, while Keyboard Shortcuts is available to try in the latest Insiders release. Both bring customization into the newer unified settings experience, though the source does not establish how users will respond to the changes.",
+        "audience": "Visual Studio users interested in changing the IDE’s appearance or keyboard bindings.",
+        "rationale": "This is the post’s main update: it explains what has arrived, where to find it, and which feature is still in Insiders.",
+        "evidence": "The post says the settings experience was introduced with Visual Studio 2026. Fonts & Colors is now available to everyone with the November update; Keyboard Shortcuts is in the latest Insiders release. The source describes search, category browsing, and direct customization for Fonts & Colors, and applying schemes and managing bindings for Keyboard Shortcuts."
+      },
+      "token": "e60cc4c3015d"
+    },
+    "Q": {
+      "id": "Q1",
+      "idea": {
+        "title": "Keyboard Shortcuts enter Visual Studio’s unified settings experience in Insiders",
+        "description": "Cover the new place to apply a keyboard scheme, find commands and their current shortcuts, and manage key bindings—and how developers can try it and provide feedback.",
+        "audience": "C# and .NET developers who rely heavily on Visual Studio keyboard shortcuts.",
+        "rationale": "This is a distinct, hands-on customization story that helps developers understand what the new experience includes and its current availability.",
+        "evidence": "Keyboard Shortcuts is in the latest Visual Studio Insiders release; the source invites users to try it and report gaps. It does not say the feature is generally available."
+      },
+      "token": "77041ffff3ad"
+    },
+    "stronger": true,
+    "candidates": [
+      {
+        "id": "Q1",
+        "idea": {
+          "title": "Keyboard Shortcuts enter Visual Studio’s unified settings experience in Insiders",
+          "description": "Cover the new place to apply a keyboard scheme, find commands and their current shortcuts, and manage key bindings—and how developers can try it and provide feedback.",
+          "audience": "C# and .NET developers who rely heavily on Visual Studio keyboard shortcuts.",
+          "rationale": "This is a distinct, hands-on customization story that helps developers understand what the new experience includes and its current availability.",
+          "evidence": "Keyboard Shortcuts is in the latest Visual Studio Insiders release; the source invites users to try it and report gaps. It does not say the feature is generally available."
+        },
+        "token": "77041ffff3ad"
+      },
+      {
+        "id": "Q0",
+        "idea": {
+          "title": "Visual Studio Fonts & Colors settings connect the UI with settings.json",
+          "description": "Explore how the new Fonts & Colors experience lets developers search and browse settings, customize them in the grid, and manage the same customizations through settings.json.",
+          "audience": "C# and .NET developers who customize Visual Studio’s editor appearance or manage IDE settings as files.",
+          "rationale": "This offers a practical look at the new UI and its file-backed workflow, including options for inspecting, editing, sharing, and reverting customizations.",
+          "evidence": "Fonts & Colors is available to everyone with the Visual Studio November update, and UI changes synchronize with settings.json. The source does not specify which settings can be shared or describe migration behavior."
+        },
+        "token": "8ef00c576dfb"
+      },
+      {
+        "id": "P",
+        "idea": {
+          "title": "Visual Studio’s unified settings experience is expanding into everyday customization",
+          "description": "Fonts & Colors is now available to everyone, while Keyboard Shortcuts is available to try in the latest Insiders release. Both bring customization into the newer unified settings experience, though the source does not establish how users will respond to the changes.",
+          "audience": "Visual Studio users interested in changing the IDE’s appearance or keyboard bindings.",
+          "rationale": "This is the post’s main update: it explains what has arrived, where to find it, and which feature is still in Insiders.",
+          "evidence": "The post says the settings experience was introduced with Visual Studio 2026. Fonts & Colors is now available to everyone with the November update; Keyboard Shortcuts is in the latest Insiders release. The source describes search, category browsing, and direct customization for Fonts & Colors, and applying schemes and managing bindings for Keyboard Shortcuts."
+        },
+        "token": "e60cc4c3015d"
+      }
+    ],
+    "validAlternatives": [
+      "77041ffff3ad",
+      "8ef00c576dfb"
+    ],
+    "reviews": [
+      {
+        "assessments": [
+          {
+            "token": "77041ffff3ad",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A clear, practical feature story for shortcut-heavy Visual Studio users, with an invitation to try the experience and report gaps. Its focused scope makes the proposition distinct from a general settings roundup.",
+            "evidence": "The source says Keyboard Shortcuts is in the latest Insiders release and lets users apply a keyboard scheme, find commands and current shortcuts, and manage key bindings. It specifically asks heavy shortcut users to try it and share feedback.",
+            "limitations": "This is an Insiders feature, not stated to be generally available. The source does not establish productivity gains, user response, or how the experience compares with the previous workflow."
+          },
+          {
+            "token": "8ef00c576dfb",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A useful, clearly scoped workflow story for developers who customize editor appearance or manage IDE settings as files. The UI-to-file connection provides concrete practical interest.",
+            "evidence": "The source says Fonts & Colors is available to everyone with the November update; users can search, browse by category, and customize in the grid. UI changes synchronize with settings.json, which advanced users can inspect, edit, share, or use to revert customizations.",
+            "limitations": "The source does not specify which settings can be shared, explain migration behavior, or claim that all customization is easier or more portable."
+          },
+          {
+            "token": "e60cc4c3015d",
+            "category": "I1",
+            "appeal": 3,
+            "novelty": 2,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A well-supported overview of the post’s main update, with useful availability distinctions. It is clear but less novel and hands-on than either feature-specific angle; its curiosity is mainly about the expanded settings experience.",
+            "evidence": "The source presents Fonts & Colors as available to everyone with the November update and Keyboard Shortcuts as available in the latest Insiders release, and describes capabilities of both.",
+            "limitations": "The source does not establish how users will respond or demonstrate outcomes such as faster workflows. The broad framing should not imply both features have the same availability."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "77041ffff3ad",
+              "8ef00c576dfb"
+            ],
+            "reason": "They focus on different settings areas and workflows: keyboard schemes and bindings versus appearance customization and settings.json."
+          },
+          {
+            "tokens": [
+              "77041ffff3ad",
+              "e60cc4c3015d"
+            ],
+            "reason": "The first is a focused Insiders keyboard-shortcuts story; the second is a broader overview covering both that feature and generally available Fonts & Colors."
+          },
+          {
+            "tokens": [
+              "8ef00c576dfb",
+              "e60cc4c3015d"
+            ],
+            "reason": "The first centers on Fonts & Colors and its file-backed workflow; the second covers the wider settings rollout, including Keyboard Shortcuts."
+          }
+        ]
+      },
+      {
+        "assessments": [
+          {
+            "token": "77041ffff3ad",
+            "category": "I2",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A practical, focused story for shortcut-heavy Visual Studio users, with a clear way to try the feature and provide feedback.",
+            "evidence": "The source says Keyboard Shortcuts is in the latest Insiders release and lets users apply a keyboard scheme, find commands and shortcuts, and manage key bindings.",
+            "limitations": "Insiders availability only; the source does not establish general availability or describe specific gaps."
+          },
+          {
+            "token": "8ef00c576dfb",
+            "category": "I2",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A useful workflow-focused story for developers who customize the IDE or prefer managing settings as files.",
+            "evidence": "Fonts & Colors is available to everyone with the November update; users can search, browse by category, customize in the grid, and manage synchronized changes through settings.json.",
+            "limitations": "The source does not specify which settings can be shared or explain migration behavior."
+          },
+          {
+            "token": "e60cc4c3015d",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 2,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A supported overview of the main update that clearly distinguishes the broadly available Fonts & Colors experience from Keyboard Shortcuts in Insiders.",
+            "evidence": "The source describes both features, their availability, and key customization capabilities.",
+            "limitations": "Its broad scope is less actionable than a feature-specific story, and the source provides no evidence about user response."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "77041ffff3ad",
+              "8ef00c576dfb"
+            ],
+            "reason": "They focus on different customization areas: keyboard schemes and bindings versus appearance settings and their settings.json workflow."
+          },
+          {
+            "tokens": [
+              "77041ffff3ad",
+              "e60cc4c3015d"
+            ],
+            "reason": "One is a focused guide to Keyboard Shortcuts; the other is a broader update covering both features and their different availability."
+          },
+          {
+            "tokens": [
+              "8ef00c576dfb",
+              "e60cc4c3015d"
+            ],
+            "reason": "One examines the Fonts & Colors UI and file-backed workflow; the other summarizes that feature alongside Keyboard Shortcuts."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "new-guidance-to-optimize-git-performance-in-azure-repos",
+    "category": "N3",
+    "P": {
+      "id": "P",
+      "idea": {
+        "title": "Git performance depends on both repository contents and what clients download",
+        "description": "The guidance points to several distinct sources of friction: binaries and inconsistently ordered generated text can increase stored data, while a default clone downloads data for all remote branches. The source presents a guide for checking repository health, identifying growth contributors, and reducing clone and fetch transfers; it does not report the guide’s results or how much any change improves performance.",
+        "audience": "Azure Repos users and teams working with Git repositories.",
+        "rationale": "This connects the examples into a useful distinction: repository growth and data transferred during clone or fetch are related performance concerns, but they are not the same problem.",
+        "evidence": "The source says binary changes are less amenable to delta compression, inconsistent ordering in generated text can make Git store extra data, and default `git clone <repo-url>` downloads data for all remote branches. It says the new guide covers health checks, growth contributors, and reducing clone and fetch transfers. The scale of these effects in any particular repository is unknown."
+      },
+      "token": "99d82b171d8e"
+    },
+    "Q": {
+      "id": "Q0",
+      "idea": {
+        "title": "Keep binaries and generated content from inflating Git history",
+        "description": "Explain how committing binaries and inconsistently ordering generated text can make Azure Repos repositories grow faster, and point readers to the new optimization guide.",
+        "audience": ".NET and C# developers maintaining repositories in Azure Repos",
+        "rationale": "Connects two concrete repository-growth examples in the source to guidance for checking repository health and finding contributors to growth.",
+        "evidence": "The source says binaries delta-compress less effectively and inconsistent ordering of generated text can lead Git to store extra data. It does not specify .NET-specific tools or quantify the impact."
+      },
+      "token": "2269874a95ae"
+    },
+    "stronger": false,
+    "candidates": [
+      {
+        "id": "Q0",
+        "idea": {
+          "title": "Keep binaries and generated content from inflating Git history",
+          "description": "Explain how committing binaries and inconsistently ordering generated text can make Azure Repos repositories grow faster, and point readers to the new optimization guide.",
+          "audience": ".NET and C# developers maintaining repositories in Azure Repos",
+          "rationale": "Connects two concrete repository-growth examples in the source to guidance for checking repository health and finding contributors to growth.",
+          "evidence": "The source says binaries delta-compress less effectively and inconsistent ordering of generated text can lead Git to store extra data. It does not specify .NET-specific tools or quantify the impact."
+        },
+        "token": "2269874a95ae"
+      },
+      {
+        "id": "Q1",
+        "idea": {
+          "title": "How remote branches affect Git clone and fetch data",
+          "description": "Cover the source’s example of a large file on an unmerged branch slowing clones for other developers, and introduce the guide’s advice on reducing transferred data.",
+          "audience": ".NET and C# teams using Git with Azure Repos",
+          "rationale": "Offers a distinct angle on data transfer rather than repository growth, with a specific example and a relevant official guide.",
+          "evidence": "The source says a default clone downloads data for all remote branches, so a large file on one developer’s branch can affect others. It does not detail alternative clone settings or prescribe a specific workflow."
+        },
+        "token": "92f22172150e"
+      },
+      {
+        "id": "P",
+        "idea": {
+          "title": "Git performance depends on both repository contents and what clients download",
+          "description": "The guidance points to several distinct sources of friction: binaries and inconsistently ordered generated text can increase stored data, while a default clone downloads data for all remote branches. The source presents a guide for checking repository health, identifying growth contributors, and reducing clone and fetch transfers; it does not report the guide’s results or how much any change improves performance.",
+          "audience": "Azure Repos users and teams working with Git repositories.",
+          "rationale": "This connects the examples into a useful distinction: repository growth and data transferred during clone or fetch are related performance concerns, but they are not the same problem.",
+          "evidence": "The source says binary changes are less amenable to delta compression, inconsistent ordering in generated text can make Git store extra data, and default `git clone <repo-url>` downloads data for all remote branches. It says the new guide covers health checks, growth contributors, and reducing clone and fetch transfers. The scale of these effects in any particular repository is unknown."
+        },
+        "token": "99d82b171d8e"
+      }
+    ],
+    "validAlternatives": [
+      "2269874a95ae",
+      "92f22172150e"
+    ],
+    "reviews": [
+      {
+        "assessments": [
+          {
+            "token": "2269874a95ae",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 2,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A clear, practical angle on repository growth, grounded in two concrete examples from the source. It is useful to Azure Repos teams but offers limited novelty beyond the announced guidance.",
+            "evidence": "The source explains that binaries delta-compress less effectively and inconsistent ordering in generated text can make Git store extra data; the guide covers checking repository health and finding growth contributors.",
+            "limitations": "The source gives no .NET-specific practices or quantified impact, and the idea covers only repository growth, not clone and fetch transfer concerns."
+          },
+          {
+            "token": "92f22172150e",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 3,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A focused and useful explanation of how one developer’s branch can affect others’ clones, supported by a specific source example. Its scope is narrower than the guide’s overall performance coverage.",
+            "evidence": "The source says a default clone downloads data for all remote branches, so a large file on one developer’s branch can slow cloning for others; the guide addresses reducing clone and fetch transfers.",
+            "limitations": "The source does not describe alternative clone settings or prescribe a workflow, and the example concerns cloning rather than demonstrating broader fetch behavior."
+          },
+          {
+            "token": "99d82b171d8e",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 4,
+            "significance": 4,
+            "reason": "A well-supported synthesis that distinguishes repository growth from data transferred during clone or fetch, helping readers avoid treating them as one problem. It also appropriately avoids claiming measured results.",
+            "evidence": "The source directly supports the examples involving binary delta compression, generated-text ordering, and default clone behavior, and states that the guide covers health checks, growth contributors, and reducing clone and fetch transfers.",
+            "limitations": "The distinction is explanatory rather than a new technique; the source gives no repository-specific impact estimates or results from applying the guidance."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "2269874a95ae",
+              "92f22172150e"
+            ],
+            "reason": "They focus on different performance issues: repository growth from stored content versus data transfer caused by remote branches."
+          },
+          {
+            "tokens": [
+              "2269874a95ae",
+              "99d82b171d8e"
+            ],
+            "reason": "The first focuses on repository growth; the third explicitly contrasts growth with clone and fetch transfer, making it a broader synthesis."
+          },
+          {
+            "tokens": [
+              "92f22172150e",
+              "99d82b171d8e"
+            ],
+            "reason": "The second focuses on branch-related clone transfers; the third places transfer concerns alongside repository growth and covers the guide’s broader scope."
+          }
+        ]
+      },
+      {
+        "assessments": [
+          {
+            "token": "2269874a95ae",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 2,
+            "relevance": 3,
+            "significance": 3,
+            "reason": "A clear, practical angle grounded in two concrete repository-growth examples and the new guide, though the advice is not specific to .NET.",
+            "evidence": "The source says binaries delta-compress less effectively and inconsistent ordering in generated text can make Git store extra data; the guide covers repository health and identifying growth contributors.",
+            "limitations": "The source gives no .NET-specific tools, impact estimates, or detailed remediation steps."
+          },
+          {
+            "token": "92f22172150e",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 2,
+            "relevance": 3,
+            "significance": 3,
+            "reason": "A focused and useful clone-performance angle supported by the source, but it does not establish a .NET-specific concern or explain remedies.",
+            "evidence": "The source says a default clone downloads data for all remote branches, so a large file on an unmerged branch can slow clones for others; the guide addresses reducing clone and fetch transfers.",
+            "limitations": "The source does not describe alternative clone settings or prescribe a workflow."
+          },
+          {
+            "token": "99d82b171d8e",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 3,
+            "relevance": 3,
+            "significance": 3,
+            "reason": "A well-supported synthesis that distinguishes stored repository growth from clone and fetch transfer costs, while appropriately avoiding claims about measured results.",
+            "evidence": "The source covers binary delta compression, inconsistent generated-text ordering, default clone behavior, and the guide’s health-check, growth-analysis, and transfer-reduction topics.",
+            "limitations": "It remains general Git guidance rather than .NET-specific advice, and the source provides no quantified impact or results from applying the guide."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "2269874a95ae",
+              "92f22172150e"
+            ],
+            "reason": "One focuses on repository growth from binaries and generated content; the other focuses on data transferred during clone and fetch."
+          },
+          {
+            "tokens": [
+              "2269874a95ae",
+              "99d82b171d8e"
+            ],
+            "reason": "The first focuses on stored-data growth, while the third contrasts growth with clone and fetch transfer costs."
+          },
+          {
+            "tokens": [
+              "92f22172150e",
+              "99d82b171d8e"
+            ],
+            "reason": "The first centers on the unmerged-branch clone example; the third presents that example as one part of a broader performance distinction."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "live-technical-training-wherever-you-are-a-vslive-benefit-for-visual-studio-subscribers",
+    "category": "N3",
+    "P": {
+      "id": "P",
+      "idea": {
+        "title": "Live training’s value is the reasoning behind technical choices",
+        "description": "The source distinguishes instructor-led workshops from documentation and tutorials: participants can explore how an experienced practitioner approaches a problem, ask questions, and discuss alternatives. The examples focus on context-dependent decisions, such as modernizing an existing .NET application or balancing Azure priorities.",
+        "audience": "Developers evaluating technical approaches, including .NET and Azure developers.",
+        "rationale": "This is the article’s central case for live virtual training: it offers a way to examine decisions and trade-offs, not only follow a technical demonstration. The source describes the intended learning experience, but does not report measured learning outcomes.",
+        "evidence": "The source says documentation explains how technology is supposed to work, while live workshops let learners understand instructors’ reasoning and ask about alternatives. It gives modernization and Azure design as examples; it does not establish that live training is more effective for every learner or problem."
+      },
+      "token": "207dcc9ba0ec"
+    },
+    "Q": {
+      "id": "Q1",
+      "idea": {
+        "title": "Finding a VSLive! training option for .NET and AI development",
+        "description": "Compare the article’s examples of virtual training—from full-stack .NET with Copilot to legacy modernization with AI coding agents—and explain how eligible Visual Studio subscribers can check for event discounts.",
+        "audience": "Visual Studio subscribers seeking technical training relevant to .NET development",
+        "rationale": "The examples cover distinct learning formats and topics, while the article explains where subscribers can review their benefits before registering.",
+        "evidence": "The source lists a four-day .NET full-stack course, a two-day legacy modernization workshop, and a multi-week Microsoft Foundry course. Eligible subscribers may receive discounts of up to $900, but savings vary by event and must be checked in the Subscriber Portal."
+      },
+      "token": "a57c15fa5150"
+    },
+    "stronger": false,
+    "candidates": [
+      {
+        "id": "P",
+        "idea": {
+          "title": "Live training’s value is the reasoning behind technical choices",
+          "description": "The source distinguishes instructor-led workshops from documentation and tutorials: participants can explore how an experienced practitioner approaches a problem, ask questions, and discuss alternatives. The examples focus on context-dependent decisions, such as modernizing an existing .NET application or balancing Azure priorities.",
+          "audience": "Developers evaluating technical approaches, including .NET and Azure developers.",
+          "rationale": "This is the article’s central case for live virtual training: it offers a way to examine decisions and trade-offs, not only follow a technical demonstration. The source describes the intended learning experience, but does not report measured learning outcomes.",
+          "evidence": "The source says documentation explains how technology is supposed to work, while live workshops let learners understand instructors’ reasoning and ask about alternatives. It gives modernization and Azure design as examples; it does not establish that live training is more effective for every learner or problem."
+        },
+        "token": "207dcc9ba0ec"
+      },
+      {
+        "id": "Q0",
+        "idea": {
+          "title": "Why live instruction can help with difficult .NET architecture decisions",
+          "description": "Explore how instructor-led virtual workshops can complement documentation and tutorials when developers are weighing trade-offs in application modernization, architecture, testing, or security.",
+          "audience": "Working .NET developers evaluating complex technical approaches",
+          "rationale": "The source argues that interactive instruction lets developers ask questions, examine alternatives, and understand the reasoning behind technical decisions.",
+          "evidence": "The article uses modernizing an existing .NET application with AI coding agents as an example involving dependencies, architecture, testing, and security. It describes workshops as an opportunity to explore instructor reasoning and alternatives; it does not establish that workshops outperform other learning methods."
+        },
+        "token": "2d741c699b91"
+      },
+      {
+        "id": "Q1",
+        "idea": {
+          "title": "Finding a VSLive! training option for .NET and AI development",
+          "description": "Compare the article’s examples of virtual training—from full-stack .NET with Copilot to legacy modernization with AI coding agents—and explain how eligible Visual Studio subscribers can check for event discounts.",
+          "audience": "Visual Studio subscribers seeking technical training relevant to .NET development",
+          "rationale": "The examples cover distinct learning formats and topics, while the article explains where subscribers can review their benefits before registering.",
+          "evidence": "The source lists a four-day .NET full-stack course, a two-day legacy modernization workshop, and a multi-week Microsoft Foundry course. Eligible subscribers may receive discounts of up to $900, but savings vary by event and must be checked in the Subscriber Portal."
+        },
+        "token": "a57c15fa5150"
+      }
+    ],
+    "validAlternatives": [
+      "a57c15fa5150"
+    ],
+    "reviews": [
+      {
+        "assessments": [
+          {
+            "token": "207dcc9ba0ec",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 2,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "Captures the article’s central case for live training: discussing reasoning and trade-offs, not just following instructions.",
+            "evidence": "The source contrasts documentation and tutorials with workshops where learners can ask questions, explore alternatives, and hear an instructor’s reasoning; it illustrates this with .NET modernization and Azure design.",
+            "limitations": "The article describes potential benefits but provides no measured learning outcomes or evidence that live instruction is more effective for every learner or problem."
+          },
+          {
+            "token": "2d741c699b91",
+            "category": "I3",
+            "appeal": 3,
+            "novelty": 1,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "Supported, but substantially repeats the first proposition’s point about instructor reasoning and questions, narrowed to .NET architecture decisions.",
+            "evidence": "The source’s .NET modernization example names dependencies, architecture, testing, and security, and describes workshops as a way to examine instructor reasoning and alternatives.",
+            "limitations": "The source does not establish that workshops outperform other learning methods; the proposition adds little editorially distinct from the broader live-training rationale."
+          },
+          {
+            "token": "a57c15fa5150",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 2,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A practical, source-supported guide to comparing listed training options and checking subscriber discounts.",
+            "evidence": "The source lists full-stack .NET with Copilot, legacy modernization with AI agents, and a multi-week Microsoft Foundry course. Eligible subscribers can check for discounts of up to $900 in the Subscriber Portal.",
+            "limitations": "Discounts vary by event, and eligibility and the applicable offer must be confirmed in the Subscriber Portal."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "207dcc9ba0ec",
+              "a57c15fa5150"
+            ],
+            "reason": "One focuses on the learning value of discussing technical reasoning; the other compares specific courses and explains how to check subscriber discounts."
+          },
+          {
+            "tokens": [
+              "2d741c699b91",
+              "a57c15fa5150"
+            ],
+            "reason": "One focuses on instructor-led help with .NET decisions; the other is a practical overview of training options and subscriber discounts."
+          }
+        ]
+      },
+      {
+        "assessments": [
+          {
+            "token": "207dcc9ba0ec",
+            "category": "I1",
+            "appeal": 4,
+            "novelty": 3,
+            "relevance": 5,
+            "significance": 4,
+            "reason": "A clear, well-supported angle on the article’s central argument: live workshops help developers examine reasoning and trade-offs, not just follow instructions.",
+            "evidence": "The source contrasts documentation and tutorials with interactive workshops where learners can ask questions, explore alternatives, and understand instructors’ decisions; it illustrates this with .NET modernization and Azure design.",
+            "limitations": "The article describes potential benefits, not measured learning outcomes or proof that live training is better for every learner or problem."
+          },
+          {
+            "token": "2d741c699b91",
+            "category": "I3",
+            "appeal": 3,
+            "novelty": 2,
+            "relevance": 5,
+            "significance": 3,
+            "reason": "Supported and relevant to .NET developers, but it substantially repeats the first proposition’s point about using instructor-led learning to examine technical decisions.",
+            "evidence": "The source’s .NET modernization example involves dependencies, architecture, testing, and security, and it says workshops enable questions about instructor reasoning and alternatives.",
+            "limitations": "The source does not establish that workshops outperform other learning methods; the narrower .NET framing adds little beyond the first proposition."
+          },
+          {
+            "token": "a57c15fa5150",
+            "category": "I2",
+            "appeal": 3,
+            "novelty": 2,
+            "relevance": 4,
+            "significance": 3,
+            "reason": "A practical, source-grounded overview of relevant course options and how subscribers can check discounts, though it is primarily a roundup of promotional details.",
+            "evidence": "The source lists .NET with Copilot, AI-agent modernization, and Microsoft Foundry training, and says eligible subscribers can access discounts of up to $900, subject to event-specific savings checked in the Subscriber Portal.",
+            "limitations": "The stated maximum is not guaranteed for every event; the source does not compare course quality or establish which option best fits an individual developer."
+          }
+        ],
+        "distinct": [
+          {
+            "tokens": [
+              "207dcc9ba0ec",
+              "a57c15fa5150"
+            ],
+            "reason": "One proposition centers on the instructional value of exploring technical reasoning; the other guides readers through course options and subscriber discounts."
+          },
+          {
+            "tokens": [
+              "2d741c699b91",
+              "a57c15fa5150"
+            ],
+            "reason": "One proposition concerns learning architecture trade-offs through live instruction; the other focuses on choosing among listed training programs and checking discounts."
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Agent Framework skills give coding agents focused, language-specific implementation guidance",
+    "description": "Microsoft has added installable builder skills for .NET and Python that guide coding agents through building and modifying Agent Framework applications. The source describes them as development-time guidance\u2014not capabilities loaded into the application you ship\u2014and says agents load task-relevant references rather than every framework feature at once.",
+    "audience": "Developers building Microsoft Agent Framework applications in .NET or Python with a coding agent that supports the Agent Skills format.",
+    "rationale": "This is the central announcement and clarifies both what the skills are for and what they do not replace.",
+    "evidence": "Fact: The source provides GitHub CLI and skills CLI installation commands for both language-specific skills and says each has a SKILL.md entry point and focused references. It explicitly distinguishes development-time skills from runtime skills, and says applications still need SDK packages and model credentials. Inference: Loading relevant guidance for a task may help keep the agent\u0027s implementation context focused. Unknown: The source does not report measured effects on development time or code quality."
+  },
+  {
+    "title": "The guidance favors the simplest Agent Framework pattern that fits",
+    "description": "The skills distinguish among a single agent, a harness, and a workflow according to the requirements: tools and sessions, an operating loop, or explicit stages, routing, and checkpointing. The source gives the example that a support assistant does not need a multi-agent system merely because it has several tools.",
+    "audience": "Developers deciding how to structure a new or existing Agent Framework application.",
+    "rationale": "This turns the announcement from a tool-installation story into a concrete architectural principle: choose a pattern based on requirements, not feature count.",
+    "evidence": "Fact: The source says both skills favor the smallest suitable pattern and describes when to use an agent, harness, or workflow. Inference: This guidance is intended to discourage unnecessary architectural complexity. Unknown: The source does not establish that following it will reduce complexity or improve application outcomes in practice."
+  },
+  {
+    "title": "Builder skills and documentation services have complementary roles",
+    "description": "The builder skill supplies focused implementation guidance, while Microsoft Learn MCP lets a coding agent search broader Agent Framework documentation and retrieve full articles and code examples. Azure Skills Plugin and related MCP services are presented as additional options when an application also involves Azure or Foundry work.",
+    "audience": "Developers using coding agents on Agent Framework projects that may also need broader Microsoft documentation or Azure and Foundry operations.",
+    "rationale": "The source makes clear that the builder skill is one part of a tooling setup, with optional companions for documentation lookup and service-specific tasks.",
+    "evidence": "Fact: The source calls Learn MCP the natural companion to either builder skill, provides its endpoint, and describes Azure Skills Plugin and MCP options for Azure and Foundry tasks. It says Azure operations require appropriate credentials and permissions. Inference: These tools divide guidance, documentation retrieval, and service operations into complementary roles. Unknown: The source does not say that any companion is required for using the builder skills."
+  }
+]

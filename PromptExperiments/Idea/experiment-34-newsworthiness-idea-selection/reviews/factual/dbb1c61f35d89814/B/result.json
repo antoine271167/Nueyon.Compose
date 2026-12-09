@@ -1,0 +1,34 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "bestFact": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The article’s central guidance—omit `locales` for audio with multiple supported languages and use hints for genuinely single-language audio—is supported by the official source and preserved through the stages."
+    },
+    "developerTask": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "The idea proposed a .NET-focused guide that also covered options such as diarization and phrase lists. Synthesis narrowed the story to the locale decision and treated other request options as secondary; the article makes no unsupported .NET or SDK claims."
+    },
+    "novelty": {
+      "firstObservableLoss": "not applicable",
+      "explanation": "No distinct novelty proposition appears in the supplied idea, stages, or article."
+    },
+    "nextStep": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "Research records the source’s future investment in multiple locale hints, but the later stages omit that roadmap detail. The article does not imply it is available now."
+    },
+    "limitations": {
+      "firstObservableLoss": "preserved",
+      "explanation": "Research and synthesis note the lack of .NET-specific syntax and exact hint details. The article stays within the documented guidance and adds no implementation or behavior claims beyond the source."
+    },
+    "relevance": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The article remains focused on the locale-choice guidance identified as relevant in research and synthesis."
+    },
+    "marketing": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "The source’s language-coverage, speed, and availability claims are outside the selected locale-focused story and are omitted from later stages. The article makes no unsupported marketing claims."
+    }
+  }
+}

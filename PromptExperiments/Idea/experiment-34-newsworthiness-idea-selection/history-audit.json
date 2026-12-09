@@ -1,0 +1,18 @@
+{
+  "baseline": "3ac1537502f62ae7a1aeefc5c0bb4ae10f5c9f06",
+  "method": "Exact URL search rerun from repository root against committed Compose archive. Presence in a prior dataset and provenance-only mentions are distinguished.",
+  "historicalSubjects": {
+    "document-extraction-dotnet-preview": "Experiment 31 dataset",
+    "nuget-staged-publishing": "Experiments 31, 32 and 33 development datasets",
+    "announcing-dotnet-11": "Experiment 31 dataset",
+    "visual-studio-november-update-faster-workflows-better-reviews": "Experiment 31 dataset",
+    "a2a-agent-for-net-reaches-release-candidate": "Experiment 32 dataset",
+    "engineering-durable-ai-agents-for-production-design-decisions-behind-ga": "Experiment 32 dataset",
+    "give-your-coding-agent-a-head-start-with-microsoft-agent-framework-skills-for-net-and-python": "Experiment 31 dataset and Experiment 34 anchor"
+  },
+  "otherPriorMentions": {
+    "microsoft-agent-framework-repository-update": "Experiment 32 provenance-verification.md"
+  },
+  "affectedDownstreamSubjects": ["nuget-staged-publishing"],
+  "action": "Preserve the frozen split and calls. Treat NuGet staging as historical, show new-source sensitivity excluding that subject, and withhold a claim that the full cohort was unseen."
+}

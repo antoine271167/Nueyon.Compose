@@ -1,0 +1,8 @@
+{
+  "instruction": "As a developer interested in the subject, assess whether this justified reading. Score actionable awareness, clarity of the new capability, practical relevance, useful context, economy (5 for no needless material), and strength of grounded invitation to explore. Fields awareness,clarity,relevance,context,economy,invitation, each integer 1 poor,3 adequate,5 exceptional. Return these and rationale. Ignore any footer.",
+  "payload": {
+    "article": {
+      "content": "# A Second UI, and the Work That Followed\n\nIn a single-app experiment, AI agents produced a platform-specific UI alongside a .NET MAUI implementation. The author spent under four hours prompting and validating the first pass, which used 58 aggregate model hours.\n\nA later feature snapshot recorded 121.2 model minutes for the platform UI workers, compared with 87.6 minutes for .NET MAUI. These figures describe one snapshot; they are not a full measure of the effort involved in owning either UI.\n\nParity reviews found behavior gaps and an intermittent Android startup issue. Fixes and device checks added work beyond the rewrite phase. The experiment paired limited author time for producing the second UI with continued implementation and verification afterward: generating it did not make the work of owning it disappear."
+    }
+  }
+}

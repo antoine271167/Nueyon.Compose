@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nIn one app experiment, agents produced separate iOS and Android interfaces with under four hours of the author’s prompting and validation. Later feature work and parity checks still involved additional implementation and platform-specific verification. The story is about that contrast: limited author time to generate the second UI did not make the work of maintaining separate UIs disappear.\n\n### Story Progression\n- **Context:** An author used agents to produce UIKit and Android Views versions of an app over about three elapsed days, spending under four hours prompting and validating the rewrite.\n- **Development:** In one later feature comparison, the platform-specific versions recorded 121.2 worker model minutes and 19 defect and technical feedback items, compared with 87.6 minutes and 13 items for .NET MAUI. Subsequent parity reviews also identified behavior gaps and an intermittent Android startup issue, followed by fixes and device checks.\n- **Endpoint:** The experiment shows a contrast between low author prompting-and-validation time for producing separate UIs and the feature work and platform-specific checking that followed; generating a second UI did not remove those later tasks.\n\n### Critical Constraints\n- Treat this as one app experiment and one feature comparison, not a general cost comparison or lifecycle-cost verdict.\n- Do not claim the second UI was cheaper overall: the feature figures are worker model time, and the rewrite figures do not establish total human effort or a reliable dollar cost.\n- Do not generalize the observed tradeoff to other teams or apps."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

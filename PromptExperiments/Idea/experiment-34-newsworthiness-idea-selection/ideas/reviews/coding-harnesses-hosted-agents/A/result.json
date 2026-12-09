@@ -1,0 +1,53 @@
+{
+  "assessments": [
+    {
+      "token": "0775bd768f10",
+      "category": "I3",
+      "appeal": 2,
+      "novelty": 2,
+      "relevance": 3,
+      "significance": 3,
+      "reason": "A clear, supported deployment idea, but it substantially overlaps the broader hosted-sandbox proposition. The Python examples and Pi/OpenCode focus limit direct .NET implementation value.",
+      "evidence": "The source describes per-session sandboxes and home folders, plus an agent-specific Entra identity for calling a Foundry endpoint; it reports that one session could not read another’s files.",
+      "limitations": "The demonstrated adapter is Python, and the post does not show a .NET harness or establish that the pattern works unchanged for other harnesses."
+    },
+    {
+      "token": "2947f5d52a0c",
+      "category": "I2",
+      "appeal": 3,
+      "novelty": 3,
+      "relevance": 3,
+      "significance": 4,
+      "reason": "A practical framing of the central deployment problem, with enough detail to prompt platform teams to evaluate hosted agents. Curiosity is earned by the multi-user isolation and identity questions, though direct .NET guidance is limited.",
+      "evidence": "The source says sessions receive separate sandboxes and home folders, use agent Entra identities, and demonstrates Pi and OpenCode with a Python adapter. It also clarifies that an adapter and harness-specific configuration are needed.",
+      "limitations": "The examples are not .NET-specific; the no-rewrite claim is qualified by the adapter requirement, and suitability for other harnesses depends on their authentication."
+    },
+    {
+      "token": "efa9e59da299",
+      "category": "I2",
+      "appeal": 3,
+      "novelty": 4,
+      "relevance": 3,
+      "significance": 3,
+      "reason": "A distinct, useful operational angle on persistence, token lifetime, and configuration boundaries. The concrete cautions are clear and actionable, though specific to the described hosted-agent setup rather than .NET development generally.",
+      "evidence": "The source recommends fetching a fresh Entra token per turn, retaining harness session state under $HOME, and keeping configuration outside $HOME when uploads are untrusted because an uploaded opencode.json can override it.",
+      "limitations": "Details concern Pi/OpenCode and the described adapter; the source does not establish equivalent behavior or configuration risks for .NET harnesses."
+    }
+  ],
+  "distinct": [
+    {
+      "tokens": [
+        "0775bd768f10",
+        "efa9e59da299"
+      ],
+      "reason": "The first concerns the overall hosted-session deployment pattern; the latter focuses on state persistence, token handling, and configuration risk."
+    },
+    {
+      "tokens": [
+        "2947f5d52a0c",
+        "efa9e59da299"
+      ],
+      "reason": "The deployment proposition addresses multi-user hosting and isolation, while the operational proposition addresses lifecycle and security details within a session."
+    }
+  ]
+}

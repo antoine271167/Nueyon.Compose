@@ -1,0 +1,25 @@
+{
+  "candidates": [
+    {
+      "title": "AI makes a second .NET mobile UI cheaper to prototype—not free to own",
+      "description": "Examine how coding agents change the cost comparison between one shared .NET MAUI UI and separate UIKit and Android Views UIs, with verification and maintenance treated as part of the decision.",
+      "audience": "C# teams evaluating .NET MAUI against platform-specific mobile interfaces.",
+      "rationale": "The experiment separates the fast first rewrite from the ongoing work of implementing and validating changes across two UIs.",
+      "evidence": "The rewrite’s first pass took under four hours of the author’s time across about three elapsed days, with 58 aggregate model hours. For one later feature, platform UI used 121.2 worker model minutes versus 87.6 for MAUI and drew 19 defect or technical feedback items versus 13. A coordinator used 616 minutes, more than the 209 minutes for both implementation workers combined. Limits: one app and one feature comparison; the recorded model usage does not establish a reliable dollar cost."
+    },
+    {
+      "title": "How to read a .NET MAUI versus platform-UI benchmark",
+      "description": "Use the Barista Notes results to show how startup, package size, and navigation comparisons depend on build settings, routes, and measurement scope.",
+      "audience": "Developers assessing mobile performance or preparing app-specific .NET benchmarks.",
+      "rationale": "The results are more useful when their configurations and caveats accompany the headline figures.",
+      "evidence": "With full ReadyToRun on both, the measured platform UI builds had lower startup medians on the tested iPhone 15 Pro and Pixel 5; package size and navigation were also measured. Android defaults changed the package-size tradeoff, and navigation comparisons varied by route. Limits: one app, two devices, specific configurations and routes; package size includes app-specific dependencies, and the measurements do not isolate framework overhead."
+    },
+    {
+      "title": "Platform-specific UI is still a C# option in the .NET stack",
+      "description": "Explain how teams can keep shared C# code while choosing .NET MAUI Controls for a shared UI or UIKit and Android Views for platform-specific interfaces, without framing the choice as leaving .NET.",
+      "audience": "C# developers planning cross-platform app architecture or revisiting an existing .NET MAUI investment.",
+      "rationale": "The source describes platform UI as another layer available within .NET, while the app continues to use MAUI for Mac Catalyst and Windows.",
+      "evidence": "The experiment rebuilt iOS and Android interfaces with .NET for iOS and .NET for Android over a shared class library; the original MAUI app continued shipping Mac Catalyst and Windows versions. Limits: it compared MAUI Controls with UIKit and Android Views in C#, not SwiftUI, Jetpack Compose, Blazor Hybrid, or drawn UI; the source still recommends MAUI Controls as a starting point for most apps."
+    }
+  ]
+}

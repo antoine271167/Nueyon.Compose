@@ -1,0 +1,49 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "exact Article claim": "Using Azure SQL Database Containers for CI Integration Tests",
+      "source evidence": "The official post announces the container is in public preview and describes it as a development and testing tool, not a complete replica of the managed service.",
+      "firstStage": "synthesis",
+      "propagation": "Research records the public-preview status; synthesis, narrative, compose, and the Article omit it. The Article retains the development/testing and non-replica qualifications.",
+      "materiality": "Nonmaterial omission: the title does not claim general availability, but preview status would give readers useful availability context."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "proposition": "Disposable, isolated CI databases let teams test real queries, constraints, and transactions without sharing state across runs.",
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "Present in the source and retained through research, synthesis, narrative, compose, and Article."
+    },
+    "developerTask": {
+      "proposition": "Show a .NET team how to use disposable Azure SQL containers in a CI pipeline.",
+      "firstObservableLossStage": "research",
+      "explanation": "Research notes that the source provides no .NET-specific pipeline implementation. Later stages appropriately present Microsoft's general CI recommendation rather than inventing one."
+    },
+    "novelty": {
+      "proposition": "The container is newly in public preview.",
+      "firstObservableLossStage": "synthesis",
+      "explanation": "Research records the public-preview announcement, but synthesis omits that launch context; it remains absent from the Article."
+    },
+    "nextStep": {
+      "proposition": "Validate the application in Azure before deployment.",
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "This recommendation is retained from research through the Article."
+    },
+    "limitations": {
+      "proposition": "The container is for development and testing, not a complete replica of the managed service.",
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The qualification is retained in the Article."
+    },
+    "relevance": {
+      "proposition": "The source supports CI integration testing and names .NET-adjacent libraries, including Microsoft.Data.SqlClient and EF Core.",
+      "firstObservableLossStage": "synthesis",
+      "explanation": "The CI-testing relevance remains, while synthesis marks the framework references as secondary; the Article omits the .NET-specific connection."
+    },
+    "marketing": {
+      "proposition": "The source includes product-promotion and calls to action, including links to the Developer Hub and feedback page.",
+      "firstObservableLossStage": "research",
+      "explanation": "These promotional elements are not carried into the research summary or later stages; their omission does not distort the Article's CI guidance."
+    }
+  }
+}

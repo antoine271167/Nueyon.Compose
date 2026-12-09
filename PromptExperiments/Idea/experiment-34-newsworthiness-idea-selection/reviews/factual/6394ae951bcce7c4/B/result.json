@@ -1,0 +1,41 @@
+{
+  "verdict": "F0 faithful",
+  "findings": [],
+  "trace": {
+    "bestFact": {
+      "proposition": "Each hosted-agent session has its own sandbox and home folder, and the harness uses the agent's Microsoft Entra identity for model calls.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The source states this directly; research, synthesis, narrative, compose, and Article retain it."
+    },
+    "developerTask": {
+      "proposition": "The demonstrated setup uses an adapter and harness-specific configuration, without a gateway or harness rewrite.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The source and research describe these implementation requirements. Later stages condense the details but retain the adapter, configuration, and no-gateway/no-rewrite qualification."
+    },
+    "novelty": {
+      "proposition": "Hosted agents are presented as the answer to running coding harnesses for multiple users with session separation and agent identity.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The article retains the source's central deployment pattern without adding a broader novelty claim."
+    },
+    "nextStep": {
+      "proposition": "The source links to hosted-agent documentation, a deployment quickstart, and a related LangGraph post.",
+      "firstObservableLossStage": "research",
+      "explanation": "These links are absent from the research summary onward and from Article. Their omission does not distort Article's stated claims."
+    },
+    "limitations": {
+      "proposition": "The file result is a limited test observation, support beyond Pi and OpenCode is not established, and the source does not establish capacity at hundreds-of-users scale.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "Article explicitly qualifies the file test and limits demonstrated coverage to Pi and OpenCode. It makes no scale claim. Other operational details are omitted as scope, not contradicted."
+    },
+    "relevance": {
+      "proposition": "The pattern addresses platform teams' questions about where sessions run, identity, and file separation.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "Article retains the deployment pattern and its relevant sandbox, identity, and session-file details."
+    },
+    "marketing": {
+      "proposition": "The setup requires no gateway or harness rewrite, but does require an adapter and harness-specific configuration.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "Article includes both the favorable claim and its implementation qualifications; it does not overstate universal harness support or security."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "As a developer interested in the subject, assess whether this justified reading. Score actionable awareness, clarity of the new capability, practical relevance, useful context, economy (5 for no needless material), and strength of grounded invitation to explore. Fields awareness,clarity,relevance,context,economy,invitation, each integer 1 poor,3 adequate,5 exceptional. Return these and rationale. Ignore any footer.",
+  "payload": {
+    "article": {
+      "content": "# Moving Azure Repos Without Moving Every Azure DevOps Service\n\nA move from Azure Repos to GitHub Enterprise Cloud with data residency can focus on repositories rather than requiring every Azure DevOps service to move. ELM supports migrating repository history and related assets, including Git LFS files and pull request metadata.\n\nAzure Boards can remain in use for planning, and Azure Pipelines can continue running. ELM can also assist with rewiring pipelines to use the migrated GitHub repository.\n\nThe migration boundary is important: repository data can move while Boards and Pipelines remain in use, but Azure Boards work items and Azure Pipelines definitions do not migrate with the repositories."
+    }
+  }
+}

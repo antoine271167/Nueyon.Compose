@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 9300,
+  "stdout": "{\"scores\":{\"novelty\":4,\"relevance\":4,\"significance\":4,\"capability\":4,\"distinctiveness\":4,\"explorability\":4,\"confidence\":4},\"category\":\"N1\",\"rationale\":\"Introduces a clear release-control capability for NuGet publishers: packages can be validated while private, then explicitly promoted by an authorized maintainer. Staging-only credentials add a useful security boundary. Its limits matter: group promotion is not atomic, staging is not a private restore feed, and promotion remains a website action.\",\"releaseContext\":\"The source announces staged publishing as available to all package publishers. It says .NET 11 RC2 supports basic staging uploads; CLI listing and group management are future roadmap examples, not committed syntax or dates. Promotion is done on NuGet.org. The stated publication date is 2026-11-17; no separate exact release or availability date is established.\",\"releaseDate\":null,\"evidence\":[\"“available to all package publishers”\",\"“not available to consumers at all”\",\"“Group promotion is not an atomic release.”\",\"“Promotion remains a NuGet.org website action”\"],\"evidenceQuality\":\"Specific official-source description with operational details and explicit caveats; claims are assessed from the supplied source, not independently verified.\",\"topicAppeal\":4,\"confidence\":\"high\"}\n\n",
+  "stderr": ""
+}

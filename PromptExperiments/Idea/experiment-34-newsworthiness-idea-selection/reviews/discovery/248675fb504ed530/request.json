@@ -1,0 +1,8 @@
+{
+  "instruction": "Act as an independent editorial reviewer of developer technology discovery. Score clarity of what is new, developer relevance, genuine curiosity, concrete useful specificity, readability/natural voice, and grounded exploration value. Each uses 1 missing/poor, 2 weak, 3 adequate, 4 strong, 5 exceptional. Reward brevity when effective. Consider only the body, excluding any renderer footer. Return integer clarity,relevance,curiosity,specificity,readability,exploration, boolean prose and rationale. Use readability as the voice score and include boolean hype (unsupported marketing) and rationale. Judge for working .NET/C# developers.",
+  "payload": {
+    "article": {
+      "content": "## ELM’s Staged Repository Migration Design\n\nELM’s design for migrating repository data from Azure DevOps to GitHub Enterprise Cloud with data residency separates synchronization from cutover. During the background synchronization period, the Azure DevOps repository remains available to developers, and changes continue to synchronize.\n\nAfter the initial synchronization is complete, teams can initiate the cutover when they are ready. This includes a final synchronization and a brief downtime window.\n\nThe design therefore has two stages: ongoing background synchronization, followed by a team-initiated cutover. Downtime is part of that final cutover; the design does not promise zero downtime."
+    }
+  }
+}

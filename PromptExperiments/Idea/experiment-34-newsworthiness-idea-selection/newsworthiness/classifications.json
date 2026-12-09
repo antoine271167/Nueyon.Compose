@@ -1,0 +1,2849 @@
+[
+  {
+    "id": "dotnet-and-dotnet-framework-december-2026-servicing-updates",
+    "title": ".NET and .NET Framework December 2026 servicing updates",
+    "url": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
+    "published": "2026-12-08",
+    "domain": "dotnet",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/dotnet-and-dotnet-framework-december-2026-servicing-updates.md",
+    "sha256": "148239ce6cd2c7b20d52c60795282573053c57355b2915a30bc043824f312288",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 2,
+          "relevance": 5,
+          "significance": 4,
+          "capability": 2,
+          "distinctiveness": 2,
+          "explorability": 3,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "A relevant security-servicing roundup for .NET developers, with numerous listed vulnerabilities and actionable package updates. Its value is mainly timely maintenance, not a newly announced capability; the source summarizes fixes and links to detail rather than explaining their technical impact.",
+        "releaseContext": "The source gives December 8, 2026 as the servicing-update date and separately lists .NET 10.0.16 and .NET 11.0.1 downloads and release notes. The official RSS publication date is also December 8, 2026; the source does not establish a separate availability date. It notes .NET 8 and .NET 9 ended support November 10, 2026.",
+        "releaseDate": "2026-12-08",
+        "evidence": [
+          "The December 8, 2026 servicing updates",
+          "no longer receive security and other servicing updates",
+          "Update these packages to 10.0.16 or 11.0.1"
+        ],
+        "evidenceQuality": "Official first-party summary with linked advisories, release notes, and downloads; limited detail on severity or technical impact.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 2,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 1,
+          "distinctiveness": 2,
+          "explorability": 2,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Useful, timely security and servicing information for .NET developers, including package-specific update instructions and numerous listed vulnerabilities. The post mainly aggregates routine fixes and links; it gives little technical detail about impact or remediation beyond updating.",
+        "releaseContext": "Servicing-update recap with release notes, downloads, and security advisories; the text presents the updates as issued, not forthcoming. Publication date is 2026-12-08, distinct from the stated servicing-update date, also 2026-12-08.",
+        "releaseDate": "2026-12-08",
+        "evidence": [
+          "December 8, 2026 servicing updates",
+          "include security and non-security fixes",
+          "Update these packages to 10.0.16 or 11.0.1, then rebuild and redeploy affected applications."
+        ],
+        "evidenceQuality": "Direct statements in the supplied official-source text; vulnerability impact details are not provided here.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "The December 8, 2026 servicing updates",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "no longer receive security and other servicing updates",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "Update these packages to 10.0.16 or 11.0.1",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "December 8, 2026 servicing updates",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "include security and non-security fixes",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "Update these packages to 10.0.16 or 11.0.1, then rebuild and redeploy affected applications.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N2",
+    "weighted": 2.8750000000000004,
+    "largeDisagreement": []
+  },
+  {
+    "id": "build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry",
+    "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
+    "url": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/",
+    "published": "2026-12-01",
+    "domain": "dotnet",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry.md",
+    "sha256": "a59cf2fe45c193b94fa0703da8ced0a7bb966bd1c919cdda03364e11f8b27d5d",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 5,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "A practical, detailed .NET walkthrough makes decision-model integration with Agent Framework and Foundry actionable, with a sample and tests. Its novelty is limited: the model is already generally available, the example uses text input, hosting is preview, and decision abstractions rely on a community package rather than official MEAI APIs. The source also cautions that illustrative outputs are not guaranteed.",
+        "releaseContext": "The article reports Microsoft-Decision-1.1 was announced at Microsoft Ignite and is generally available in Foundry, but gives no exact availability date. The supplied publication date is 2026-12-01; this is a walkthrough and sample, not a dated product-release announcement.",
+        "releaseDate": null,
+        "evidence": [
+          "adds image input alongside text",
+          "not official MEAI APIs",
+          "These are illustrative cases, not guaranteed model outputs.",
+          "The hosting package is a preview."
+        ],
+        "evidenceQuality": "Strong technical detail and explicit limitations in the supplied official-source excerpt; the sample uses a community decision package and preview hosting package. No exact model availability date is established.",
+        "topicAppeal": 4,
+        "confidence": "medium"
+      },
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "A practical .NET walkthrough of a non-conversational decision model exposed through Agent Framework and Foundry, with a runnable sample. Useful for developers building bounded classification workflows, but the example is narrow, relies on a community decision package and preview hosting, and does not establish accuracy gains.",
+        "releaseContext": "The article was published 2026-12-01. It says Microsoft-Decision-1.1 was announced at Ignite and is generally available in Foundry, with image input among its additions; this walkthrough uses text and an existing deployment. The hosting package is preview. No exact model announcement or availability date is established.",
+        "releaseDate": null,
+        "evidence": [
+          "“generally available in Microsoft Foundry”",
+          "“The hosting package is a preview.”",
+          "“These are illustrative cases, not guaranteed model outputs.”"
+        ],
+        "evidenceQuality": "Good for describing the sample, its dependencies, and stated model availability; no evidence of accuracy or broad production impact.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "adds image input alongside text",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "not official MEAI APIs",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "These are illustrative cases, not guaranteed model outputs.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "The hosting package is a preview.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "“generally available in Microsoft Foundry”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“The hosting package is a preview.”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“These are illustrative cases, not guaranteed model outputs.”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N2",
+    "weighted": 3.6000000000000005,
+    "largeDisagreement": []
+  },
+  {
+    "id": "document-extraction-dotnet-preview",
+    "title": "Introducing DocumentExtractionClient (preview): Extract documents in .NET",
+    "url": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/",
+    "published": "2026-11-24",
+    "domain": "dotnet",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/document-extraction-dotnet-preview.md",
+    "sha256": "5d25a5471868c928fc99e1002379dcca54cc5b8b1a88eb8038b4eadf0dc011f5",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 5,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 5,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "A common .NET extraction API with interchangeable providers addresses a practical document-ingestion problem, including for AI apps. The article provides runnable samples and describes local and hosted options; the feature and starter providers are previews, so maturity is unproven.",
+        "releaseContext": "The post announces DocumentExtractionClient and starter providers in preview. The stated publication date is 2026-11-24; the source gives no separate exact release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "one API for document extraction in .NET",
+          "they’re in preview",
+          "works with the same result type",
+          "single C# file you can run with dotnet run"
+        ],
+        "evidenceQuality": "High: official technical post with API details, provider examples, and code; preview status limits claims about maturity.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 4,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 5,
+          "confidence": 5
+        },
+        "category": "N1",
+        "rationale": "A preview .NET abstraction offers one extraction API and common result structure across local, model-based, and cloud providers. Interchangeability and detailed runnable samples give developers a concrete reason to explore it. The audience and use cases are relevant, though the capability is specialized and in preview.",
+        "releaseContext": "Preview announcement. The source gives a publication date of 2026-11-24, but does not establish an exact release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "“one API for document extraction in .NET”",
+          "“the flow is the same”",
+          "“Every sample is a single C# file you can run with dotnet run.”"
+        ],
+        "evidenceQuality": "Official source with concrete API description, provider examples, and runnable samples; claims assessed only as stated in the source.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "one API for document extraction in .NET",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "they’re in preview",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "works with the same result type",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "single C# file you can run with dotnet run",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "“one API for document extraction in .NET”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“the flow is the same”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“Every sample is a single C# file you can run with dotnet run.”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N1",
+    "weighted": 4.225,
+    "largeDisagreement": []
+  },
+  {
+    "id": "ai-cross-platform-decision-matrix",
+    "title": "AI is Changing the Cross-Platform Decision Matrix",
+    "url": "https://devblogs.microsoft.com/dotnet/ai-cross-platform-decision-matrix/",
+    "published": "2026-11-20",
+    "domain": "dotnet",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/ai-cross-platform-decision-matrix.md",
+    "sha256": "d0693d5cd86a6bdb3af6a2655245642601856cd4752bec3b3fe70af6328c547f",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 5,
+          "significance": 4,
+          "capability": 3,
+          "distinctiveness": 4,
+          "explorability": 5,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Timely, detailed evidence for .NET teams weighing shared UI against native platform UIs with AI coding agents. The measured tradeoffs are useful, but the findings come from one app and introduce no new product capability.",
+        "releaseContext": "Published 2026-11-20 (official RSS UTC). The article reports a November 18 benchmark rerun using .NET 11 GA runtime packs; it does not announce a release or establish an availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "agents made a second UI cheap to build, but owning it still took work.",
+          "616 coordinator minutes against 209 for implementation"
+        ],
+        "evidenceQuality": "Strongly documented single-app experiment with detailed methods and explicit limitations; not independently replicated.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 2,
+          "distinctiveness": 3,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Useful, detailed evidence for .NET teams weighing AI-assisted platform-specific UIs against .NET MAUI. The findings come from one app and do not announce a new product capability, so their broader significance is limited.",
+        "releaseContext": "Editorial analysis of a September rewrite experiment, with runtime measurements rerun November 18. The article was published November 20, 2026; it reports no new release or availability announcement.",
+        "releaseDate": null,
+        "evidence": [
+          "agents made a second UI cheap to build, but owning it still took work.",
+          "Not tested here."
+        ],
+        "evidenceQuality": "Detailed measurements and methodology are provided, with linked reports and explicit caveats. Results are from one app, devices, and implementation; the source notes some costs and validation occurred outside the measured snapshots.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "agents made a second UI cheap to build, but owning it still took work.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "616 coordinator minutes against 209 for implementation",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "agents made a second UI cheap to build, but owning it still took work.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "Not tested here.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N2",
+    "weighted": 3.675,
+    "largeDisagreement": []
+  },
+  {
+    "id": "nuget-staged-publishing",
+    "title": "Introducing staged publishing on NuGet.org",
+    "url": "https://devblogs.microsoft.com/dotnet/nuget-staged-publishing/",
+    "published": "2026-11-17",
+    "domain": "dotnet",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/nuget-staged-publishing.md",
+    "sha256": "6e40bbd9a39c133eaf514a3f408b40a92896fdec80af0595fed9ccb4068fbc6f",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 4,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "Introduces a clear release-control capability for NuGet publishers: packages can be validated while private, then explicitly promoted by an authorized maintainer. Staging-only credentials add a useful security boundary. Its limits matter: group promotion is not atomic, staging is not a private restore feed, and promotion remains a website action.",
+        "releaseContext": "The source announces staged publishing as available to all package publishers. It says .NET 11 RC2 supports basic staging uploads; CLI listing and group management are future roadmap examples, not committed syntax or dates. Promotion is done on NuGet.org. The stated publication date is 2026-11-17; no separate exact release or availability date is established.",
+        "releaseDate": null,
+        "evidence": [
+          "“available to all package publishers”",
+          "“not available to consumers at all”",
+          "“Group promotion is not an atomic release.”",
+          "“Promotion remains a NuGet.org website action”"
+        ],
+        "evidenceQuality": "Specific official-source description with operational details and explicit caveats; claims are assessed from the supplied source, not independently verified.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 4,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 5,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "Staged publishing adds a concrete human approval boundary between automated package preparation and public release. Private validation, staging groups, and staging-only credentials give .NET teams useful options for coordinated or security-sensitive releases. The source also clearly states limits: group promotion is not atomic, and CLI listing and group management are future roadmap items.",
+        "releaseContext": "The post announces staged publishing as available to all package publishers. It describes website-based review and promotion, plus basic staging uploads in the .NET 11 RC2 SDK. Publication date is distinct from feature availability; no exact release or availability date is established.",
+        "releaseDate": null,
+        "evidence": [
+          "stays private until an authorized maintainer promotes it",
+          "Group promotion is not an atomic release."
+        ],
+        "evidenceQuality": "Detailed official announcement with concrete workflow and explicit caveats; assessment is based on the supplied source, without independent verification.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "“available to all package publishers”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“not available to consumers at all”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“Group promotion is not an atomic release.”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“Promotion remains a NuGet.org website action”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "stays private until an authorized maintainer promotes it",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "Group promotion is not an atomic release.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N1",
+    "weighted": 4.050000000000001,
+    "largeDisagreement": []
+  },
+  {
+    "id": "announcing-dotnet-11",
+    "title": "Announcing .NET 11",
+    "url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
+    "published": "2026-11-10",
+    "domain": "dotnet",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/announcing-dotnet-11.md",
+    "sha256": "80aa2eb3e6f72e288053991facd792a9e66b0d0d6da9fa1ee4d4c43961d17289",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 5,
+          "relevance": 5,
+          "significance": 5,
+          "capability": 5,
+          "distinctiveness": 4,
+          "explorability": 5,
+          "confidence": 5
+        },
+        "category": "N1",
+        "rationale": "A major .NET release with concrete changes across C#, runtime, SDK, libraries, web, and AI tooling offers strong, broad relevance. The source provides examples and links for exploration; performance benefits are workload-dependent, and Runtime Async and some AI integrations remain preview or prerelease.",
+        "releaseContext": "The article announces the .NET 11 release and provides a download link. It gives a publication date of 2026-11-10, but does not separately establish an exact release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "union types ... with conversions from those types and exhaustiveness checking in switch expressions.",
+          "Native AOT CLI host ... by default.",
+          "Runtime Async remains a preview feature."
+        ],
+        "evidenceQuality": "Strong: the supplied official announcement gives specific feature descriptions, examples, and caveats; some performance claims are workload-dependent.",
+        "topicAppeal": 5,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 5,
+          "significance": 4,
+          "capability": 5,
+          "distinctiveness": 4,
+          "explorability": 5,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "A broad .NET release announcement with concrete, relevant additions across C#, SDK tooling, AI development, libraries, and EF Core. Examples and links make the changes actionable; preview and experimental features are identified. The article is a release recap, not evidence that every announced improvement will benefit every workload.",
+        "releaseContext": "Final .NET 11 release announced, with a download link. The official publication date is 2026-11-10; because the source says the release is announced “today,” release availability is treated as that same date.",
+        "releaseDate": "2026-11-10",
+        "evidence": [
+          "Today, we’re excited to announce the release of .NET 11!",
+          "compiler-checked patterns",
+          "Runtime Async remains a preview feature."
+        ],
+        "evidenceQuality": "Official announcement with specific feature descriptions, examples, and links to detailed documentation; performance impact is workload-dependent.",
+        "topicAppeal": 5,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "union types ... with conversions from those types and exhaustiveness checking in switch expressions.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": false
+        },
+        {
+          "quote": "Native AOT CLI host ... by default.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": false
+        },
+        {
+          "quote": "Runtime Async remains a preview feature.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "Today, we’re excited to announce the release of .NET 11!",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "compiler-checked patterns",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "Runtime Async remains a preview feature.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N1",
+    "weighted": 4.675000000000001,
+    "largeDisagreement": []
+  },
+  {
+    "id": "customize-visual-studio-with-our-latest-settings-updates",
+    "title": "Customize Visual Studio with our latest settings updates!",
+    "url": "https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/",
+    "published": "2026-12-02",
+    "domain": "visualstudio",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/customize-visual-studio-with-our-latest-settings-updates.md",
+    "sha256": "945b7d8d574b84b2c5e721c07453cdd964332228317dec2d802e24f4b7f551d6",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 2,
+          "relevance": 3,
+          "significance": 2,
+          "capability": 3,
+          "distinctiveness": 2,
+          "explorability": 2,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Useful IDE customization improvements for developers, but the post describes incremental updates to an existing settings experience rather than a major new capability.",
+        "releaseContext": "Fonts & Colors is described as available to everyone with the Visual Studio November update. Keyboard Shortcuts is available in the latest Insiders release. The post recaps the former and announces the latter; publication date is 2026-12-02.",
+        "releaseDate": null,
+        "evidence": [
+          "“available to everyone”",
+          "“try in the latest Insiders release”",
+          "“shipped on the 18.12 update”"
+        ],
+        "evidenceQuality": "Official source directly states availability, but provides no exact release date; “18.12” does not establish one.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 2,
+          "relevance": 3,
+          "significance": 2,
+          "capability": 3,
+          "distinctiveness": 2,
+          "explorability": 3,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Useful IDE customization improvements for Visual Studio users: Fonts & Colors adds searchable, category-based editing with settings.json synchronization, and Keyboard Shortcuts brings key-binding management into unified settings. The changes are relevant but incremental and primarily improve customization workflows rather than introducing a major developer capability.",
+        "releaseContext": "The post says Fonts & Colors became available to everyone with the November update; Keyboard Shortcuts is available in the latest Insiders release. These availability statements are distinct from the post's publication date of 2026-12-02. No exact release date for either feature is established.",
+        "releaseDate": null,
+        "evidence": [
+          "available to everyone",
+          "latest Visual Studio Insiders release",
+          "backed by settings.json"
+        ],
+        "evidenceQuality": "Official source directly describes the features and their availability contexts, but does not give exact release dates.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "“available to everyone”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“try in the latest Insiders release”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“shipped on the 18.12 update”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "available to everyone",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "latest Visual Studio Insiders release",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "backed by settings.json",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N2",
+    "weighted": 2.5,
+    "largeDisagreement": []
+  },
+  {
+    "id": "a-new-compatibility-model-for-visual-studio-extensions",
+    "title": "Build for What’s Next: A New Compatibility Model for Visual Studio Extensions",
+    "url": "https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/",
+    "published": "2026-11-30",
+    "domain": "visualstudio",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/a-new-compatibility-model-for-visual-studio-extensions.md",
+    "sha256": "e1e58497cb8463d45f181864828326049783f5cdcd8529d4cdc8d787e81cd8b2",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 3,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "A new, concrete compatibility capability for Visual Studio extension authors: publish payloads for different SDK versions under one Marketplace entry, with Visual Studio selecting the matching payload. It lets authors adopt newer APIs while continuing to support earlier installations, though its appeal is concentrated among extension developers.",
+        "releaseContext": "The post announces the model with Visual Studio 2026 version 18.12 and says new 18.x SDK versions are being released and extensions can be published to Marketplace. The official publication date is 2026-11-30; no separate exact release or availability date is established.",
+        "releaseDate": null,
+        "evidence": [
+          "build and publish multiple SDK-targeted payloads under one Marketplace entry",
+          "automatically selects the best available payload"
+        ],
+        "evidenceQuality": "Direct claims and examples from the supplied official announcement; no independent confirmation provided.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 3,
+          "significance": 4,
+          "capability": 5,
+          "distinctiveness": 4,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "A concrete compatibility capability for Visual Studio extension authors: they can target newer APIs while retaining payloads for earlier supported versions, with Marketplace and installer handling selection. Strong editorial value for extension developers, though narrower relevance to the broader .NET audience.",
+        "releaseContext": "The post announces the model with Visual Studio 2026 version 18.12 and says authors can publish matching payloads to Marketplace. It does not establish an exact release or availability date. The stated publication date is 2026-11-30, not a release date.",
+        "releaseDate": null,
+        "evidence": [
+          "build and publish multiple SDK-targeted payloads under one Marketplace entry",
+          "automatically selects the payload that fits each customer’s installation"
+        ],
+        "evidenceQuality": "Official source with specific workflow details and examples; availability timing is not precisely dated.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "build and publish multiple SDK-targeted payloads under one Marketplace entry",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "automatically selects the best available payload",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "build and publish multiple SDK-targeted payloads under one Marketplace entry",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "automatically selects the payload that fits each customer’s installation",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N1",
+    "weighted": 3.875,
+    "largeDisagreement": []
+  },
+  {
+    "id": "visual-studio-november-update-faster-workflows-better-reviews",
+    "title": "Visual Studio November Update – Faster Workflows, Better Reviews",
+    "url": "https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/",
+    "published": "2026-11-24",
+    "domain": "visualstudio",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/visual-studio-november-update-faster-workflows-better-reviews.md",
+    "sha256": "ab2572be74c76db2e8f2195e8c0047fee4a599a494bbedea9d1fac29281b506b",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Useful update for Visual Studio and Copilot users, with concrete workflow and editing changes. The post also recaps a Copilot engine upgrade described as a major upgrade, but offers limited evidence of broad impact; the measured performance gains are specific to one phase and test scenarios.",
+        "releaseContext": "Announced in the Visual Studio November update. Copilot Chat changes are tied to Visual Studio 2026 version 18.12; the post points readers to the Stable Channel download but does not establish an exact release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "about 20% for Chromium and 9% for Unreal Engine",
+          "same models, more tasks solved, new ways to work",
+          "organize related changes into focused review units"
+        ],
+        "evidenceQuality": "Good for identifying announced features and scoped performance measurements; does not establish broad impact or an exact availability date.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 5,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "Strong editorial potential: Change Groups offers a concrete new way to review large pull requests, alongside mid-task Copilot steering and visible step results. The post also recaps the Copilot engine upgrade announced separately; its performance figures are limited to specific Parse Solution test scenarios.",
+        "releaseContext": "Visual Studio November update. The Copilot engine is stated to start with Visual Studio 2026 version 18.12; the post does not establish an exact availability date for the update.",
+        "releaseDate": null,
+        "evidence": [
+          "“organize related changes into focused review units”",
+          "“Type a new instruction and press Enter”",
+          "“about 20% for Chromium and 9% for Unreal Engine”"
+        ],
+        "evidenceQuality": "Official first-party source with concrete capability descriptions and qualified performance measurements; no exact release date established.",
+        "topicAppeal": 5,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "about 20% for Chromium and 9% for Unreal Engine",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "same models, more tasks solved, new ways to work",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "organize related changes into focused review units",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "“organize related changes into focused review units”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“Type a new instruction and press Enter”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“about 20% for Chromium and 9% for Unreal Engine”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "NU",
+    "weighted": 3.8500000000000005,
+    "largeDisagreement": []
+  },
+  {
+    "id": "live-technical-training-wherever-you-are-a-vslive-benefit-for-visual-studio-subscribers",
+    "title": "Live technical training, wherever you are: A VSLive! benefit for Visual Studio subscribers ",
+    "url": "https://devblogs.microsoft.com/visualstudio/live-technical-training-wherever-you-are-a-vslive-benefit-for-visual-studio-subscribers/",
+    "published": "2026-11-19",
+    "domain": "visualstudio",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/live-technical-training-wherever-you-are-a-vslive-benefit-for-visual-studio-subscribers.md",
+    "sha256": "61939053af572b4b6333203e5ff9e9680da1887f1b8bb8053a261406dc0d51c9",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 1,
+          "relevance": 3,
+          "significance": 2,
+          "capability": 2,
+          "distinctiveness": 1,
+          "explorability": 3,
+          "confidence": 4
+        },
+        "category": "N3",
+        "rationale": "Promotes existing VSLive! training and a subscriber discount, with examples of upcoming courses. Relevant to .NET and AI-tool users, but establishes no new technology capability.",
+        "releaseContext": "Published 2026-11-19. Recaps the VSLive! training offering and subscriber benefit; lists upcoming sessions dated December 2026 through March 2027. These are event dates, not a product release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "“live virtual technical training throughout the year”",
+          "“up to $900 off standard event pricing”",
+          "“Savings vary by event”"
+        ],
+        "evidenceQuality": "Official-source claims with specific event dates and a qualified discount; promotional framing, no evidence of a technology launch.",
+        "topicAppeal": 2,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 1,
+          "relevance": 3,
+          "significance": 2,
+          "capability": 2,
+          "distinctiveness": 1,
+          "explorability": 2,
+          "confidence": 4
+        },
+        "category": "N3",
+        "rationale": "Promotional overview of upcoming training and an existing subscriber discount. Relevant to .NET and AI-tool users, but it announces no new technology capability and provides little technical detail.",
+        "releaseContext": "The post, published 2026-11-19, promotes future training sessions and a subscriber benefit; it does not announce a product or feature release. Session dates are not release dates.",
+        "releaseDate": null,
+        "evidence": [
+          "“live virtual technical training throughout the year”",
+          "“up to $900 off standard event pricing”",
+          "“Here are a few upcoming examples”"
+        ],
+        "evidenceQuality": "Official source; clear about training dates and discount, but promotional and not independent evidence of technical outcomes.",
+        "topicAppeal": 2,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "“live virtual technical training throughout the year”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“up to $900 off standard event pricing”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“Savings vary by event”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "“live virtual technical training throughout the year”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“up to $900 off standard event pricing”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“Here are a few upcoming examples”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N3",
+    "weighted": 2.0500000000000007,
+    "largeDisagreement": []
+  },
+  {
+    "id": "bring-your-own-model-is-now-generally-available-in-visual-studio",
+    "title": "Bring Your Own Model is now generally available in Visual Studio",
+    "url": "https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/",
+    "published": "2026-11-11",
+    "domain": "visualstudio",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/bring-your-own-model-is-now-generally-available-in-visual-studio.md",
+    "sha256": "22d15c7d3e3fcabcb8f946e9f159f84a172bb8f9912ac635f2ed103c263e4701",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 3,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Useful new GA capabilities for developers who want to use custom, local, or organization-hosted models in Visual Studio Agent Mode. The appeal is substantial for that use case, but the announcement is specific to Visual Studio 18.12 and does not establish broad impact across .NET development.",
+        "releaseContext": "The post announces general availability in Visual Studio 18.12 and describes changes since the August Preview: multiple configurations per provider, custom endpoints, API format controls, and improved proxy support. The official RSS publication date is 2026-11-11; the source does not establish an exact release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "multiple configurations for the same provider",
+          "dedicated custom-endpoint experience",
+          "improved proxy support",
+          "No GitHub sign-in is required"
+        ],
+        "evidenceQuality": "High: official announcement with concrete feature descriptions; impact beyond the stated use cases is not established.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "The announcement makes BYOM generally available and describes concrete improvements over the August Preview: named configurations for the same provider, custom and local endpoints, API-format selection, and proxy support. These enable useful AI-assisted development setups, including some enterprise and air-gapped environments; the source does not quantify adoption or impact.",
+        "releaseContext": "The post is dated 2026-11-11, but describes BYOM as now generally available in Visual Studio 18.12 without giving a separate exact availability date. It recaps improvements since the August Preview; do not treat the publication date as the release date.",
+        "releaseDate": null,
+        "evidence": [
+          "BYOM is now generally available in Visual Studio 18.12.",
+          "multiple configurations for the same provider",
+          "No GitHub sign-in is required."
+        ],
+        "evidenceQuality": "High: official announcement with specific feature descriptions; availability timing is only stated as “now,” not an exact date.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "multiple configurations for the same provider",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "dedicated custom-endpoint experience",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "improved proxy support",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "No GitHub sign-in is required",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "BYOM is now generally available in Visual Studio 18.12.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "multiple configurations for the same provider",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "No GitHub sign-in is required.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "NU",
+    "weighted": 3.6500000000000004,
+    "largeDisagreement": []
+  },
+  {
+    "id": "announcing-visual-studio-2026-ltsc-1811",
+    "title": "Announcing Visual Studio 2026 LTSC 18.11",
+    "url": "https://devblogs.microsoft.com/visualstudio/announcing-visual-studio-2026-ltsc-1811/",
+    "published": "2026-11-10",
+    "domain": "visualstudio",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/announcing-visual-studio-2026-ltsc-1811.md",
+    "sha256": "3c2f51edcf056b339569111bfe7132a2d6b34e10e907a633b0673636cd79b0ca",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 2,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 3,
+          "distinctiveness": 2,
+          "explorability": 2,
+          "confidence": 5
+        },
+        "category": "N2",
+        "rationale": "Useful for .NET teams planning deployments that need a fixed Visual Studio channel and longer support, including .NET 10 LTS toolsets. The announcement describes a support-channel change, not a new product or newly announced development capabilities.",
+        "releaseContext": "The source gives a publication date of 2026-11-10 and announces LTSC 18.11, but does not establish a separate release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "two years of support, through November 14, 2028",
+          "will include Long-Term Support (LTS) toolsets for .NET and C++ development",
+          "not a new product"
+        ],
+        "evidenceQuality": "High: official source with explicit support duration and toolset details; availability timing is unspecified.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 3,
+          "distinctiveness": 3,
+          "explorability": 3,
+          "confidence": 5
+        },
+        "category": "N2",
+        "rationale": "Useful for teams planning Visual Studio adoption: LTSC 18.11 offers two years of support and LTS toolsets. The announcement describes a new servicing channel, not new product capabilities; its feature set recaps Visual Studio 2026 releases.",
+        "releaseContext": "Announces Visual Studio 2026 LTSC 18.11 alongside Stable 18.12. The source gives a publication date of 2026-11-10, but does not establish an exact release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "two years of support, through November 14, 2028",
+          " .NET 10 LTS and MSVC 14.50 and 14.52",
+          "not a new product"
+        ],
+        "evidenceQuality": "High: claims are stated in the supplied official announcement; release availability is not established.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "two years of support, through November 14, 2028",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "will include Long-Term Support (LTS) toolsets for .NET and C++ development",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "not a new product",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "two years of support, through November 14, 2028",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": " .NET 10 LTS and MSVC 14.50 and 14.52",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "not a new product",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N2",
+    "weighted": 3.1,
+    "largeDisagreement": []
+  },
+  {
+    "id": "copilot-in-visual-studio-just-got-a-major-upgrade",
+    "title": "Copilot in Visual Studio Just Got a Major Upgrade",
+    "url": "https://devblogs.microsoft.com/visualstudio/copilot-in-visual-studio-just-got-a-major-upgrade/",
+    "published": "2026-11-10",
+    "domain": "visualstudio",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/copilot-in-visual-studio-just-got-a-major-upgrade.md",
+    "sha256": "a330e722e9f62456576de6f1843fd62e861c835e6ac204649aafb232e2ee8851",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 5,
+          "significance": 4,
+          "capability": 5,
+          "distinctiveness": 4,
+          "explorability": 5,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "A substantial Visual Studio Copilot update for .NET developers, combining reported benchmark gains with concrete new agent controls and workflows. The task results are compelling but come from the publisher’s own benchmark, so their generalizability is uncertain.",
+        "releaseContext": "The post announces the new Copilot Chat experience, on by default starting with Visual Studio 2026 version 18.12. The official RSS publication date is 2026-11-10; the source gives no exact release or availability date, so publication date should not be treated as release date.",
+        "releaseDate": null,
+        "evidence": [
+          "Starting with Visual Studio 2026 version 18.12",
+          "resolving up to 21 more tasks",
+          "Type a new instruction and press Enter"
+        ],
+        "evidenceQuality": "Specific claims and examples, including a task benchmark described by the publisher; independent validation is not provided.",
+        "topicAppeal": 5,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 5,
+          "significance": 4,
+          "capability": 5,
+          "distinctiveness": 4,
+          "explorability": 5,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "A substantial Copilot Chat update for Visual Studio developers, with concrete workflow changes such as mid-task steering, visible tool results, subagent activity, and folder context. The source reports a benchmark advantage, but provides no independent validation, and some previous features are still missing.",
+        "releaseContext": "The post was published 2026-11-10 and announces the new experience starting with Visual Studio 2026 version 18.12. It does not establish an exact availability date. The benchmark results recap testing; plan mode and chat exports are identified as not yet brought over.",
+        "releaseDate": null,
+        "evidence": [
+          "“Starting with Visual Studio 2026 version 18.12”",
+          "“resolving up to 21 more tasks”",
+          "“157 of its tasks”",
+          "“plan mode and chat exports”"
+        ],
+        "evidenceQuality": "Official source with specific feature descriptions and benchmark methodology; performance claims are vendor-reported and lack independent validation here.",
+        "topicAppeal": 5,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "Starting with Visual Studio 2026 version 18.12",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "resolving up to 21 more tasks",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "Type a new instruction and press Enter",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "“Starting with Visual Studio 2026 version 18.12”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“resolving up to 21 more tasks”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“157 of its tasks”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“plan mode and chat exports”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N1",
+    "weighted": 4.45,
+    "largeDisagreement": []
+  },
+  {
+    "id": "a2a-agent-for-net-reaches-release-candidate",
+    "title": "A2A Agent for .NET Reaches Release Candidate",
+    "url": "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate/",
+    "published": "2026-12-08",
+    "domain": "agent-framework",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/a2a-agent-for-net-reaches-release-candidate.md",
+    "sha256": "407c298991eaee781fccb8ad8fba9928d9043d10a913cfaf4ef19c850cf774eb",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 4,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 5,
+          "confidence": 5
+        },
+        "category": "N1",
+        "rationale": "A feature-complete .NET client for interoperating with remote A2A agents offers a substantial, practical capability for teams building multi-agent applications across frameworks and languages. The release-candidate milestone and examples make it actionable; the announcement also describes concrete additions and breaking validation changes. The hosting packages remain in preview.",
+        "releaseContext": "Announcement that the client-side A2A Agent package reached Release Candidate; the post says its API is feature-complete and expected to need little or no change before GA. Hosting packages remain in preview. Published 2026-12-08; no exact package release or GA date is established.",
+        "releaseDate": null,
+        "evidence": [
+          "has reached Release Candidate",
+          "The API is feature-complete",
+          "The A2A hosting packages ... remain in preview.",
+          "can now connect ... over gRPC"
+        ],
+        "evidenceQuality": "High: official announcement gives package scope, milestone, specific changes, and working examples; it distinguishes client RC from hosting previews.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 5,
+          "confidence": 5
+        },
+        "category": "N2",
+        "rationale": "Useful, well-demonstrated cross-framework agent integration for .NET developers, with strong practical examples. The main announcement is a release-candidate status update; gRPC support and other refinements are changes since preview, while much of the post recaps existing capabilities.",
+        "releaseContext": "Published 2026-12-08. Announces the client-side A2A Agent package has reached Release Candidate; hosting packages remain in preview. The source gives no exact release or availability date. gRPC support is identified as a change since preview.",
+        "releaseDate": null,
+        "evidence": [
+          "\"reached Release Candidate\"",
+          "\"over gRPC\"",
+          "\"only connects over https\"",
+          "\"remain in preview\""
+        ],
+        "evidenceQuality": "Official source with direct status statements, specific changes, and code examples; product claims are not independently verified.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "has reached Release Candidate",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "The API is feature-complete",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "The A2A hosting packages ... remain in preview.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": false
+        },
+        {
+          "quote": "can now connect ... over gRPC",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": false
+        }
+      ],
+      [
+        {
+          "quote": "\"reached Release Candidate\"",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "\"over gRPC\"",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "\"only connects over https\"",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "\"remain in preview\"",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "NU",
+    "weighted": 3.9000000000000004,
+    "largeDisagreement": []
+  },
+  {
+    "id": "engineering-durable-ai-agents-for-production-design-decisions-behind-ga",
+    "title": "Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework",
+    "url": "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/",
+    "published": "2026-12-01",
+    "domain": "agent-framework",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/engineering-durable-ai-agents-for-production-design-decisions-behind-ga.md",
+    "sha256": "b5e03a33ea25a0e755bf0c301d26a5e99389ee8b4ff5311a5d60ea369f0dfae2",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 5,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "The post gives .NET developers a detailed look at durable agent execution, including retry handling that remains safe after history pruning, and resuming agent sessions after worker restarts. These are concrete production concerns, though the article explains the GA architecture rather than announcing a newly dated release.",
+        "releaseContext": "Architecture recap for the Durable Task extension's GA, which the source says was recently released for .NET and Python. The article's publication date is 2026-12-01; it does not establish an exact GA release date.",
+        "releaseDate": null,
+        "evidence": [
+          "Evicting old conversation turns or expiring a 60-second delivery payload can never make a completed correlationId executable again."
+        ],
+        "evidenceQuality": "High specificity from an official engineering post; claims are source-reported.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 5,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "A technically detailed post-GA account of durable agent execution, including retry handling, bounded result retention, history ownership, and worker restart recovery. Strong relevance to .NET developers building stateful agents, though it mainly explains an already-released capability rather than announcing a new one.",
+        "releaseContext": "The source says the Durable Task extension for Microsoft Agent Framework recently reached GA for .NET and Python. This article is a design-decision deep dive accompanying that release, not the release announcement; it provides no exact release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "“General Availability (GA)”",
+          "“Evicting old conversation turns or expiring a 60-second delivery payload can never make a completed correlationId executable again.”",
+          "“full worker restart”"
+        ],
+        "evidenceQuality": "Detailed first-party technical claims and examples support the architectural capabilities; release timing is described only as recent, with no exact date.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "Evicting old conversation turns or expiring a 60-second delivery payload can never make a completed correlationId executable again.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "“General Availability (GA)”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“Evicting old conversation turns or expiring a 60-second delivery payload can never make a completed correlationId executable again.”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“full worker restart”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": false
+        }
+      ]
+    ],
+    "category": "NU",
+    "weighted": 3.8500000000000005,
+    "largeDisagreement": []
+  },
+  {
+    "id": "microsoft-agent-framework-repository-update",
+    "title": "Microsoft Agent Framework repository update",
+    "url": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/",
+    "published": "2026-11-25",
+    "domain": "agent-framework",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/microsoft-agent-framework-repository-update.md",
+    "sha256": "24bf1f73143a828e66e4e5c1a2dda7ca2522056bbbf8ec9877d7bfb98c3bf829",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 2,
+          "relevance": 2,
+          "significance": 3,
+          "capability": 1,
+          "distinctiveness": 2,
+          "explorability": 2,
+          "confidence": 5
+        },
+        "category": "N3",
+        "rationale": "A serious but narrowly scoped Python package security incident and remediation advisory, not a new .NET capability. The source says .NET packages and Semantic Kernel were unaffected. The repository reopening is an announced availability change; the package compromise and remediation guidance recap earlier events.",
+        "releaseContext": "Incident and repository-availability update. The post was published 2026-11-25; the repository was made public again 2026-11-30. The affected Python packages were uploaded 2026-11-17. These are distinct from a product release.",
+        "releaseDate": null,
+        "evidence": [
+          "The malicious code was in the published packages, not in the repository itself.",
+          "The repository is available again, while issues and PRs remain disabled."
+        ],
+        "evidenceQuality": "High: official Microsoft source with specific dates and actionable details; the cited evidence supports the incident and repository status.",
+        "topicAppeal": 2,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 2,
+          "relevance": 2,
+          "significance": 4,
+          "capability": 1,
+          "distinctiveness": 4,
+          "explorability": 3,
+          "confidence": 5
+        },
+        "category": "N2",
+        "rationale": "A significant, actionable security incident for users of the affected Python package, but its direct relevance to this .NET-focused audience is limited: the source says .NET packages are unaffected. The post adds no new developer capability.",
+        "releaseContext": "Security incident notice and remediation guidance, not a technology release. Published 2026-11-25; the repository became public again on 2026-11-30, with issues and PRs still disabled.",
+        "releaseDate": "2026-11-17",
+        "evidence": [
+          "uploaded to PyPI without authorization",
+          "The repository is available again, while issues and PRs remain disabled.",
+          ".NET packages and Semantic Kernel are not affected."
+        ],
+        "evidenceQuality": "High: official source gives specific affected package versions, dates, scope, and remediation guidance.",
+        "topicAppeal": 2,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "The malicious code was in the published packages, not in the repository itself.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "The repository is available again, while issues and PRs remain disabled.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "uploaded to PyPI without authorization",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "The repository is available again, while issues and PRs remain disabled.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": ".NET packages and Semantic Kernel are not affected.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "NU",
+    "weighted": 2.45,
+    "largeDisagreement": [
+      "distinctiveness"
+    ]
+  },
+  {
+    "id": "give-your-coding-agent-a-head-start-with-microsoft-agent-framework-skills-for-net-and-python",
+    "title": "Give your coding agent a head start with Microsoft Agent Framework skills for .NET and Python",
+    "url": "https://devblogs.microsoft.com/agent-framework/give-your-coding-agent-a-head-start-with-microsoft-agent-framework-skills-for-net-and-python/",
+    "published": "2026-11-04",
+    "domain": "agent-framework",
+    "history": "anchor",
+    "file": "sources/give-your-coding-agent-a-head-start-with-microsoft-agent-framework-skills-for-net-and-python.md",
+    "sha256": "0f2762b03b87c0a4ed0437a0ae4380c7a9a774a2a42edb25ace1d6a2c52340d4",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 3,
+          "distinctiveness": 3,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Useful, directly relevant guidance for developers using coding agents with Agent Framework, including .NET-specific patterns and install commands. The source establishes an announced addition, but provides limited evidence of impact or advantage over other guidance.",
+        "releaseContext": "The post announces installable .NET and Python builder skills, with installation instructions using the latest repository guidance on main or an alternative CLI. It describes development-time assistant guidance, not runtime application features. The supplied official RSS publication date is 2026-11-04; that does not establish an exact release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "installable Microsoft Agent Framework builder skills for .NET and Python",
+          "development-time skills for your coding assistant",
+          "Your application still needs its SDK packages and model credentials."
+        ],
+        "evidenceQuality": "Official source with concrete installation commands and scope details; no measured results or independent validation are provided.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 3,
+          "distinctiveness": 3,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Useful, language-specific guidance for developers using coding agents with Microsoft Agent Framework. The installable skills can guide implementation, but they do not replace the application’s SDK packages or credentials; the source does not establish measured outcomes or a major framework capability change.",
+        "releaseContext": "The post announces that installable .NET and Python builder skills have been added and provides installation instructions. The official RSS publication date is 2026-11-04; the source gives no exact separate release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "We have added installable Microsoft Agent Framework builder skills for .NET and Python.",
+          "Your application still needs its SDK packages and model credentials."
+        ],
+        "evidenceQuality": "High for what the official post announces and describes; no independent validation or outcome data is provided.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "installable Microsoft Agent Framework builder skills for .NET and Python",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "development-time skills for your coding assistant",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "Your application still needs its SDK packages and model credentials.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "We have added installable Microsoft Agent Framework builder skills for .NET and Python.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "Your application still needs its SDK packages and model credentials.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N2",
+    "weighted": 3.35,
+    "largeDisagreement": []
+  },
+  {
+    "id": "vector-stores-in-python-agent-framework-familiar-foundations-streamlined-for-agents",
+    "title": "Vector stores in Agent Framework for Python: familiar foundations, streamlined for agents",
+    "url": "https://devblogs.microsoft.com/agent-framework/vector-stores-in-python-agent-framework-familiar-foundations-streamlined-for-agents/",
+    "published": "2026-10-15",
+    "domain": "agent-framework",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/vector-stores-in-python-agent-framework-familiar-foundations-streamlined-for-agents.md",
+    "sha256": "5f6aa62389f727cd63220876cf7b6ae0b6d2998127562b45614b01643bf846b2",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 2,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "The Python-focused post describes useful agent integrations, especially searchable conversation history that can keep active context compact. Concrete examples and supported integrations aid exploration, but the article is not about .NET, and the APIs and packages are experimental or pre-release, limiting its relevance and significance for this audience.",
+        "releaseContext": "The source gives an official publication date of 2026-10-15. It does not establish a separate release or availability date; it says the APIs remain experimental and integration packages are alpha or beta. The integrations are presented as currently available, not as a dated release announcement.",
+        "releaseDate": null,
+        "evidence": [
+          "streamlined model registration and the batch APIs",
+          "persists the full conversation in a searchable vector collection",
+          "remain experimental"
+        ],
+        "evidenceQuality": "Official source with concrete examples and explicit maturity caveats; scope is Python.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 2,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Useful Python-focused announcement for agent developers: it builds on Semantic Kernel’s existing vector-store APIs, while highlighting context providers and searchable conversation history as additions. Relevance to .NET/C# readers is limited; the source points to separate .NET documentation rather than announcing a .NET change.",
+        "releaseContext": "Published as a Python-focused feature post. It describes streamlined APIs and agent context-provider capabilities, while noting that the APIs are experimental and integration packages alpha or beta. The cited publication date is not evidence of a separate release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "The most important additions are the context providers.",
+          "The vector-store APIs remain experimental, and the integration packages are alpha or beta."
+        ],
+        "evidenceQuality": "High: official source with concrete examples and explicit maturity caveats; claims are assessed from this source alone.",
+        "topicAppeal": 3,
+        "confidence": "medium"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "streamlined model registration and the batch APIs",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "persists the full conversation in a searchable vector collection",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "remain experimental",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "The most important additions are the context providers.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "The vector-store APIs remain experimental, and the integration packages are alpha or beta.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N2",
+    "weighted": 3.1,
+    "largeDisagreement": []
+  },
+  {
+    "id": "coding-harnesses-hosted-agents",
+    "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
+    "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+    "published": "2026-12-08",
+    "domain": "foundry",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/coding-harnesses-hosted-agents.md",
+    "sha256": "51960908b09276f5b8f4a4e334ec2706932d7843173b52eb1ca796bfd74f44e9",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 3,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "A practical, detailed pattern for running Pi and OpenCode in isolated Foundry hosted-agent sessions, using per-agent Entra identity and persistent home folders. Useful to cloud and AI-tool developers, though the examples are Python-based and the post demonstrates an existing service rather than announcing a new capability. Performance results are limited to six calls per harness.",
+        "releaseContext": "Published 2026-12-08. The post demonstrates and recaps tests of coding harnesses on Foundry hosted agents; it does not establish a product release or availability date. The reported tests ran December 3 and 6, 2026.",
+        "releaseDate": null,
+        "evidence": [
+          "no gateway and no rewrite",
+          "Each session gets its own sandbox",
+          "One first call 35 seconds after create returned a 500"
+        ],
+        "evidenceQuality": "Official-source walkthrough with concrete configuration and test details; performance evidence is anecdotal and limited.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 5,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Practical, detailed guidance for running Pi and OpenCode on Foundry hosted agents, with identity, isolation, configuration, and performance details. Useful to cloud and AI-tooling developers, but the post demonstrates existing hosted-agent capabilities rather than announcing a new one.",
+        "releaseContext": "Technical walkthrough and benchmark recap; it says hosted agents answer this use case “today” but does not establish a product launch or dated availability. The publication date is distinct from release timing.",
+        "releaseDate": null,
+        "evidence": [
+          "no gateway and no rewrite",
+          "Each session gets its own sandbox",
+          "one first call 35 seconds after create returned a 500"
+        ],
+        "evidenceQuality": "First-party technical account with concrete configurations and self-reported tests; performance results are limited to six calls per harness.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "no gateway and no rewrite",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "Each session gets its own sandbox",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": false
+        },
+        {
+          "quote": "One first call 35 seconds after create returned a 500",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "no gateway and no rewrite",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "Each session gets its own sandbox",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": false
+        },
+        {
+          "quote": "one first call 35 seconds after create returned a 500",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": false
+        }
+      ]
+    ],
+    "category": "N2",
+    "weighted": 3.45,
+    "largeDisagreement": []
+  },
+  {
+    "id": "hosted-agents-on-your-own-aks-public-preview",
+    "title": "Hosted agents on your own AKS cluster, in public preview",
+    "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+    "published": "2026-12-07",
+    "domain": "foundry",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/hosted-agents-on-your-own-aks-public-preview.md",
+    "sha256": "1306b181feb58d01736ebcda353b7ef9cf334fedffae11db15601c7212def3bd",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "A new public-preview hosting option gives teams that require control of their infrastructure a way to use Foundry-managed agent orchestration on their own AKS cluster. It is a meaningful, distinct capability for cloud AI developers, though limited by preview constraints and added cluster responsibilities.",
+        "releaseContext": "The article announces the BYO-AKS option in public preview. The stated 2026-12-07 date is the publication date; the source does not establish a separate exact release date.",
+        "releaseDate": null,
+        "evidence": [
+          "compute runs on a cluster you operate",
+          "Each session runs as its own pod in a lightweight VM",
+          "memory snapshots aren’t supported"
+        ],
+        "evidenceQuality": "High: official Microsoft blog disclosure with concrete deployment details and preview limitations.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "A newly announced hosting option lets teams run Foundry-managed hosted-agent compute on their own AKS cluster, addressing a stated infrastructure-control need. The defined use case and concrete operational tradeoffs make it relevant, though its preview limits and narrower audience temper significance.",
+        "releaseContext": "The source announces public preview availability. It gives an official publication date of 2026-12-07, but does not establish an exact release or availability date; Foundry billing is said to begin sometime during preview.",
+        "releaseDate": null,
+        "evidence": [
+          "deployed to your own AKS cluster, in public preview",
+          "same APIs, azd flow and endpoint",
+          "memory snapshots aren’t supported"
+        ],
+        "evidenceQuality": "Strong detail on deployment, prerequisites, responsibilities, and preview limitations; claims are from the official announcement and are not independently corroborated.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "compute runs on a cluster you operate",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "Each session runs as its own pod in a lightweight VM",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "memory snapshots aren’t supported",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "deployed to your own AKS cluster, in public preview",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "same APIs, azd flow and endpoint",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "memory snapshots aren’t supported",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N1",
+    "weighted": 3.8000000000000003,
+    "largeDisagreement": []
+  },
+  {
+    "id": "announcing-azure-ai-speech-llm-11-2026",
+    "title": "Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales",
+    "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+    "published": "2026-12-07",
+    "domain": "foundry",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/announcing-azure-ai-speech-llm-11-2026.md",
+    "sha256": "58f1f920152caa60a57b49d32cf4d3a5e70eaf84181c7fc62e42973e238f51bb",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 4,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "The expansion from 50 to 103 languages and 166 locales, alongside reported speed and mixed-language handling improvements, gives .NET and cloud developers a concrete reason to assess this service update. Existing integrations update automatically, so the change requires no code changes.",
+        "releaseContext": "The post announces the 11-2026 model release and says it is available through enhanced mode on the fast transcription API, with service-managed automatic rollout. The publication date is 2026-12-07; the source does not establish an exact release or rollout date.",
+        "releaseDate": null,
+        "evidence": [
+          "from 50 languages in 09-2026 to 103 languages across 166 locales",
+          "A 10-minute recording takes about 4 seconds",
+          "no code changes"
+        ],
+        "evidenceQuality": "Official source supports the announced capabilities and availability; performance figures are source-reported, and no exact rollout date is stated.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 4,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "A substantial language-coverage expansion and mixed-language transcription in one workflow give .NET and cloud developers a concrete reason to care. The post also reports faster processing and automatic rollout without code changes; the speed claim is source-reported, not independently verified here.",
+        "releaseContext": "The post announces LLM Speech 11-2026, available through enhanced mode on the fast transcription API in all regions where LLM Speech is offered. Service-managed updates roll out automatically; existing integrations require no code changes. The post’s publication date is 2026-12-07, but it does not establish an exact release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "103 languages across 166 locales",
+          "156x RTF",
+          "no code changes",
+          "available through the fast transcription API"
+        ],
+        "evidenceQuality": "Official announcement with specific capability and performance figures; the performance measurement is attributed to an external leaderboard, but is not independently assessed here.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "from 50 languages in 09-2026 to 103 languages across 166 locales",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "A 10-minute recording takes about 4 seconds",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "no code changes",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "103 languages across 166 locales",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "156x RTF",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "no code changes",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "available through the fast transcription API",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N1",
+    "weighted": 4,
+    "largeDisagreement": []
+  },
+  {
+    "id": "managed-compute-ga",
+    "title": "Serve open models in production with Foundry Managed Compute",
+    "url": "https://devblogs.microsoft.com/foundry/managed-compute-ga/",
+    "published": "2026-11-20",
+    "domain": "foundry",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/managed-compute-ga.md",
+    "sha256": "0e1445ce322df1c958c59674d8352e6f21476da7f37159d759a0956358d736b7",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 4,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 5,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "A useful production-serving option for cloud developers building with open models, with concrete deployment, scaling, and monitoring details. The GA announcement and expanded catalog are relevant, but the post partly recaps preview-era improvements and focuses on AI infrastructure rather than .NET or C# development specifically.",
+        "releaseContext": "The post announces general availability and recaps changes since the June 2026 preview. Its official publication date is 2026-11-20; the source gives no separate exact date when general availability began.",
+        "releaseDate": null,
+        "evidence": [
+          "general availability of Managed Compute",
+          "150+ open models available",
+          "about five times as many tokens",
+          "matched the performance of Signal65’s tuned self-hosted serving environment"
+        ],
+        "evidenceQuality": "Official vendor announcement with implementation details. Performance comparisons are attributed to a Signal65 study; claims are not independently verified here.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 4,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 5,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "The general-availability announcement makes managed deployment of open models on dedicated GPUs newly available, with concrete production features, deployment guidance, and scaling examples. The post also recaps improvements since preview and announces separate custom-serving previews. Strong cloud-AI relevance, though examples are Python-focused rather than .NET-specific.",
+        "releaseContext": "General availability is announced; the article says public preview began in June 2026. Its publication date is 2026-11-20, but no exact separate GA availability date is established. Custom model serving is separately announced in preview.",
+        "releaseDate": null,
+        "evidence": [
+          "general availability of Managed Compute",
+          "150+ open models available",
+          "matched the performance of Signal65’s tuned self-hosted serving environment"
+        ],
+        "evidenceQuality": "Strong for what the official announcement says; performance and customer results are publisher-reported, with a study and report linked.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "general availability of Managed Compute",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "150+ open models available",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "about five times as many tokens",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "matched the performance of Signal65’s tuned self-hosted serving environment",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "general availability of Managed Compute",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "150+ open models available",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "matched the performance of Signal65’s tuned self-hosted serving environment",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "NU",
+    "weighted": 4.000000000000001,
+    "largeDisagreement": []
+  },
+  {
+    "id": "elm",
+    "title": "Enterprise Live Migrations is now generally available",
+    "url": "https://devblogs.microsoft.com/devops/elm/",
+    "published": "2026-12-01",
+    "domain": "devops",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/elm.md",
+    "sha256": "974f258e4970a7a1284a32f6d79365476141877a62dc132d9ff66da9a49ee0e8",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 3,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 3,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Useful for enterprises moving Azure Repos to GitHub Enterprise Cloud with data residency: migration can sync while development continues, with customer-initiated cutover. GA is announced alongside specific changes since preview, including Git LFS support; the post also recaps existing workflow and migration scope. Relevance is strongest for teams using the supported data-residency offering, not standard GitHub Enterprise Cloud.",
+        "releaseContext": "The post announces general availability and describes changes since public preview. The source gives a publication date of 2026-12-01, but no exact date when general availability began.",
+        "releaseDate": null,
+        "evidence": [
+          "general availability of Azure DevOps Enterprise Live Migrations (ELM).",
+          "remove scheduled cutovers",
+          "Git LFS",
+          "does not currently support standard GitHub Enterprise Cloud."
+        ],
+        "evidenceQuality": "High: official source with concrete capabilities and an explicit support limitation; no exact GA date established.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 3,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 3,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Useful news for teams moving Azure Repos to GitHub Enterprise Cloud with data residency: migrations can synchronize while development continues, and ELM supports Git LFS. Its relevance is strongest for enterprise migration work, and the post explicitly excludes standard GitHub Enterprise Cloud and several Azure DevOps assets. The post announces general availability, while the cutover changes and LFS support are presented as refinements since public preview rather than all being new announcements.",
+        "releaseContext": "The official post's publication date is 2026-12-01. It announces general availability but does not establish a separate exact availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "general availability of Azure DevOps Enterprise Live Migrations (ELM).",
+          "ELM now supports repositories that use Git Large File Storage (LFS)."
+        ],
+        "evidenceQuality": "Official first-party source with concrete capabilities and stated limitations; no separate GA date provided.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "general availability of Azure DevOps Enterprise Live Migrations (ELM).",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "remove scheduled cutovers",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "Git LFS",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "does not currently support standard GitHub Enterprise Cloud.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "general availability of Azure DevOps Enterprise Live Migrations (ELM).",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "ELM now supports repositories that use Git Large File Storage (LFS).",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N2",
+    "weighted": 3.2,
+    "largeDisagreement": []
+  },
+  {
+    "id": "new-guidance-to-optimize-git-performance-in-azure-repos",
+    "title": "New guidance to optimize Git performance in Azure Repos",
+    "url": "https://devblogs.microsoft.com/devops/new-guidance-to-optimize-git-performance-in-azure-repos/",
+    "published": "2026-11-23",
+    "domain": "devops",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/new-guidance-to-optimize-git-performance-in-azure-repos.md",
+    "sha256": "52f7bfafd73c2a2c996de8989a817ec99b4ce88456373f54f8cdbc19697d8044",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 2,
+          "relevance": 3,
+          "significance": 2,
+          "capability": 2,
+          "distinctiveness": 2,
+          "explorability": 3,
+          "confidence": 4
+        },
+        "category": "N3",
+        "rationale": "Practical Git performance guidance relevant to developers maintaining Azure Repos, but it announces documentation rather than a new product capability. The examples and promised coverage offer some exploration value, with no quantified impact or detailed outcomes in the source.",
+        "releaseContext": "The post announces newly published Azure Repos guidance. The supplied date, 2026-11-23, is the publication date; no separate release or availability date is established.",
+        "releaseDate": null,
+        "evidence": [
+          "published new guidance for Azure Repos",
+          "checking repository health",
+          "reducing the data transferred during clones and fetches"
+        ],
+        "evidenceQuality": "Official announcement with concrete problem examples and a summary of the linked guide; no measured results or detailed implementation steps are provided.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 2,
+          "relevance": 3,
+          "significance": 2,
+          "capability": 2,
+          "distinctiveness": 2,
+          "explorability": 3,
+          "confidence": 4
+        },
+        "category": "N3",
+        "rationale": "Useful Azure Repos advice on repository growth and clone/fetch performance, but the source announces guidance rather than a new product capability.",
+        "releaseContext": "The post says new guidance was published. The provided date is the post's publication date, not a separately established release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "we’ve published new guidance for Azure Repos",
+          "checking repository health",
+          "reducing the data transferred during clones and fetches"
+        ],
+        "evidenceQuality": "High for the announcement and guide's stated scope; no separate release or availability date is established.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "published new guidance for Azure Repos",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "checking repository health",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "reducing the data transferred during clones and fetches",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "we’ve published new guidance for Azure Repos",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "checking repository health",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "reducing the data transferred during clones and fetches",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N3",
+    "weighted": 2.4000000000000004,
+    "largeDisagreement": []
+  },
+  {
+    "id": "copilot-code-reviews-for-azure-repos-is-generally-available",
+    "title": "Copilot Code Reviews for Azure Repos is generally available",
+    "url": "https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available/",
+    "published": "2026-11-20",
+    "domain": "devops",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/copilot-code-reviews-for-azure-repos-is-generally-available.md",
+    "sha256": "130c26d8440ea28da09f4668bed30049f5b8e3ee8f154792be63c9b32bda6ad8",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Useful for teams using Azure Repos: Copilot reviews can flag potential issues, suggest changes, follow custom instructions, and run automatically. General availability is meaningful, but the post largely explains setup and administration, and the feature was already in preview.",
+        "releaseContext": "The post announces general availability, after private preview in June and public preview in August. Its publication date is 2026-11-20; it says the feature is generally available “today” and “now,” so the source ties availability to that date.",
+        "releaseDate": "2026-11-20",
+        "evidence": [
+          "“Today, we’re announcing the general availability”",
+          "“identify potential issues, and suggest code changes”",
+          "“Copilot does not approve pull requests or block merges.”"
+        ],
+        "evidenceQuality": "Official announcement with concrete workflow and billing details; evidence supports the stated availability and capabilities, but gives no comparative performance data.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 4,
+          "confidence": 5
+        },
+        "category": "N2",
+        "rationale": "Useful availability for Azure Repos teams: Copilot can review pull requests, offer suggested changes, and support team-specific configuration. The announcement describes general availability after private and public previews, so the news is more about broader availability than a wholly new capability. Usage-based billing and the fact that Copilot does not approve or block merges are important practical context.",
+        "releaseContext": "General availability announced on the publication date; private preview was in June and public preview in August. This is not presented as the initial launch.",
+        "releaseDate": "2026-11-20",
+        "evidence": [
+          "general availability of Copilot Code Review for Azure Repos",
+          "identify potential issues, and suggest code changes",
+          "Copilot does not approve pull requests or block merges"
+        ],
+        "evidenceQuality": "Direct claims from the supplied official announcement; the source gives an exact publication date and says general availability is announced “today.”",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "“Today, we’re announcing the general availability”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“identify potential issues, and suggest code changes”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“Copilot does not approve pull requests or block merges.”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "general availability of Copilot Code Review for Azure Repos",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "identify potential issues, and suggest code changes",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "Copilot does not approve pull requests or block merges",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N2",
+    "weighted": 3.5250000000000004,
+    "largeDisagreement": []
+  },
+  {
+    "id": "new-create-and-apply-wizards-in-ssms-preview",
+    "title": "New Create and Apply wizards in SSMS (Preview)",
+    "url": "https://devblogs.microsoft.com/azure-sql/new-create-and-apply-wizards-in-ssms-preview/",
+    "published": "2026-11-18",
+    "domain": "azure-sql",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/new-create-and-apply-wizards-in-ssms-preview.md",
+    "sha256": "8920171001d0f26b1f7c8a69ad1b409473904fc42630bd2eb9f8002f14223cce",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 3,
+          "significance": 2,
+          "capability": 3,
+          "distinctiveness": 2,
+          "explorability": 4,
+          "confidence": 5
+        },
+        "category": "N2",
+        "rationale": "Useful workflow improvements for developers managing SQL Server and Azure SQL packages, with detailed steps and safeguards. The disclosure describes a preview of guided workflows, not a major new database capability.",
+        "releaseContext": "The Create and Apply wizards and the create-database command are identified as previews. The publication date is 2026-11-18; the source establishes no separate release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "new preview wizards",
+          "The target must have no user-defined objects",
+          "isn’t available for Azure SQL Database"
+        ],
+        "evidenceQuality": "Official, detailed source with specific workflow behavior and limitations; no exact preview availability date is given.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 2,
+          "relevance": 3,
+          "significance": 2,
+          "capability": 3,
+          "distinctiveness": 2,
+          "explorability": 3,
+          "confidence": 5
+        },
+        "category": "N2",
+        "rationale": "Useful workflow improvements for developers using SSMS to create or apply database packages, with meaningful guidance around schema deployment and data import. The source describes preview wizards that streamline existing tasks, not a major new database capability.",
+        "releaseContext": "The article announces the wizards as a preview. The official RSS publication date is 2026-11-18; no exact release or availability date is established.",
+        "releaseDate": null,
+        "evidence": [
+          "The new wizards consolidate the previous collection of commands into outcome-oriented tasks.",
+          "The wizard disables Bacpac when user objects are present."
+        ],
+        "evidenceQuality": "Official source with concrete workflow details and limitations; no exact preview availability date stated.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "new preview wizards",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "The target must have no user-defined objects",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": false
+        },
+        {
+          "quote": "isn’t available for Azure SQL Database",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "The new wizards consolidate the previous collection of commands into outcome-oriented tasks.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "The wizard disables Bacpac when user objects are present.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N2",
+    "weighted": 2.75,
+    "largeDisagreement": []
+  },
+  {
+    "id": "build-locally-with-azure-sql-database-container-now-in-public-preview",
+    "title": "Build locally with Azure SQL Database container, now in public preview",
+    "url": "https://devblogs.microsoft.com/azure-sql/build-locally-with-azure-sql-database-container-now-in-public-preview/",
+    "published": "2026-11-17",
+    "domain": "azure-sql",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/build-locally-with-azure-sql-database-container-now-in-public-preview.md",
+    "sha256": "eb963631f39a57e3bdfe00b24a8fa8612b93ef832b7db871efa95dd3d988843d",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 4,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 5,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "A new local development and CI option brings the Azure SQL Database engine to developers without requiring a cloud database or Azure subscription. Native x64/ARM64 support, offline use, and practical testing workflows offer clear value, including for .NET developers using EF Core. Its preview status and explicit limitations as a development/test tool temper the significance.",
+        "releaseContext": "The source announces the public preview as happening “today” at Microsoft Ignite. The official RSS publication date is 2026-11-17, but the source does not establish a separate exact availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "public preview",
+          "No Azure subscription is required for local development.",
+          "Run natively on x64 or ARM64"
+        ],
+        "evidenceQuality": "High: specific capabilities and use cases are stated directly, alongside preview and production limitations.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 4,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 5,
+          "confidence": 5
+        },
+        "category": "N1",
+        "rationale": "A new local development and testing option brings the Azure SQL Database engine into developer workflows, with concrete setup guidance and relevance to .NET via EF Core. Its value is tempered by the explicit limits: it is for development and testing, not production or a complete managed-service replica.",
+        "releaseContext": "The article announces a public preview at Microsoft Ignite. The source lists its official publication date as 2026-11-17, but does not establish an exact release or availability date; publication date is not treated as release date.",
+        "releaseDate": null,
+        "evidence": [
+          "public preview of Azure SQL Database container",
+          "No Azure subscription is required for local development",
+          "not production or a complete replica of the managed service"
+        ],
+        "evidenceQuality": "High: official announcement with concrete setup details and explicit limitations; exact availability date is unstated.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "public preview",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "No Azure subscription is required for local development.",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "Run natively on x64 or ARM64",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "public preview of Azure SQL Database container",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "No Azure subscription is required for local development",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "not production or a complete replica of the managed service",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N1",
+    "weighted": 4.075000000000001,
+    "largeDisagreement": []
+  },
+  {
+    "id": "fuzzy-string-matching-is-now-generally-available-across-microsoft-sql",
+    "title": "Fuzzy string matching is now generally available across Microsoft SQL",
+    "url": "https://devblogs.microsoft.com/azure-sql/fuzzy-string-matching-is-now-generally-available-across-microsoft-sql/",
+    "published": "2026-11-17",
+    "domain": "azure-sql",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/fuzzy-string-matching-is-now-generally-available-across-microsoft-sql.md",
+    "sha256": "269265eaf2bcf52fd5e9b9dc85541a09d876d740ddd8bb979a5224b931a952cd",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 4,
+          "significance": 4,
+          "capability": 4,
+          "distinctiveness": 4,
+          "explorability": 5,
+          "confidence": 4
+        },
+        "category": "N1",
+        "rationale": "A newly generally available native SQL capability offers four concrete ways to measure character-level similarity, with practical examples for typo-tolerant lookup, duplicate screening, and OCR reconciliation. Its usefulness is strong for data-heavy .NET and cloud applications, though matching scores are evidence rather than identity decisions, and the feature does not provide semantic matching.",
+        "releaseContext": "The source announces general availability across all SKUs of Azure SQL Database, Azure SQL Managed Instance, and SQL database in Microsoft Fabric; SQL Server 2025 support starts with CU11 and continues in later cumulative updates. The stated publication date is 2026-11-17; the source does not establish a separate exact availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "Four native T-SQL functions",
+          "generally available in Microsoft SQL",
+          "no external libraries, models, or custom code",
+          "not an 83% probability"
+        ],
+        "evidenceQuality": "high: official source with detailed function behavior, examples, and availability scope; no separate exact release date is established.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 4,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 5,
+          "confidence": 5
+        },
+        "category": "N1",
+        "rationale": "A newly announced GA capability adds four native T-SQL string-similarity functions, with practical applications and detailed examples for .NET and cloud data developers. The article also recaps existing matching approaches; those comparisons are context, not announced changes.",
+        "releaseContext": "The article says the functions are generally available “today” and lists supported SQL products and versions. The official publication date is 2026-11-17; it dates that GA statement, rather than representing a separate release date.",
+        "releaseDate": "2026-11-17",
+        "evidence": [
+          "generally available in Microsoft SQL",
+          "no external libraries, models, or custom code",
+          "starting with Cumulative Update 11 (CU11)"
+        ],
+        "evidenceQuality": "high",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "Four native T-SQL functions",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "generally available in Microsoft SQL",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "no external libraries, models, or custom code",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "not an 83% probability",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "generally available in Microsoft SQL",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "no external libraries, models, or custom code",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "starting with Cumulative Update 11 (CU11)",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N1",
+    "weighted": 3.9750000000000005,
+    "largeDisagreement": []
+  },
+  {
+    "id": "azure-sdk-release-november-2026",
+    "title": "Azure SDK Release (November 2026)",
+    "url": "https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-november-2026/",
+    "published": "2026-12-01",
+    "domain": "azure-sdk",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/azure-sdk-release-november-2026.md",
+    "sha256": "3ce09f883472865f80928a8a226919c1e1e1fa8e76246a7e1282b2940ae05809",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 3,
+          "significance": 3,
+          "capability": 3,
+          "distinctiveness": 3,
+          "explorability": 3,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Useful roundup with a concrete .NET-relevant update: AKS identity binding support in WorkloadIdentityCredential reaches general availability, alongside a certificate-reload fix. The feature is opt-in and not available through DefaultAzureCredential; much of the remaining detail concerns other languages or package listings, limiting standalone appeal to this audience.",
+        "releaseContext": "The post was published on 2026-12-01 and summarizes November 2026 Azure SDK releases. It also recaps initial JavaScript provisioning releases omitted from October’s post. The source does not establish an exact release or availability date for the reported updates.",
+        "releaseDate": null,
+        "evidence": [
+          "“now generally available”",
+          "“remains opt-in”",
+          "“isn’t supported by DefaultAzureCredential”"
+        ],
+        "evidenceQuality": "High: specific claims and constraints are stated directly in the supplied official-source text; exact release timing is not provided.",
+        "topicAppeal": 3,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 3,
+          "distinctiveness": 3,
+          "explorability": 4,
+          "confidence": 5
+        },
+        "category": "N2",
+        "rationale": "Useful Azure SDK updates for .NET cloud developers, especially AKS workload identity binding reaching GA, but the roundup offers limited evidence of exceptional impact or broad applicability. AI Projects adds capabilities relevant to AI-assisted application development, though those updates are for Python.",
+        "releaseContext": "Monthly November 2026 SDK roundup, published December 1, 2026. It reports package releases and identifies workload identity binding as newly generally available; it also recaps JavaScript provisioning releases omitted from October’s post. Publication date does not establish a specific release or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "“now generally available”",
+          "“isn’t supported by DefaultAzureCredential”",
+          "“adds optional soundscapes for Voice Agents”"
+        ],
+        "evidenceQuality": "High: specific changes and constraints are stated in the supplied official-source text; impact beyond those claims is not established.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "“now generally available”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“remains opt-in”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“isn’t supported by DefaultAzureCredential”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "“now generally available”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“isn’t supported by DefaultAzureCredential”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "“adds optional soundscapes for Voice Agents”",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N2",
+    "weighted": 3.2249999999999996,
+    "largeDisagreement": []
+  },
+  {
+    "id": "connect-azure-functions-to-more-services-with-managed-connectors",
+    "title": "Connect Azure Functions to more services with managed connectors",
+    "url": "https://devblogs.microsoft.com/azure-sdk/connect-azure-functions-to-more-services-with-managed-connectors/",
+    "published": "2026-10-05",
+    "domain": "azure-sdk",
+    "history": "unseen-in-Compose-archive-by-exact-URL",
+    "file": "sources/connect-azure-functions-to-more-services-with-managed-connectors.md",
+    "sha256": "e5a87f5cce1bddda027db81f710bace4717cae412386e9ac7790723ffe886cb1",
+    "valid": [
+      true,
+      true
+    ],
+    "reviews": [
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Useful .NET-specific guidance for connecting Azure Functions to many external services, with concrete trigger/client examples and a working RFP workflow. The article establishes a public-preview capability but does not give a release date or clearly establish a newly announced change, limiting the case for N1.",
+        "releaseContext": "The article says the integration is currently in public preview. Its official RSS publication date is 2026-10-05; that is not an established preview or availability date.",
+        "releaseDate": null,
+        "evidence": [
+          "currently in public preview",
+          "about 1,700 connectors",
+          "without writing the webhook registration code or managing the OAuth tokens"
+        ],
+        "evidenceQuality": "Official source with concrete .NET examples and sample details; no dated release information or comparison establishing what changed.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      },
+      {
+        "scores": {
+          "novelty": 3,
+          "relevance": 4,
+          "significance": 3,
+          "capability": 4,
+          "distinctiveness": 3,
+          "explorability": 4,
+          "confidence": 4
+        },
+        "category": "N2",
+        "rationale": "Useful .NET integration capability with a concrete sample and reduced connection plumbing. The source establishes public-preview availability, but not when it began; it reads primarily as a technical walkthrough rather than a dated launch announcement.",
+        "releaseContext": "The article’s publication date is 2026-10-05. It describes the integration as in public preview; no preview start or general availability date is established.",
+        "releaseDate": null,
+        "evidence": [
+          "currently in public preview",
+          "about 1,700 connectors",
+          "without writing the webhook registration code or managing the OAuth tokens"
+        ],
+        "evidenceQuality": "Specific preview status, connector scale, and implementation benefit are stated; no dated release claim is provided.",
+        "topicAppeal": 4,
+        "confidence": "high"
+      }
+    ],
+    "quotes": [
+      [
+        {
+          "quote": "currently in public preview",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "about 1,700 connectors",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "without writing the webhook registration code or managing the OAuth tokens",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ],
+      [
+        {
+          "quote": "currently in public preview",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "about 1,700 connectors",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        },
+        {
+          "quote": "without writing the webhook registration code or managing the OAuth tokens",
+          "exactAfterRemovingOuterDelimitersAndFoldingWhitespace": true
+        }
+      ]
+    ],
+    "category": "N2",
+    "weighted": 3.5000000000000004,
+    "largeDisagreement": []
+  }
+]

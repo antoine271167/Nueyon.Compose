@@ -1,0 +1,34 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "bestFact": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The Article retains the central bounded-bridge point: the container brings the Azure SQL Database engine into local development to help identify compatibility issues earlier, without establishing a reported outcome."
+    },
+    "developerTask": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "The research records setup and testing guidance, but synthesis says detailed test and CI recommendations are not needed for this story. The Article consequently omits setup commands and task instructions."
+    },
+    "novelty": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "The source announces a public preview, and research records that fact; the synthesized story focuses on the local-to-Azure bridge instead. The Article does not claim a different release status."
+    },
+    "nextStep": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "The source includes calls to try an application, use templates, and visit links. These are outside the selected story, while the Article preserves the relevant direction to validate in Azure."
+    },
+    "limitations": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The Article retains that the container is for development and testing, not production or a complete replica, and that applications should still be validated in Azure."
+    },
+    "relevance": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The Article addresses application developers and preserves the source's local-development focus."
+    },
+    "marketing": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "The source's promotional tagline and feedback/template calls are not part of the selected narrative. Their omission does not distort the Article's factual claims."
+    }
+  }
+}

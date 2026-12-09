@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nStaged publishing on NuGet.org separates preparing a package from making it public. A staged upload can pass validation while remaining unavailable on public package pages, in search, and through restore; an authorized user then promotes it through the NuGet.org website. The reader should understand this as a release flow in which automation can prepare the package, but publication remains a separate, explicit checkpoint.\n\n### Story Progression\n- **Context:** Package publishers using automated pipelines can stage an upload for NuGet.org validation without making the package public immediately.\n- **Development:** Even after validation succeeds, the package stays out of public pages, search, and restore until an authorized user takes the separate promotion action on the NuGet.org website.\n- **Endpoint:** The release flow distinguishes package preparation from publication: automation can prepare the release, while an authorized maintainer controls when it becomes public.\n\n### Critical Constraints\n- Do not claim the checkpoint guarantees a mistake-free release or that maintainer review prevents errors or unwanted publication."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

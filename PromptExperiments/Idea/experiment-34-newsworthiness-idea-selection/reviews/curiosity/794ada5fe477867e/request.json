@@ -1,0 +1,8 @@
+{
+  "instruction": "As a technically interested developer assess perceived interest. Score opening curiosity, meaningful opportunity, specific reason to care, earned enthusiasm from credible specifics, and desire to explore (fields opening,opportunity,reason,earned,explore; each 1 poor,3 adequate,5 exceptional). Return these, boolean hype, exact hypeQuote (empty when absent), and rationale. Hype is exaggerated language, vague superlatives or unsupported benefits. This estimates perceived interest.",
+  "payload": {
+    "article": {
+      "content": "# Staged Publishing Separates Validation from Publication\n\nNuGet.org staged publishing lets package publishers upload a package for validation without making it available to consumers. While staged, the package does not appear on public package pages or in search, and it cannot be restored.\n\nTo make the package public, an authorized user must promote it on the NuGet.org website. The user’s account must have two-factor authentication enabled. This separates package preparation and validation from the decision to publish: staging keeps that final action with a person."
+    }
+  }
+}

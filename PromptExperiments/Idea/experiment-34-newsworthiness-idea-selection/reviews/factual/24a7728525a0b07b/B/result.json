@@ -1,0 +1,50 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "repository_growth_from_binaries_and_generated_text": {
+      "firstObservableLoss": "preserved",
+      "explanation": "Research records both mechanisms; synthesis, narrative, compose, and Article retain the distinction and describe them as contributors to stored-data growth.",
+      "bestFact": "Preserved: binaries can be less amenable to delta compression, and inconsistent ordering in generated text can make Git store extra data.",
+      "developerTask": "Not applicable: no developer task is claimed.",
+      "novelty": "Not applicable: no novelty claim is made.",
+      "nextStep": "Not applicable: no specific action beyond the guide’s stated coverage is claimed.",
+      "limitations": "Preserved: Article makes no quantified impact or universal-applicability claim.",
+      "relevance": "Preserved: the repository-growth examples support the stated performance concern.",
+      "marketing": "Not applicable: no marketing claim is made."
+    },
+    "clone_transfers_from_remote_branches": {
+      "firstObservableLoss": "preserved",
+      "explanation": "Research, synthesis, narrative, compose, and Article retain the default-clone behavior and the example of a large file on a branch slowing others’ cloning.",
+      "bestFact": "Preserved: by default, git clone downloads data for all remote branches; a large file on a branch can slow cloning even if that branch is never merged into main.",
+      "developerTask": "Not applicable: no developer task is claimed.",
+      "novelty": "Not applicable: no novelty claim is made.",
+      "nextStep": "Not applicable: no specific client-side remedy is claimed.",
+      "limitations": "Preserved: Article does not quantify the effect or claim it applies to every repository.",
+      "relevance": "Preserved: the example supports the stated concern about data transferred to clients.",
+      "marketing": "Not applicable: no marketing claim is made."
+    },
+    "azure_repos_guide_scope": {
+      "firstObservableLoss": "preserved",
+      "explanation": "Research records the guide’s stated scope, and Article retains repository health checks, identifying growth contributors, and reducing clone and fetch transfers.",
+      "bestFact": "Preserved: the guide covers checking repository health, finding contributors to growth, and reducing data transferred during clones and fetches.",
+      "developerTask": "Not applicable: no specific task sequence or implementation is claimed.",
+      "novelty": "Not applicable: no novelty claim is made.",
+      "nextStep": "Preserved: Article points to the guide’s coverage without adding unsupported remedies.",
+      "limitations": "Preserved: Article does not report guide results or measured improvements.",
+      "relevance": "Preserved: the guide scope addresses both concerns described in Article.",
+      "marketing": "Not applicable: Article makes no performance-outcome or promotional claim."
+    },
+    "stored_data_and_client_transfers_are_distinct_concerns": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The distinction appears in synthesis and is retained in narrative, compose, and Article; it is consistent with the source’s separate examples.",
+      "bestFact": "Preserved: the source describes repository growth from content and data downloaded from remote branches as separate issues.",
+      "developerTask": "Not applicable: no developer task is claimed.",
+      "novelty": "Not applicable: this is framing, not a claim of novelty.",
+      "nextStep": "Not applicable: no additional next step is claimed.",
+      "limitations": "Preserved: Article does not claim that one concern causes the other.",
+      "relevance": "Preserved: the framing accurately connects the source examples and guide scope.",
+      "marketing": "Not applicable: no marketing claim is made."
+    }
+  }
+}

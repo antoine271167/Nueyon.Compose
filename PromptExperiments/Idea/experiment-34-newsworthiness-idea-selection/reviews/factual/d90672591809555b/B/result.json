@@ -1,0 +1,36 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "ELM moves repository data while Azure Pipelines and Azure Boards can remain in use": {
+      "bestFact": {
+        "firstObservableLossStage": "preserved/not applicable",
+        "explanation": "Research, synthesis, narrative, compose, and Article retain the distinction between migrating repository data and continuing to use these services."
+      },
+      "developerTask": {
+        "firstObservableLossStage": "preserved/not applicable",
+        "explanation": "The Article follows the idea’s focus on moving repositories without implying a full Azure DevOps transition."
+      },
+      "novelty": {
+        "firstObservableLossStage": "synthesis",
+        "explanation": "The source’s general-availability announcement and preview updates are not carried into the selected story; this does not alter the Article’s repository-scope claim."
+      },
+      "nextStep": {
+        "firstObservableLossStage": "research",
+        "explanation": "The source’s documentation link and invitation to get started are not included in the research facts or Article."
+      },
+      "limitations": {
+        "firstObservableLossStage": "preserved/not applicable",
+        "explanation": "The Article states that pipeline definitions and work items do not migrate, and avoids claiming every pipeline configuration can be rewired. Other source exclusions are omitted as narrower details."
+      },
+      "relevance": {
+        "firstObservableLossStage": "synthesis",
+        "explanation": "The idea’s C#/.NET audience is not made part of the selected narrative; the source itself provides no C#/.NET-specific evidence."
+      },
+      "marketing": {
+        "firstObservableLossStage": "research",
+        "explanation": "Promotional framing, including the source’s announcement language and customer thanks, is not retained. The Article makes no unsupported marketing claim."
+      }
+    }
+  }
+}

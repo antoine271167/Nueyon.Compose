@@ -1,0 +1,8 @@
+{
+  "instruction": "As a technically interested developer assess perceived interest. Score opening curiosity, meaningful opportunity, specific reason to care, earned enthusiasm from credible specifics, and desire to explore (fields opening,opportunity,reason,earned,explore; each 1 poor,3 adequate,5 exceptional). Return these, boolean hype, exact hypeQuote (empty when absent), and rationale. Hype is exaggerated language, vague superlatives or unsupported benefits. This estimates perceived interest.",
+  "payload": {
+    "article": {
+      "content": "## Matching Extension Payloads to Visual Studio Versions\n\nExtension build tooling can target multiple Visual Studio versions and produce a payload for each. In the 17.14 and 18.12 example, Visual Studio selects the payload that matches the installed version, both when the extension is installed and when it is updated.\n\nThis arrangement allows the 18.12 payload to use newer APIs while the 17.14 payload remains available for compatible installations."
+    }
+  }
+}

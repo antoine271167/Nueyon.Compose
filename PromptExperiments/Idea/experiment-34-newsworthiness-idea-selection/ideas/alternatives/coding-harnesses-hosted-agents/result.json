@@ -1,0 +1,18 @@
+{
+  "candidates": [
+    {
+      "title": "Run coding harnesses in isolated hosted-agent sessions",
+      "description": "The post demonstrates running Pi and OpenCode in Foundry hosted agents, with a separate sandbox and home folder per session and an agent-specific Entra identity for model access.",
+      "audience": "C#/.NET teams evaluating hosted environments for coding agents",
+      "rationale": "Offers a concrete deployment pattern for teams considering how to isolate agent sessions and authorize model access without an AI gateway.",
+      "evidence": "The author reports that one session could not read another session’s files and that the harness called a Foundry OpenAI-compatible endpoint using its agent’s Entra identity. Examples use Python adapters and Pi/OpenCode; the post does not demonstrate a .NET implementation."
+    },
+    {
+      "title": "Treat hosted-agent state and credentials as separate concerns",
+      "description": "The post’s operational guidance distinguishes persistent conversation state in $HOME from short-lived Entra tokens fetched before each turn, and flags risks when uploaded files can override harness configuration.",
+      "audience": ".NET developers and platform engineers integrating coding agents with hosted services",
+      "rationale": "These concrete integration details can inform reviews of session persistence, credential handling, and configuration boundaries, even when the adapter is built in another language.",
+      "evidence": "Pi and OpenCode examples retain session state under $HOME; the post recommends a fresh token per turn and keeping configuration outside $HOME when uploads are untrusted. Guidance is specific to the described harnesses and hosted-agent setup."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Research questions
+
+| Question | Finding |
+|---|---|
+| RQ1 · Source assessment | The reviewers independently agreed on 24 of 30 classes. They separated clearly available, usable capabilities from guidance and training, but this agreement is a measure of model consistency. The output association test matters separately. |
+| RQ2 · Source selection | N1 exceeded N3 by 0.05 discovery points and trailed by 0.42 curiosity points. The respective gates were +0.40 and +0.50. Removing the reused NuGet subject reversed the small discovery advantage. |
+| RQ3 · Idea selection | Different supported propositions changed the output and preference within sources. The exploratory contrasts ranged from −0.67 to +0.60 weighted discovery. Mean curiosity and discovery did not improve. On Visual Studio settings, the strictly stronger Idea improved discovery by 0.20 and curiosity by 0.00. |
+| RQ4 · Novelty | Source novelty and practical significance were similarly and negatively associated with final rated curiosity, Spearman ρ −0.46 and −0.45 across ten P subjects. Their leave-one-out ranges overlap. The cohort provides no basis to prefer either predictor or generalize an inverse relationship. |
+| RQ5 · Practical significance | The SQL CI-testing angle preserved specific actions and won five of six model preference votes, while mean rubric curiosity was unchanged and discovery fell 0.27. The exploratory alternatives improved reader value 0.17 overall and reduced curiosity 0.07. Practical usefulness and curiosity are separate outcomes here. |
+| RQ6 · Production Idea | Only one alternative beat P by the strict independent appeal rule. Production offered the strongest or a competitive proposition on several cases, but model selection, narrow source sampling and limited alternative generation leave production selection reliability unestablished. |
+| RQ7 · Rejection | The two agreed N3 sources support useful discussion, with little new technical capability. These examples justify testing a standalone-suitability screen with humans. The source sample is curated and cannot estimate a rejection rate. |
+| RQ8 · Preservation | The Keyboard Shortcuts and SQL CI propositions survived. One Research draw lost the LLM Speech qualifier in a key fact and one Synthesis draw discarded ELM target eligibility. Both omissions reached Compose. Some weak propositions survived faithfully. |
+| RQ9 · Model and developer judgment | Unavailable. The blinded packet is ready and contains no responses. |
+| RQ10 · Architecture | The smallest next discriminator is an unseen-source developer review before generation, with enough independent weak controls and at least eight genuinely stronger supported pairs. Repeat the same production writing path and trace qualifiers. The current evidence does not warrant a production selection policy or another isolated Compose prompt rewrite. |

@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nThe story is about running Pi and OpenCode in Foundry hosted-agent sessions through a Python adapter, without a gateway or harness rewrite. The adapter and harness-specific configuration are still required. The author’s reported file check—where a file from one session was not found in another, but was available again when the first session resumed—makes the per-session pattern concrete. The reader should understand both the implementation direction and the specific scope of what the file check showed.\n\n### Story Progression\n- **Context:** Introduce Foundry hosted-agent sessions as the setting for running coding harnesses such as Pi and OpenCode.\n- **Development:** Explain that a Python adapter connects the harness to the hosted agent; the setup does not require a gateway or harness rewrite, but does require the adapter and harness-specific configuration. The harness receives a token for the hosted agent’s Microsoft Entra identity.\n- **Endpoint:** Use the author’s file check to illustrate the observed session separation: Session B did not find a file written in Session A, while Session A could read it again after resuming.\n\n### Critical Constraints\n- Describe the file check as a reported test, not proof of security isolation across all access paths or threats.\n- Attribute the identity to the hosted agent; do not imply it represents an end user’s identity or permissions.\n- Keep the demonstrated scope to Pi and OpenCode; do not claim other harnesses or model/provider combinations will work."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

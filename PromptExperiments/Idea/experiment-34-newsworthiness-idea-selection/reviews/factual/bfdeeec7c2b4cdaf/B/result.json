@@ -1,0 +1,34 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "bestFact": {
+      "firstObservableLoss": "preserved/not applicable",
+      "explanation": "The article’s central fact—that ELM supports moving repository data while teams can continue using Azure Boards and Azure Pipelines—is supported by the source and retained through the supplied stages."
+    },
+    "developerTask": {
+      "firstObservableLoss": "preserved/not applicable",
+      "explanation": "The idea asks to clarify what moves and what can remain; the article does so without implying a full Azure DevOps transition."
+    },
+    "novelty": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "Research records general availability, LFS support, and the cutover change. Synthesis narrows the story to migration scope; the article does not cover those announcement updates."
+    },
+    "nextStep": {
+      "firstObservableLoss": "research",
+      "explanation": "The source invites readers to visit the ELM documentation, but that call to action is not recorded in the research stage or included in the article."
+    },
+    "limitations": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "Research records that standard GitHub Enterprise Cloud is unsupported and lists other content that does not migrate. Synthesis narrows the boundary to work items and pipeline definitions; the article retains those distinctions and does not claim broader compatibility."
+    },
+    "relevance": {
+      "firstObservableLoss": "preserved/not applicable",
+      "explanation": "The article stays focused on the idea’s migration-boundary question and does not add unsupported audience-specific guidance."
+    },
+    "marketing": {
+      "firstObservableLoss": "preserved/not applicable",
+      "explanation": "The article avoids turning the source’s promotional descriptions of reduced disruption into guarantees or measured outcomes."
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "candidates": [
+    {
+      "title": "Keep binaries and generated content from inflating Git history",
+      "description": "Explain how committing binaries and inconsistently ordering generated text can make Azure Repos repositories grow faster, and point readers to the new optimization guide.",
+      "audience": ".NET and C# developers maintaining repositories in Azure Repos",
+      "rationale": "Connects two concrete repository-growth examples in the source to guidance for checking repository health and finding contributors to growth.",
+      "evidence": "The source says binaries delta-compress less effectively and inconsistent ordering of generated text can lead Git to store extra data. It does not specify .NET-specific tools or quantify the impact."
+    },
+    {
+      "title": "How remote branches affect Git clone and fetch data",
+      "description": "Cover the source’s example of a large file on an unmerged branch slowing clones for other developers, and introduce the guide’s advice on reducing transferred data.",
+      "audience": ".NET and C# teams using Git with Azure Repos",
+      "rationale": "Offers a distinct angle on data transfer rather than repository growth, with a specific example and a relevant official guide.",
+      "evidence": "The source says a default clone downloads data for all remote branches, so a large file on one developer’s branch can affect others. It does not detail alternative clone settings or prescribe a specific workflow."
+    }
+  ]
+}

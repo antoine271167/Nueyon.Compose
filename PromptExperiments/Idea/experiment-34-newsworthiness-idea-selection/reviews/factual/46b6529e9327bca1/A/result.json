@@ -1,0 +1,40 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "claim": "“That discussion brings context-dependent decisions into the learning experience alongside the technical demonstration.”",
+      "sourceEvidence": "The source says, “Instead of simply seeing a technical solution in action, you can explore how an experienced instructor approaches the problem,” then describes understanding the instructor’s reasoning and asking about alternatives. It does not state that discussion occurs alongside a technical demonstration.",
+      "firstStage": "compose",
+      "propagation": "The wording appears in compose and is retained in article.",
+      "materiality": "Nonmaterial: it slightly implies that a technical demonstration accompanies the discussion, but does not change the article’s central point about exploring reasoning and alternatives."
+    }
+  ],
+  "trace": {
+    "live workshops let learners explore practitioner reasoning and context-dependent choices": {
+      "bestFact": "The source says participants can explore an instructor’s approach, understand the reasoning behind technical decisions, and ask about alternatives.",
+      "developerTask": "No specific developer task is prescribed; the article describes a learning opportunity.",
+      "novelty": "No novelty claim.",
+      "nextStep": "No next step is stated in the article.",
+      "limitations": "The source reports no measured learning outcomes and does not claim live training is more effective for every learner or problem.",
+      "relevance": "This is the article’s central point and is supported by the source.",
+      "marketing": "The article omits the source’s VSLive! promotion and subscriber discount; it makes no additional promotional or outcome claim.",
+      "firstObservableLoss": {
+        "stage": "compose",
+        "explanation": "The phrase “alongside the technical demonstration” first appears in compose and is retained in article. The source describes exploring an instructor’s approach instead of simply seeing a solution in action, but does not establish that a demonstration accompanies the discussion."
+      }
+    },
+    "modernization and Azure examples illustrate context-dependent technical choices": {
+      "bestFact": "The source uses modernizing an existing .NET application and balancing scalability, performance, and cost in Azure as examples of decisions shaped by project context.",
+      "developerTask": "No specific task is prescribed; these are illustrative examples.",
+      "novelty": "No novelty claim.",
+      "nextStep": "No next step is stated in the article.",
+      "limitations": "The examples illustrate the training rationale; they are not reported participant outcomes.",
+      "relevance": "The examples support the article’s point about examining reasoning and trade-offs.",
+      "marketing": "No additional promotional claim.",
+      "firstObservableLoss": {
+        "stage": "preserved/not applicable",
+        "explanation": "The article’s examples and characterization of context-dependent choices are supported by the source."
+      }
+    }
+  }
+}

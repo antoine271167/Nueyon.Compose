@@ -1,0 +1,58 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "Each hosted-agent session has its own sandbox and home folder; the harness uses the agent’s Microsoft Entra identity for model calls.": {
+      "bestFact": "The source states that every session gets its own sandbox and keeps its home folder, and that the harness calls the model with the agent’s own Entra identity.",
+      "developerTask": "The idea stage frames hosted agents as answering where sessions run, whose identity they use, and how files are separated.",
+      "novelty": "No explicit novelty claim is made; not applicable.",
+      "nextStep": "The source links to hosted-agent documentation and a quickstart; those links are outside this article’s focused scope.",
+      "limitations": "The article does not claim that the file test proves a general security guarantee.",
+      "relevance": "Preserved: this is the central deployment pattern in the source and article.",
+      "marketing": "The article describes the pattern without extending the source’s claims.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The proposition remains consistent from source through the supplied stages and article."
+      }
+    },
+    "Pi and OpenCode demonstrate the pattern through an adapter, without a gateway or harness rewrite, but require harness-specific configuration.": {
+      "bestFact": "The source says the approach needs no gateway or rewrite, while specifying an adapter and per-harness command and provider configuration.",
+      "developerTask": "The idea stage calls for explaining the concrete deployment pattern and its implementation qualifications.",
+      "novelty": "No explicit novelty claim is made; not applicable.",
+      "nextStep": "The source provides implementation links and details that the article omits; no necessary next step is asserted in the article.",
+      "limitations": "The article limits the demonstrated setup to Pi and OpenCode and does not imply universal compatibility.",
+      "relevance": "Preserved: the examples substantiate the central pattern.",
+      "marketing": "The no-gateway/no-rewrite wording is qualified by the adapter and configuration requirements, matching the source.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The qualification is retained in the synthesis, narrative, compose stage, and article."
+      }
+    },
+    "A reported file test found a file after the same session resumed, but not in a new session; this is not a general isolation or security guarantee.": {
+      "bestFact": "The source reports that a resumed session could read the file and a new session returned “No such file or directory”; it does not establish a broader security guarantee.",
+      "developerTask": "The idea stage identifies file separation as part of the deployment problem.",
+      "novelty": "No explicit novelty claim is made; not applicable.",
+      "nextStep": "Not applicable to this test result.",
+      "limitations": "The article explicitly limits the result to the reported test and disclaims a general guarantee.",
+      "relevance": "Preserved as a bounded illustration of session separation.",
+      "marketing": "The observation is not presented as an independently verified security claim.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The test result and its qualification are retained through the supplied stages and article."
+      }
+    },
+    "Suitability for harnesses beyond Pi and OpenCode is not established; check their authentication requirements.": {
+      "bestFact": "The source demonstrates Pi and OpenCode and advises checking how other harnesses authenticate.",
+      "developerTask": "The idea stage limits broader suitability claims and identifies authentication as a consideration.",
+      "novelty": "No explicit novelty claim is made; not applicable.",
+      "nextStep": "Checking authentication for another harness is retained as the article’s guidance.",
+      "limitations": "Preserved: the article does not generalize compatibility beyond the demonstrations.",
+      "relevance": "Preserved as a boundary on the demonstrated pattern.",
+      "marketing": "The article avoids implying support for every coding harness.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The compatibility limitation remains explicit through the supplied stages and article."
+      }
+    }
+  }
+}

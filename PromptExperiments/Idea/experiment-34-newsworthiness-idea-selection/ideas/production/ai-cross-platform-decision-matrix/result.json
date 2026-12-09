@@ -1,0 +1,30 @@
+[
+  {
+    "title": "AI makes a second UI cheaper to build, not effortless to own",
+    "description": "In this experiment, agents produced a full UIKit and Android Views rewrite with under four hours of the author\u2019s time spent prompting and validating. But adding a feature to both implementations took about 1.4 times the worker model time of adding it to .NET MAUI, and the author says the second UI still brought platform-specific fixes and verification. The evidence suggests AI changes the build side of the cross-platform decision more than it removes the costs of maintaining multiple UIs; it does not establish how those tradeoffs generalize to other teams or apps.",
+    "audience": "Teams reevaluating cross-platform technology choices, particularly .NET mobile teams considering platform-specific UIs.",
+    "rationale": "This is the source\u2019s central decision-making insight: the cost matrix changes, but a second UI is not simply free once agents can write it.",
+    "evidence": "The rewrite ran over about three elapsed days, with under four hours of the author\u2019s prompting and validation and 58 aggregate model hours; the source says no reliable dollar cost can be established from the usage report. For one later feature, platform UI used 121.2 worker model minutes versus 87.6 for .NET MAUI and received 19 defect and technical feedback items versus 13. Later parity reviews and fixes were outside the rewrite totals. This is one app and one experiment, not a universal cost comparison."
+  },
+  {
+    "title": "Verification may become a larger cost than implementation",
+    "description": "The experiment\u2019s coordinating agent used 616 model minutes to plan, build-check, inspect running apps, and route feedback, compared with 209 minutes for both implementation workers combined. The author treats some of that as comparison-harness work, not as a cost to assign to either approach, but identifies verification as a substantial separate workload. The source suggests teams should account for the work of checking multiple UIs, without establishing that coordination will always exceed coding effort.",
+    "audience": "Teams using coding agents to build or maintain apps across multiple platforms.",
+    "rationale": "It draws attention to a cost that can be obscured when evaluating AI by code-generation speed alone.",
+    "evidence": "For the map feature, the coordinator used 616 minutes against 209 combined worker minutes; the source says part of the coordinator time was the comparison harness and was not charged to either side. The author also lists cross-platform user-journey checks, device validation, issue triage, and review as work around the code. The figures are a snapshot from one experiment, before sign-off, and later issues were found and fixed."
+  },
+  {
+    "title": "Platform UI led the matched runtime comparisons, but the tradeoffs depended on configuration and route",
+    "description": "On the tested devices and matched full-ReadyToRun builds, platform UI had lower startup medians, smaller signed packages, and lower medians in most measured navigation comparisons. Yet Android\u2019s default build settings changed the package-size comparison, and one Android route favored .NET MAUI with NativeAOT. These results inform the decision for this app and setup, but do not isolate framework overhead or establish a universal performance advantage.",
+    "audience": "Mobile teams comparing .NET MAUI Controls with native platform UI written in C#.",
+    "rationale": "The benchmark offers concrete runtime comparisons while also showing why a single headline metric cannot settle the architecture choice.",
+    "evidence": "With full ReadyToRun, startup medians were 615 ms versus 1,233 ms on Android and 367 ms versus 569 ms on iOS, favoring platform UI; its packages were also smaller in that comparison. With Android defaults, platform UI started faster but had a larger APK. Platform UI had lower medians in five of six configured Android navigation comparisons; on one NativeAOT Settings route, .NET MAUI had a lower median with overlapping sample ranges. Measurements used one iPhone 15 Pro and one Pixel 5, and navigation included data loading, view construction, and frame scheduling rather than isolating framework overhead."
+  },
+  {
+    "title": "A second UI reduced overall code sharing without eliminating a shared core",
+    "description": "The rewrite lowered the app\u2019s reported shared-code percentage across both platforms from 99.2% to 40.4%, while the Core remained 56.4% of the Android app and 58.7% of the iOS app. The Core grew as behavior moved out of pages into code both apps used, and total product code grew 26.1%. This illustrates a mixed architecture in which platform UIs are separate but business logic and other code remain shared; the source does not show that these proportions will hold for other applications.",
+    "audience": "Teams weighing separate platform UIs against shared-code approaches in .NET.",
+    "rationale": "It makes the architectural cost more specific than simply describing the rewrite as either duplicated or shared.",
+    "evidence": "The source reports shared code falling from 99.2% to 40.4% across both platforms, while the shared Core accounted for 56.4% of Android and 58.7% of iOS app code. The Core grew from 10,152 to 15,869 lines, and total product code grew 26.1%. These figures describe Barista Notes and its particular architecture."
+  }
+]

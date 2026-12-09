@@ -1,0 +1,7 @@
+# Prior experiments
+
+Experiments 23–24 found low absolute Article acceptance in archival baselines and no improvement from expanded Article instructions. Experiments 25–26 improved evidence availability or assigned paragraph development but did not clear publication gates. Experiment 27 found occasional high-quality pieces without enough average improvement for either alternate writing architecture. Experiment 28 improved openings modestly without comparable gains in development. Experiment 29 found partially sufficient format-neutral handoffs and several qualifier losses. Experiment 30 tested explicit relationships while holding the selected angle constant and missed its thresholds.
+
+Experiment 31's discovery-focused Compose assignment improved weighted discovery by 0.10 and curiosity by 0.07, while full acceptance held at 7.1%. Experiment 32's evidence-enriched handoff increased weighted discovery by 0.21, reader value by 0.28 and curiosity by 0.08. Experiment 33's developer-task question above the evidence-enriched Narrative changed Discovery by -0.07, curiosity by 0.00 and relevance by 0.00. Experiment 34 changes the source and selected proposition rather than asking a writer to restate a single planned idea around a new question.
+
+The earlier datasets also establish familiarity with the builder-skills anchor and several other sources. Experiment 34's [history audit](history-audit.json) records the verified overlap.

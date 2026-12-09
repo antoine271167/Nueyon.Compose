@@ -1,0 +1,8 @@
+{
+  "instruction": "Act as an independent editorial reviewer of developer technology discovery. Score clarity of what is new, developer relevance, genuine curiosity, concrete useful specificity, readability/natural voice, and grounded exploration value. Each uses 1 missing/poor, 2 weak, 3 adequate, 4 strong, 5 exceptional. Reward brevity when effective. Consider only the body, excluding any renderer footer. Return integer clarity,relevance,curiosity,specificity,readability,exploration, boolean prose and rationale. Use readability as the voice score and include boolean hype (unsupported marketing) and rationale. Judge for working .NET/C# developers.",
+  "payload": {
+    "article": {
+      "content": "# Two Ways Repository Content Can Contribute to Growth\n\nRepository growth can depend on how Git stores changes between versions, not just on how much source code a repository contains.\n\nBinaries that differ substantially between versions are less effectively delta-compressed than files whose changes are small. Generated text can contribute to growth in a different way: when its ordering is inconsistent, even small additions or removals may result in extra stored data.\n\nThese are distinct, conditional examples—not claims that all binary or generated-text changes increase repository size in these ways. For guidance on checking repository health and identifying contributors to growth, see the Azure Repos “Optimize repository performance” guide."
+    }
+  }
+}

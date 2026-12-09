@@ -1,0 +1,8 @@
+{
+  "instruction": "Act as an independent editorial reviewer of developer technology discovery. Score clarity of what is new, developer relevance, genuine curiosity, concrete useful specificity, readability/natural voice, and grounded exploration value. Each uses 1 missing/poor, 2 weak, 3 adequate, 4 strong, 5 exceptional. Reward brevity when effective. Consider only the body, excluding any renderer footer. Return integer clarity,relevance,curiosity,specificity,readability,exploration, boolean prose and rationale. Use readability as the voice score and include boolean hype (unsupported marketing) and rationale. Judge for working .NET/C# developers.",
+  "payload": {
+    "article": {
+      "content": "## Matching Extension Payloads to Visual Studio Versions\n\nExtension build tooling can target multiple Visual Studio versions and produce a payload for each. In the 17.14 and 18.12 example, Visual Studio selects the payload that matches the installed version, both when the extension is installed and when it is updated.\n\nThis arrangement allows the 18.12 payload to use newer APIs while the 17.14 payload remains available for compatible installations."
+    }
+  }
+}

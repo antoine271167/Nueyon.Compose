@@ -1,0 +1,42 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "exactArticleClaim": "The container is a development and testing environment, not a complete replica of Azure SQL Database.",
+      "sourceEvidence": "The source says the container is “for development and testing—not production or a complete replica of the managed service.”",
+      "firstStage": "synthesis",
+      "propagation": "The synthesis retains the incomplete-replica and Azure-validation cautions but drops the explicit “not production” qualifier; the narrative, compose, and article carry forward that omission. The article still describes the container as for development and testing.",
+      "materiality": "F1 — nonmaterial omission. The article does not claim production suitability, and it preserves the main scope limitation and Azure-validation guidance."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The central point—that isolated, disposable databases can let CI tests exercise real queries, constraints, and transactions without sharing state—is retained from research through the article."
+    },
+    "developerTask": {
+      "firstObservableLossStage": "synthesis",
+      "explanation": "The idea targets .NET teams, but synthesis explicitly narrows the story away from a .NET-specific pipeline recipe because the source does not prescribe one. The article stays generic and makes no unsupported .NET implementation claims."
+    },
+    "novelty": {
+      "firstObservableLossStage": "synthesis",
+      "explanation": "Research records the public-preview announcement, but synthesis shifts focus to CI testing guidance. The article does not present itself as an announcement."
+    },
+    "nextStep": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The article retains the source’s CI sequence: start an isolated database, wait for a successful SQL connection, load deterministic test data, then run integration tests; it also retains the image-pinning recommendation."
+    },
+    "limitations": {
+      "firstObservableLossStage": "synthesis",
+      "explanation": "The incomplete-replica and Azure-validation caveats are retained. The source’s explicit “not production” qualifier is first omitted in synthesis and remains unstated in the article, though the article still calls the container a development and testing environment."
+    },
+    "relevance": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The article remains focused on the source-supported CI integration-testing use case."
+    },
+    "marketing": {
+      "firstObservableLossStage": "research",
+      "explanation": "The research summary selects CI evidence and omits promotional material such as the Developer Hub and calls to action; the article likewise contains none. This is outside the chosen editorial focus."
+    }
+  }
+}

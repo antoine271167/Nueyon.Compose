@@ -1,0 +1,111 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "exactArticleClaim": "Visual Studio selects the payload that matches a customer’s installed version.",
+      "sourceEvidence": "The source says the installer selects the “best available payload” for each customer’s Visual Studio version. It gives exact-match examples for versions 17.14 and 18.12, but does not specify behavior when no exact match is available.",
+      "firstStage": "narrative",
+      "propagation": "The synthesis retained “best available” and noted that no-match behavior was unspecified. The narrative reduced this to matching the installed version; compose and the Article retained that wording.",
+      "materiality": "Nonmaterial overstatement: the examples support matching, but the source does not establish that an exact match is always available."
+    },
+    {
+      "exactArticleClaim": "Visual Studio extensions can include separate payloads built for different SDK targets, with each target producing a corresponding payload.",
+      "sourceEvidence": "The source describes multi-SDK payload builds and says Marketplace supports multiple payloads for entries that support Visual Studio 2022 or later.",
+      "firstStage": "synthesis",
+      "propagation": "Research recorded the Marketplace eligibility limit. Synthesis de-emphasized it; narrative, compose, and the Article omit it.",
+      "materiality": "Nonmaterial scope omission: the Article’s broad wording lacks the Marketplace eligibility qualification, but its focus is payload selection."
+    }
+  ],
+  "trace": {
+    "Visual Studio extensions can include separate payloads built for different SDK targets, with each target producing a corresponding payload.": {
+      "bestFact": {
+        "firstObservableLoss": "preserved",
+        "explanation": "Research fact 2, synthesis, narrative, compose, and Article retain the source’s multi-SDK payload-build example."
+      },
+      "developerTask": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article explains how SDK-targeted payloads support the customer-facing selection behavior requested by the task."
+      },
+      "novelty": {
+        "firstObservableLoss": "synthesis",
+        "explanation": "The source’s release context—Visual Studio 2026 version 18.12 completing the model—is not carried into the focused synthesis or later stages."
+      },
+      "nextStep": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "Documentation links and feedback instructions are outside the selected payload-selection story."
+      },
+      "limitations": {
+        "firstObservableLoss": "synthesis",
+        "explanation": "Research recorded Marketplace eligibility for entries supporting Visual Studio 2022 or later; synthesis de-emphasized that qualification, which remains absent."
+      },
+      "relevance": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The payload-build fact directly supports the requested explanation of version-based selection."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "No marketing claim is needed for this technical proposition."
+      }
+    },
+    "In the 17.14 and 18.12 example, the 18.12 payload can use the newest APIs, while the 17.14 payload remains available for compatible installations.": {
+      "bestFact": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article retains the source’s example and its qualification that earlier payloads are for compatible installations."
+      },
+      "developerTask": {
+        "firstObservableLoss": "preserved",
+        "explanation": "This explains how authors can target newer APIs while retaining an earlier payload."
+      },
+      "novelty": {
+        "firstObservableLoss": "synthesis",
+        "explanation": "The example remains, but its connection to the newly released 18.12 SDK is omitted from synthesis onward."
+      },
+      "nextStep": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "No next step is required to state this example."
+      },
+      "limitations": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article retains the source’s compatible-installations qualification and does not claim universal API compatibility."
+      },
+      "relevance": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The example is central to the developer task."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The proposition makes no marketing claim."
+      }
+    },
+    "The same version-based selection applies when an extension is updated, determining which target-specific payload the customer receives.": {
+      "bestFact": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The source says Visual Studio applies the same selection logic on update; the Article preserves this."
+      },
+      "developerTask": {
+        "firstObservableLoss": "preserved",
+        "explanation": "Update behavior is explicitly part of the requested explanation."
+      },
+      "novelty": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "This is a behavior claim, not a separate novelty claim."
+      },
+      "nextStep": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "No next step is required for this proposition."
+      },
+      "limitations": {
+        "firstObservableLoss": "narrative",
+        "explanation": "The synthesis noted that no-match behavior was unspecified; the narrative and Article omit that caveat while describing matching."
+      },
+      "relevance": {
+        "firstObservableLoss": "preserved",
+        "explanation": "Update selection directly supports the requested customer-experience explanation."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The proposition makes no marketing claim."
+      }
+    }
+  }
+}

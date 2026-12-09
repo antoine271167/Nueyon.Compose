@@ -1,0 +1,49 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "exactArticleClaim": "“generated text with inconsistent ordering can lead Git to store extra data.”",
+      "sourceEvidence": "The source limits this example to generated text that adds or removes a small amount of data with each change; inconsistent ordering can then make Git store extra data for what would otherwise be a small update.",
+      "firstStage": "narrative",
+      "propagation": "The narrative drops the small-update condition; compose and the Article retain the broader wording.",
+      "materiality": "Nonmaterial overgeneralization; the stated mechanism is otherwise consistent with the source."
+    },
+    {
+      "exactArticleClaim": "“The ‘Optimize repository performance’ guide addresses both concerns.”",
+      "sourceEvidence": "The source identifies it as new guidance for Azure Repos: “Optimize repository performance.”",
+      "firstStage": "narrative",
+      "propagation": "The narrative omits the Azure Repos scope; compose and the Article preserve that omission.",
+      "materiality": "Nonmaterial omission; the Article does not explicitly claim the guide applies to all Git hosting platforms."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The distinction between repository contents increasing stored data and clones transferring data is present in the synthesis, narrative, compose, and Article."
+    },
+    "developerTask": {
+      "firstObservableLoss": "not applicable",
+      "explanation": "The source describes what the guide covers, not a prescribed implementation task or results. The Article likewise says the guide covers health checks, growth contributors, and reducing clone and fetch transfers."
+    },
+    "novelty": {
+      "firstObservableLoss": "narrative",
+      "explanation": "Research and synthesis identify newly published guidance; the narrative and later Article refer to the guide without saying it is new or has been published."
+    },
+    "nextStep": {
+      "firstObservableLoss": "research",
+      "explanation": "The source invites readers to share repository-performance challenges and solutions in the comments. The research facts and later stages omit this call to action."
+    },
+    "limitations": {
+      "firstObservableLoss": "narrative",
+      "explanation": "Research and synthesis record that the source gives no repository-specific measurements or results. The narrative and Article omit that caveat, but neither claims quantified gains or reported outcomes."
+    },
+    "relevance": {
+      "firstObservableLoss": "narrative",
+      "explanation": "The source and research identify the guidance as for Azure Repos; the narrative and Article omit that platform scope. The core distinction and guide topics remain."
+    },
+    "marketing": {
+      "firstObservableLoss": "research",
+      "explanation": "The source includes a comment invitation, which is not captured in the research facts and is absent from later stages. The Article makes no unsupported performance-benefit claims."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "As a technically interested developer assess perceived interest. Score opening curiosity, meaningful opportunity, specific reason to care, earned enthusiasm from credible specifics, and desire to explore (fields opening,opportunity,reason,earned,explore; each 1 poor,3 adequate,5 exceptional). Return these, boolean hype, exact hypeQuote (empty when absent), and rationale. Hype is exaggerated language, vague superlatives or unsupported benefits. This estimates perceived interest.",
+  "payload": {
+    "article": {
+      "content": "## Choosing Whether to Add a Locale Hint for Azure LLM Speech\n\nAzure LLM Speech supports multilingual detection by default, so a locale hint is not needed for every transcription request. For audio containing more than one supported language, omit `locales`.\n\nUse a locale hint for genuinely single-language audio. It is not a way to force recognition of a mixed-language conversation."
+    }
+  }
+}

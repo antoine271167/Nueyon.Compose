@@ -1,0 +1,50 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "Per-session sandbox and Entra model access": {
+      "bestFact": "The source says each hosted-agent session gets its own sandbox and home folder; an adapter obtains an Entra token and hands it to the harness.",
+      "developerTask": "Present a concrete hosted-agent pattern for Pi and OpenCode.",
+      "novelty": "The source demonstrates two coding harnesses using this pattern.",
+      "nextStep": "No next step is asserted in the Article.",
+      "limitations": "The Article does not generalize the pattern to other harnesses.",
+      "relevance": "This is the central deployment pattern described in both the source and Article.",
+      "marketing": "No material promotional claim beyond the source.",
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The Article preserves the source’s session and identity claims."
+    },
+    "Observed file separation and persistence": {
+      "bestFact": "The source reports that a file was readable in its original session and after resuming that session, but not in a new session.",
+      "developerTask": "Use the reported test to illustrate session behavior.",
+      "novelty": "The Article conveys the specific observed behavior without claiming a broader test.",
+      "nextStep": "Not applicable to this proposition.",
+      "limitations": "The Article retains the qualification that the results apply to the tested setup and are not an independent security evaluation.",
+      "relevance": "The observation supports the source’s discussion of session separation and persistence.",
+      "marketing": "The Article does not turn the test into a universal security guarantee.",
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The claim and its scope are preserved."
+    },
+    "No gateway or harness rewrite; adapter and harness-specific configuration required": {
+      "bestFact": "The source says the approach uses no gateway or harness rewrite, while also requiring an adapter and harness-specific configuration.",
+      "developerTask": "Clarify the practical integration work behind the pattern.",
+      "novelty": "No separate novelty claim appears in the Article.",
+      "nextStep": "Not applicable to this proposition.",
+      "limitations": "The Article includes the adapter and configuration requirements, avoiding an implication of zero integration work.",
+      "relevance": "This is a central qualification of the source’s deployment claim.",
+      "marketing": "The phrasing matches the source and is qualified by the required setup.",
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The Article retains both the benefit and its qualification."
+    },
+    "Operational cautions and source next steps": {
+      "bestFact": "The source also discusses token handling, configuration changes, uploaded configuration files, a transient HTTP 500, and links to further reading.",
+      "developerTask": "The supplied synthesis and narrative prioritize the deployment pattern over these details.",
+      "novelty": "Not applicable.",
+      "nextStep": "The source includes further-reading links that the Article omits.",
+      "limitations": "The Article is not a full implementation guide and omits several operational cautions.",
+      "relevance": "These omissions do not qualify any claim the Article makes.",
+      "marketing": "The omissions do not make the Article’s narrower claims more promotional.",
+      "firstObservableLossStage": "synthesis",
+      "explanation": "The supplied synthesis explicitly de-emphasizes detailed configuration, token cautions, and broader workflow; the Article follows that scope."
+    }
+  }
+}

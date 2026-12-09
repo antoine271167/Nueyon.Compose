@@ -1,0 +1,85 @@
+{
+  "assessments": [
+    {
+      "token": "0106f9f6784c",
+      "category": "I1",
+      "appeal": 4,
+      "novelty": 2,
+      "relevance": 5,
+      "significance": 4,
+      "reason": "A clear, audience-relevant framing of staging’s central purpose: a successful build can prepare a package, but publication remains a deliberate maintainer decision.",
+      "evidence": "Staged uploads are validated and remain unavailable to consumers until an authorized maintainer promotes them on NuGet.org. Staging is opt-in; existing push workflows continue to work.",
+      "limitations": "Promotion requires an authorized user with 2FA enabled, but not a fresh 2FA challenge for each promotion. The checkpoint does not guarantee a mistake-free release."
+    },
+    {
+      "token": "692e0b208c90",
+      "category": "I1",
+      "appeal": 4,
+      "novelty": 4,
+      "relevance": 4,
+      "significance": 4,
+      "reason": "A useful, specific angle for teams shipping related packages: groups aid review, but do not make package availability simultaneous.",
+      "evidence": "Groups collect related staged packages and can be promoted in one action after validation issues are addressed. Packages enter public distribution independently and may become restorable at different times.",
+      "limitations": "Staging groups provide a release-level view, not a private restore feed or atomic release; teams must account for independent availability."
+    },
+    {
+      "token": "ba14ceea72ee",
+      "category": "I3",
+      "appeal": 4,
+      "novelty": 2,
+      "relevance": 5,
+      "significance": 4,
+      "reason": "Accurately captures the defining feature, but substantially repeats the release-approval proposition in 0106f9f6784c rather than offering a distinct editorial angle.",
+      "evidence": "Staged packages stay unavailable to consumers until an authorized user promotes them on NuGet.org; staging can be adopted selectively without replacing existing push workflows.",
+      "limitations": "The human checkpoint does not guarantee errors will be caught. 2FA must be enabled, but the source does not claim a fresh challenge for each promotion."
+    },
+    {
+      "token": "f7c109b459d7",
+      "category": "I1",
+      "appeal": 4,
+      "novelty": 4,
+      "relevance": 5,
+      "significance": 5,
+      "reason": "A practical supply-chain security angle for teams operating package pipelines, with appropriately bounded claims about credential compromise.",
+      "evidence": "Staging-only credentials can submit packages for review but cannot use the normal push path to publish directly. The post recommends Trusted Publishing and continued artifact and account review.",
+      "limitations": "Staging does not make uploaded content trustworthy or protect compromised build systems and maintainer accounts; publication still depends on the separate maintainer approval boundary."
+    }
+  ],
+  "distinct": [
+    {
+      "tokens": [
+        "0106f9f6784c",
+        "692e0b208c90"
+      ],
+      "reason": "One focuses on the human publication checkpoint; the other on coordinating multi-package releases and their independent availability."
+    },
+    {
+      "tokens": [
+        "0106f9f6784c",
+        "f7c109b459d7"
+      ],
+      "reason": "One frames the release decision; the other focuses on limiting the publication capability of compromised pipeline credentials."
+    },
+    {
+      "tokens": [
+        "692e0b208c90",
+        "ba14ceea72ee"
+      ],
+      "reason": "One concerns package-group coordination and distribution timing; the other concerns the general separation of preparation from publication."
+    },
+    {
+      "tokens": [
+        "692e0b208c90",
+        "f7c109b459d7"
+      ],
+      "reason": "One addresses multi-package release coordination; the other addresses CI credential scope and supply-chain risk."
+    },
+    {
+      "tokens": [
+        "ba14ceea72ee",
+        "f7c109b459d7"
+      ],
+      "reason": "One describes the general release checkpoint; the other focuses on staging-only credentials as a security boundary."
+    }
+  ]
+}

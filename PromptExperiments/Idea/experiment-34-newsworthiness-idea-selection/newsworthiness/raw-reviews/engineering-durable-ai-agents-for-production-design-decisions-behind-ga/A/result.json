@@ -1,0 +1,21 @@
+{
+  "scores": {
+    "novelty": 3,
+    "relevance": 4,
+    "significance": 4,
+    "capability": 4,
+    "distinctiveness": 4,
+    "explorability": 5,
+    "confidence": 4
+  },
+  "category": "N1",
+  "rationale": "The post gives .NET developers a detailed look at durable agent execution, including retry handling that remains safe after history pruning, and resuming agent sessions after worker restarts. These are concrete production concerns, though the article explains the GA architecture rather than announcing a newly dated release.",
+  "releaseContext": "Architecture recap for the Durable Task extension's GA, which the source says was recently released for .NET and Python. The article's publication date is 2026-12-01; it does not establish an exact GA release date.",
+  "releaseDate": null,
+  "evidence": [
+    "Evicting old conversation turns or expiring a 60-second delivery payload can never make a completed correlationId executable again."
+  ],
+  "evidenceQuality": "High specificity from an official engineering post; claims are source-reported.",
+  "topicAppeal": 4,
+  "confidence": "high"
+}

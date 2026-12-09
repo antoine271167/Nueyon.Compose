@@ -1,0 +1,11 @@
+{
+  "instruction": "Which Article would you prefer to encounter in a developer-focused news feed? Return {preference: strong-left, slight-left, tie, slight-right, or strong-right; reason: string}. Base the choice on stronger proposition, relevance, concrete usefulness, curiosity, clarity and credibility.",
+  "payload": {
+    "left": {
+      "content": "# Two Ways Repository Content Can Contribute to Growth\n\nRepository growth can depend on how Git stores changes between versions, not just on how much source code a repository contains.\n\nBinaries that differ substantially between versions are less effectively delta-compressed than files whose changes are small. Generated text can contribute to growth in a different way: when its ordering is inconsistent, even small additions or removals may result in extra stored data.\n\nThese are distinct, conditional examples—not claims that all binary or generated-text changes increase repository size in these ways. For guidance on checking repository health and identifying contributors to growth, see the Azure Repos “Optimize repository performance” guide."
+    },
+    "right": {
+      "content": "{\"content\":\"## Git Repository Growth and Clone Transfers\\n\\nGit performance involves two related but distinct concerns: how much data repository contents add to storage, and how much data clients download when cloning or fetching.\\n\\nSome changes can contribute to repository growth. Binary changes may be less amenable to delta compression, while generated text with inconsistent ordering can lead Git to store extra data. Clone transfers are a separate issue: by default, a clone downloads data for all remote branches, including branches that may never be merged into `main`.\\n\\nThe “Optimize repository performance” guide addresses both concerns. It covers checking repository health and identifying contributors to growth, as well as reducing the data transferred during clones and fetches.\"}"
+    }
+  }
+}

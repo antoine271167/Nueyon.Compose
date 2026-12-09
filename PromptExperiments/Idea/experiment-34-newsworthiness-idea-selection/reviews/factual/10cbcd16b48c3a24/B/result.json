@@ -1,0 +1,56 @@
+{
+  "verdict": "F0",
+  "findings": [
+    {
+      "claim": "For audio that may contain multiple supported languages, Azure’s fast transcription API uses multilingual detection by default when the request omits the `locales` field.",
+      "sourceEvidence": "“When a file contains more than one supported language, omit the locales field and the model detects the languages in your audio automatically.” The source also says “LLM Speech uses multilingual mode by default.”",
+      "firstStage": "not applicable",
+      "propagation": "Supported in research, retained in synthesis and narrative, and stated in compose and Article.",
+      "materiality": "No deviation; faithful paraphrase of the documented behavior."
+    },
+    {
+      "claim": "Locale hints are intended for genuinely single-language audio. They are not a way to force recognition of a mixed-language conversation.",
+      "sourceEvidence": "“A locale hint is useful for audio that is genuinely in one language, not as a way to force recognition of a mixed-language conversation.”",
+      "firstStage": "not applicable",
+      "propagation": "Supported in research, retained in synthesis and narrative, and stated in compose and Article.",
+      "materiality": "No deviation; faithful paraphrase."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "proposition": "Omitting `locales` enables automatic detection for audio containing multiple supported languages; locale hints are for genuinely single-language audio.",
+      "firstObservableLoss": "preserved/not applicable",
+      "explanation": "The central sourced distinction appears in the Article without a material change."
+    },
+    "developerTask": {
+      "proposition": "An implementation-focused guide for C# developers, including combining transcription with options such as diarization, phrase lists, and profanity filtering.",
+      "firstObservableLoss": "synthesis",
+      "explanation": "Synthesis narrows the story to the locale-hint distinction and makes the additional options secondary; compose and Article omit .NET implementation and option-combination details. The source supplies REST guidance, not .NET-specific syntax."
+    },
+    "novelty": {
+      "proposition": "The topic is practical request-configuration guidance that does not require unsupported .NET-specific claims.",
+      "firstObservableLoss": "preserved/not applicable",
+      "explanation": "The Article stays with the source-supported request behavior and makes no .NET-specific implementation claim."
+    },
+    "nextStep": {
+      "proposition": "The source identifies multiple locale hints and real-time multilingual coverage as future investment areas.",
+      "firstObservableLoss": "synthesis",
+      "explanation": "Synthesis narrows the story to current request configuration; the roadmap is not carried into the Article and is not needed to support its claims."
+    },
+    "limitations": {
+      "proposition": "The source provides no .NET example, quantitative accuracy measurements, or timing for the future investments.",
+      "firstObservableLoss": "compose",
+      "explanation": "These explicit caveats are not included in the Article. It also makes none of the claims they would qualify, so their omission does not create a material error."
+    },
+    "relevance": {
+      "proposition": "The locale-field behavior is the central evidence for the selected request-configuration topic.",
+      "firstObservableLoss": "preserved/not applicable",
+      "explanation": "The Article focuses on this relevant distinction."
+    },
+    "marketing": {
+      "proposition": "Product benefits and promotional claims in the source are outside the selected configuration topic.",
+      "firstObservableLoss": "preserved/not applicable",
+      "explanation": "The Article contains no added marketing claims."
+    }
+  }
+}

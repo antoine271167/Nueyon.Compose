@@ -1,0 +1,8 @@
+{
+  "instruction": "As a developer interested in the subject, assess whether this justified reading. Score actionable awareness, clarity of the new capability, practical relevance, useful context, economy (5 for no needless material), and strength of grounded invitation to explore. Fields awareness,clarity,relevance,context,economy,invitation, each integer 1 poor,3 adequate,5 exceptional. Return these and rationale. Ignore any footer.",
+  "payload": {
+    "article": {
+      "content": "## Multiple Visual Studio Extension Targets Under One Marketplace Entry\n\nVisual Studio 2026 version 18.12 supports publishing multiple SDK-targeted extension payloads under a single Marketplace entry. Build tooling can produce payloads for targets such as 17.14 and 18.12, allowing one entry to serve installations running different Visual Studio versions.\n\nAn extension can include a payload that uses newer APIs alongside one for compatible earlier installations. Visual Studio selects the matching payload for each installation, so customers can access the different targets through one Marketplace entry rather than choosing among separate extension versions."
+    }
+  }
+}

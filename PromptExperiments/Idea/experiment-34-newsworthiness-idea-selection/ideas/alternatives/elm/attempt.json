@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 6945,
+  "stdout": "{\"candidates\":[{\"title\":\"A staged path from Azure Repos to GitHub Enterprise Cloud\",\"description\":\"Explain ELM’s validate, synchronize, and cutover stages, including how teams can keep developing during synchronization and initiate cutover when ready.\",\"audience\":\"C# and .NET developers working in Azure Repos at organizations considering a repository migration.\",\"rationale\":\"The staged workflow and direct control over cutover are practical details for developers preparing for a repository move.\",\"evidence\":\"ELM continuously syncs changes while the Azure DevOps repository remains available, then performs a final synchronization at cutover. It supports GitHub Enterprise Cloud with data residency, not standard GitHub Enterprise Cloud.\"},{\"title\":\"Move repositories without moving every Azure DevOps service\",\"description\":\"Explore how ELM supports moving repository history, LFS files, pull request metadata, and branch policies while teams can continue using Azure Pipelines and Azure Boards.\",\"audience\":\"C# and .NET developers whose source control, builds, and planning currently involve Azure DevOps.\",\"rationale\":\"Clarifying what moves and what can remain helps teams understand the scope of a repository migration without assuming a full platform transition.\",\"evidence\":\"ELM supports repositories, commit history, branches, tags, Git LFS, converted branch policies, pull request metadata, and coordinated multi-repository migrations. Work items, pipeline definitions, releases, wikis, test artifacts, and Azure Artifacts do not migrate; Azure Pipelines and Azure Boards can continue to be used.\"}]}\n\n",
+  "stderr": ""
+}

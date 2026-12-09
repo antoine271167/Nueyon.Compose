@@ -1,0 +1,23 @@
+{
+  "scores": {
+    "novelty": 3,
+    "relevance": 4,
+    "significance": 4,
+    "capability": 4,
+    "distinctiveness": 3,
+    "explorability": 5,
+    "confidence": 4
+  },
+  "category": "N2",
+  "rationale": "A technically detailed post-GA account of durable agent execution, including retry handling, bounded result retention, history ownership, and worker restart recovery. Strong relevance to .NET developers building stateful agents, though it mainly explains an already-released capability rather than announcing a new one.",
+  "releaseContext": "The source says the Durable Task extension for Microsoft Agent Framework recently reached GA for .NET and Python. This article is a design-decision deep dive accompanying that release, not the release announcement; it provides no exact release or availability date.",
+  "releaseDate": null,
+  "evidence": [
+    "“General Availability (GA)”",
+    "“Evicting old conversation turns or expiring a 60-second delivery payload can never make a completed correlationId executable again.”",
+    "“full worker restart”"
+  ],
+  "evidenceQuality": "Detailed first-party technical claims and examples support the architectural capabilities; release timing is described only as recent, with no exact date.",
+  "topicAppeal": 4,
+  "confidence": "high"
+}

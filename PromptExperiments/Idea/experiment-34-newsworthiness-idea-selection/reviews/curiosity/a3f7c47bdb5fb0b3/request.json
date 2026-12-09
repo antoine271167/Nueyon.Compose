@@ -1,0 +1,8 @@
+{
+  "instruction": "As a technically interested developer assess perceived interest. Score opening curiosity, meaningful opportunity, specific reason to care, earned enthusiasm from credible specifics, and desire to explore (fields opening,opportunity,reason,earned,explore; each 1 poor,3 adequate,5 exceptional). Return these, boolean hype, exact hypeQuote (empty when absent), and rationale. Hype is exaggerated language, vague superlatives or unsupported benefits. This estimates perceived interest.",
+  "payload": {
+    "article": {
+      "content": "# Isolated Database Environments for CI Integration Tests\n\nCI integration tests can use isolated, disposable database environments to exercise real queries, constraints, and transactions without sharing database state across runs. The approach is guidance for testing against Azure SQL Database behavior, not evidence of improved test outcomes.\n\nA suggested setup is to start an isolated database, wait until a SQL connection succeeds, load deterministic test data, and then run the tests. Pinning the image version or digest is also recommended for repeatable runs.\n\nThe container is a development and testing environment, not a complete replica of Azure SQL Database. The application should still be validated in Azure before deployment."
+    }
+  }
+}

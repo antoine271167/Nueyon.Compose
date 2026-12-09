@@ -1,0 +1,71 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "The benchmark compares .NET MAUI and platform UI across startup, package size, and navigation, without a single overall verdict.": {
+      "bestFact": "The source compares these implementations and says runtime results depend on build configuration and navigation route.",
+      "developerTask": "Explain how to interpret the app-specific benchmark rather than declare a general winner.",
+      "novelty": "Faithful synthesis of the source’s central qualification.",
+      "nextStep": "Not applicable; no action is prescribed.",
+      "limitations": "The comparison covers the documented app, devices, configurations, and routes.",
+      "relevance": "Directly frames the benchmark’s scope.",
+      "marketing": "Neutral; makes no promotional claim.",
+      "firstObservableLoss": {
+        "stage": "not applicable",
+        "explanation": "The qualification is preserved from the research and synthesis through the article."
+      }
+    },
+    "In matched full-ReadyToRun builds, platform UI had lower startup medians and smaller packages on both tested devices.": {
+      "bestFact": "The source reports lower platform-UI startup medians and smaller signed packages on iPhone 15 Pro and Pixel 5 in matched full-ReadyToRun comparisons.",
+      "developerTask": "Present the matched-build results while retaining their configuration.",
+      "novelty": "Accurately condenses the reported measurements.",
+      "nextStep": "Not applicable; no action is prescribed.",
+      "limitations": "These are results from one app on the two tested devices and do not establish general performance.",
+      "relevance": "Central evidence for understanding the benchmark.",
+      "marketing": "Neutral; does not generalize the result into a product claim.",
+      "firstObservableLoss": {
+        "stage": "not applicable",
+        "explanation": "The build configuration and app-specific scope are preserved."
+      }
+    },
+    "Startup timings should be compared within each platform because iOS and Android use different endpoints, and Android’s figure is not time-to-fully-interactive.": {
+      "bestFact": "Android used am start -W TotalTime with a separate readiness check; the iOS timer ended after New Drink was ready and two display frames completed. The source says Android’s measure is not time-to-fully-interactive.",
+      "developerTask": "Preserve the startup measurement caveat.",
+      "novelty": "Faithful compression of the source’s measurement-method distinction.",
+      "nextStep": "Compare startup results within each platform.",
+      "limitations": "The platforms’ startup timings are not directly comparable.",
+      "relevance": "Prevents misreading the startup figures.",
+      "marketing": "Neutral; avoids presenting the numbers as directly comparable.",
+      "firstObservableLoss": {
+        "stage": "not applicable",
+        "explanation": "The distinct endpoints and Android limitation are retained in the article."
+      }
+    },
+    "Under Android’s default-build setup, the package-size result reverses; the builds use different ReadyToRun settings and profile coverage.": {
+      "bestFact": "The source reports 31.74 MiB for platform UI with full ReadyToRun versus 28.84 MiB for .NET MAUI with partial ReadyToRun, and notes that profile coverage differs.",
+      "developerTask": "Distinguish the Android default-build comparison from the matched full-ReadyToRun results.",
+      "novelty": "Faithfully captures the package-size tradeoff reversal.",
+      "nextStep": "Keep the default-build comparison distinct from the matched comparison.",
+      "limitations": "The comparison uses different ReadyToRun settings and does not have identical profile coverage.",
+      "relevance": "Shows why the package-size conclusion depends on configuration.",
+      "marketing": "Neutral; does not imply platform UI packages are always smaller.",
+      "firstObservableLoss": {
+        "stage": "not applicable",
+        "explanation": "The reversal and its configuration caveats are preserved."
+      }
+    },
+    "Navigation medians vary by route and configuration; measurements include work beyond framework navigation, and package size includes app-specific dependencies.": {
+      "bestFact": "The source says navigation timings include data loading, view construction, navigation, and frame scheduling, and that the .NET MAUI app includes MauiReactor, toolkits, and popups.",
+      "developerTask": "Explain the limits of attributing the measurements to UI-framework performance.",
+      "novelty": "Faithful summary of the source’s measurement-scope caveats.",
+      "nextStep": "Interpret the results as specific to the measured app, devices, builds, and routes.",
+      "limitations": "The measurements do not isolate framework overhead or .NET MAUI Controls package size.",
+      "relevance": "Qualifies conclusions drawn from navigation and package-size figures.",
+      "marketing": "Neutral; makes no framework-wide performance claim.",
+      "firstObservableLoss": {
+        "stage": "not applicable",
+        "explanation": "The source’s attribution and generalization limits remain in the article."
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nThe story explains how to choose the `locales` setting for mixed-language transcription requests to Azure LLM Speech. Microsoft’s documented behavior is that omitting `locales` lets the service detect multiple supported languages, while a locale hint is intended for audio that is genuinely in one language. The reader should understand this distinction as the central request-configuration point, not as a universal rule for transcription services.\n\n### Story Progression\n- **Context:** C# developers configuring Azure LLM Speech requests need to distinguish mixed-language audio from audio that is genuinely in one language.\n- **Development:** With `locales` omitted, LLM Speech uses multilingual mode and automatically detects multiple supported languages; a locale hint is useful for single-language audio, not for forcing recognition of a mixed-language conversation.\n- **Endpoint:** Keep the request choice tied to the audio: omit `locales` for mixed-language audio and use a locale hint for genuinely single-language audio, within the scope of Microsoft’s documented behavior.\n\n### Critical Constraints\n- Do not present this behavior as a rule for every transcription service or as a guarantee that detection will succeed for every recording.\n- Do not provide or imply .NET-specific API syntax or an implementation recipe.\n- Do not expand the optional transcription settings into a separate feature guide."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

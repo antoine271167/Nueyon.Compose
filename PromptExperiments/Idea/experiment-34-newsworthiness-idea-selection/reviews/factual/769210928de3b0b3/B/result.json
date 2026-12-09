@@ -1,0 +1,66 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "claim": "## ELM’s Two-Stage Repository Migration",
+      "sourceEvidence": "The source describes a three-stage workflow: “Validate,” “Synchronize,” and “Cut over.”",
+      "firstStage": "narrative",
+      "propagation": "Synthesis de-emphasizes readiness validation; narrative frames synchronization and cutover as “two stages”; compose and the Article carry that framing into the headline.",
+      "materiality": "Nonmaterial: the Article accurately describes the synchronization and cutover sequence, but its headline can imply those are the entire workflow."
+    }
+  ],
+  "trace": {
+    "workflow stage count": {
+      "bestFact": "The official workflow has three stages: validate, synchronize, and cut over.",
+      "developerTask": "Focus the story on background synchronization followed by customer-initiated cutover.",
+      "novelty": "The Article’s “Two-Stage” headline narrows the documented three-stage workflow.",
+      "nextStep": "No correction is needed for the described sync-and-cutover sequence; the headline could avoid implying it covers every workflow stage.",
+      "limitations": "The source explicitly includes repository-readiness validation.",
+      "relevance": "The omission is peripheral to the Article’s central migration proposition.",
+      "marketing": "No material marketing exaggeration; the issue is the headline’s scope.",
+      "firstObservableLoss": {
+        "stage": "narrative",
+        "explanation": "Research records all three stages; synthesis de-emphasizes validation, and narrative first describes the workflow as two stages. Compose and Article preserve that framing."
+      }
+    },
+    "background synchronization while Azure DevOps remains available": {
+      "bestFact": "The source says synchronization occurs in the background while the Azure DevOps repository remains available to developers.",
+      "developerTask": "Center the story on synchronization while development can continue.",
+      "novelty": "Faithfully retained.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source describes the workflow, not a guarantee of uninterrupted development in every migration.",
+      "relevance": "Central to the Article.",
+      "marketing": "The Article does not claim zero downtime or guaranteed uninterrupted development.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The proposition is retained through the supplied stages and Article."
+      }
+    },
+    "customer-initiated final synchronization and cutover with brief downtime": {
+      "bestFact": "After initial synchronization, customers can initiate cutover when ready; it includes a final synchronization and a brief downtime window.",
+      "developerTask": "Explain the final, customer-initiated cutover and its downtime window.",
+      "novelty": "Faithfully retained.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source does not quantify “brief.”",
+      "relevance": "Central to the Article.",
+      "marketing": "No downtime duration or zero-downtime guarantee is claimed.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The sequence and unquantified brief downtime are retained through the supplied stages and Article."
+      }
+    },
+    "predictability and minimal disruption as goals": {
+      "bestFact": "The source describes predictability and minimal disruption as goals, not measured outcomes.",
+      "developerTask": "Present the benefits as intended outcomes, not proof of results.",
+      "novelty": "Faithfully retained.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source reports no measured outcomes or actual downtime durations.",
+      "relevance": "Provides an important qualification to the central proposition.",
+      "marketing": "The Article explicitly avoids presenting these goals as guaranteed or measured outcomes.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The qualification is retained through the supplied stages and Article."
+      }
+    }
+  }
+}

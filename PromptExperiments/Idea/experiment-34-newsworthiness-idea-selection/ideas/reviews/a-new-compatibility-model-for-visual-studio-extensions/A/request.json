@@ -1,0 +1,48 @@
+{
+  "instruction": "Independently evaluate editorial propositions against the official source for working .NET/C# developers. Classify I1 strong supported, I2 valid ordinary, I3 weak/redundant, IX materially unsupported, IU unresolved. Assess novelty, audience relevance, practical significance, clarity, earned curiosity, supporting evidence, compatibility and limits. Return {assessments:[{token,category,appeal,novelty,relevance,significance,reason,evidence,limitations}],distinct:[{tokens:[token,token],reason}]} with integer 1-5 scores and distinct pairs only when editorial propositions substantively differ. Consider all candidate pairs.",
+  "payload": {
+    "source": "# Build for What’s Next: A New Compatibility Model for Visual Studio Extensions\n\nOfficial source: https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/\nPublication date (official RSS UTC): 2026-11-30\n\nLast year, with Visual Studio 2026, we took the first step in modernizing extension compatibility: the Visual Studio Installer now automatically brings your installed VSIX extensions forward when you upgrade from Visual Studio 2022. Extensions built against supported APIs keep working across Visual Studio releases.\nVisual Studio 2026 version 18.12 completes the model: extension authors can now build and publish multiple SDK-targeted payloads under one Marketplace entry, and Visual Studio automatically selects the payload that fits each customer’s installation. Adopt the newest APIs without leaving earlier Visual Studio versions behind.\nHere’s how the new model works across build tooling, Marketplace publishing, and extension acquisition.\nBuild Tooling\nTargeting multiple Visual Studio versions is now a project-file change. Declare multiple top-level SDKs and target framework monikers, and the build produces a payload for each one. For example, a project that targets the 17.14 and 18.12 SDKs produces two payloads: the 18.12 payload can use the newest APIs, while the 17.14 payload remains available for compatible Visual Studio installations.\n<Project Sdk=\"Microsoft.VisualStudio.Sdk.Build\">\n<PropertyGroup>\n<TargetFrameworks>vs17_14;vs18_12</TargetFrameworks>\n<ExtensionType>VisualStudio.Extensibility</ExtensionType>\n<LangVersion>latest</LangVersion>\n</PropertyGroup>\n</Project>\nFor detailed instructions and project-file examples, see the updated extension build tooling [https://learn.microsoft.com/en-us/visualstudio/extensibility/visualstudio-extensibility/ship/create-vsix-with-project-sdk?view=visualstudio] documentation.\nMarketplace\nMarketplace now supports multiple payloads under a single extension entry. Authors can upload payloads targeting different SDK versions and manage them together in the updated publishing experience. Customers still see one entry, and the payload details stay behind the scenes, so they can install without choosing among versions.\nMultiple payloads are available for Marketplace entries that support Visual Studio 2022 or later.\nAcquisition\nSupporting multiple Visual Studio versions gives authors more choices, but customers should never have to think about it. The installer automatically selects the best available payload for each customer’s version of Visual Studio. For example, if an extension offers payloads built against the 17.14 and 18.12 SDKs, Visual Studio 17.14 receives the 17.14 payload and Visual Studio 18.12 receives the 18.12 payload. Visual Studio applies the same selection logic when the extension is updated.\nFor more information on how to publish multiple VSIX payloads under one Marketplace entry and how Visual Studio selects which payload to install, please see our documentation [https://learn.microsoft.com/en-us/visualstudio/extensibility/visualstudio-extensibility/ship/publish-multiple-payloads?view=visualstudio].\nDocumentation and Feedback\nWe revamped the Visual Studio extensibility documentation site to make it easier to find what you need as you build for the new model. You can find it at https://aka.ms/extendvs [https://aka.ms/extendvs].\nIf you run into a problem or have feedback, please file an issue at https://aka.ms/extendvs-issues [https://aka.ms/extendvs-issues].\nBuilding what’s next, together\nOver the past year, we worked closely with extension authors to understand their compatibility challenges. Together, we shaped a model that is simple, complete, and ready for the complexity of Visual Studio versioning, while honoring the vibrant extension ecosystem we have built over many years.\nWith Visual Studio 2026 version 18.12, we are releasing the first new 18.x SDK versions in more than a year, and you can publish extensions built against them to Marketplace. New APIs for common controls [https://learn.microsoft.com/en-us/visualstudio/extensibility/visualstudio-extensibility/advanced/common-controls?view=visualstudio] and support for the new unified settings [https://learn.microsoft.com/en-us/visualstudio/extensibility/visualstudio-extensibility/recipes/settings?view=visualstudio] experience in Visual Studio are ready for you to use. The developer landscape is changing quickly, especially with AI, and we can’t wait to see how you adapt, modernize, and create entirely new experiences for Visual Studio users. The updated compatibility model is ready. Let’s reignite extension building!\nHappy coding!\nThe post Build for What’s Next: A New Compatibility Model for Visual Studio Extensions [https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/] appeared first on Visual Studio Blog [https://devblogs.microsoft.com/visualstudio].\n",
+    "candidates": [
+      {
+        "token": "2f050efe4138",
+        "idea": {
+          "title": "Let Visual Studio choose the compatible extension payload",
+          "description": "Explain how Visual Studio selects and updates an extension payload to match the customer’s installed version, and what that means for authors targeting newer APIs.",
+          "audience": "C# extension developers maintaining compatibility across Visual Studio releases.",
+          "rationale": "The selection behavior connects multi-target builds to the customer experience and supports authors adopting newer APIs without dropping earlier supported installations.",
+          "evidence": "The source gives the 17.14 and 18.12 SDK example: each Visual Studio version receives its matching payload, and the same selection logic applies on update. It does not claim that every API or extension is compatible across versions."
+        }
+      },
+      {
+        "token": "4db6b29309ad",
+        "idea": {
+          "title": "One VSIX project, multiple Visual Studio SDK targets",
+          "description": "How to declare multiple Visual Studio SDK targets in a project file and build a separate extension payload for each target.",
+          "audience": "C# developers building Visual Studio extensions for more than one Visual Studio version.",
+          "rationale": "The updated tooling makes multi-version targeting a project-file change, with each target producing its own payload.",
+          "evidence": "The source shows `TargetFrameworks` set to `vs17_14;vs18_12` and says this produces two payloads. It describes the feature with Visual Studio 2026 version 18.12; it does not provide a complete migration guide."
+        }
+      },
+      {
+        "token": "62a6a5e7cf25",
+        "idea": {
+          "title": "New APIs without leaving older Visual Studio versions behind",
+          "description": "Visual Studio 2026 version 18.12 lets extension authors publish multiple SDK-targeted payloads under one Marketplace entry. The stated design is to let authors use newer APIs while keeping payloads available for compatible earlier installations; Visual Studio selects the matching payload.",
+          "audience": "Visual Studio extension authors and developers who use Visual Studio extensions.",
+          "rationale": "This is the central change described: it brings API modernization and support for multiple Visual Studio versions into one compatibility model, rather than requiring customers to choose among extension versions.",
+          "evidence": "The source says authors can build and publish multiple SDK-targeted payloads under one Marketplace entry, and gives 17.14 and 18.12 as an example. It says the installer selects the payload for each installation. The compatibility benefit is the stated purpose; the source does not report adoption or measured outcomes."
+        }
+      },
+      {
+        "token": "8dcca1d4bc6e",
+        "idea": {
+          "title": "Multiple extension payloads, one Marketplace listing",
+          "description": "A practical look at publishing SDK-targeted VSIX payloads together while keeping a single Marketplace entry for customers.",
+          "audience": "Visual Studio extension authors who publish through Marketplace.",
+          "rationale": "The publishing model lets authors manage payloads for different SDK versions in one entry, while customers install from that entry without choosing a payload.",
+          "evidence": "The source says Marketplace supports multiple payloads under one extension entry, for entries supporting Visual Studio 2022 or later. Payload details remain behind the scenes."
+        }
+      }
+    ]
+  }
+}

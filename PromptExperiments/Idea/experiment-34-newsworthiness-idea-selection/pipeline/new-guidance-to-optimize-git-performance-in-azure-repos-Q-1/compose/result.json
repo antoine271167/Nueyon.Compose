@@ -1,0 +1,3 @@
+{
+  "content": "## How Repository Contents Can Add to Git History\n\nThe contents of a repository can affect how much data Git stores across versions. Two examples are binaries that differ substantially from one version to another, which may delta-compress less effectively, and generated text with inconsistent ordering, which can cause Git to store extra data even when an update is small.\n\nFor repositories in Azure Repos, the \u201COptimize repository performance\u201D guide offers information on checking repository health, identifying contributors to growth, and reducing the data transferred during clones and fetches."
+}

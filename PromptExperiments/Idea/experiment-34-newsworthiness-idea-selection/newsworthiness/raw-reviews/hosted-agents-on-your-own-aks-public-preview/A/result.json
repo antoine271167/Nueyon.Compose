@@ -1,0 +1,23 @@
+{
+  "scores": {
+    "novelty": 4,
+    "relevance": 4,
+    "significance": 3,
+    "capability": 4,
+    "distinctiveness": 4,
+    "explorability": 4,
+    "confidence": 4
+  },
+  "category": "N1",
+  "rationale": "A new public-preview hosting option gives teams that require control of their infrastructure a way to use Foundry-managed agent orchestration on their own AKS cluster. It is a meaningful, distinct capability for cloud AI developers, though limited by preview constraints and added cluster responsibilities.",
+  "releaseContext": "The article announces the BYO-AKS option in public preview. The stated 2026-12-07 date is the publication date; the source does not establish a separate exact release date.",
+  "releaseDate": null,
+  "evidence": [
+    "compute runs on a cluster you operate",
+    "Each session runs as its own pod in a lightweight VM",
+    "memory snapshots aren’t supported"
+  ],
+  "evidenceQuality": "High: official Microsoft blog disclosure with concrete deployment details and preview limitations.",
+  "topicAppeal": 4,
+  "confidence": "high"
+}

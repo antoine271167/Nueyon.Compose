@@ -1,0 +1,50 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "Azure LLM Speech supports multilingual detection by default": {
+      "bestFact": "The source says, “LLM Speech uses multilingual mode by default.”",
+      "developerTask": "Explain how to choose whether to include a locale hint when configuring transcription.",
+      "novelty": "No novelty claim is made or established by the source.",
+      "nextStep": "No next step is stated for this proposition.",
+      "limitations": "The source does not provide .NET-specific SDK syntax or sample code.",
+      "relevance": "Directly supports the locale-selection guidance requested by the developer task.",
+      "marketing": "No promotional claim.",
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The article preserves the source’s default multilingual-mode claim."
+    },
+    "For audio containing more than one supported language, omit locales": {
+      "bestFact": "The source says, “When a file contains more than one supported language, omit the locales field and the model detects the languages in your audio automatically.”",
+      "developerTask": "Distinguish mixed-language audio from genuinely single-language audio when configuring a request.",
+      "novelty": "No novelty claim is made or established by the source.",
+      "nextStep": "No next step is stated for this proposition.",
+      "limitations": "The source gives no exact locale-hint syntax.",
+      "relevance": "This is the central actionable guidance in the article.",
+      "marketing": "No promotional claim.",
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The article accurately retains the instruction and its mixed-language condition."
+    },
+    "Use a locale hint for genuinely single-language audio": {
+      "bestFact": "The source says, “A locale hint is useful for audio that is genuinely in one language.”",
+      "developerTask": "Clarify when a locale hint is appropriate.",
+      "novelty": "No novelty claim is made or established by the source.",
+      "nextStep": "No next step is stated for this proposition.",
+      "limitations": "The source does not specify locale-hint values or request syntax.",
+      "relevance": "Completes the article’s contrast between mixed-language and single-language audio.",
+      "marketing": "No promotional claim.",
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The article accurately preserves the source’s stated use for locale hints."
+    },
+    "A locale hint is not a way to force recognition of a mixed-language conversation": {
+      "bestFact": "The source says a locale hint is “not as a way to force recognition of a mixed-language conversation.”",
+      "developerTask": "Prevent readers from treating a locale hint as a means to force mixed-language recognition.",
+      "novelty": "No novelty claim is made or established by the source.",
+      "nextStep": "No next step is stated for this proposition.",
+      "limitations": "The source advises against this use but does not further specify behavior when a hint is supplied for mixed-language audio.",
+      "relevance": "Directly qualifies the hint guidance without adding implementation claims.",
+      "marketing": "No promotional claim.",
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The article retains the source’s caution without claiming additional behavior."
+    }
+  }
+}

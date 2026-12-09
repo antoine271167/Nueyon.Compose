@@ -1,0 +1,154 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "Disposable, isolated Azure SQL Database containers let CI tests exercise real database behavior without sharing state across runs": {
+      "bestFact": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "The source says disposable CI databases let teams test real queries, constraints, and transactions without sharing state across test runs."
+      },
+      "developerTask": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "The article stays focused on CI integration testing, as requested by the idea."
+      },
+      "novelty": {
+        "status": "not_applicable",
+        "firstStage": null,
+        "explanation": "The article presents Microsoft's recommendation, not a novel or independently verified result."
+      },
+      "nextStep": {
+        "status": "not_applicable",
+        "firstStage": null,
+        "explanation": "This proposition describes the purpose of the approach, not an action sequence."
+      },
+      "limitations": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "The article does not claim that isolation or test outcomes were demonstrated."
+      },
+      "relevance": {
+        "status": "narrowed",
+        "firstStage": "synthesis",
+        "explanation": "Research records .NET-adjacent relevance through SqlClient and EF Core; synthesis de-emphasizes it, and the Article does not identify a .NET audience or implementation. This is a scope choice, not a source contradiction."
+      },
+      "marketing": {
+        "status": "not_applicable",
+        "firstStage": null,
+        "explanation": "The claim is a qualified summary of the source's CI recommendation, without promotional embellishment."
+      }
+    },
+    "For CI, wait for a successful SQL connection, load deterministic test data, and run integration tests": {
+      "bestFact": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "The source gives this sequence for CI: start an isolated database, wait for a successful SQL connection, load deterministic test data, and run integration tests."
+      },
+      "developerTask": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "The Article retains the documented operational guidance relevant to the CI-testing idea."
+      },
+      "novelty": {
+        "status": "not_applicable",
+        "firstStage": null,
+        "explanation": "The Article attributes this as a recommendation rather than presenting it as new guidance."
+      },
+      "nextStep": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "Connection readiness and deterministic data are both included before running tests."
+      },
+      "limitations": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "The Article does not imply a completed CI run or measured outcome."
+      },
+      "relevance": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "The steps directly support the stated CI integration-testing focus."
+      },
+      "marketing": {
+        "status": "not_applicable",
+        "firstStage": null,
+        "explanation": "No promotional claim is added."
+      }
+    },
+    "Pin the container image version or digest for repeatable runs": {
+      "bestFact": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "The source recommends pinning the image version or digest to keep runs repeatable."
+      },
+      "developerTask": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "This retains the source's repeatability recommendation for CI."
+      },
+      "novelty": {
+        "status": "not_applicable",
+        "firstStage": null,
+        "explanation": "The Article does not claim this is novel."
+      },
+      "nextStep": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "The recommendation is included without inventing a place in the setup sequence."
+      },
+      "limitations": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "The Article says pinning is recommended; it does not claim repeatability has been achieved."
+      },
+      "relevance": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "Repeatability is relevant to CI runs."
+      },
+      "marketing": {
+        "status": "not_applicable",
+        "firstStage": null,
+        "explanation": "The claim is qualified and not promotional."
+      }
+    },
+    "The container is for development and testing, not a complete replica of the managed service; validate applications in Azure before deployment": {
+      "bestFact": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "The source states both that the container is not a complete replica and that applications should be validated in Azure before deployment."
+      },
+      "developerTask": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "The caveat is retained alongside the CI-focused guidance."
+      },
+      "novelty": {
+        "status": "not_applicable",
+        "firstStage": null,
+        "explanation": "The Article reports the source's qualification without claiming novelty."
+      },
+      "nextStep": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "Azure validation before deployment is stated as the next relevant validation step."
+      },
+      "limitations": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "The non-replica and development/testing limitations are explicit."
+      },
+      "relevance": {
+        "status": "preserved",
+        "firstStage": null,
+        "explanation": "The qualification is relevant to interpreting CI test coverage."
+      },
+      "marketing": {
+        "status": "not_applicable",
+        "firstStage": null,
+        "explanation": "The Article avoids overstating product capabilities."
+      }
+    }
+  }
+}

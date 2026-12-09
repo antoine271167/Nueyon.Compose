@@ -1,0 +1,53 @@
+{
+  "verdict": "F2",
+  "findings": [
+    {
+      "claim": "ELM’s migration approach synchronizes an Azure DevOps repository with GitHub Enterprise Cloud while keeping the Azure DevOps repository available to developers.",
+      "sourceEvidence": "The source describes migrations to GitHub Enterprise Cloud with data residency and explicitly states that standard GitHub Enterprise Cloud is not currently supported.",
+      "firstStage": "synthesis",
+      "propagation": "Research records the data-residency requirement, but synthesis de-emphasizes eligibility details; narrative, compose, and article retain the unqualified target.",
+      "materiality": "The omission can imply ELM supports standard GitHub Enterprise Cloud, which the source explicitly excludes. This changes who can use the product."
+    }
+  ],
+  "trace": {
+    "ELM target eligibility": {
+      "bestFact": "ELM supports GitHub Enterprise Cloud with data residency; standard GitHub Enterprise Cloud is not currently supported.",
+      "developerTask": "The idea targets organizations moving Azure Repos to GitHub Enterprise Cloud with data residency.",
+      "novelty": "The source announces general availability; the article does not mention this.",
+      "nextStep": "The source directs readers to the ELM documentation to review prerequisites and get started; the article omits this.",
+      "limitations": "The source explicitly excludes standard GitHub Enterprise Cloud. The article omits this qualification.",
+      "relevance": "The idea identifies data-residency migration planning as the audience context.",
+      "marketing": "The article makes no explicit availability claim, but its unqualified target wording broadens the apparent eligibility.",
+      "firstObservableLoss": {
+        "stage": "synthesis",
+        "explanation": "Research preserves the eligibility fact; synthesis de-emphasizes eligibility details, and later stages carry forward the unqualified target."
+      }
+    },
+    "Synchronization and cutover": {
+      "bestFact": "The source says the Azure DevOps repository remains available while changes synchronize; teams can initiate cutover after initial synchronization, with a final synchronization and brief downtime window.",
+      "developerTask": "The idea centers on explaining staged migration while development continues.",
+      "novelty": "The source describes a staged workflow; the article presents that approach without preview-update history.",
+      "nextStep": "Teams initiate cutover when ready; the article preserves this.",
+      "limitations": "The source does not quantify the downtime window or report measured outcomes.",
+      "relevance": "This is the article’s central proposition and matches the stated audience need to minimize disruption.",
+      "marketing": "The article presents predictability and minimal disruption as goals, not guaranteed results.",
+      "firstObservableLoss": {
+        "stage": "not applicable",
+        "explanation": "The staged synchronization, team-initiated cutover, and brief downtime are preserved in the article."
+      }
+    },
+    "Predictability and disruption": {
+      "bestFact": "The source describes predictability and minimal disruption as goals and gives no measured outcomes or downtime duration.",
+      "developerTask": "The idea cautions against presenting the goal as a guarantee or implying measured results.",
+      "novelty": "The article does not claim a new measured outcome.",
+      "nextStep": "Not applicable to this proposition.",
+      "limitations": "The article states that neither outcome is guaranteed, consistent with the source’s framing as goals.",
+      "relevance": "This qualification prevents readers from interpreting the migration approach as a promise of zero or predictable downtime.",
+      "marketing": "No unsupported guarantee is made.",
+      "firstObservableLoss": {
+        "stage": "not applicable",
+        "explanation": "The qualification is preserved from research through the article."
+      }
+    }
+  }
+}

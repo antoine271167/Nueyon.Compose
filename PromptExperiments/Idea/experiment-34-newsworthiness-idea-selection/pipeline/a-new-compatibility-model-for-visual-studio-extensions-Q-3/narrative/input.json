@@ -1,0 +1,12 @@
+{
+  "selectedIdea": {
+    "title": "Let Visual Studio choose the compatible extension payload",
+    "description": "Explain how Visual Studio selects and updates an extension payload to match the customer’s installed version, and what that means for authors targeting newer APIs.",
+    "audience": "C# extension developers maintaining compatibility across Visual Studio releases.",
+    "rationale": "The selection behavior connects multi-target builds to the customer experience and supports authors adopting newer APIs without dropping earlier supported installations.",
+    "evidence": "The source gives the 17.14 and 18.12 SDK example: each Visual Studio version receives its matching payload, and the same selection logic applies on update. It does not claim that every API or extension is compatible across versions."
+  },
+  "synthesis": {
+    "content": "### Central insight\nVisual Studio automatically selects the payload matching a customer’s installed version—and uses the same selection logic for updates—so authors can publish a newer-API payload alongside an earlier payload for compatible installations.\n\n### Evidence\n1. Microsoft’s example build targeting the 17.14 and 18.12 SDKs produces two payloads: the 18.12 payload can use the newest APIs, while the 17.14 payload remains available for compatible Visual Studio installations.\n2. The installer selects the payload for the customer’s Visual Studio version: 17.14 receives the 17.14 payload, and 18.12 receives the 18.12 payload. Microsoft says the same selection logic applies when the extension is updated.\n\n### What the narrative should emphasize\nKeep the story on the connection between SDK-targeted payloads and automatic version-based selection, including that selection also applies on updates. Explain the documented behavior rather than turning it into advice or a claim that every extension can use newer APIs while remaining compatible with earlier versions.\n\n### What should be de-emphasized\nThe broader history of Visual Studio Installer upgrades and Marketplace eligibility are not needed to explain this selection behavior.\n\n### Gaps and uncertainty\nThe source does not explain the selection algorithm beyond “best available” or establish what happens when no matching payload is available. Compatibility is limited to supported APIs and compatible installations; the source does not claim that every API or extension works across versions."
+  }
+}

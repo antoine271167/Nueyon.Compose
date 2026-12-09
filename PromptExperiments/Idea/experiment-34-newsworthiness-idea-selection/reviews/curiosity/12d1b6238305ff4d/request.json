@@ -1,0 +1,8 @@
+{
+  "instruction": "As a technically interested developer assess perceived interest. Score opening curiosity, meaningful opportunity, specific reason to care, earned enthusiasm from credible specifics, and desire to explore (fields opening,opportunity,reason,earned,explore; each 1 poor,3 adequate,5 exceptional). Return these, boolean hype, exact hypeQuote (empty when absent), and rationale. Hype is exaggerated language, vague superlatives or unsupported benefits. This estimates perceived interest.",
+  "payload": {
+    "article": {
+      "content": "## How repository content can contribute to growth\n\nRepository growth in Azure Repos can be affected by the content stored and how it changes between versions. Two patterns to consider are binaries that differ substantially across versions and generated text with inconsistent ordering.\n\nWhen binary files change substantially between versions, delta compression may be less effective. With generated text, inconsistent ordering can mean that a small addition or removal leads Git to store extra data.\n\nThese are distinct ways content patterns can contribute to repository growth. The Azure Repos “Optimize repository performance” guide offers guidance on checking repository health and finding contributors to growth."
+    }
+  }
+}

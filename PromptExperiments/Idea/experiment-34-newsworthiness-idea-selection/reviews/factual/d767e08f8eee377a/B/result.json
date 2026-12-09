@@ -1,0 +1,42 @@
+{
+  "verdict": "F1 nonmaterial deviation",
+  "findings": [
+    {
+      "exactArticleClaim": "Visual Studio selects the payload that corresponds to the customer’s version during installation and when the extension is updated.",
+      "sourceEvidence": "The source says the installer selects the “best available payload” for each customer’s Visual Studio version. It gives a specific example where Visual Studio 17.14 receives the 17.14 payload and Visual Studio 18.12 receives the 18.12 payload, and says the same selection logic applies on update. It does not specify that every installation has a payload corresponding exactly to its version.",
+      "firstStage": "narrative",
+      "propagation": "Research and synthesis preserve the “best available” qualification and identify the selection algorithm as unspecified. The narrative generalizes the example to a corresponding payload; compose and Article retain that wording.",
+      "materiality": "F1: The article slightly overstates how precisely payloads correspond to versions, but its specific 17.14/18.12 example and update description match the source."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "firstObservableLossStage": "narrative",
+      "explanation": "The central fact—that Visual Studio selects among SDK-targeted payloads for installation and update—is preserved. The narrative drops the source’s “best available” qualification when it says the payload corresponds to the customer’s version."
+    },
+    "developerTask": {
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The article explains selection behavior for C# extension developers maintaining compatibility and adopting newer APIs, as requested by the idea."
+    },
+    "novelty": {
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The article retains the new multi-payload approach and the 17.14/18.12 example."
+    },
+    "nextStep": {
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "No specific next step is required by the developer task; documentation links and calls to action are outside the selected story."
+    },
+    "limitations": {
+      "firstObservableLossStage": "narrative",
+      "explanation": "Research and synthesis note that the selection algorithm and behavior when no matching payload is available are unspecified. The narrative’s broader “corresponds” wording omits that qualification; the article does retain the compatible-installations and supported-APIs caveat."
+    },
+    "relevance": {
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "The article stays focused on payload selection and its implications for extension authors."
+    },
+    "marketing": {
+      "firstObservableLossStage": "preserved/not applicable",
+      "explanation": "Promotional language and broader release messaging are omitted consistently with the selected technical story."
+    }
+  }
+}

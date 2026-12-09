@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nExplain how a multi-target extension build maps its payloads to the customer’s installed Visual Studio version: in the 17.14 and 18.12 example, each version receives its matching payload, and the same selection applies during updates. The key point is that the 18.12 payload can use newer APIs while a 17.14 payload remains available for compatible installations.\n\n### Story Progression\n- **Context:** Extension build tooling can target multiple Visual Studio versions and produce a payload for each target.\n- **Development:** In the 17.14 and 18.12 example, Visual Studio selects the payload matching the installed version, including when the extension is updated.\n- **Endpoint:** This arrangement allows the 18.12 payload to use newer APIs while retaining the 17.14 payload for compatible installations.\n\n### Critical Constraints\n- Keep the example specific to the 17.14 and 18.12 targets; do not imply that every extension or API is compatible across versions."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

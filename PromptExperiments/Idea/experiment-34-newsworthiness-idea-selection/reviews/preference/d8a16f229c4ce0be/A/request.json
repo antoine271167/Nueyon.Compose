@@ -1,0 +1,11 @@
+{
+  "instruction": "Which Article would you prefer to encounter in a developer-focused news feed? Return {preference: strong-left, slight-left, tie, slight-right, or strong-right; reason: string}. Base the choice on stronger proposition, relevance, concrete usefulness, curiosity, clarity and credibility.",
+  "payload": {
+    "left": {
+      "content": "{\"content\":\"## Bringing Azure SQL Database into Local Development\\n\\nThe public-preview Azure SQL Database container runs the Azure SQL Database engine locally, giving application developers a way to build and test against that engine during development. Microsoft presents this approach as a way to help identify compatibility issues earlier; that is an aim, not a measured result.\\n\\nThe container is a bounded bridge to the managed service, not a complete replica or a production environment. Applications should still be validated in Azure.\"}"
+    },
+    "right": {
+      "content": "# Isolated Azure SQL Database Containers for CI Testing\n\nFor CI integration tests that need to exercise database behavior without sharing state across runs, the guidance is to use disposable, isolated Azure SQL Database containers. Each test run can work with its own database rather than relying on shared state.\n\nThe setup follows a simple sequence: start an isolated database, wait until it accepts a SQL connection, load deterministic test data, and then run the tests. Those tests can cover behavior such as transaction boundaries, constraints, and data integrity. Pinning the image version or digest is also recommended for repeatable runs.\n\nThis approach is a development and testing tool. It does not establish that a container completely replicates the managed Azure service, or remove the need to validate the application in Azure before deployment."
+    }
+  }
+}

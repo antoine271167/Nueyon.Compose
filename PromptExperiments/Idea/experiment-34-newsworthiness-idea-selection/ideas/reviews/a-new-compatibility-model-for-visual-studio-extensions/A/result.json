@@ -1,0 +1,92 @@
+{
+  "assessments": [
+    {
+      "token": "2f050efe4138",
+      "category": "I2",
+      "appeal": 4,
+      "novelty": 3,
+      "relevance": 5,
+      "significance": 4,
+      "reason": "A practical, customer-facing explanation of how multi-payload compatibility works, including updates.",
+      "evidence": "The source says Visual Studio selects the payload matching the installed version and applies the same logic when the extension is updated; it gives 17.14 and 18.12 as examples.",
+      "limitations": "The example does not establish that every extension or API is compatible across versions."
+    },
+    {
+      "token": "4db6b29309ad",
+      "category": "I2",
+      "appeal": 4,
+      "novelty": 4,
+      "relevance": 5,
+      "significance": 4,
+      "reason": "A concrete build-tooling change with an immediately useful project-file example for extension authors.",
+      "evidence": "The source shows `TargetFrameworks` set to `vs17_14;vs18_12` and says the build produces a payload for each target.",
+      "limitations": "The source does not provide a complete migration guide or establish that every existing project can adopt the change without other work."
+    },
+    {
+      "token": "62a6a5e7cf25",
+      "category": "I1",
+      "appeal": 5,
+      "novelty": 4,
+      "relevance": 5,
+      "significance": 5,
+      "reason": "This captures the central compatibility proposition: authors can use newer APIs while offering payloads for compatible earlier installations through one Marketplace entry.",
+      "evidence": "The source describes publishing multiple SDK-targeted payloads under one entry and gives the 17.14/18.12 example, with automatic payload selection for each installation.",
+      "limitations": "The stated compatibility benefit is the design goal, not a measured outcome; compatibility still depends on the APIs and payloads supported by each target."
+    },
+    {
+      "token": "8dcca1d4bc6e",
+      "category": "I2",
+      "appeal": 3,
+      "novelty": 3,
+      "relevance": 4,
+      "significance": 3,
+      "reason": "A clearly supported publishing detail, useful to authors managing releases, though narrower than the overall compatibility change.",
+      "evidence": "Marketplace supports multiple payloads under one extension entry, keeps payload details behind the scenes, and supports entries for Visual Studio 2022 or later.",
+      "limitations": "This angle focuses on listing and publishing mechanics rather than build changes or the full compatibility benefit."
+    }
+  ],
+  "distinct": [
+    {
+      "tokens": [
+        "2f050efe4138",
+        "4db6b29309ad"
+      ],
+      "reason": "One explains runtime payload selection and updates; the other focuses on project-file targeting and build output."
+    },
+    {
+      "tokens": [
+        "2f050efe4138",
+        "62a6a5e7cf25"
+      ],
+      "reason": "One isolates the selection behavior; the other presents the broader compatibility model and its API-modernization benefit."
+    },
+    {
+      "tokens": [
+        "2f050efe4138",
+        "8dcca1d4bc6e"
+      ],
+      "reason": "One covers installer selection; the other covers Marketplace publishing and the single listing."
+    },
+    {
+      "tokens": [
+        "4db6b29309ad",
+        "62a6a5e7cf25"
+      ],
+      "reason": "One is a build-tooling how-to angle; the other is the overall compatibility proposition."
+    },
+    {
+      "tokens": [
+        "4db6b29309ad",
+        "8dcca1d4bc6e"
+      ],
+      "reason": "One addresses building separate target payloads; the other addresses publishing them together in Marketplace."
+    },
+    {
+      "tokens": [
+        "62a6a5e7cf25",
+        "8dcca1d4bc6e"
+      ],
+      "reason": "One frames the end-to-end compatibility benefit; the other narrows in on the Marketplace listing experience."
+    }
+  ]
+}

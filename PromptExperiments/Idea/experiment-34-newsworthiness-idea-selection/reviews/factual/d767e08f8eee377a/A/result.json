@@ -1,0 +1,82 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "claim": "Visual Studio selects the payload that corresponds to the customer’s version during installation and when the extension is updated.",
+      "sourceEvidence": "The installer automatically selects the “best available payload” for each customer’s version of Visual Studio. In the stated example, Visual Studio 17.14 receives the 17.14 payload and Visual Studio 18.12 receives the 18.12 payload. Visual Studio applies the same selection logic when the extension is updated.",
+      "firstStage": "synthesis",
+      "propagation": [
+        "synthesis",
+        "narrative",
+        "compose",
+        "article"
+      ],
+      "materiality": "Nonmaterial overstatement: the article generalizes the example’s version-to-payload correspondence, while the source describes selection as “best available” and does not specify behavior for every version or payload combination."
+    },
+    {
+      "claim": "For example, an extension targeting Visual Studio 17.14 and 18.12 can have an 18.12 payload that uses newer APIs, alongside a 17.14 payload for compatible installations.",
+      "sourceEvidence": "The source’s example targets the 17.14 and 18.12 SDKs; its 18.12 payload can use the newest APIs, while the 17.14 payload remains available for compatible Visual Studio installations.",
+      "firstStage": "narrative",
+      "propagation": [
+        "narrative",
+        "compose",
+        "article"
+      ],
+      "materiality": "Nonmaterial imprecision: the source names SDK targets, whereas the article calls them Visual Studio targets. The surrounding example maps those SDK-targeted payloads to the corresponding Visual Studio versions."
+    }
+  ],
+  "trace": {
+    "multiple SDK-targeted payloads": {
+      "bestFact": "Preserved: authors can build and publish multiple SDK-targeted payloads under one Marketplace entry.",
+      "developerTask": "Preserved: explains how authors can target more than one SDK.",
+      "novelty": "Preserved: the multi-payload model is presented as the new capability.",
+      "nextStep": "Not applicable: the article does not give a publishing call to action.",
+      "limitations": "Preserved: the article qualifies the 17.14 payload for compatible installations.",
+      "relevance": "Preserved: this supports the stated goal of maintaining compatibility while targeting newer APIs.",
+      "marketing": "Not applicable: no promotional claim is added.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The article retains the central multi-payload point from the source."
+      }
+    },
+    "payload selection and updates": {
+      "bestFact": "Partly preserved: the source says Visual Studio selects the “best available payload” and uses the same selection logic on update.",
+      "developerTask": "Preserved: connects author-provided payloads to what customers receive.",
+      "novelty": "Preserved: the selection behavior is part of the compatibility model.",
+      "nextStep": "Not applicable: the article does not prescribe an action.",
+      "limitations": "First lost in synthesis: “best available” becomes “corresponds to the customer’s version,” although the source does not define the complete selection algorithm.",
+      "relevance": "Preserved: selection on install and update is the article’s central subject.",
+      "marketing": "Not applicable: no promotional claim is added.",
+      "firstObservableLoss": {
+        "stage": "synthesis",
+        "explanation": "Synthesis first describes selection as choosing the corresponding payload; narrative, compose, and article carry that wording forward."
+      }
+    },
+    "17.14 and 18.12 example": {
+      "bestFact": "Preserved: the source example pairs the 17.14 and 18.12 SDK targets with the corresponding Visual Studio installations.",
+      "developerTask": "Preserved: shows how authors can offer a newer-API payload while retaining one for compatible installations.",
+      "novelty": "Preserved: illustrates the new multi-target model.",
+      "nextStep": "Not applicable: the example does not require an action.",
+      "limitations": "Partly preserved: compatible installations are qualified, but the article calls the targets Visual Studio versions rather than SDK versions.",
+      "relevance": "Preserved: directly illustrates the article’s main point.",
+      "marketing": "Not applicable: no promotional claim is added.",
+      "firstObservableLoss": {
+        "stage": "narrative",
+        "explanation": "Research and synthesis identify SDK targets; narrative first recasts them as Visual Studio targets, which compose and article retain."
+      }
+    },
+    "supported APIs and compatibility": {
+      "bestFact": "Preserved: the source limits its cross-release compatibility statement to extensions built against supported APIs and describes the 17.14 payload as available for compatible installations.",
+      "developerTask": "Preserved: cautions developers against assuming universal compatibility.",
+      "novelty": "Not applicable: this is a qualification, not a novelty claim.",
+      "nextStep": "Not applicable.",
+      "limitations": "Preserved: the article says the example applies to compatible installations and supported APIs.",
+      "relevance": "Preserved: the qualification prevents a universal compatibility implication.",
+      "marketing": "Not applicable: no promotional claim is added.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The article retains the compatibility qualification."
+      }
+    }
+  }
+}

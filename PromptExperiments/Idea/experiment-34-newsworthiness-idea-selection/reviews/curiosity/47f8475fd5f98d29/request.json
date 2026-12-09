@@ -1,0 +1,8 @@
+{
+  "instruction": "As a technically interested developer assess perceived interest. Score opening curiosity, meaningful opportunity, specific reason to care, earned enthusiasm from credible specifics, and desire to explore (fields opening,opportunity,reason,earned,explore; each 1 poor,3 adequate,5 exceptional). Return these, boolean hype, exact hypeQuote (empty when absent), and rationale. Hype is exaggerated language, vague superlatives or unsupported benefits. This estimates perceived interest.",
+  "payload": {
+    "article": {
+      "content": "{\"content\":\"## Git Repository Growth and Clone Transfers\\n\\nGit performance involves two related but distinct concerns: how much data repository contents add to storage, and how much data clients download when cloning or fetching.\\n\\nSome changes can contribute to repository growth. Binary changes may be less amenable to delta compression, while generated text with inconsistent ordering can lead Git to store extra data. Clone transfers are a separate issue: by default, a clone downloads data for all remote branches, including branches that may never be merged into `main`.\\n\\nThe “Optimize repository performance” guide addresses both concerns. It covers checking repository health and identifying contributors to growth, as well as reducing the data transferred during clones and fetches.\"}"
+    }
+  }
+}

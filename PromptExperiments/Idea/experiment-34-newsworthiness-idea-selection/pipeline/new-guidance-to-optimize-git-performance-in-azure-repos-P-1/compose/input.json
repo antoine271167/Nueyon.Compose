@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\n\nThe Azure Repos performance guide addresses two related but distinct concerns: how repository contents contribute to stored-data growth, and how much data a client downloads when cloning. Binary changes can be less amenable to delta compression, and inconsistent ordering in generated text can lead Git to store extra data; separately, a default clone downloads data for all remote branches. The guide covers identifying growth contributors as well as reducing clone and fetch transfers. The reader should understand that repository growth and clone transfer are separate parts of the performance picture, addressed by the guide in different ways.\n\n### Story Progression\n\n- **Context:** Repository performance involves both the data stored in the repository and the data downloaded by clients; these are distinct concerns.\n- **Development:** Show how binary changes and inconsistently ordered generated text can contribute to stored-data growth, then distinguish that from the default clone downloading data from all remote branches.\n- **Endpoint:** Connect the distinction to the guide’s coverage of repository growth and reducing clone and fetch transfers, without implying that one concern causes the other.\n\n### Critical Constraints\n\n- Do not imply that stored-data growth and clone transfer are the same issue or that one causes the other.\n- The all-remote-branches behavior applies to the stated default `git clone`; do not extend it to fetch behavior.\n- Do not claim the guide produces measured performance gains or that the effects have a particular scale."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "Act as an independent editorial reviewer of developer technology discovery. Score clarity of what is new, developer relevance, genuine curiosity, concrete useful specificity, readability/natural voice, and grounded exploration value. Each uses 1 missing/poor, 2 weak, 3 adequate, 4 strong, 5 exceptional. Reward brevity when effective. Consider only the body, excluding any renderer footer. Return integer clarity,relevance,curiosity,specificity,readability,exploration, boolean prose and rationale. Use readability as the voice score and include boolean hype (unsupported marketing) and rationale. Judge for working .NET/C# developers.",
+  "payload": {
+    "article": {
+      "content": "## Using Azure SQL Database Containers for CI Integration Tests\n\nMicrosoft recommends using disposable, isolated Azure SQL Database containers for CI integration tests. The approach is intended to let tests exercise real queries, constraints, and transactions without sharing database state across runs.\n\nThe recommendation includes waiting until a successful SQL connection is available before running tests and loading deterministic test data. It also recommends pinning the container image version or digest for repeatable runs.\n\nThe container is intended for development and testing, not as a complete replica of the managed service. Applications should still be validated in Azure before deployment."
+    }
+  }
+}

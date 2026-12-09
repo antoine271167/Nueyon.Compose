@@ -1,0 +1,58 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "Pi and OpenCode can run in Foundry hosted-agent sessions through a Python adapter that connects each harness to the hosted agent.": {
+      "bestFact": "The source demonstrates Pi and OpenCode using a Python adapter in hosted agents.",
+      "developerTask": "Preserved: describe the demonstrated hosted-agent setup.",
+      "novelty": "Preserved: no novelty claim added.",
+      "nextStep": "Not applicable; no next step claimed.",
+      "limitations": "Preserved: scope is limited to Pi and OpenCode.",
+      "relevance": "Directly addresses the source’s deployment pattern.",
+      "marketing": "No material promotional claim added.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The claim matches the source and is retained through the provided stages."
+      }
+    },
+    "The setup does not require a gateway or a rewrite of the harness, but it does require the adapter and harness-specific configuration.": {
+      "bestFact": "The source says “no gateway and no rewrite” and describes an adapter and per-harness command and provider configuration.",
+      "developerTask": "Preserved: distinguish no rewrite from the required adapter and configuration.",
+      "novelty": "Preserved: no novelty claim added.",
+      "nextStep": "Not applicable; no next step claimed.",
+      "limitations": "Preserved: required setup work is stated.",
+      "relevance": "Clarifies the practical requirements of the deployment pattern.",
+      "marketing": "No material promotional claim added.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The qualification is supported by the source and retained through the provided stages."
+      }
+    },
+    "The harness receives a token for the hosted agent’s Microsoft Entra identity.": {
+      "bestFact": "The source says the adapter obtains a token for the hosted agent’s Entra identity and hands it to the harness.",
+      "developerTask": "Preserved: attribute the identity to the hosted agent.",
+      "novelty": "Preserved: no novelty claim added.",
+      "nextStep": "Not applicable; no next step claimed.",
+      "limitations": "Does not imply the identity represents an end user.",
+      "relevance": "Explains the identity used in the demonstrated pattern.",
+      "marketing": "No material promotional claim added.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The identity and token description match the source."
+      }
+    },
+    "In the author’s reported file check, Session B could not find a file written in Session A. When Session A resumed, it could read the file again.": {
+      "bestFact": "The source reports that a new session could not read the file and that Session A could read it after resuming.",
+      "developerTask": "Preserved: report the observed file check, not a universal guarantee.",
+      "novelty": "Preserved: no novelty claim added.",
+      "nextStep": "Not applicable; no next step claimed.",
+      "limitations": "Preserved: framed as the author’s reported check.",
+      "relevance": "Illustrates session separation and persistence in the reported test.",
+      "marketing": "No broad security claim added.",
+      "firstObservableLoss": {
+        "stage": "preserved",
+        "explanation": "The article retains the source’s reported-test framing and outcome."
+      }
+    }
+  }
+}

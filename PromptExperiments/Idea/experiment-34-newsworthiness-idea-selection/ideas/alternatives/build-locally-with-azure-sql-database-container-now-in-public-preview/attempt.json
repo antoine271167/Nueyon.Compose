@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 7862,
+  "stdout": "{\"candidates\":[{\"title\":\"Use Azure SQL Database containers for local .NET development\",\"description\":\"Explore how .NET developers can connect existing applications to a local Azure SQL Database container using familiar tools such as Microsoft.Data.SqlClient and EF Core.\",\"audience\":\".NET developers building applications with Azure SQL Database\",\"rationale\":\"The source describes local, offline-capable development without an Azure subscription and names both Microsoft.Data.SqlClient and EF Core as supported options.\",\"evidence\":\"The container runs the Azure SQL Database engine and supports local development on x64 or ARM64. It requires a Linux-container environment; Windows command examples must run inside WSL. It is for development and testing, not production or a complete replica of the managed service.\"},{\"title\":\"Run isolated Azure SQL integration tests in CI\",\"description\":\"Show how a .NET team can use disposable Azure SQL Database containers to test application queries, transactions, constraints, and data integrity in CI.\",\"audience\":\".NET developers and teams maintaining integration-test pipelines\",\"rationale\":\"The source specifically recommends isolated databases for CI and calls out testing real database behaviors without sharing state across test runs.\",\"evidence\":\"The source recommends waiting for a successful SQL connection, loading deterministic test data, and pinning the image version or digest for repeatable runs. It positions the container as a development and testing tool, not a complete replica; validate the application in Azure before deployment.\"}]}\n\n",
+  "stderr": ""
+}

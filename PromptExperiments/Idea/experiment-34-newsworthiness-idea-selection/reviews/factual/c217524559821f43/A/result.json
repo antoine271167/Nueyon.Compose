@@ -1,0 +1,34 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "bestFact": {
+      "firstObservableLossStage": "narrative",
+      "explanation": "The core claims about binaries, generated-content ordering, and clones downloading all remote branches are preserved. The narrative drops source qualifications: binaries are compared with source files, generated text changes by small amounts, and a large file on an unmerged branch can slow other developers’ clones."
+    },
+    "developerTask": {
+      "firstObservableLossStage": "narrative",
+      "explanation": "The research and synthesis stages include checking repository health, but the narrative and Article omit that part of the guide’s coverage. The Article accurately retains growth contributors and clone/fetch transfers."
+    },
+    "novelty": {
+      "firstObservableLossStage": "narrative",
+      "explanation": "The research and synthesis stages identify the guide as new; the narrative and Article call it a guide without saying it is newly published."
+    },
+    "nextStep": {
+      "firstObservableLossStage": "research",
+      "explanation": "The source invites readers to share repository-performance challenges and solutions in the comments; this call to action is omitted from the research summary onward and is not needed for the Article’s central account."
+    },
+    "limitations": {
+      "firstObservableLossStage": "preserved / not applicable",
+      "explanation": "The source provides no measurements or quantified improvements. The Article makes no claims about performance results or scale."
+    },
+    "relevance": {
+      "firstObservableLossStage": "preserved / not applicable",
+      "explanation": "The Article stays focused on repository growth, clone transfers, and the guide’s stated coverage."
+    },
+    "marketing": {
+      "firstObservableLossStage": "preserved / not applicable",
+      "explanation": "The Article makes no unsupported promises or claims of measured gains from the guide."
+    }
+  }
+}

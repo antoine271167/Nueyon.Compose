@@ -1,0 +1,60 @@
+{
+  "assessments": [
+    {
+      "token": "2269874a95ae",
+      "category": "I2",
+      "appeal": 3,
+      "novelty": 2,
+      "relevance": 3,
+      "significance": 3,
+      "reason": "A clear, practical angle grounded in two concrete repository-growth examples and the new guide, though the advice is not specific to .NET.",
+      "evidence": "The source says binaries delta-compress less effectively and inconsistent ordering in generated text can make Git store extra data; the guide covers repository health and identifying growth contributors.",
+      "limitations": "The source gives no .NET-specific tools, impact estimates, or detailed remediation steps."
+    },
+    {
+      "token": "92f22172150e",
+      "category": "I2",
+      "appeal": 3,
+      "novelty": 2,
+      "relevance": 3,
+      "significance": 3,
+      "reason": "A focused and useful clone-performance angle supported by the source, but it does not establish a .NET-specific concern or explain remedies.",
+      "evidence": "The source says a default clone downloads data for all remote branches, so a large file on an unmerged branch can slow clones for others; the guide addresses reducing clone and fetch transfers.",
+      "limitations": "The source does not describe alternative clone settings or prescribe a workflow."
+    },
+    {
+      "token": "99d82b171d8e",
+      "category": "I2",
+      "appeal": 3,
+      "novelty": 3,
+      "relevance": 3,
+      "significance": 3,
+      "reason": "A well-supported synthesis that distinguishes stored repository growth from clone and fetch transfer costs, while appropriately avoiding claims about measured results.",
+      "evidence": "The source covers binary delta compression, inconsistent generated-text ordering, default clone behavior, and the guide’s health-check, growth-analysis, and transfer-reduction topics.",
+      "limitations": "It remains general Git guidance rather than .NET-specific advice, and the source provides no quantified impact or results from applying the guide."
+    }
+  ],
+  "distinct": [
+    {
+      "tokens": [
+        "2269874a95ae",
+        "92f22172150e"
+      ],
+      "reason": "One focuses on repository growth from binaries and generated content; the other focuses on data transferred during clone and fetch."
+    },
+    {
+      "tokens": [
+        "2269874a95ae",
+        "99d82b171d8e"
+      ],
+      "reason": "The first focuses on stored-data growth, while the third contrasts growth with clone and fetch transfer costs."
+    },
+    {
+      "tokens": [
+        "92f22172150e",
+        "99d82b171d8e"
+      ],
+      "reason": "The first centers on the unmerged-branch clone example; the third presents that example as one part of a broader performance distinction."
+    }
+  ]
+}

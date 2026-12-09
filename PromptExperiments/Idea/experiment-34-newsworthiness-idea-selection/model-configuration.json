@@ -1,0 +1,18 @@
+{
+  "production": {
+    "provider": "OpenAI ChatClient",
+    "model": "gpt-6-luna",
+    "configuration": "Existing application defaults and local user secrets. No overrides.",
+    "promptSource": "Production disk prompts, hashed in freeze.json",
+    "sdk": "10.0.404",
+    "format": "Article"
+  },
+  "reviews": {
+    "provider": "GitHub Copilot CLI",
+    "model": "gpt-6-luna",
+    "freshSession": true,
+    "toolsDisabled": true,
+    "customInstructionsDisabled": true
+  },
+  "fidelity": "Same provider, model alias and production prompt bytes in P and Q. Provider revisions and internal retry/token accounting not exposed."
+}

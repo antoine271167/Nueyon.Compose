@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "novelty": 4,
+    "relevance": 4,
+    "significance": 4,
+    "capability": 4,
+    "distinctiveness": 4,
+    "explorability": 5,
+    "confidence": 4
+  },
+  "category": "N1",
+  "rationale": "Staged publishing adds a concrete human approval boundary between automated package preparation and public release. Private validation, staging groups, and staging-only credentials give .NET teams useful options for coordinated or security-sensitive releases. The source also clearly states limits: group promotion is not atomic, and CLI listing and group management are future roadmap items.",
+  "releaseContext": "The post announces staged publishing as available to all package publishers. It describes website-based review and promotion, plus basic staging uploads in the .NET 11 RC2 SDK. Publication date is distinct from feature availability; no exact release or availability date is established.",
+  "releaseDate": null,
+  "evidence": [
+    "stays private until an authorized maintainer promotes it",
+    "Group promotion is not an atomic release."
+  ],
+  "evidenceQuality": "Detailed official announcement with concrete workflow and explicit caveats; assessment is based on the supplied source, without independent verification.",
+  "topicAppeal": 4,
+  "confidence": "high"
+}

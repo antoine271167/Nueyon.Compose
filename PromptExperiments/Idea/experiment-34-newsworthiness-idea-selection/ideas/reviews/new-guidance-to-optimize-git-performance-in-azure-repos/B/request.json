@@ -1,0 +1,38 @@
+{
+  "instruction": "Independently evaluate editorial propositions against the official source for working .NET/C# developers. Classify I1 strong supported, I2 valid ordinary, I3 weak/redundant, IX materially unsupported, IU unresolved. Assess novelty, audience relevance, practical significance, clarity, earned curiosity, supporting evidence, compatibility and limits. Return {assessments:[{token,category,appeal,novelty,relevance,significance,reason,evidence,limitations}],distinct:[{tokens:[token,token],reason}]} with integer 1-5 scores and distinct pairs only when editorial propositions substantively differ. Consider all candidate pairs.",
+  "payload": {
+    "source": "# New guidance to optimize Git performance in Azure Repos\n\nOfficial source: https://devblogs.microsoft.com/devops/new-guidance-to-optimize-git-performance-in-azure-repos/\nPublication date (official RSS UTC): 2026-11-23\n\nGit works well for most development workflows. But a change that seems harmless can make a repository harder to work with. Here are a few examples of how that can happen.\nCommitting binaries directly to your repository\nBinaries are more likely than source code files to differ a lot between versions, so delta compression is less effective. This makes the repository grow faster.\n[https://devblogs.microsoft.com/devops/wp-content/uploads/sites/6/2026/09/repo-optimization-binary-growth.webp]\nReordering generated content\nIf you use generated text that adds or removes a small amount of data with each change, but the data isn’t ordered consistently, Git then ends up storing extra data for what would otherwise be a small update.\n[https://devblogs.microsoft.com/devops/wp-content/uploads/sites/6/2026/09/repo-optimization-generated-file-ordering.webp]\nDownloading more data than you need\nBy default, git clone <repo-url> downloads data for all branches on the remote. A large file pushed to one developer’s branch can therefore slow down cloning for others, even if that branch is never merged into main.\n[https://devblogs.microsoft.com/devops/wp-content/uploads/sites/6/2026/09/repo-optimization-clone-branch-comparison.webp]\nTo help you understand and address issues like these, we’ve published new guidance for Azure Repos: Optimize repository performance [https://learn.microsoft.com/en-us/azure/devops/repos/git/optimize-repository-performance?view=azure-devops].\nThe guide walks you through checking repository health, finding what’s contributing to growth, and reducing the data transferred during clones and fetches.\nLet us know in the comments what repository performance challenges you’ve run into and how you solved them.\nThe post New guidance to optimize Git performance in Azure Repos [https://devblogs.microsoft.com/devops/new-guidance-to-optimize-git-performance-in-azure-repos/] appeared first on Azure DevOps Blog [https://devblogs.microsoft.com/devops].\n",
+    "candidates": [
+      {
+        "token": "2269874a95ae",
+        "idea": {
+          "title": "Keep binaries and generated content from inflating Git history",
+          "description": "Explain how committing binaries and inconsistently ordering generated text can make Azure Repos repositories grow faster, and point readers to the new optimization guide.",
+          "audience": ".NET and C# developers maintaining repositories in Azure Repos",
+          "rationale": "Connects two concrete repository-growth examples in the source to guidance for checking repository health and finding contributors to growth.",
+          "evidence": "The source says binaries delta-compress less effectively and inconsistent ordering of generated text can lead Git to store extra data. It does not specify .NET-specific tools or quantify the impact."
+        }
+      },
+      {
+        "token": "92f22172150e",
+        "idea": {
+          "title": "How remote branches affect Git clone and fetch data",
+          "description": "Cover the source’s example of a large file on an unmerged branch slowing clones for other developers, and introduce the guide’s advice on reducing transferred data.",
+          "audience": ".NET and C# teams using Git with Azure Repos",
+          "rationale": "Offers a distinct angle on data transfer rather than repository growth, with a specific example and a relevant official guide.",
+          "evidence": "The source says a default clone downloads data for all remote branches, so a large file on one developer’s branch can affect others. It does not detail alternative clone settings or prescribe a specific workflow."
+        }
+      },
+      {
+        "token": "99d82b171d8e",
+        "idea": {
+          "title": "Git performance depends on both repository contents and what clients download",
+          "description": "The guidance points to several distinct sources of friction: binaries and inconsistently ordered generated text can increase stored data, while a default clone downloads data for all remote branches. The source presents a guide for checking repository health, identifying growth contributors, and reducing clone and fetch transfers; it does not report the guide’s results or how much any change improves performance.",
+          "audience": "Azure Repos users and teams working with Git repositories.",
+          "rationale": "This connects the examples into a useful distinction: repository growth and data transferred during clone or fetch are related performance concerns, but they are not the same problem.",
+          "evidence": "The source says binary changes are less amenable to delta compression, inconsistent ordering in generated text can make Git store extra data, and default `git clone <repo-url>` downloads data for all remote branches. It says the new guide covers health checks, growth contributors, and reducing clone and fetch transfers. The scale of these effects in any particular repository is unknown."
+        }
+      }
+    ]
+  }
+}

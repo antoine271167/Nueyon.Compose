@@ -1,0 +1,96 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "Staged packages remain unavailable to consumers until promotion": {
+      "bestFact": {
+        "firstObservableLoss": "preserved",
+        "explanation": "Research, synthesis, narrative, compose, and Article all retain that staging separates validation from public availability."
+      },
+      "developerTask": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article explains the release checkpoint for NuGet.org package publishers, consistent with the idea's audience and purpose."
+      },
+      "novelty": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The Article does not make a novelty or launch-timing claim."
+      },
+      "nextStep": {
+        "firstObservableLoss": "synthesis",
+        "explanation": "Practical adoption guidance from the source is not part of the selected story; the Article makes no conflicting claim."
+      },
+      "limitations": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article does not promise that staging catches errors or guarantees a correct release. The source's clarification that 2FA is not freshly challenged for every promotion is omitted, but the Article does not imply otherwise."
+      },
+      "relevance": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article keeps the central distinction between preparing and validating a package and deciding to publish it."
+      },
+      "marketing": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article uses neutral product-description language and does not claim measured benefits or guaranteed outcomes."
+      }
+    },
+    "Promotion requires an authorized user on the NuGet.org website with account 2FA enabled": {
+      "bestFact": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article accurately states the promotion method, authorization requirement, and account 2FA requirement."
+      },
+      "developerTask": {
+        "firstObservableLoss": "preserved",
+        "explanation": "This operational detail supports the Article's explanation of the release checkpoint."
+      },
+      "novelty": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The Article makes no novelty claim about the promotion requirements."
+      },
+      "nextStep": {
+        "firstObservableLoss": "synthesis",
+        "explanation": "Further workflow instructions are outside the selected story and are not needed to substantiate this claim."
+      },
+      "limitations": {
+        "firstObservableLoss": "synthesis",
+        "explanation": "The source's distinction between enabled 2FA and a fresh challenge for every promotion is not carried forward; the Article does not claim a fresh challenge occurs."
+      },
+      "relevance": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The requirement is included as supporting context for who can make the package public."
+      },
+      "marketing": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article presents the requirement without implying it guarantees a safe or error-free release."
+      }
+    },
+    "Staging keeps the final publication decision with a person": {
+      "bestFact": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The source describes promotion as an authorized maintainer's action; the Article accurately frames it as a human decision."
+      },
+      "developerTask": {
+        "firstObservableLoss": "preserved",
+        "explanation": "This directly expresses the idea's central separation of release preparation from publication."
+      },
+      "novelty": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The Article does not claim this checkpoint is novel beyond describing staged publishing."
+      },
+      "nextStep": {
+        "firstObservableLoss": "synthesis",
+        "explanation": "The source's recommendation to try the workflow is omitted; the Article does not give contrary advice."
+      },
+      "limitations": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article calls this a separation of actions, not a guarantee that human review will detect mistakes or prevent unwanted releases."
+      },
+      "relevance": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article's endpoint matches the source's central message that publication remains a separate human action."
+      },
+      "marketing": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The Article does not overstate the effectiveness of the human checkpoint."
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "Repository contents can affect how much data Git stores across versions": {
+      "bestFact": "The source illustrates repository growth with binaries that delta-compress less effectively and generated text whose inconsistent ordering makes Git store extra data.",
+      "developerTask": "Frame the examples as ways repository contents can add to Git history.",
+      "novelty": "No novel or quantified claim is made.",
+      "nextStep": "Introduce the two examples.",
+      "limitations": "The source gives no quantitative estimate of growth or performance impact.",
+      "relevance": "Directly frames the source's examples.",
+      "marketing": "No promotional claim.",
+      "firstObservableLoss": {
+        "stage": "preserved/not applicable",
+        "explanation": "The framing appears in compose and Article and remains consistent with the source examples."
+      }
+    },
+    "Binaries that differ substantially between versions may delta-compress less effectively": {
+      "bestFact": "The source says binaries are more likely than source files to differ a lot between versions, making delta compression less effective and the repository grow faster.",
+      "developerTask": "Explain the binary example without quantifying its impact.",
+      "novelty": "A source-backed example, not a new finding.",
+      "nextStep": "Point readers to the Azure Repos optimization guide.",
+      "limitations": "The Article omits the comparison with source files, but does not contradict it or claim a quantified effect.",
+      "relevance": "One of the two repository-growth examples selected in the upstream stages.",
+      "marketing": "No promotional claim.",
+      "firstObservableLoss": {
+        "stage": "preserved/not applicable",
+        "explanation": "The binary example is retained in compose and Article; the omitted comparison does not change its meaning."
+      }
+    },
+    "Inconsistent ordering in generated text can make Git store extra data even when an update is small": {
+      "bestFact": "The source says inconsistent ordering of generated text that adds or removes a small amount of data can make Git store extra data for what would otherwise be a small update.",
+      "developerTask": "Explain the generated-content example without universalizing or quantifying it.",
+      "novelty": "A source-backed example, not a new finding.",
+      "nextStep": "Point readers to the Azure Repos optimization guide.",
+      "limitations": "The Article does not specify that the generated text adds or removes a small amount with each change; it retains the small-update context.",
+      "relevance": "One of the two repository-growth examples selected in the upstream stages.",
+      "marketing": "No promotional claim.",
+      "firstObservableLoss": {
+        "stage": "preserved/not applicable",
+        "explanation": "The core claim is present in compose and Article without a material change."
+      }
+    },
+    "The Azure Repos guide covers repository health, growth contributors, and data transferred during clones and fetches": {
+      "bestFact": "The source says the guide walks readers through checking repository health, finding contributors to growth, and reducing data transferred during clones and fetches.",
+      "developerTask": "Direct Azure Repos users to the announced guide.",
+      "novelty": "The guide announcement is source-backed; no additional guide capabilities are claimed.",
+      "nextStep": "Consult the “Optimize repository performance” guide.",
+      "limitations": "The source does not detail the guide's specific checks or recommendations.",
+      "relevance": "The Article's endpoint and resource for readers.",
+      "marketing": "A neutral guide reference; no unsupported endorsement or outcome claim.",
+      "firstObservableLoss": {
+        "stage": "preserved/not applicable",
+        "explanation": "The guide's stated scope is retained in compose and Article."
+      }
+    },
+    "Default git clone downloads all remote branches, so a large file on one branch can slow other developers' clones": {
+      "bestFact": "The source says default `git clone <repo-url>` downloads data for all remote branches and that a large file on one developer's branch can slow others' clones even if that branch is never merged into main.",
+      "developerTask": "This example was identified in research but excluded from the selected story.",
+      "novelty": "A separate repository-transfer example in the source.",
+      "nextStep": "Not included in the Article.",
+      "limitations": "This source claim is not made or contradicted by the Article.",
+      "relevance": "The synthesis explicitly de-emphasizes this separate concern.",
+      "marketing": "No marketing claim.",
+      "firstObservableLoss": {
+        "stage": "synthesis",
+        "explanation": "The synthesis explicitly says this example is not needed for the story; it is absent from narrative, compose, and Article."
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "instruction": "As a developer interested in the subject, assess whether this justified reading. Score actionable awareness, clarity of the new capability, practical relevance, useful context, economy (5 for no needless material), and strength of grounded invitation to explore. Fields awareness,clarity,relevance,context,economy,invitation, each integer 1 poor,3 adequate,5 exceptional. Return these and rationale. Ignore any footer.",
+  "payload": {
+    "article": {
+      "content": "# Barista Notes Benchmark Results Depend on Build Settings and Routes\n\nBarista Notes’ comparison of .NET MAUI and platform UI measured startup, Android package size, and navigation. The results differ depending on the build configuration and route, so they describe specific comparisons rather than a general performance ranking.\n\nIn matched tests with full ReadyToRun, platform UI had lower startup medians on the tested iPhone 15 Pro and Pixel 5. Android package-size results depended on how the builds were configured: platform UI’s package was smaller in the matched comparison, but its APK was larger when each implementation’s defaults were compared. Those default builds used different ReadyToRun settings and profile coverage.\n\nNavigation medians also varied across routes and configurations. The package sizes include app-specific dependencies, and navigation timings include more than navigation itself, so neither measurement isolates framework overhead. Together, the results show how the comparison turned out for the tested app, devices, configurations, and routes—not a single verdict on which UI approach performs better."
+    }
+  }
+}

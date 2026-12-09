@@ -1,0 +1,81 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "claim": "“a two-day workshop on modernizing legacy systems with AI coding agents”",
+      "sourceEvidence": "The source lists “Modernizing Legacy .NET Applications with AI Coding Agents” and describes it as working through modernization of “an older .NET application.”",
+      "firstStage": "narrative",
+      "propagation": "The narrative summarizes the course as a “legacy-modernization workshop,” dropping the .NET qualifier. Compose broadens this to “legacy systems,” and the Article repeats it.",
+      "materiality": "Nonmaterial: the topic and duration remain recognizable, but the wording broadens the specific .NET application focus."
+    },
+    {
+      "claim": "“VSLive!’s virtual training listings include programs for Visual Studio subscribers”",
+      "sourceEvidence": "The source says VSLive! offers live virtual technical training throughout the year. Separately, it says eligible Visual Studio subscribers can access event discounts.",
+      "firstStage": "compose",
+      "propagation": "This subscriber-specific framing first appears in compose and is carried unchanged into the Article. The source supports subscriber discounts, but does not state that the programs are specifically for subscribers.",
+      "materiality": "Nonmaterial: subscribers can access the training and the Article accurately describes their discount benefit, but the audience framing is not explicitly established."
+    }
+  ],
+  "trace": {
+    "training options and formats": {
+      "bestFact": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The Article retains the three examples and their distinguishing formats: four days, two days, and several weeks."
+      },
+      "developerTask": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The Article presents options relevant to .NET and AI development, consistent with the source examples."
+      },
+      "novelty": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "No novelty claim appears in the Article or source."
+      },
+      "nextStep": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The training options are presented as examples; the Article does not add an unsupported action specific to a course."
+      },
+      "limitations": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The Article does not claim that the listed courses are exhaustive or that advertised takeaways are proven outcomes."
+      },
+      "relevance": {
+        "firstObservableLoss": "narrative",
+        "explanation": "The narrative drops the .NET qualifier from the legacy-modernization course; the Article further generalizes it to “legacy systems.”"
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The Article summarizes promotional course descriptions without asserting attendee outcomes."
+      }
+    },
+    "subscriber audience and discount": {
+      "bestFact": {
+        "firstObservableLoss": "compose",
+        "explanation": "Compose frames the training programs as being for Visual Studio subscribers; the source only establishes subscriber eligibility for discounts."
+      },
+      "developerTask": {
+        "firstObservableLoss": "compose",
+        "explanation": "The subscriber-targeted framing is introduced in compose and repeated in the Article, rather than stated in the source’s training description."
+      },
+      "novelty": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "No novelty claim appears."
+      },
+      "nextStep": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The Article says subscribers can check the Subscriber Portal before registering, consistent with the source’s directions to review the benefit, claim a code, and check the offer before registering."
+      },
+      "limitations": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The Article preserves that discounts vary by event and that up to $900 is possible, not guaranteed."
+      },
+      "relevance": {
+        "firstObservableLoss": "compose",
+        "explanation": "The source connects subscribers to discounts; compose recasts the training listings themselves as being for subscribers."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The possible maximum saving and event-specific caveat match the source’s promotional offer."
+      }
+    }
+  }
+}

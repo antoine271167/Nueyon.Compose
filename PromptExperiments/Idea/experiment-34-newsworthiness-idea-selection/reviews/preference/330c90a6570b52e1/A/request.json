@@ -1,0 +1,11 @@
+{
+  "instruction": "Which Article would you prefer to encounter in a developer-focused news feed? Return {preference: strong-left, slight-left, tie, slight-right, or strong-right; reason: string}. Base the choice on stronger proposition, relevance, concrete usefulness, curiosity, clarity and credibility.",
+  "payload": {
+    "left": {
+      "content": "## How Repository Contents Can Add to Git History\n\nThe contents of a repository can affect how much data Git stores across versions. Two examples are binaries that differ substantially from one version to another, which may delta-compress less effectively, and generated text with inconsistent ordering, which can cause Git to store extra data even when an update is small.\n\nFor repositories in Azure Repos, the “Optimize repository performance” guide offers information on checking repository health, identifying contributors to growth, and reducing the data transferred during clones and fetches."
+    },
+    "right": {
+      "content": "# Azure Repos: Repository Growth and Clone Transfers\n\nThe Azure Repos performance guide addresses two distinct parts of repository performance: the data stored in a repository and the data downloaded by clients.\n\nBinary changes can be less amenable to delta compression, while inconsistent ordering in generated text can lead Git to store extra data. These are contributors to stored-data growth. Separately, the default `git clone` downloads data for all remote branches.\n\nThe guide covers identifying contributors to repository growth and reducing clone and fetch transfers. It treats stored data and client downloads as separate concerns."
+    }
+  }
+}

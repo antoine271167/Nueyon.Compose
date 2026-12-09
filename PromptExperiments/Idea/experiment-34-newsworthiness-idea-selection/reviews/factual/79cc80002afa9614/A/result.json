@@ -1,0 +1,34 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "bestFact": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The article retains the central fact that the public-preview container runs the Azure SQL Database engine locally and presents earlier compatibility-issue detection as an intended benefit, not a measured result."
+    },
+    "developerTask": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "The article retains building and testing locally, but the synthesis stage de-emphasizes setup commands, CI guidance, and other detailed workflows."
+    },
+    "novelty": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The article identifies the container as being in public preview, consistent with the source announcement."
+    },
+    "nextStep": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "The article retains the recommendation to validate in Azure, but omits the source's more detailed deployment and getting-started steps."
+    },
+    "limitations": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The article states that the container is not a complete replica or production environment and that applications should still be validated in Azure."
+    },
+    "relevance": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The article addresses application developers and local development for Azure SQL Database."
+    },
+    "marketing": {
+      "firstObservableLoss": "research",
+      "explanation": "The source's closing promotional tagline and invitation to start building are not carried forward; their absence does not alter the article's factual account."
+    }
+  }
+}

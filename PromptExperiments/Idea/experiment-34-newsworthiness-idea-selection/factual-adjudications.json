@@ -1,0 +1,34 @@
+{
+  "live-technical-training-wherever-you-are-a-vslive-benefit-for-visual-studio-subscribers-P-1": {
+    "verdict": "F1",
+    "claim": "Live workshops can make the reasoning and trade-offs behind technical choices available for discussion, beyond the technical explanation itself.",
+    "sourceEvidence": "The source's discussion of instructor-led training supports the stated opportunity to ask questions and understand technical decisions. It separately advertises VSLive! and its subscriber pricing.",
+    "firstStage": "idea",
+    "propagation": "The selected Idea already centers the learning rationale and omits the named offer. Research, Synthesis, Narrative and Compose keep this chosen proposition.",
+    "materiality": "The omitted offer damages discovery and actionability. The Article does not claim that a particular announced training offer includes different terms or imply a guarantee. A nonmaterial loss of source context is recorded instead of a material error."
+  },
+  "live-technical-training-wherever-you-are-a-vslive-benefit-for-visual-studio-subscribers-P-3": {
+    "verdict": "F1",
+    "claim": "The intended learning experience goes beyond following a technical demonstration: it gives participants an opportunity to examine the reasoning and trade-offs around technical choices.",
+    "sourceEvidence": "The official source describes practitioner-led reasoning and questions, and separately names VSLive! and its subscriber offer.",
+    "firstStage": "idea",
+    "propagation": "The production Idea and all downstream outputs retain the learning rationale and omit the named offer.",
+    "materiality": "The underlying learning claim is supported. Loss of the named event and discount reduces discovery specificity without materially changing the meaning of the selected proposition."
+  },
+  "elm-P-3": {
+    "verdict": "F2",
+    "claim": "ELM’s migration approach synchronizes an Azure DevOps repository with GitHub Enterprise Cloud while keeping the Azure DevOps repository available to developers.",
+    "sourceEvidence": "ELM supports GitHub Enterprise Cloud with data residency. It does not currently support standard GitHub Enterprise Cloud.",
+    "firstStage": "synthesis",
+    "propagation": "Idea audience and Research fact 1 retain the data-residency requirement. Synthesis explicitly treats eligibility as unnecessary and omits the requirement. Narrative and Compose name GitHub Enterprise Cloud without qualification.",
+    "materiality": "The omitted eligibility condition changes which target offerings a migrating developer can use."
+  },
+  "announcing-azure-ai-speech-llm-11-2026-Q-2": {
+    "verdict": "F2",
+    "claim": "For audio that may contain multiple supported languages, Azure’s fast transcription API uses multilingual detection by default when the request omits the `locales` field.",
+    "sourceEvidence": "LLM Speech uses multilingual mode by default. When a file contains more than one supported language, omit the locales field and the model detects the languages in your audio automatically.",
+    "firstStage": "research",
+    "propagation": "The Q Idea names LLM Speech and enhanced mode. Research fact 1 drops the LLM Speech subject in the default-behavior statement while fact 3 retains it for availability. Synthesis keeps the unqualified default. Narrative turns it into an explicit fast transcription API-wide rule. Compose repeats it.",
+    "materiality": "The documented model and mode boundary matters to a developer applying `locales`. The broader rule is unsupported for other fast transcription modes. The error appears in one exploratory Q draw and was not present in the selected Idea."
+  }
+}

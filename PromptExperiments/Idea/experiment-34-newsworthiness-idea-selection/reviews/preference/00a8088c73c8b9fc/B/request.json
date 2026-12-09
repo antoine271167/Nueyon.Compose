@@ -1,0 +1,11 @@
+{
+  "instruction": "Which Article would you prefer to encounter in a developer-focused news feed? Return {preference: strong-left, slight-left, tie, slight-right, or strong-right; reason: string}. Base the choice on stronger proposition, relevance, concrete usefulness, curiosity, clarity and credibility.",
+  "payload": {
+    "left": {
+      "content": "## LLM Speech Expands Coverage to 103 Languages\n\nLLM Speech 11-2026 expands language coverage from 50 languages to 103 across 166 locales—more than doubling the number of languages covered.\n\nThe expanded range includes long-tail languages, which customers can use within the same transcription workflow they already use for English, Spanish, or Hindi."
+    },
+    "right": {
+      "content": "# Choosing `locales` for Mixed-Language Azure LLM Speech\n\nFor C# developers configuring Azure LLM Speech transcription requests, the `locales` setting depends on whether the audio is mixed-language or genuinely in one language. Microsoft documents that omitting `locales` uses multilingual mode, allowing the service to detect multiple supported languages.\n\nA locale hint is intended for single-language audio; it is not a way to force recognition of a mixed-language conversation. For mixed-language audio, omit `locales`. For audio that is genuinely in one language, use a locale hint. This guidance reflects Microsoft’s documented behavior for Azure LLM Speech, not a universal rule for transcription services."
+    }
+  }
+}

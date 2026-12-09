@@ -1,0 +1,81 @@
+{
+  "verdict": "F1 nonmaterial deviation",
+  "findings": [
+    {
+      "exactArticleClaim": "For mixed-language audio, omit `locales`.",
+      "sourceEvidence": "“When a file contains more than one supported language, omit the locales field and the model detects the languages in your audio automatically.”",
+      "firstStage": "compose",
+      "propagation": "Research, synthesis, and narrative retain the source’s “supported languages” scope; compose and the Article state the guidance for mixed-language audio without that qualifier.",
+      "materiality": "Nonmaterial broadening: the surrounding text still describes detection of supported languages, and the article does not promise detection of unsupported languages."
+    },
+    {
+      "exactArticleClaim": "For audio that is genuinely in one language, use a locale hint.",
+      "sourceEvidence": "“A locale hint is useful for audio that is genuinely in one language, not as a way to force recognition of a mixed-language conversation.”",
+      "firstStage": "synthesis",
+      "propagation": "Synthesis and later stages turn the source’s description of when a hint is useful into a direct instruction to use one.",
+      "materiality": "Nonmaterial prescriptive strengthening; it remains consistent with the source’s stated use case."
+    }
+  ],
+  "trace": {
+    "multilingual detection and locale omission": {
+      "bestFact": {
+        "firstObservableLossStage": "compose",
+        "explanation": "The source limits automatic detection guidance to audio containing multiple supported languages. Earlier stages preserve that qualifier; compose drops it."
+      },
+      "developerTask": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "The article addresses the locale-setting decision relevant to the proposed C# transcription guide without claiming .NET-specific syntax."
+      },
+      "novelty": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "The article introduces no unsupported technical novelty."
+      },
+      "nextStep": {
+        "firstObservableLossStage": "research",
+        "explanation": "The source’s roadmap about multiple locale hints, additional languages, and real-time coverage is not included in the researched facts; it is outside the selected locale-configuration story."
+      },
+      "limitations": {
+        "firstObservableLossStage": "compose",
+        "explanation": "Earlier stages note that detection is not guaranteed for every recording. The Article omits this caveat but does not claim guaranteed success."
+      },
+      "relevance": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "The distinction between mixed-language and single-language audio remains the article’s central focus."
+      },
+      "marketing": {
+        "firstObservableLossStage": "research",
+        "explanation": "Promotional release claims are excluded during research selection and do not appear in the Article."
+      }
+    },
+    "locale hints for single-language audio": {
+      "bestFact": {
+        "firstObservableLossStage": "synthesis",
+        "explanation": "The source says a locale hint is useful for genuinely single-language audio; synthesis reframes that as guidance to use one."
+      },
+      "developerTask": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "The distinction supports the requested configuration guidance and does not imply a .NET implementation recipe."
+      },
+      "novelty": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "No new technical claim is added."
+      },
+      "nextStep": {
+        "firstObservableLossStage": "research",
+        "explanation": "The source’s forward-looking roadmap is outside this proposition and is omitted from the selected story."
+      },
+      "limitations": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "The Article retains the key limitation that a locale hint is not a way to force recognition of mixed-language audio."
+      },
+      "relevance": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "The single-language contrast directly supports the article’s locale-setting topic."
+      },
+      "marketing": {
+        "firstObservableLossStage": "research",
+        "explanation": "Promotional material is excluded from this focused configuration guidance."
+      }
+    }
+  }
+}

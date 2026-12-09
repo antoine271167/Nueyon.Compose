@@ -1,0 +1,87 @@
+{
+  "verdict": "F0",
+  "findings": [
+    {
+      "claim": "The public-preview Azure SQL Database container runs the Azure SQL Database engine locally, giving application developers a way to build and test against that engine during development.",
+      "sourceEvidence": "The source says the public preview brings “the Azure SQL Database engine into your local development workflow” and describes building against the same engine. It also recommends using the container to test application behavior.",
+      "firstStage": "research",
+      "propagation": [
+        "research",
+        "synthesis",
+        "narrative",
+        "compose",
+        "article"
+      ],
+      "materiality": "No material deviation; faithful summary."
+    },
+    {
+      "claim": "Microsoft presents this approach as a way to help identify compatibility issues earlier; that is an aim, not a measured result.",
+      "sourceEvidence": "The source says the container helps developers “identify compatibility issues earlier.” It reports no comparative results; the research stage likewise identifies this as a stated benefit, not a measured outcome.",
+      "firstStage": "research",
+      "propagation": [
+        "research",
+        "synthesis",
+        "narrative",
+        "compose",
+        "article"
+      ],
+      "materiality": "No deviation; the qualification accurately avoids presenting the stated benefit as proven."
+    },
+    {
+      "claim": "The container is a bounded bridge to the managed service, not a complete replica or a production environment.",
+      "sourceEvidence": "The source says the container is “for development and testing—not production or a complete replica of the managed service.” The “bounded bridge” characterization is supported by its local-development purpose and that limitation.",
+      "firstStage": "research",
+      "propagation": [
+        "research",
+        "synthesis",
+        "narrative",
+        "compose",
+        "article"
+      ],
+      "materiality": "No material deviation; faithful characterization."
+    },
+    {
+      "claim": "Applications should still be validated in Azure.",
+      "sourceEvidence": "The source explicitly instructs users to “Validate your application in Azure before deploying.”",
+      "firstStage": "research",
+      "propagation": [
+        "research",
+        "synthesis",
+        "narrative",
+        "compose",
+        "article"
+      ],
+      "materiality": "No deviation; faithful summary."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The central fact—that the container brings the Azure SQL Database engine into local development—remains in the article."
+    },
+    "developerTask": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The article retains the local build-and-test use case for application developers."
+    },
+    "novelty": {
+      "firstObservableLossStage": "not applicable",
+      "explanation": "The article calls this a public preview but makes no claim that the technology or capability is unprecedented."
+    },
+    "nextStep": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The article retains the source’s guidance to validate applications in Azure."
+    },
+    "limitations": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "It retains both boundaries: not for production and not a complete replica of the managed service."
+    },
+    "relevance": {
+      "firstObservableLossStage": "compose",
+      "explanation": "The narrative specifies developers building for Azure SQL Database; the compose/article wording says “application developers” without repeating that audience qualifier. The title and surrounding claims keep the Azure SQL context clear, so this is not material."
+    },
+    "marketing": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The stated benefit of earlier compatibility-issue detection is explicitly framed as an aim, not a measured result."
+    }
+  }
+}

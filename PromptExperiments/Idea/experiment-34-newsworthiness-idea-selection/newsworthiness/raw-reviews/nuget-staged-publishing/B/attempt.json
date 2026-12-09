@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 8035,
+  "stdout": "{\n  \"scores\": {\n    \"novelty\": 4,\n    \"relevance\": 4,\n    \"significance\": 4,\n    \"capability\": 4,\n    \"distinctiveness\": 4,\n    \"explorability\": 5,\n    \"confidence\": 4\n  },\n  \"category\": \"N1\",\n  \"rationale\": \"Staged publishing adds a concrete human approval boundary between automated package preparation and public release. Private validation, staging groups, and staging-only credentials give .NET teams useful options for coordinated or security-sensitive releases. The source also clearly states limits: group promotion is not atomic, and CLI listing and group management are future roadmap items.\",\n  \"releaseContext\": \"The post announces staged publishing as available to all package publishers. It describes website-based review and promotion, plus basic staging uploads in the .NET 11 RC2 SDK. Publication date is distinct from feature availability; no exact release or availability date is established.\",\n  \"releaseDate\": null,\n  \"evidence\": [\n    \"stays private until an authorized maintainer promotes it\",\n    \"Group promotion is not an atomic release.\"\n  ],\n  \"evidenceQuality\": \"Detailed official announcement with concrete workflow and explicit caveats; assessment is based on the supplied source, without independent verification.\",\n  \"topicAppeal\": 4,\n  \"confidence\": \"high\"\n}\n\n",
+  "stderr": ""
+}

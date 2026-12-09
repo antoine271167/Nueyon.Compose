@@ -1,0 +1,3 @@
+{
+  "content": "## Version-Targeted Payloads in Visual Studio Extensions\n\nVisual Studio extensions can include separate payloads built for different SDK targets, with each target producing a corresponding payload. In the 17.14 and 18.12 example, the 18.12 payload can use the newest APIs, while the 17.14 payload remains available for compatible installations.\n\nVisual Studio selects the payload that matches a customer\u2019s installed version. The same version-based selection applies when an extension is updated, determining which target-specific payload the customer receives."
+}

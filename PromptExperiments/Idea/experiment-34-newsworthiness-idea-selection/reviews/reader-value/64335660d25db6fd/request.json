@@ -1,0 +1,8 @@
+{
+  "instruction": "As a developer interested in the subject, assess whether this justified reading. Score actionable awareness, clarity of the new capability, practical relevance, useful context, economy (5 for no needless material), and strength of grounded invitation to explore. Fields awareness,clarity,relevance,context,economy,invitation, each integer 1 poor,3 adequate,5 exceptional. Return these and rationale. Ignore any footer.",
+  "payload": {
+    "article": {
+      "content": "# Running Coding Harnesses Through Foundry Hosted Agents\n\nFoundry hosted agents provide a setup for running coding harnesses in which each session has its own sandbox and home folder. When the harness calls the model, it uses the agent’s Microsoft Entra identity.\n\nExamples with Pi and OpenCode show how the pattern works through an adapter. Neither example requires a gateway or a rewrite of the harness, though each does require an adapter and harness-specific configuration.\n\nA reported file test offers a limited illustration of session files: a file was present after the same session resumed, but was not found in a new session. This is an observation from that test, not a general guarantee about isolation or security.\n\nThe demonstrated setup covers Pi and OpenCode. Whether it suits other harnesses is not established, and their authentication requirements should be checked separately."
+    }
+  }
+}

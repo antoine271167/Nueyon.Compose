@@ -1,0 +1,46 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "local engine": {
+      "bestFact": "The source says the public-preview container brings the Azure SQL Database engine into local development.",
+      "developerTask": "Run the Azure SQL Database engine locally during development.",
+      "novelty": "The source announces the container's public preview.",
+      "nextStep": "Not applicable; no next step is asserted in the Article.",
+      "limitations": "The source says the container is not a complete replica of the managed service.",
+      "relevance": "Directly supports the Article's description of the container.",
+      "marketing": "The source presents the container as a development aid.",
+      "first observable loss stage": "preserved/not applicable — the claim is supported by the source and retained through research, synthesis, narrative, compose, and Article."
+    },
+    "earlier compatibility issues": {
+      "bestFact": "The source says the engine helps developers identify compatibility issues earlier; it does not report comparative results.",
+      "developerTask": "Build against the engine locally and identify compatibility issues earlier.",
+      "novelty": "The earlier-identification benefit is a stated aim, not a measured result.",
+      "nextStep": "Not applicable; no next step is asserted in the Article.",
+      "limitations": "The source gives no comparative results or quantified benefit.",
+      "relevance": "The Article accurately qualifies the benefit as Microsoft’s stated aim, not a reported comparative result.",
+      "marketing": "The source states a product benefit; the Article preserves its qualification.",
+      "first observable loss stage": "preserved/not applicable — the qualification appears in the research and remains in the Article."
+    },
+    "development and testing boundary": {
+      "bestFact": "The source says the container is for development and testing, not production or a complete replica of the managed service.",
+      "developerTask": "Use the container for local development and testing, not production.",
+      "novelty": "Not applicable; this is a usage limitation.",
+      "nextStep": "Validate the application in Azure before deploying.",
+      "limitations": "The source does not specify which behaviors may differ from the managed service.",
+      "relevance": "Directly supports the Article's stated boundary.",
+      "marketing": "The Article retains the source’s caution rather than overstating equivalence.",
+      "first observable loss stage": "preserved/not applicable — the limitation is explicit in the source and retained through the stages."
+    },
+    "Azure validation": {
+      "bestFact": "The source instructs users to validate their application in Azure before deploying.",
+      "developerTask": "Validate the application in Azure before deployment.",
+      "novelty": "Not applicable; this is deployment guidance.",
+      "nextStep": "Validate the application in Azure before deploying.",
+      "limitations": "The source does not claim that local testing catches every compatibility issue.",
+      "relevance": "The Article’s statement that local testing does not replace Azure validation faithfully conveys the source’s instruction.",
+      "marketing": "The Article makes no additional product claim.",
+      "first observable loss stage": "preserved/not applicable — the source’s Azure-validation guidance is retained through the Article."
+    }
+  }
+}

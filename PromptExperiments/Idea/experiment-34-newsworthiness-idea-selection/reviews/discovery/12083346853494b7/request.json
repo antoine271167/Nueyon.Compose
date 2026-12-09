@@ -1,0 +1,8 @@
+{
+  "instruction": "Act as an independent editorial reviewer of developer technology discovery. Score clarity of what is new, developer relevance, genuine curiosity, concrete useful specificity, readability/natural voice, and grounded exploration value. Each uses 1 missing/poor, 2 weak, 3 adequate, 4 strong, 5 exceptional. Reward brevity when effective. Consider only the body, excluding any renderer footer. Return integer clarity,relevance,curiosity,specificity,readability,exploration, boolean prose and rationale. Use readability as the voice score and include boolean hype (unsupported marketing) and rationale. Judge for working .NET/C# developers.",
+  "payload": {
+    "article": {
+      "content": "# The Azure SQL Database Container in Local Development\n\nThe Azure SQL Database container lets application developers run the database engine locally and build against it during development. Microsoft presents this local use as a way to help identify compatibility issues earlier, though that is an intended benefit, not a reported outcome.\n\nThe container is for development and testing, not production, and it does not represent the complete managed service. Local testing therefore does not replace validating applications in Azure."
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "Which Article would you prefer to encounter in a developer-focused news feed? Return {preference: strong-left, slight-left, tie, slight-right, or strong-right; reason: string}. Base the choice on stronger proposition, relevance, concrete usefulness, curiosity, clarity and credibility.",
+  "payload": {
+    "left": {
+      "content": "## Two Dimensions of Git Performance in Azure Repos\n\nThe Azure Repos guide treats Git performance as two related but distinct concerns: data stored in a repository and data transferred to a client. Binary changes and inconsistently ordered generated text can contribute to stored-data growth.\n\nClone transfers present a separate concern. By default, a clone downloads data for all remote branches, so a large file on a branch can slow cloning even if that branch is never merged into `main`. The guide covers repository health checks, ways to identify contributors to repository growth, and ways to reduce data transferred during clones and fetches."
+    },
+    "right": {
+      "content": "## How repository content can contribute to growth\n\nRepository growth in Azure Repos can be affected by the content stored and how it changes between versions. Two patterns to consider are binaries that differ substantially across versions and generated text with inconsistent ordering.\n\nWhen binary files change substantially between versions, delta compression may be less effective. With generated text, inconsistent ordering can mean that a small addition or removal leads Git to store extra data.\n\nThese are distinct ways content patterns can contribute to repository growth. The Azure Repos “Optimize repository performance” guide offers guidance on checking repository health and finding contributors to growth."
+    }
+  }
+}

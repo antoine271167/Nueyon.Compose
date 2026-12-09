@@ -1,0 +1,3 @@
+{
+  "content": "# Azure Repos: Repository Growth and Clone Transfers\n\nThe Azure Repos performance guide addresses two distinct parts of repository performance: the data stored in a repository and the data downloaded by clients.\n\nBinary changes can be less amenable to delta compression, while inconsistent ordering in generated text can lead Git to store extra data. These are contributors to stored-data growth. Separately, the default \u0060git clone\u0060 downloads data for all remote branches.\n\nThe guide covers identifying contributors to repository growth and reducing clone and fetch transfers. It treats stored data and client downloads as separate concerns."
+}

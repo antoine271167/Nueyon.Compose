@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 15381,
+  "stdout": "{\n  \"verdict\": \"F0\",\n  \"findings\": [],\n  \"trace\": {\n    \"bestFact\": {\n      \"firstObservableLoss\": \"preserved\",\n      \"explanation\": \"The article retains the central fact that the public-preview container runs the Azure SQL Database engine locally and presents earlier compatibility-issue detection as an intended benefit, not a measured result.\"\n    },\n    \"developerTask\": {\n      \"firstObservableLoss\": \"synthesis\",\n      \"explanation\": \"The article retains building and testing locally, but the synthesis stage de-emphasizes setup commands, CI guidance, and other detailed workflows.\"\n    },\n    \"novelty\": {\n      \"firstObservableLoss\": \"preserved\",\n      \"explanation\": \"The article identifies the container as being in public preview, consistent with the source announcement.\"\n    },\n    \"nextStep\": {\n      \"firstObservableLoss\": \"synthesis\",\n      \"explanation\": \"The article retains the recommendation to validate in Azure, but omits the source's more detailed deployment and getting-started steps.\"\n    },\n    \"limitations\": {\n      \"firstObservableLoss\": \"preserved\",\n      \"explanation\": \"The article states that the container is not a complete replica or production environment and that applications should still be validated in Azure.\"\n    },\n    \"relevance\": {\n      \"firstObservableLoss\": \"preserved\",\n      \"explanation\": \"The article addresses application developers and local development for Azure SQL Database.\"\n    },\n    \"marketing\": {\n      \"firstObservableLoss\": \"research\",\n      \"explanation\": \"The source's closing promotional tagline and invitation to start building are not carried forward; their absence does not alter the article's factual account.\"\n    }\n  }\n}\n\n",
+  "stderr": ""
+}

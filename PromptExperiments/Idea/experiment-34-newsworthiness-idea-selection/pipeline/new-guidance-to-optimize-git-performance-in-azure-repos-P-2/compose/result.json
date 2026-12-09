@@ -1,0 +1,3 @@
+{
+  "content": "## Two Dimensions of Git Performance in Azure Repos\n\nThe Azure Repos guide treats Git performance as two related but distinct concerns: data stored in a repository and data transferred to a client. Binary changes and inconsistently ordered generated text can contribute to stored-data growth.\n\nClone transfers present a separate concern. By default, a clone downloads data for all remote branches, so a large file on a branch can slow cloning even if that branch is never merged into \u0060main\u0060. The guide covers repository health checks, ways to identify contributors to repository growth, and ways to reduce data transferred during clones and fetches."
+}

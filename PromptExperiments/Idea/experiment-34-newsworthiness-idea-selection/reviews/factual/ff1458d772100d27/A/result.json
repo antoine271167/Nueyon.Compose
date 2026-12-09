@@ -1,0 +1,58 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "author effort on rewrite": {
+      "bestFact": "The author estimates his own prompting and validation took under four hours; the rewrite record separately reports 58 aggregate model hours.",
+      "developerTask": "Keep author effort distinct from worker model time.",
+      "novelty": "Preserved; the Article makes that distinction explicit.",
+      "nextStep": "Not applicable.",
+      "limitations": "The under-four-hour figure is the author's estimate and applies to the rewrite.",
+      "relevance": "Directly supports the Article's contrast between producing a second UI and the work of owning it.",
+      "marketing": "No promotional claim.",
+      "firstObservableLoss": {
+        "stage": "Preserved/not applicable",
+        "explanation": "The research, synthesis, narrative, compose, and Article preserve the estimate and distinguish it from later feature-snapshot model time."
+      }
+    },
+    "feature snapshot model time": {
+      "bestFact": "At the October 3 snapshot, before either version was signed off, worker model time was 121.2 minutes for platform UI and 87.6 minutes for .NET MAUI.",
+      "developerTask": "Present this as a bounded, pre-sign-off feature snapshot, not a lifetime maintenance comparison.",
+      "novelty": "Preserved; the Article gives both figures and the snapshot boundary.",
+      "nextStep": "Not applicable.",
+      "limitations": "One feature comparison; later reviews found and fixed issues in both versions.",
+      "relevance": "Supports the Article's point that the second UI still involved additional work.",
+      "marketing": "No general cost claim or dollar-cost conversion.",
+      "firstObservableLoss": {
+        "stage": "Preserved/not applicable",
+        "explanation": "The provided stages and Article retain the figures, their worker-time measure, and the pre-sign-off scope."
+      }
+    },
+    "platform-by-platform verification and follow-up": {
+      "bestFact": "The source describes platform-by-platform testing, device validation, and issue triage as ongoing work; it also reports later parity reviews, fixes, and device checks outside the rewrite record.",
+      "developerTask": "Show that producing the second UI did not eliminate verification and follow-up work.",
+      "novelty": "Preserved; the Article summarizes the reported checking and follow-up without claiming a quantified total.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source does not give a complete effort total for later fixes.",
+      "relevance": "Central to the Article's conclusion.",
+      "marketing": "No unsupported product or adoption recommendation.",
+      "firstObservableLoss": {
+        "stage": "Preserved/not applicable",
+        "explanation": "The research and later stages carry the reported verification and follow-up into the Article without adding a quantified cost."
+      }
+    },
+    "bounded conclusion": {
+      "bestFact": "The source frames the results as one experiment and says the feature table is a snapshot, not a completed lifetime-maintenance comparison.",
+      "developerTask": "Avoid generalizing the experiment to other teams or apps.",
+      "novelty": "Preserved; the Article explicitly limits its figures to one app and one pre-sign-off snapshot.",
+      "nextStep": "Not applicable.",
+      "limitations": "The results do not establish how the tradeoff generalizes.",
+      "relevance": "Keeps the central takeaway appropriately scoped.",
+      "marketing": "No broad claim that platform-specific UIs are generally more expensive or that AI removes their costs.",
+      "firstObservableLoss": {
+        "stage": "Preserved/not applicable",
+        "explanation": "The scope limits in the research, synthesis, and narrative are retained in the compose and Article."
+      }
+    }
+  }
+}

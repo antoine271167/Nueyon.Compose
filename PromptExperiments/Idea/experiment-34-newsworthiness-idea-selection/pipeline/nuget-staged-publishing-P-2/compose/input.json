@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nNuGet.org’s opt-in staged publishing workflow separates automated package submission from public release. A pipeline can submit a package for validation while it remains unavailable to consumers; even after successful validation, an authorized maintainer must promote it on the website before it becomes public. The reader should understand this as a distinct publication checkpoint between preparation and availability.\n\n### Story Progression\n- **Context:** Package publishers may use automated pipelines to submit packages to NuGet.org; staged publishing keeps submission separate from immediate public availability.\n- **Development:** In this opt-in workflow, a staged package remains private during validation and is absent from public package pages, search results, and restore operations. Successful validation makes it ready for promotion, but does not publish it.\n- **Endpoint:** Public availability follows an authorized maintainer’s promotion on the NuGet.org website, making that action the publication checkpoint.\n\n### Critical Constraints\n- Do not claim that maintainer review catches mistakes, prevents every unwanted release, or guarantees an error-free release.\n- Do not present staged publishing as universally advisable or proven superior to other workflows."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

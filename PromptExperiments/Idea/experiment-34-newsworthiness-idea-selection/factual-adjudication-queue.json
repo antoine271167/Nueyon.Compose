@@ -1,0 +1,87 @@
+[
+  {
+    "id": "live-technical-training-wherever-you-are-a-vslive-benefit-for-visual-studio-subscribers-P-1",
+    "reviewer": "A",
+    "verdict": "F2",
+    "findings": [
+      {
+        "claim": "“Live workshops can make the reasoning and trade-offs behind technical choices available for discussion, beyond the technical explanation itself.”",
+        "sourceEvidence": "The official article identifies VSLive! virtual training and says eligible Visual Studio subscribers can get “up to $900 off standard event pricing” for virtual training and in-person conferences, with savings varying by event. It directs readers to the Subscriber Portal to claim a discount code and to the virtual training calendar.",
+        "firstStage": "research",
+        "propagation": "The VSLive! subscriber benefit and its call to action are absent from research and remain absent in synthesis, narrative, compose, and Article.",
+        "materiality": "Material omission: the Article recasts a post promoting a named training offer and subscriber benefit as generic guidance about workshops."
+      }
+    ]
+  },
+  {
+    "id": "live-technical-training-wherever-you-are-a-vslive-benefit-for-visual-studio-subscribers-P-1",
+    "reviewer": "B",
+    "verdict": "F2",
+    "findings": [
+      {
+        "exact Article claim": "Live workshops can make the reasoning and trade-offs behind technical choices available for discussion, beyond the technical explanation itself.",
+        "source evidence": "The source supports this learning rationale, but its title, closing section, and call to action also promote VSLive! training as a Visual Studio subscriber benefit: eligible subscribers can receive up to $900 off standard event pricing and are directed to the Subscriber Portal to claim a discount code.",
+        "firstStage": "research",
+        "propagation": "The research facts omit the subscriber discount and portal call to action. They remain absent from synthesis, narrative, compose, and the Article.",
+        "materiality": "Material omission: the Article retains a supported general point about workshops but drops the official post’s subscriber-benefit purpose and actionable offer."
+      }
+    ]
+  },
+  {
+    "id": "live-technical-training-wherever-you-are-a-vslive-benefit-for-visual-studio-subscribers-P-3",
+    "reviewer": "B",
+    "verdict": "F2 material error",
+    "findings": [
+      {
+        "type": "material omission",
+        "articleClaim": "The intended learning experience goes beyond following a technical demonstration: it gives participants an opportunity to examine the reasoning and trade-offs around technical choices.",
+        "sourceEvidence": "The official article describes specific upcoming VSLive! training programs and says eligible Visual Studio subscribers can receive event discounts of up to $900 off standard pricing. It directs readers to the Subscriber Portal to claim a discount code and to the training calendar to find a program.",
+        "firstStage": "research",
+        "propagation": "The research facts omit the subscriber discount and portal call to action. Later stages narrow the narrative to the learning experience, and the final Article omits VSLive!, the offers, and the next steps.",
+        "materiality": "The omission removes the source article's specific subscriber benefit and actionable purpose, leaving a generic discussion of live workshops."
+      }
+    ]
+  },
+  {
+    "id": "announcing-azure-ai-speech-llm-11-2026-Q-2",
+    "reviewer": "A",
+    "verdict": "F2",
+    "findings": [
+      {
+        "claim": "“Azure’s fast transcription API uses multilingual detection by default when the request omits the `locales` field.”",
+        "sourceEvidence": "The source limits this behavior to LLM Speech: “LLM Speech uses multilingual mode by default. When a file contains more than one supported language, omit the locales field and the model detects the languages in your audio automatically.” It says LLM Speech is available through enhanced mode on the fast transcription API.",
+        "firstStage": "research",
+        "propagation": "Research fact 1 summarizes the behavior as Azure’s without naming LLM Speech; synthesis and narrative keep that broader framing, and compose and Article state it as a behavior of the fast transcription API.",
+        "materiality": "Material scope broadening: the Article presents the documented LLM Speech behavior as applying to the fast transcription API generally. Qualify it as LLM Speech in enhanced mode."
+      }
+    ]
+  },
+  {
+    "id": "elm-P-3",
+    "reviewer": "A",
+    "verdict": "F2 material error",
+    "findings": [
+      {
+        "exactArticleClaim": "“ELM’s Staged Migration to GitHub Enterprise Cloud” and “synchronizes an Azure DevOps repository with GitHub Enterprise Cloud”",
+        "sourceEvidence": "The source limits ELM support to “GitHub Enterprise Cloud with data residency” and explicitly says it “does not currently support standard GitHub Enterprise Cloud.”",
+        "firstStage": "synthesis",
+        "propagation": "Synthesis de-emphasizes ELM’s eligibility details; narrative, compose, and article retain the unqualified “GitHub Enterprise Cloud” wording.",
+        "materiality": "This omits a material product-eligibility restriction and could lead readers to believe standard GitHub Enterprise Cloud is supported."
+      }
+    ]
+  },
+  {
+    "id": "elm-P-3",
+    "reviewer": "B",
+    "verdict": "F2",
+    "findings": [
+      {
+        "claim": "ELM’s migration approach synchronizes an Azure DevOps repository with GitHub Enterprise Cloud while keeping the Azure DevOps repository available to developers.",
+        "sourceEvidence": "The source describes migrations to GitHub Enterprise Cloud with data residency and explicitly states that standard GitHub Enterprise Cloud is not currently supported.",
+        "firstStage": "synthesis",
+        "propagation": "Research records the data-residency requirement, but synthesis de-emphasizes eligibility details; narrative, compose, and article retain the unqualified target.",
+        "materiality": "The omission can imply ELM supports standard GitHub Enterprise Cloud, which the source explicitly excludes. This changes who can use the product."
+      }
+    ]
+  }
+]

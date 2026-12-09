@@ -1,0 +1,53 @@
+{
+  "assessments": [
+    {
+      "token": "207dcc9ba0ec",
+      "category": "I1",
+      "appeal": 4,
+      "novelty": 2,
+      "relevance": 5,
+      "significance": 4,
+      "reason": "Captures the article’s central case for live training: discussing reasoning and trade-offs, not just following instructions.",
+      "evidence": "The source contrasts documentation and tutorials with workshops where learners can ask questions, explore alternatives, and hear an instructor’s reasoning; it illustrates this with .NET modernization and Azure design.",
+      "limitations": "The article describes potential benefits but provides no measured learning outcomes or evidence that live instruction is more effective for every learner or problem."
+    },
+    {
+      "token": "2d741c699b91",
+      "category": "I3",
+      "appeal": 3,
+      "novelty": 1,
+      "relevance": 4,
+      "significance": 3,
+      "reason": "Supported, but substantially repeats the first proposition’s point about instructor reasoning and questions, narrowed to .NET architecture decisions.",
+      "evidence": "The source’s .NET modernization example names dependencies, architecture, testing, and security, and describes workshops as a way to examine instructor reasoning and alternatives.",
+      "limitations": "The source does not establish that workshops outperform other learning methods; the proposition adds little editorially distinct from the broader live-training rationale."
+    },
+    {
+      "token": "a57c15fa5150",
+      "category": "I2",
+      "appeal": 3,
+      "novelty": 2,
+      "relevance": 4,
+      "significance": 3,
+      "reason": "A practical, source-supported guide to comparing listed training options and checking subscriber discounts.",
+      "evidence": "The source lists full-stack .NET with Copilot, legacy modernization with AI agents, and a multi-week Microsoft Foundry course. Eligible subscribers can check for discounts of up to $900 in the Subscriber Portal.",
+      "limitations": "Discounts vary by event, and eligibility and the applicable offer must be confirmed in the Subscriber Portal."
+    }
+  ],
+  "distinct": [
+    {
+      "tokens": [
+        "207dcc9ba0ec",
+        "a57c15fa5150"
+      ],
+      "reason": "One focuses on the learning value of discussing technical reasoning; the other compares specific courses and explains how to check subscriber discounts."
+    },
+    {
+      "tokens": [
+        "2d741c699b91",
+        "a57c15fa5150"
+      ],
+      "reason": "One focuses on instructor-led help with .NET decisions; the other is a practical overview of training options and subscriber discounts."
+    }
+  ]
+}

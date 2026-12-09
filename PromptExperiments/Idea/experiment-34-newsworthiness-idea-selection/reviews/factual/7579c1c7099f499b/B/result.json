@@ -1,0 +1,156 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "CI tests can use isolated, disposable databases to exercise real queries, constraints, and transactions without sharing state across runs": {
+      "bestFact": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The official source says disposable databases let CI test real queries, constraints, and transactions without sharing state across test runs."
+      },
+      "developerTask": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "This directly serves the supplied idea of showing isolated Azure SQL Database containers for CI integration tests."
+      },
+      "novelty": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The claim restates the official recommendation; it presents no unsupported novelty."
+      },
+      "nextStep": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The article introduces the CI workflow without implying it was executed or proven."
+      },
+      "limitations": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The article later states that the container is not a complete replica and calls for Azure validation."
+      },
+      "relevance": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "Isolation and database-behavior testing are central to both the source's CI guidance and the supplied idea."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "No performance or outcome claims are added."
+      }
+    },
+    "Suggested CI setup: start an isolated database, wait for a successful SQL connection, load deterministic test data, then run tests": {
+      "bestFact": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The official source gives this same sequence in its CI guidance."
+      },
+      "developerTask": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The workflow supports the requested CI integration-testing focus without inventing provider-specific setup."
+      },
+      "novelty": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "This is source-backed guidance, not a novel implementation claim."
+      },
+      "nextStep": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The article retains the source's recommended progression from database readiness to test execution."
+      },
+      "limitations": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "It labels the setup as suggested rather than claiming it is a universal or completed pipeline."
+      },
+      "relevance": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "Each step is directly relevant to the stated CI testing use."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The setup is not presented as guaranteeing successful tests or improved outcomes."
+      }
+    },
+    "Pinning the image version or digest is recommended for repeatable runs": {
+      "bestFact": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The official source explicitly recommends pinning the image version or digest for repeatable runs."
+      },
+      "developerTask": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "Repeatable CI runs are pertinent to the supplied integration-testing idea."
+      },
+      "novelty": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The recommendation is present in the official source."
+      },
+      "nextStep": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The article keeps the recommendation as part of the CI setup."
+      },
+      "limitations": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "It recommends pinning but does not claim that pinning alone ensures reproducibility."
+      },
+      "relevance": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "Image consistency is relevant to repeatable CI runs."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "No measured benefit or guarantee is asserted."
+      }
+    },
+    "The container is for development and testing, is not a complete Azure SQL Database replica, and applications should be validated in Azure before deployment": {
+      "bestFact": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The official source says the container is for development and testing, is not a complete replica of the managed service, and instructs users to validate in Azure before deployment."
+      },
+      "developerTask": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "This keeps the CI testing guidance within the source's stated scope."
+      },
+      "novelty": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The limitation and validation advice come directly from the source."
+      },
+      "nextStep": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "Azure validation is retained as the next validation step before deployment."
+      },
+      "limitations": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The article preserves the key limitation and does not imply full service parity."
+      },
+      "relevance": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The caveat is material to interpreting container-based integration-test coverage."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The qualification prevents overstating the container's capabilities."
+      }
+    },
+    "The approach is guidance, not evidence of improved test outcomes": {
+      "bestFact": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The official source gives recommendations and reports no measured CI results; the supplied research and synthesis also explicitly identify the absence of reported outcomes."
+      },
+      "developerTask": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "This accurately frames the requested explanatory article rather than turning it into a results claim."
+      },
+      "novelty": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "This is a supported characterization of the source's evidence, not a claim of new findings."
+      },
+      "nextStep": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The article offers a suggested setup but does not claim a completed test run."
+      },
+      "limitations": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "It does not infer benefits or coverage beyond what the source establishes."
+      },
+      "relevance": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The distinction between recommendations and evidence is relevant to presenting the CI guidance accurately."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable—preserved",
+        "explanation": "The article explicitly avoids claiming improved outcomes."
+      }
+    }
+  }
+}

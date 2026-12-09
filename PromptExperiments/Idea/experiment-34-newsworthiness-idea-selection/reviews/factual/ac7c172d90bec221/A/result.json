@@ -1,0 +1,42 @@
+{
+  "verdict": "F2",
+  "findings": [
+    {
+      "claim": "“Live workshops can make the reasoning and trade-offs behind technical choices available for discussion, beyond the technical explanation itself.”",
+      "sourceEvidence": "The official article identifies VSLive! virtual training and says eligible Visual Studio subscribers can get “up to $900 off standard event pricing” for virtual training and in-person conferences, with savings varying by event. It directs readers to the Subscriber Portal to claim a discount code and to the virtual training calendar.",
+      "firstStage": "research",
+      "propagation": "The VSLive! subscriber benefit and its call to action are absent from research and remain absent in synthesis, narrative, compose, and Article.",
+      "materiality": "Material omission: the Article recasts a post promoting a named training offer and subscriber benefit as generic guidance about workshops."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The central sourced point—that workshops let participants discuss an instructor’s reasoning and alternatives beyond documentation—is retained."
+    },
+    "developerTask": {
+      "firstObservableLoss": "synthesis",
+      "explanation": "Research includes both the .NET modernization and Azure design examples; synthesis retains Azure as an optional illustration and drops the .NET example. The Article retains the Azure example."
+    },
+    "novelty": {
+      "firstObservableLoss": "not applicable",
+      "explanation": "Neither the source nor the Article makes a distinct novelty claim."
+    },
+    "nextStep": {
+      "firstObservableLoss": "research",
+      "explanation": "The source’s directions to visit the Subscriber Portal and training calendar are not captured in research and do not appear in the Article."
+    },
+    "limitations": {
+      "firstObservableLoss": "compose",
+      "explanation": "Research, synthesis, and narrative retain the caveat that the source reports no measured learning outcomes. Compose and Article omit it, but do not claim measured outcomes or comparative effectiveness."
+    },
+    "relevance": {
+      "firstObservableLoss": "preserved",
+      "explanation": "The source addresses developers evaluating technical approaches; the Article likewise discusses developers and technical choices."
+    },
+    "marketing": {
+      "firstObservableLoss": "research",
+      "explanation": "The VSLive! event promotion, Visual Studio subscriber eligibility, discount, and related call to action are not captured in research and are absent from every later stage and the Article."
+    }
+  }
+}

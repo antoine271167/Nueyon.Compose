@@ -1,0 +1,125 @@
+{
+  "verdict": "F0",
+  "findings": [
+    {
+      "exactArticleClaim": "Visual Studio 2026 version 18.12 supports publishing multiple SDK-targeted extension payloads under a single Marketplace entry.",
+      "sourceEvidence": "The source says version 18.12 lets extension authors “build and publish multiple SDK-targeted payloads under one Marketplace entry.”",
+      "firstStage": "not applicable",
+      "propagation": "Preserved through research, synthesis, narrative, compose, and article.",
+      "materiality": "No deviation."
+    },
+    {
+      "exactArticleClaim": "This model is for extensions that target different Visual Studio versions, including versions with different SDK targets.",
+      "sourceEvidence": "The source describes targeting multiple Visual Studio versions by declaring multiple SDKs and target framework monikers, and gives 17.14 and 18.12 as an example.",
+      "firstStage": "not applicable",
+      "propagation": "Preserved as a concise summary of the documented multi-version targeting model.",
+      "materiality": "No material deviation."
+    },
+    {
+      "exactArticleClaim": "In the documented example, one Marketplace entry contains payloads for Visual Studio 17.14 and 18.12. When the extension is installed, the installer selects the payload that matches that Visual Studio installation.",
+      "sourceEvidence": "The source's example says Visual Studio 17.14 receives the 17.14 payload and Visual Studio 18.12 receives the 18.12 payload; it says the installer automatically selects the best available payload for each customer's Visual Studio version.",
+      "firstStage": "not applicable",
+      "propagation": "Preserved. The article retains the example and summarizes the selection behavior without changing its outcome.",
+      "materiality": "No material deviation."
+    },
+    {
+      "exactArticleClaim": "The model is designed to let an extension include a payload that uses newer APIs while retaining one for compatible earlier installations—all through a single Marketplace entry.",
+      "sourceEvidence": "The source says the model lets authors “adopt the newest APIs without leaving earlier Visual Studio versions behind,” and that the 18.12 payload can use newest APIs while the 17.14 payload remains available for compatible installations, under one Marketplace entry.",
+      "firstStage": "not applicable",
+      "propagation": "Preserved, including the qualification that earlier installations must be compatible and that this is the model's design purpose.",
+      "materiality": "No material deviation."
+    }
+  ],
+  "trace": {
+    "multiple SDK-targeted payloads under one Marketplace entry": {
+      "bestFact": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The central capability is preserved from the source through the article."
+      },
+      "developerTask": {
+        "firstObservableLoss": "synthesis",
+        "explanation": "Research records the project-file change, multiple top-level SDKs, and target framework monikers. Synthesis explicitly de-emphasizes the full build workflow; the article is a product-model summary, not implementation instructions."
+      },
+      "novelty": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The article identifies the capability as supported in Visual Studio 2026 version 18.12."
+      },
+      "nextStep": {
+        "firstObservableLoss": "research",
+        "explanation": "The source links to build and publishing documentation, but the research-stage content does not carry those links forward. This omission does not alter the article's core claims."
+      },
+      "limitations": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The article retains the compatible-installations qualification; it does not claim universal coverage."
+      },
+      "relevance": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The article stays focused on the central multi-payload model identified in synthesis."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The article makes no adoption, performance, or proven-outcome claims."
+      }
+    },
+    "version-based payload selection": {
+      "bestFact": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The documented 17.14/18.12 example and automatic selection are retained."
+      },
+      "developerTask": {
+        "firstObservableLoss": "synthesis",
+        "explanation": "Detailed build and publishing steps are deliberately de-emphasized in synthesis and are outside the article's concise scope."
+      },
+      "novelty": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The article presents automatic selection as part of the 18.12 multi-payload model."
+      },
+      "nextStep": {
+        "firstObservableLoss": "research",
+        "explanation": "The source's documentation links are not recorded in the research-stage content and do not appear in the article."
+      },
+      "limitations": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The article's example is explicitly tied to the documented 17.14 and 18.12 targets; it does not claim the source specifies every selection case."
+      },
+      "relevance": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The selection behavior directly supports the article's central point."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "“Matches” summarizes the source's example, while the article does not promise outcomes beyond that example."
+      }
+    },
+    "newer APIs with payloads for compatible earlier installations": {
+      "bestFact": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The article preserves the source's stated design purpose and compatibility qualification."
+      },
+      "developerTask": {
+        "firstObservableLoss": "synthesis",
+        "explanation": "Specific SDK and project-file instructions are set aside in synthesis; the article retains the higher-level purpose."
+      },
+      "novelty": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The article connects newer APIs and earlier compatible installations as the model's intended benefit."
+      },
+      "nextStep": {
+        "firstObservableLoss": "research",
+        "explanation": "Documentation and feedback links in the source are not included in the research-stage content or article."
+      },
+      "limitations": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The article says “designed to” and limits the earlier-installation claim to compatible installations; it does not present measured results."
+      },
+      "relevance": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "This is the central rationale identified in the supplied synthesis and retained in the article."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The source's design-purpose language is retained without upgrading it into a proven compatibility outcome."
+      }
+    }
+  }
+}

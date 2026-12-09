@@ -1,0 +1,134 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "claim": "Keyboard shortcuts are a hands-on part of customizing Visual Studio for developers who rely on them.",
+      "sourceEvidence": "The source describes Keyboard Shortcuts as part of the IDE customization experience and invites people who use shortcuts heavily to try it; it does not characterize shortcuts as a “hands-on part” of customization.",
+      "firstStage": "narrative",
+      "propagation": "Introduced in narrative and retained in compose and article.",
+      "materiality": "Nonmaterial editorial framing; it does not alter the feature, availability, or recommended action."
+    }
+  ],
+  "trace": {
+    "Keyboard Shortcuts is available in the latest Visual Studio Insiders release": {
+      "bestFact": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "Research, synthesis, narrative, compose, and article retain the Insiders-only availability."
+      },
+      "developerTask": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "No developer task beyond trying the feature is asserted."
+      },
+      "novelty": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "The article presents the feature’s arrival in Insiders as the update."
+      },
+      "nextStep": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "The article invites Insiders users to try the experience."
+      },
+      "limitations": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "The article does not imply general availability or a release timeline."
+      },
+      "relevance": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "The article focuses on keyboard-shortcut users and the new experience."
+      },
+      "marketing": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "No performance or usability benefit is claimed."
+      }
+    },
+    "The experience brings scheme selection, command lookup with current shortcuts, and key-binding management together": {
+      "bestFact": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "The article retains the source’s listed capabilities and their consolidation in one place."
+      },
+      "developerTask": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "The described tasks remain applying a scheme, finding commands and shortcuts, and managing bindings."
+      },
+      "novelty": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "The unified settings experience is presented as the new development."
+      },
+      "nextStep": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "This proposition describes functionality, not an action."
+      },
+      "limitations": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "No limitations are attached to this functionality in the source."
+      },
+      "relevance": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "The functionality remains the article’s central subject."
+      },
+      "marketing": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "The article describes capabilities without promising improvements or outcomes."
+      }
+    },
+    "Insiders users can try the experience and share feedback about what works or where gaps remain": {
+      "bestFact": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "The feedback invitation is retained."
+      },
+      "developerTask": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "Trying the experience and reporting feedback match the source’s request."
+      },
+      "novelty": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "This proposition concerns the requested follow-up, not what is new."
+      },
+      "nextStep": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "The article gives users a clear action: try it and share feedback."
+      },
+      "limitations": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "The article does not imply the experience has been evaluated or is generally available."
+      },
+      "relevance": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "The invitation remains directed at Insiders users."
+      },
+      "marketing": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "The article asks for feedback without claiming the experience works well."
+      }
+    },
+    "Keyboard shortcuts are a hands-on part of customization for developers who rely on them": {
+      "bestFact": {
+        "firstObservableLossStage": "narrative",
+        "explanation": "This characterization is added in the narrative and is not stated as a fact in the source."
+      },
+      "developerTask": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "The characterization does not prescribe a task."
+      },
+      "novelty": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "It does not describe a new feature or availability change."
+      },
+      "nextStep": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "It does not change the article’s call to action."
+      },
+      "limitations": {
+        "firstObservableLossStage": "narrative",
+        "explanation": "The added framing is not directly supported by the source, though it does not assert a product capability or outcome."
+      },
+      "relevance": {
+        "firstObservableLossStage": "preserved",
+        "explanation": "It is consistent with the source’s focus on users who rely heavily on shortcuts."
+      },
+      "marketing": {
+        "firstObservableLossStage": "not applicable",
+        "explanation": "It makes no promotional claim about product performance."
+      }
+    }
+  }
+}

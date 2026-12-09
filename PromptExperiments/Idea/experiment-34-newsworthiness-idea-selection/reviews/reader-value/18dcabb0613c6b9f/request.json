@@ -1,0 +1,8 @@
+{
+  "instruction": "As a developer interested in the subject, assess whether this justified reading. Score actionable awareness, clarity of the new capability, practical relevance, useful context, economy (5 for no needless material), and strength of grounded invitation to explore. Fields awareness,clarity,relevance,context,economy,invitation, each integer 1 poor,3 adequate,5 exceptional. Return these and rationale. Ignore any footer.",
+  "payload": {
+    "article": {
+      "content": "# Isolated Database Environments for CI Integration Tests\n\nCI integration tests can use isolated, disposable database environments to exercise real queries, constraints, and transactions without sharing database state across runs. The approach is guidance for testing against Azure SQL Database behavior, not evidence of improved test outcomes.\n\nA suggested setup is to start an isolated database, wait until a SQL connection succeeds, load deterministic test data, and then run the tests. Pinning the image version or digest is also recommended for repeatable runs.\n\nThe container is a development and testing environment, not a complete replica of Azure SQL Database. The application should still be validated in Azure before deployment."
+    }
+  }
+}

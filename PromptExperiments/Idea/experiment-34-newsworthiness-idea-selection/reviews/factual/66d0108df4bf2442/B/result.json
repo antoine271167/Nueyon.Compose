@@ -1,0 +1,126 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "The agents produced a platform-specific UI alongside the .NET MAUI implementation, with under four hours of author prompting and validation and 58 aggregate model hours.": {
+      "bestFact": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The source reports under four hours of the author's time for prompting and validation and 58 aggregate model hours for the recorded rewrite."
+      },
+      "developerTask": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The article conveys the experiment's central build-cost finding."
+      },
+      "novelty": {
+        "firstObservableLoss": "preserved",
+        "explanation": "It retains the contrast between limited author time and substantial aggregate model time."
+      },
+      "nextStep": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The source does not prescribe a next step."
+      },
+      "limitations": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The article identifies this as a single-app experiment and does not generalize its result."
+      },
+      "relevance": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The claim supports the cross-platform build-cost question."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "Neither the article nor this source claim makes a product-promotion claim."
+      }
+    },
+    "A later feature snapshot recorded 121.2 model minutes for platform UI workers versus 87.6 for .NET MAUI, and is not a full measure of ownership effort.": {
+      "bestFact": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The source gives these worker model-minute figures and says the comparison is a snapshot."
+      },
+      "developerTask": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The article uses the feature comparison to illustrate maintenance work after the rewrite."
+      },
+      "novelty": {
+        "firstObservableLoss": "preserved",
+        "explanation": "It preserves the finding that the second UI increased worker model time without claiming it doubled."
+      },
+      "nextStep": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The source does not prescribe a next step."
+      },
+      "limitations": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The article explicitly limits the figures to one snapshot and says they are not a full ownership-effort measure."
+      },
+      "relevance": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The comparison directly bears on the cost of maintaining multiple UIs."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "Neither the article nor this source claim makes a product-promotion claim."
+      }
+    },
+    "Parity reviews found behavior gaps and an intermittent Android startup issue; fixes and device checks followed the rewrite phase.": {
+      "bestFact": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The source reports these review findings and subsequent fixes and device checks after the rewrite record ended."
+      },
+      "developerTask": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The article supports its central point that owning the second UI involved work beyond initial generation."
+      },
+      "novelty": {
+        "firstObservableLoss": "preserved",
+        "explanation": "It retains the distinction between the recorded rewrite and later ownership work."
+      },
+      "nextStep": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The source does not prescribe a next step."
+      },
+      "limitations": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The article places the fixes and checks beyond the rewrite phase rather than including them in its cost figures."
+      },
+      "relevance": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The claim is directly relevant to verification and maintenance costs."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "Neither the article nor this source claim makes a product-promotion claim."
+      }
+    },
+    "Generating the second UI did not make the work of owning it disappear.": {
+      "bestFact": {
+        "firstObservableLoss": "preserved",
+        "explanation": "This conclusion is supported by the feature snapshot and the reported later reviews, fixes, and device checks."
+      },
+      "developerTask": {
+        "firstObservableLoss": "preserved",
+        "explanation": "It states the source's central decision-making insight without presenting it as a universal result."
+      },
+      "novelty": {
+        "firstObservableLoss": "preserved",
+        "explanation": "It captures the source's distinction between cheaper generation and continuing ownership work."
+      },
+      "nextStep": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The source does not prescribe a next step."
+      },
+      "limitations": {
+        "firstObservableLoss": "preserved",
+        "explanation": "The article frames the conclusion as an experiment, not a general rule."
+      },
+      "relevance": {
+        "firstObservableLoss": "preserved",
+        "explanation": "It answers the article's core question about AI and cross-platform UI tradeoffs."
+      },
+      "marketing": {
+        "firstObservableLoss": "not applicable",
+        "explanation": "The conclusion is not a product-promotion claim."
+      }
+    }
+  }
+}

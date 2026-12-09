@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nFor mixed-language audio containing multiple supported languages, Azure’s fast transcription API uses multilingual detection by default when the `locales` field is omitted. The story should clarify the distinction between that configuration and locale hints, which are intended for genuinely single-language audio—not to force recognition of a mixed-language conversation. Other transcription options can remain secondary to this request-level distinction.\n\n### Story Progression\n- **Context:** Establish that the subject is configuring an Azure fast transcription request for audio that may contain more than one supported language.\n- **Development:** Explain that multilingual detection is the default when `locales` is omitted, while locale hints are useful for genuinely single-language audio.\n- **Endpoint:** Leave the reader with the distinction that a locale hint is not a way to force recognition of mixed-language speech.\n\n### Critical Constraints\n- Do not present C#/.NET SDK syntax or imply that the material provides .NET-specific implementation instructions.\n- Do not generalize this documented Azure request behavior into a universal rule."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

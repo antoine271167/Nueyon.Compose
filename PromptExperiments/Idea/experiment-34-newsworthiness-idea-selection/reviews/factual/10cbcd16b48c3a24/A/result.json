@@ -1,0 +1,74 @@
+{
+  "verdict": "F2",
+  "findings": [
+    {
+      "claim": "“Azure’s fast transcription API uses multilingual detection by default when the request omits the `locales` field.”",
+      "sourceEvidence": "The source limits this behavior to LLM Speech: “LLM Speech uses multilingual mode by default. When a file contains more than one supported language, omit the locales field and the model detects the languages in your audio automatically.” It says LLM Speech is available through enhanced mode on the fast transcription API.",
+      "firstStage": "research",
+      "propagation": "Research fact 1 summarizes the behavior as Azure’s without naming LLM Speech; synthesis and narrative keep that broader framing, and compose and Article state it as a behavior of the fast transcription API.",
+      "materiality": "Material scope broadening: the Article presents the documented LLM Speech behavior as applying to the fast transcription API generally. Qualify it as LLM Speech in enhanced mode."
+    }
+  ],
+  "trace": {
+    "multilingual detection when locales is omitted": {
+      "bestFact": {
+        "firstObservableLoss": "research",
+        "explanation": "Research fact 1 preserves the omit-locales behavior but drops the source’s LLM Speech scope; later stages carry the broader framing into the Article."
+      },
+      "developerTask": {
+        "firstObservableLoss": "preserved/not applicable",
+        "explanation": "The Article gives the request-configuration guidance without inventing .NET-specific implementation details, consistent with the stages’ stated constraint."
+      },
+      "novelty": {
+        "firstObservableLoss": "preserved/not applicable",
+        "explanation": "The Article makes no novelty claim."
+      },
+      "nextStep": {
+        "firstObservableLoss": "preserved/not applicable",
+        "explanation": "The source’s future investment items are outside this configuration-focused proposition and are not claimed by the Article."
+      },
+      "limitations": {
+        "firstObservableLoss": "narrative",
+        "explanation": "Research and synthesis retain that the API behavior is tied to enhanced mode; narrative and later stages omit that qualifier. The Article also omits the LLM Speech model scope, first generalized in research."
+      },
+      "relevance": {
+        "firstObservableLoss": "preserved/not applicable",
+        "explanation": "The Article stays focused on the source-supported locale configuration guidance."
+      },
+      "marketing": {
+        "firstObservableLoss": "preserved/not applicable",
+        "explanation": "The Article adds no promotional claims."
+      }
+    },
+    "locale hints are for single-language audio, not forcing mixed-language recognition": {
+      "bestFact": {
+        "firstObservableLoss": "preserved/not applicable",
+        "explanation": "Research, synthesis, narrative, compose, and Article preserve the source distinction."
+      },
+      "developerTask": {
+        "firstObservableLoss": "preserved/not applicable",
+        "explanation": "The guidance addresses the configuration choice without asserting unsupported .NET syntax."
+      },
+      "novelty": {
+        "firstObservableLoss": "preserved/not applicable",
+        "explanation": "The Article makes no novelty claim."
+      },
+      "nextStep": {
+        "firstObservableLoss": "preserved/not applicable",
+        "explanation": "Future roadmap details are not part of this proposition and are not claimed."
+      },
+      "limitations": {
+        "firstObservableLoss": "preserved/not applicable",
+        "explanation": "The Article retains the source’s qualification that locale hints suit genuinely single-language audio and are not a way to force recognition of mixed-language speech."
+      },
+      "relevance": {
+        "firstObservableLoss": "preserved/not applicable",
+        "explanation": "This is central to the selected configuration topic."
+      },
+      "marketing": {
+        "firstObservableLoss": "preserved/not applicable",
+        "explanation": "The Article adds no promotional claims."
+      }
+    }
+  }
+}

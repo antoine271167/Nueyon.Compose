@@ -1,0 +1,84 @@
+{
+  "verdict": "F0",
+  "findings": [],
+  "trace": {
+    "Each hosted-agent session has its own sandbox and home folder": {
+      "bestFact": "Source: “Every session gets its own sandbox and keeps its home folder.”",
+      "developerTask": "Explain the demonstrated hosted-agent deployment pattern.",
+      "novelty": "Directly supported by the source; no new claim.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source does not establish isolation for every configuration or deployment.",
+      "relevance": "Central to the article’s deployment description.",
+      "marketing": "Neutral; the article does not extend the claim beyond the demonstrated setup.",
+      "firstObservableLoss": {
+        "stage": "preserved/not applicable",
+        "explanation": "Present in the research, synthesis, narrative, compose, and article."
+      }
+    },
+    "An adapter passes the agent’s Entra identity to the harness for model access": {
+      "bestFact": "Source: the adapter obtains an Entra token before each turn and hands it to the harness; the harness calls the model directly.",
+      "developerTask": "Describe how model access is connected in the demonstrated pattern.",
+      "novelty": "Directly supported by the source; no new claim.",
+      "nextStep": "Not applicable.",
+      "limitations": "The source demonstrates Pi and OpenCode, not arbitrary harnesses.",
+      "relevance": "Explains the identity and access aspect of the setup.",
+      "marketing": "Neutral; no broader compatibility claim is made.",
+      "firstObservableLoss": {
+        "stage": "preserved/not applicable",
+        "explanation": "The identity flow is retained in the article. Its implementation details are omitted, but no conflicting claim results."
+      }
+    },
+    "The tested file was available in its original session and after resume, but not in a new session": {
+      "bestFact": "Source measurement table: same-session and resumed reads returned “blue-heron 42”; a new-session read returned “No such file or directory.”",
+      "developerTask": "Show the observed file behavior while bounding what it demonstrates.",
+      "novelty": "Directly supported by the source; no new claim.",
+      "nextStep": "Not applicable.",
+      "limitations": "The results apply to the reported test setup and are not an independent security evaluation.",
+      "relevance": "Provides concrete evidence for the session behavior described.",
+      "marketing": "Not overstated; the article explicitly limits the result to the tested setup.",
+      "firstObservableLoss": {
+        "stage": "preserved/not applicable",
+        "explanation": "The measured behavior and its qualification appear in the research, synthesis, narrative, compose, and article."
+      }
+    },
+    "The pattern needs no gateway or harness rewrite, but does require an adapter and harness-specific configuration": {
+      "bestFact": "Source: “with no gateway and no rewrite”; it also specifies an adapter and says only the command line and provider config change per harness.",
+      "developerTask": "Clarify the practical integration effort behind the headline benefit.",
+      "novelty": "Directly supported by the source; no new claim.",
+      "nextStep": "Not applicable.",
+      "limitations": "The article’s examples are Pi and OpenCode; the source advises checking other harnesses’ authentication.",
+      "relevance": "Prevents “no rewrite” from implying no integration work.",
+      "marketing": "Balanced; the qualification avoids an overstated ease-of-use claim.",
+      "firstObservableLoss": {
+        "stage": "preserved/not applicable",
+        "explanation": "Both the benefit and required adapter/configuration are retained through the article."
+      }
+    },
+    "Performance measurements, transient HTTP 500, and operational configuration cautions": {
+      "bestFact": "Research records the six-call measurements, one first-call HTTP 500 followed by a successful retry, and token/configuration cautions.",
+      "developerTask": "Keep the article focused on the deployment pattern rather than a comprehensive operational guide.",
+      "novelty": "Source details, but not claims made by the article.",
+      "nextStep": "Not applicable.",
+      "limitations": "These omitted details could matter to readers implementing or benchmarking the setup.",
+      "relevance": "Supporting context, not necessary to substantiate the article’s central claims.",
+      "marketing": "Omission does not create a misleading performance or reliability claim in the article.",
+      "firstObservableLoss": {
+        "stage": "synthesis",
+        "explanation": "Research includes these details; synthesis explicitly says to de-emphasize them, and they do not appear in later stages."
+      }
+    },
+    "The source does not demonstrate operation at scale or establish compatibility with arbitrary harnesses": {
+      "bestFact": "Research identifies no reported hundreds-of-users or scale test and notes that other harnesses’ authentication must be checked.",
+      "developerTask": "Avoid generalizing the Pi and OpenCode demonstration.",
+      "novelty": "A limitation of the source evidence, not a new article claim.",
+      "nextStep": "Not applicable.",
+      "limitations": "The article does not discuss scale or other harnesses; it also makes no claim about either.",
+      "relevance": "Bounds interpretation of the demonstration.",
+      "marketing": "No unsupported scale or universal-compatibility claim appears.",
+      "firstObservableLoss": {
+        "stage": "narrative",
+        "explanation": "Synthesis retains the scale and generalization gaps; narrative narrows the story to Pi and OpenCode and the article makes no scale claim."
+      }
+    }
+  }
+}

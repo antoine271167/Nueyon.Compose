@@ -1,0 +1,58 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "claim": "Binaries that differ substantially between versions are less effectively delta-compressed than files whose changes are small.",
+      "sourceEvidence": "The source says binaries are “more likely than source code files to differ a lot between versions,” so delta compression is less effective. It compares binaries with source-code files, not with files whose changes are small.",
+      "firstStage": "compose",
+      "propagation": "The compose wording is carried verbatim into the Article.",
+      "materiality": "Nonmaterial comparator shift; the stated compression mechanism remains consistent with the source."
+    }
+  ],
+  "trace": {
+    "binary delta compression": {
+      "bestFact": "Binaries are more likely than source-code files to differ substantially between versions, making delta compression less effective and the repository grow faster.",
+      "developerTask": "The Idea asks to explain how committing binaries can make repositories grow faster; this is preserved.",
+      "novelty": "The Article does not present the post as newly published guidance; this is peripheral to this example.",
+      "nextStep": "Not applicable to this example.",
+      "limitations": "The Article keeps the example conditional, but changes the source-code-file comparator to files whose changes are small.",
+      "relevance": "Directly supports the Article’s repository-growth focus.",
+      "marketing": "No unsupported benefit or performance promise is made.",
+      "firstObservableLossStage": "compose",
+      "explanation": "Research, synthesis, and narrative retain the source-code-file comparison; compose changes it, and the Article repeats that wording."
+    },
+    "generated text ordering": {
+      "bestFact": "For generated text with small additions or removals, inconsistent ordering can lead Git to store extra data for what would otherwise be a small update.",
+      "developerTask": "The Idea asks to explain how inconsistently ordered generated content can contribute to repository growth; this is preserved.",
+      "novelty": "The Article does not present the post as newly published guidance; this is peripheral to this example.",
+      "nextStep": "Not applicable to this example.",
+      "limitations": "The Article preserves the conditions of small additions or removals and inconsistent ordering.",
+      "relevance": "Directly supports the Article’s repository-growth focus.",
+      "marketing": "No unsupported benefit or performance promise is made.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The Article retains the source’s conditional mechanism without adding a measurement or universal claim."
+    },
+    "Azure Repos optimization guide": {
+      "bestFact": "The source points to the published “Optimize repository performance” guide, covering repository-health checks, growth contributors, and reducing data transferred during clones and fetches.",
+      "developerTask": "The Idea asks to point readers to the optimization guide; the Article does so and mentions health checks and growth contributors.",
+      "novelty": "The source frames the guide as new guidance; the Article omits that novelty.",
+      "nextStep": "The guide remains the reader destination. Clone and fetch data-transfer guidance is omitted.",
+      "limitations": "The Article does not claim that the guide guarantees an outcome or provide unreported procedures.",
+      "relevance": "The guide is relevant to readers investigating repository growth.",
+      "marketing": "The guide is linked as a resource, without an unsupported endorsement or result claim.",
+      "firstObservableLossStage": "synthesis",
+      "explanation": "Synthesis narrows the guide summary to health checks and growth contributors, omitting clone/fetch transfer reduction; narrative also drops the source’s new-publication framing."
+    },
+    "Article framing and scope": {
+      "bestFact": "The source gives distinct examples of repository data growth and reports no measurements or .NET-specific effects.",
+      "developerTask": "The Article focuses on the two growth examples and the guide, as requested by the Idea.",
+      "novelty": "The Article is framed as an explanatory piece rather than an announcement of new guidance.",
+      "nextStep": "Readers are directed to the guide for further repository-growth guidance.",
+      "limitations": "The Article makes no quantified impact claim and no .NET- or C#-specific claim.",
+      "relevance": "The narrowed scope is consistent with the Idea and does not contradict the source.",
+      "marketing": "No promotional outcome claims appear.",
+      "firstObservableLossStage": "preserved",
+      "explanation": "The Article stays within the source’s examples and avoids unsupported measurements or audience-specific effects."
+    }
+  }
+}

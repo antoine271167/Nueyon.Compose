@@ -1,0 +1,3 @@
+{
+  "content": "## Migrating Repositories Without Replacing Azure DevOps Services\n\nELM supports migrating repository data and pull-request metadata from Azure DevOps to GitHub Enterprise Cloud with data residency. The migration covers repository content, not the entire Azure DevOps platform.\n\nRepository history and pull-request metadata move to GitHub. Work items and pipeline definitions do not. Azure Pipelines can be rewired to use the migrated GitHub repository, while Azure Boards and Azure Pipelines can remain in use through separate arrangements.\n\nThe repository migration and continued use of these Azure DevOps services are compatible, but keeping the services does not migrate their associated work items or pipeline definitions."
+}

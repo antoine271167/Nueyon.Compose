@@ -1,0 +1,37 @@
+[
+  {
+    "title": "More than twice the language coverage, in the existing transcription workflow",
+    "description": "LLM Speech 11-2026 expands support from 50 languages to 103 across 166 locales, adding languages across several regions, including some new to Azure Speech. The source says these languages can be brought into the same transcription workflow customers already use.",
+    "audience": "Education, public-sector, and global contact-center teams, as identified in the source.",
+    "rationale": "The scale of the expansion is the release\u2019s clearest change, and its relevance is tied to using one workflow for both widely supported and long-tail languages.",
+    "evidence": "States: Coverage rose from 50 languages in 09-2026 to 103 languages across 166 locales; the release adds more than 50 languages and names Hausa, Yoruba, Tajik, Turkmen, Malagasy, Fijian, and Tok Pisin among those new to Azure Speech. The source says customers in education, the public sector, and global contact centers can bring long-tail languages into an existing workflow. Inference: This may make broader language coverage available without switching transcription workflows. Unknown: The source does not provide language-by-language accuracy results or customer adoption data."
+  },
+  {
+    "title": "One endpoint and request format across supported languages",
+    "description": "The release pairs broader language coverage with a shared endpoint and request format, and says conversations can switch languages mid-sentence in a single request. This frames expansion as a way to add language coverage without building a separate integration for each new market.",
+    "audience": "Teams integrating or maintaining Azure LLM Speech workflows.",
+    "rationale": "It highlights an operational implication of the release beyond the headline language count: the source says language expansion does not require a new integration.",
+    "evidence": "States: Every language uses the same endpoint and request format; the model handles mid-sentence language switching in a single request; the source says supporting a new market no longer means building a new integration. Inference: A shared interface may reduce integration work as coverage expands. Unknown: The source gives no quantified engineering or maintenance savings."
+  },
+  {
+    "title": "A stated throughput of 156x real-time factor",
+    "description": "Alongside language expansion, Microsoft reports that 11-2026 transcribes audio at 156x RTF on the fast transcription API, giving a 10-minute recording a stated processing time of about four seconds. The post connects this speed to time-sensitive workloads but does not report a broader comparative evaluation.",
+    "audience": "Teams handling meeting notes, captions, voicemail, and other time-sensitive transcription workloads, as named in the source.",
+    "rationale": "The quantified performance claim is a distinct, concrete part of the release and can be communicated without conflating speed with language coverage.",
+    "evidence": "States: The post reports 156x RTF on the fast transcription API and says a 10-minute recording takes about four seconds, measured on the Artificial Analysis speech-to-text leaderboard. It says meeting notes, captions, voicemail, and other time-sensitive workloads get results sooner. Unknown: The source does not give a before-and-after comparison for this release or detail performance across different audio conditions."
+  },
+  {
+    "title": "Mixed-language audio is handled by default, with locale hints used selectively",
+    "description": "LLM Speech uses multilingual mode by default: for audio containing multiple supported languages, the source says to omit the locales field so the model can detect languages automatically. It distinguishes that from genuinely single-language audio, where a locale hint is useful.",
+    "audience": "Developers and teams configuring fast transcription requests for multilingual audio.",
+    "rationale": "This gives a specific, actionable configuration distinction and clarifies how the advertised multilingual capability is intended to be used.",
+    "evidence": "States: Multilingual mode is the default; when a file contains more than one supported language, omitting the locales field allows automatic language detection; a locale hint is useful for audio that is genuinely in one language. Unknown: The source does not report detection accuracy or explain how the feature behaves for unsupported languages."
+  },
+  {
+    "title": "The model update rolls out without customer code changes",
+    "description": "The source says model releases are service-managed and 11-2026 rolls out automatically to existing LLM Speech integrations, with no customer action or code changes required. This makes the release a service-side update rather than a migration customers must perform themselves.",
+    "audience": "Existing Azure LLM Speech customers and the teams responsible for their integrations.",
+    "rationale": "The rollout approach is a practical distinction from the new capabilities: the post explicitly says existing integrations move to the updated model automatically.",
+    "evidence": "States: Model releases are service-managed and roll out automatically; existing LLM Speech integrations move to 11-2026 with no code changes, and no customer action is required. Unknown: The source does not specify rollout timing for individual customers or report customer experience during deployment."
+  }
+]

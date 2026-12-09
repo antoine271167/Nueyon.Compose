@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nA public-preview container brings the Azure SQL Database engine into local development, with the stated aim of helping developers identify compatibility issues earlier. The story is about that closer local-to-Azure development environment and its boundary: it is for development and testing, not a complete replica of the managed service or a substitute for validating applications in Azure.\n\n### Story Progression\n- **Context:** Developers building for Azure SQL Database can run its database engine locally through the public-preview container.\n- **Development:** Microsoft’s stated aim is to help developers identify compatibility issues earlier by bringing the engine’s behavior closer to the local environment; this is an intended use, not a reported comparative result.\n- **Endpoint:** The local environment is a bounded bridge to Azure: the container is not a complete replica or production environment, and applications should still be validated in Azure.\n\n### Critical Constraints\n- Do not claim the container catches every compatibility issue or quantify how much earlier issues are found.\n- Do not present local testing as equivalent to testing in Azure, or the container as suitable for production."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

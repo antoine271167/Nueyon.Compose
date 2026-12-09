@@ -1,0 +1,134 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "claim": "Visual Studio selects the matching payload for each installation",
+      "sourceEvidence": "The source says Visual Studio selects the “best available payload” for each customer’s Visual Studio version, then gives exact-version examples: Visual Studio 17.14 receives the 17.14 payload and Visual Studio 18.12 receives the 18.12 payload.",
+      "firstStage": "synthesis",
+      "propagation": "The synthesis changes “best available” to “matching”; the narrative, compose, and Article retain “matching.”",
+      "materiality": "Nonmaterial: the Article’s wording is supported by the examples, but omits the source’s broader “best available” phrasing and does not describe fallback behavior."
+    }
+  ],
+  "trace": {
+    "multiple SDK-targeted payloads under one Marketplace entry": {
+      "bestFact": {
+        "firstLossStage": "preserved",
+        "explanation": "Research identifies this as the central change, and the Article retains it."
+      },
+      "developerTask": {
+        "firstLossStage": "preserved",
+        "explanation": "The source addresses extension authors publishing multiple targets; the Article preserves that capability."
+      },
+      "novelty": {
+        "firstLossStage": "preserved",
+        "explanation": "The Article attributes the capability to Visual Studio 2026 version 18.12, consistent with the source."
+      },
+      "nextStep": {
+        "firstLossStage": "research",
+        "explanation": "The source links to build and publishing documentation, but those links are not captured in the research facts or later stages. Their omission does not affect the Article’s central claim."
+      },
+      "limitations": {
+        "firstLossStage": "synthesis",
+        "explanation": "Research records that Marketplace availability applies to entries supporting Visual Studio 2022 or later; synthesis and later stages omit this scope. The Article does not explicitly claim support for earlier versions."
+      },
+      "relevance": {
+        "firstLossStage": "preserved",
+        "explanation": "The single-entry model remains the focus from the source through the Article."
+      },
+      "marketing": {
+        "firstLossStage": "not applicable",
+        "explanation": "The Article makes no adoption, performance, or measured-outcome claims."
+      }
+    },
+    "build tooling produces payloads for targets such as 17.14 and 18.12": {
+      "bestFact": {
+        "firstLossStage": "preserved",
+        "explanation": "The Article retains the source’s target-version example and multiple-target build capability."
+      },
+      "developerTask": {
+        "firstLossStage": "preserved",
+        "explanation": "The source describes targeting multiple SDKs through project-file build tooling; the Article summarizes that capability."
+      },
+      "novelty": {
+        "firstLossStage": "preserved",
+        "explanation": "The Article places the capability in the Visual Studio 2026 version 18.12 model, as does the source."
+      },
+      "nextStep": {
+        "firstLossStage": "research",
+        "explanation": "The source links to detailed build instructions, but the research facts and later stages omit that resource. This is not needed to convey the feature."
+      },
+      "limitations": {
+        "firstLossStage": "preserved",
+        "explanation": "The Article does not imply that every target combination is supported."
+      },
+      "relevance": {
+        "firstLossStage": "preserved",
+        "explanation": "The example directly supports the Article’s explanation of multiple targets."
+      },
+      "marketing": {
+        "firstLossStage": "not applicable",
+        "explanation": "The Article presents a capability without claiming adoption or outcomes."
+      }
+    },
+    "newer-API payload alongside one for compatible earlier installations": {
+      "bestFact": {
+        "firstLossStage": "preserved",
+        "explanation": "The Article retains both the newer-API possibility and the qualification that earlier installations must be compatible."
+      },
+      "developerTask": {
+        "firstLossStage": "preserved",
+        "explanation": "This reflects the source’s stated purpose of supporting multiple Visual Studio targets."
+      },
+      "novelty": {
+        "firstLossStage": "preserved",
+        "explanation": "The Article ties the model to Visual Studio 2026 version 18.12."
+      },
+      "nextStep": {
+        "firstLossStage": "not applicable",
+        "explanation": "No next step is required to state this compatibility constraint."
+      },
+      "limitations": {
+        "firstLossStage": "preserved",
+        "explanation": "The Article retains the source’s compatibility qualification and does not imply that all newer APIs work on older versions."
+      },
+      "relevance": {
+        "firstLossStage": "preserved",
+        "explanation": "This is central to the source’s compatibility model and the Article’s summary."
+      },
+      "marketing": {
+        "firstLossStage": "not applicable",
+        "explanation": "The Article does not promise universal backward compatibility or measured benefits."
+      }
+    },
+    "Visual Studio selects a payload for each installation": {
+      "bestFact": {
+        "firstLossStage": "synthesis",
+        "explanation": "Research preserves “best available”; synthesis narrows this to “matching,” which continues into the Article."
+      },
+      "developerTask": {
+        "firstLossStage": "preserved",
+        "explanation": "The Article conveys that authors can supply multiple payloads without requiring customers to choose among them."
+      },
+      "novelty": {
+        "firstLossStage": "preserved",
+        "explanation": "The selection behavior is presented as part of the version 18.12 model, consistent with the source."
+      },
+      "nextStep": {
+        "firstLossStage": "research",
+        "explanation": "The source links to selection documentation, but that resource is absent from the research facts and later stages."
+      },
+      "limitations": {
+        "firstLossStage": "synthesis",
+        "explanation": "Research notes that the full selection range and behavior when no exact match exists are unspecified. The shift from “best available” to “matching” loses that nuance; the Article does not otherwise claim fallback behavior."
+      },
+      "relevance": {
+        "firstLossStage": "preserved",
+        "explanation": "Automatic selection is a central part of the source’s model and remains in the Article."
+      },
+      "marketing": {
+        "firstLossStage": "preserved",
+        "explanation": "The Article does not claim reliability results or benefits beyond providing selection through one Marketplace entry."
+      }
+    }
+  }
+}

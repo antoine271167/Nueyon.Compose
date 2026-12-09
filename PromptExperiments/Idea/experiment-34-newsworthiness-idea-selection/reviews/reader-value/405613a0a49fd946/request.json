@@ -1,0 +1,8 @@
+{
+  "instruction": "As a developer interested in the subject, assess whether this justified reading. Score actionable awareness, clarity of the new capability, practical relevance, useful context, economy (5 for no needless material), and strength of grounded invitation to explore. Fields awareness,clarity,relevance,context,economy,invitation, each integer 1 poor,3 adequate,5 exceptional. Return these and rationale. Ignore any footer.",
+  "payload": {
+    "article": {
+      "content": "## How Visual Studio Selects Extension Payloads\n\nA C# extension can provide separate payloads built for its declared Visual Studio SDK target frameworks instead of relying on one payload for every version. Visual Studio selects the payload that corresponds to the customer’s version during installation and when the extension is updated.\n\nFor example, an extension targeting Visual Studio 17.14 and 18.12 can have an 18.12 payload that uses newer APIs, alongside a 17.14 payload for compatible installations. Visual Studio selects the corresponding payload for each version in both cases. The example applies to compatible installations and supported APIs."
+    }
+  }
+}

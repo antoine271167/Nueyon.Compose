@@ -1,0 +1,47 @@
+{
+  "verdict": "F1",
+  "findings": [
+    {
+      "exactArticleClaim": "a two-day workshop on modernizing legacy .NET applications with AI coding agents",
+      "sourceEvidence": "The source lists “Modernizing Legacy .NET Applications with AI Coding Agents” for January 28–29, 2027, and describes working through modernization challenges. It does not identify that specific offering as a workshop.",
+      "firstStage": "synthesis",
+      "propagation": [
+        "synthesis",
+        "narrative",
+        "compose",
+        "article"
+      ],
+      "materiality": "Nonmaterial: the two-day duration and subject are accurate; only the specific format label is not established by the source."
+    }
+  ],
+  "trace": {
+    "bestFact": {
+      "firstObservableLossStage": "synthesis",
+      "explanation": "Research records the offerings’ dates; synthesis drops them, and they remain absent from the article. The course subjects, durations, and discount maximum are retained."
+    },
+    "developerTask": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The article presents examples spanning .NET and AI development and explains how subscribers can check their offers."
+    },
+    "novelty": {
+      "firstObservableLossStage": "not applicable",
+      "explanation": "No distinct novelty claim appears in the supplied idea or article."
+    },
+    "nextStep": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The article retains the route to check the Subscriber Portal offer and claim a code, then consult the virtual training calendar."
+    },
+    "limitations": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The article says offers vary by event and directs subscribers to check their own offer."
+    },
+    "relevance": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The examples focus on .NET and AI development, and the benefit is framed for eligible Visual Studio subscribers."
+    },
+    "marketing": {
+      "firstObservableLossStage": "preserved",
+      "explanation": "The article retains the up-to-$900 discount claim with the event-variation qualification; it does not promise a specific discount for a listed course."
+    }
+  }
+}

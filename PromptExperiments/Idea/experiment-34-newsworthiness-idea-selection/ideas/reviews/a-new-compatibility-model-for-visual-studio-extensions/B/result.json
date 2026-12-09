@@ -1,0 +1,92 @@
+{
+  "assessments": [
+    {
+      "token": "2f050efe4138",
+      "category": "I2",
+      "appeal": 4,
+      "novelty": 3,
+      "relevance": 5,
+      "significance": 4,
+      "reason": "Explains the practical link between multi-target payloads and what customers receive, including updates.",
+      "evidence": "The source says Visual Studio selects the payload matching the installed version and applies the same logic when the extension is updated; it gives the 17.14/18.12 example.",
+      "limitations": "The example does not establish that every extension or API is compatible across versions, nor detail how selection works for other combinations."
+    },
+    {
+      "token": "4db6b29309ad",
+      "category": "I2",
+      "appeal": 3,
+      "novelty": 4,
+      "relevance": 4,
+      "significance": 3,
+      "reason": "A concrete, developer-facing build-tooling change with an example, though its scope is narrower than the overall compatibility model.",
+      "evidence": "The source shows `TargetFrameworks` set to `vs17_14;vs18_12` and says the build produces a payload for each target.",
+      "limitations": "The post does not provide a complete migration guide or establish that a single project file is the only required change in every setup."
+    },
+    {
+      "token": "62a6a5e7cf25",
+      "category": "I1",
+      "appeal": 5,
+      "novelty": 4,
+      "relevance": 5,
+      "significance": 5,
+      "reason": "Captures the central compatibility proposition: authors can adopt newer APIs while offering payloads for compatible earlier Visual Studio installations, without customers choosing among versions.",
+      "evidence": "The source states that multiple SDK-targeted payloads can be published under one Marketplace entry and that Visual Studio selects the matching payload; it illustrates this with 17.14 and 18.12.",
+      "limitations": "The compatibility benefit is the stated design and purpose, not a measured outcome; support for earlier installations depends on offering a compatible payload."
+    },
+    {
+      "token": "8dcca1d4bc6e",
+      "category": "I2",
+      "appeal": 3,
+      "novelty": 3,
+      "relevance": 4,
+      "significance": 3,
+      "reason": "A clear, useful publishing angle for Marketplace extension authors, focused on managing versions behind one customer-facing listing.",
+      "evidence": "The source says Marketplace supports multiple payloads under one extension entry, with details hidden from customers, for entries supporting Visual Studio 2022 or later.",
+      "limitations": "It does not explain the upload workflow in detail, and the stated availability has the Visual Studio 2022-or-later qualification."
+    }
+  ],
+  "distinct": [
+    {
+      "tokens": [
+        "2f050efe4138",
+        "4db6b29309ad"
+      ],
+      "reason": "One focuses on payload selection and updates at install time; the other focuses on declaring SDK targets and producing payloads at build time."
+    },
+    {
+      "tokens": [
+        "2f050efe4138",
+        "62a6a5e7cf25"
+      ],
+      "reason": "One centers on the install-and-update selection behavior; the other presents the broader compatibility benefit of using newer APIs while retaining earlier-version support."
+    },
+    {
+      "tokens": [
+        "2f050efe4138",
+        "8dcca1d4bc6e"
+      ],
+      "reason": "One covers Visual Studio's payload selection; the other covers Marketplace's single-listing publishing model."
+    },
+    {
+      "tokens": [
+        "4db6b29309ad",
+        "62a6a5e7cf25"
+      ],
+      "reason": "One is a focused project-file and build-tooling explanation; the other is the broader compatibility proposition and its author-facing benefit."
+    },
+    {
+      "tokens": [
+        "4db6b29309ad",
+        "8dcca1d4bc6e"
+      ],
+      "reason": "One concerns building target-specific payloads; the other concerns publishing them together under one Marketplace entry."
+    },
+    {
+      "tokens": [
+        "62a6a5e7cf25",
+        "8dcca1d4bc6e"
+      ],
+      "reason": "One frames the overall compatibility model and modernization benefit; the other isolates the Marketplace listing experience."
+    }
+  ]
+}
