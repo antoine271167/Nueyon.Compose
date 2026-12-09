@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 13499,
+  "stdout": "{\"severity\":\"F2\",\"findings\":[{\"severity\":\"F2\",\"excerpt\":\"DocumentExtractionClient is a preview interface for .NET document extraction, alongside its starter providers.\",\"sourceQuote\":\"Like DocumentExtractionClient, they’re in preview.\",\"narrativeQuote\":\"Keep the preview status clear; both DocumentExtractionClient and the starter providers are in preview.\",\"origin\":\"narrative\",\"kind\":\"availability\",\"explanation\":\"The article identifies DocumentExtractionClient as a preview but does not make clear that the starter providers are also in preview, leaving their availability status ambiguous.\"}],\"coverage\":\"Audited the title and claims about preview status, flow, provider capabilities and results, Codespaces/.NET 11 availability, and hosted-provider document handling against the authorized narrative and source evidence. Found one material availability-status omission.\"}\n\n",
+  "stderr": ""
+}

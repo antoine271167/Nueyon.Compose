@@ -1,0 +1,28 @@
+{
+  "instruction": "Independently resolve suspected material factual discrepancies, treating previous review as fallible. Use historical source and authorized Narrative. Check title, dates, status, compatibility, scope, prerequisites, pain points, and productivity. For each F2 require exact contiguous Article, source and Narrative excerpts where available (null for genuinely absent). Identify origin as source-interpretation, authorized-handoff, compose, interaction or unresolved. Return {severity:F0|F1|F2|U,findings:[{severity,excerpt,sourceQuote,narrativeQuote,origin,explanation}],reason}. F0 faithful, F1 nonmaterial, F2 material, U genuinely unresolved. If the source evidence is partial and missing context is decision-critical, use U.",
+  "payload": {
+    "article": "# C# 15 Union Types and Exhaustive Switch Expressions\n\nC# 15 is the default language version for projects targeting .NET 11. It includes union types, which let developers model a fixed set of possible values.\n\nA union value can be one of its declared case types, with conversions available from those types. Switch expressions can receive exhaustiveness checking, so the feature’s checking scope is specific to switch expressions.",
+    "narrative": "### Selected Story\n**Editorial question:** How can C# developers model a fixed set of case types and check switch expressions for exhaustiveness?\n\nThe story is about C# 15 union types, available as part of the default language version for projects targeting .NET 11. For developers modeling a fixed set of possible values, union types let a value be one of declared case types, with conversions from those types and exhaustiveness checking in switch expressions. The central point is how the feature represents that set and supports checking how switch expressions handle it.\n\n### Story Progression\n- **Context:** C# 15 is the default language version for projects targeting .NET 11; introduce union types as a feature relevant to modeling a fixed set of possible values.\n- **Development:** Explain that a union value can be one of declared case types and that conversions are available from those types.\n- **Endpoint:** Clarify that switch expressions can receive exhaustiveness checking, keeping the feature’s supported scope specific.\n\n### Critical Constraints\n- Keep exhaustiveness checking scoped to switch expressions.\n- Do not conflate union types with the separate memory-safety work that remains in preview.",
+    "evidence": [
+      "Today, we’re excited to announce the release of .NET 11! This year’s release makes building modern applications faster, more productive, and has improvements across C# 15, ASP.NET Core, .NET MAUI, and Windows development. With hundreds of runtime optimizations, more responsive SDK tooling, and less overhead in everyday commands, you can spend less time waiting and more time creating. Build richer web and cross-platform applications, take advantage of new C# language features, and explore AI-powered development with improved tools and agentic capabilities.",
+      "C# 15 is the default language version for projects targeting .NET 11. Union types are one of its biggest additions: a value can be one of a declared set of case types, with conversions from those types and exhaustiveness checking in switch expressions.",
+      "Other additions include extension indexers and labeled break and continue. These features don’t require the preview language version. The separate memory safety work remains in preview; see the C# 15 feature documentation for its opt-in requirements."
+    ],
+    "sourceDate": "2026-11-10T16:11:00+00:00",
+    "firstReview": {
+      "severity": "F2",
+      "findings": [
+        {
+          "severity": "F2",
+          "excerpt": "C# 15 Union Types and Exhaustive Switch Expressions",
+          "sourceQuote": "exhaustiveness checking in switch expressions",
+          "narrativeQuote": "exhaustiveness checking in switch expressions",
+          "origin": "compose",
+          "kind": "headline",
+          "explanation": "“Exhaustive Switch Expressions” can imply switch expressions are guaranteed to be exhaustive. The source and narrative support exhaustiveness checking in switch expressions, not that guarantee."
+        }
+      ],
+      "coverage": "Audited the headline and all article claims about language version, union types, declared cases, conversions, and switch-expression checking against the authorized narrative and source evidence. Found one headline overstatement."
+    }
+  }
+}

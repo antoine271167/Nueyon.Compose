@@ -1,0 +1,3 @@
+# Semantic equivalence
+
+12/12 final E0 verdicts. Four independent reviewers returned E0 and eight returned E1. Every E1 rationale stated the difference was the question and that substantive meaning was unchanged. The operator applied the predefined factual meaning rule after checking that removing the single question restores the identical B text and that the source audit supported the premises. The raw reviews are preserved. Restricting analysis to raw E0 would leave only two primary G0 holdout subjects (builder skills and union). The sensitivity result is builder-skills -0.15, union -0.17 on discovery. See equivalence/adjudications.json.

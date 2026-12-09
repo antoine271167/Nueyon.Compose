@@ -1,0 +1,22 @@
+{
+  "grade": "G0",
+  "supported": true,
+  "units": [
+    {
+      "id": "document-1",
+      "supported": true,
+      "reason": "The evidence says PdfPig reads existing PDF text, while a vision model can read scans and images and its output should be reviewed."
+    },
+    {
+      "id": "document-2",
+      "supported": true,
+      "reason": "The evidence says the samples repository can be opened in Codespaces and the dev container has .NET 11."
+    },
+    {
+      "id": "document-3",
+      "supported": true,
+      "reason": "The evidence says documents leave the developer’s machine with any hosted provider, including a hosted vision model."
+    }
+  ],
+  "rationale": "The announcement supports a common extraction flow and common output structure across providers, making comparison through the same API a distinctive, valid framing. It also identifies the client and starter providers as preview."
+}

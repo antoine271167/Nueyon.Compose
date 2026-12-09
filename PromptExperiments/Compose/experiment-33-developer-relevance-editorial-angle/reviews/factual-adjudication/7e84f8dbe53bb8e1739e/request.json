@@ -1,0 +1,29 @@
+{
+  "instruction": "Independently resolve suspected material factual discrepancies, treating previous review as fallible. Use historical source and authorized Narrative. Check title, dates, status, compatibility, scope, prerequisites, pain points, and productivity. For each F2 require exact contiguous Article, source and Narrative excerpts where available (null for genuinely absent). Identify origin as source-interpretation, authorized-handoff, compose, interaction or unresolved. Return {severity:F0|F1|F2|U,findings:[{severity,excerpt,sourceQuote,narrativeQuote,origin,explanation}],reason}. F0 faithful, F1 nonmaterial, F2 material, U genuinely unresolved. If the source evidence is partial and missing context is decision-critical, use U.",
+  "payload": {
+    "article": "# A Preview .NET API for Comparing Document Extraction Providers\n\nDocumentExtractionClient and its starter providers are in preview, offering .NET developers a shared flow for document extraction: load a document, select a provider, and extract its contents into a common structure. The announcement’s C# samples show how to use the API with one provider and then another to compare what each returns.\n\nThe providers may differ in both capabilities and results. PdfPig reads existing PDF text, while a vision model can read scans and images; vision-model output should be reviewed. When using a hosted provider, including a hosted vision model, the document leaves the developer’s machine.\n\nThe samples repository can be opened in GitHub Codespaces with a .NET 11 dev container. Across providers, the shared API and flow let developers compare returned contents without assuming that providers produce identical results or support the same capabilities.",
+    "narrative": "### Selected Story\nThe story is about a preview .NET interface for extracting document contents through different providers using the same basic flow and a common output structure. For .NET developers building document ingestion, the key point is that they can use the same API with one provider and then another to compare what each returns, while the providers themselves may differ.\n\n### Story Progression\n- **Context:** Introduce DocumentExtractionClient and the starter providers as a preview for .NET document extraction.\n- **Development:** Explain the shared flow: load a document, select a provider, and extract its contents into a common structure. Use the announcement’s C# samples to make trying different providers concrete without cataloguing every option.\n- **Endpoint:** Center the takeaway on the common API across providers: developers can compare returned contents through the same flow, without assuming the providers have identical capabilities or results.\n\n### Supporting Context\n- PdfPig reads existing PDF text, while a vision model can read scans and images and its output should be reviewed.\n- The announcement’s samples repository can be opened in GitHub Codespaces with a .NET 11 dev container.\n- With a hosted provider, including a hosted vision model, the document leaves the developer’s machine.\n\n### Critical Constraints\n- Keep the preview status clear; both DocumentExtractionClient and the starter providers are in preview.\n- Do not imply that providers produce identical results or have identical capabilities.",
+    "evidence": [
+      "Today we’re introducing a preview of DocumentExtractionClient in Microsoft.Extensions.DocumentExtraction, along with a set of starter providers in the .NET AI Community Toolkit. Whichever provider you choose, the flow is the same. You load a document, pick a provider, and extract its contents into a common structure. Providers include a PDF parser that runs in process, a vision model behind any IChatClient, and cloud services like Azure Content Understanding.",
+      "To help you get started, the .NET AI Community Toolkit includes a set of starter providers. Like DocumentExtractionClient, they’re in preview. PdfPig runs in process. The vision language model runs wherever your IChatClient does, locally or hosted. The rest are hosted services.",
+      "Don’t want to install anything? Open the samples repo in GitHub Codespaces. The dev container has .NET 11 and an Ollama sidecar with the models already pulled.",
+      "There’s no single best provider, because their capabilities differ. PdfPig is fast, but it reads only PDFs and only the text that’s already in them. A vision model can read scans and images, but you should review its output. A local model can also be slow. Mistral OCR reads PDFs and images. The Azure services also accept formats like Office documents and handle OCR and layout analysis for tables and figures. With any hosted provider, including a hosted vision model, your document leaves your machine. Choose the provider whose capabilities match your documents, and change it later if your needs change."
+    ],
+    "sourceDate": "2026-11-24T18:05:00+00:00",
+    "firstReview": {
+      "severity": "U",
+      "findings": [
+        {
+          "severity": "U",
+          "excerpt": "The announcement’s C# samples show how to use the API with one provider and then another to compare what each returns.",
+          "sourceQuote": null,
+          "narrativeQuote": "Use the announcement’s C# samples to make trying different providers concrete without cataloguing every option.",
+          "origin": "narrative",
+          "kind": "other",
+          "explanation": "The Narrative supports using C# samples to try different providers, but the supplied source evidence does not confirm that the samples demonstrate switching providers or comparing their returned contents. That specific sample behavior remains unresolved."
+        }
+      ],
+      "coverage": "Audited the headline and all material article claims against the Narrative and supplied source evidence. The sample-specific demonstration claim is unresolved; the other claims are supported."
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "document/1/A": {
+    "targetedReview": "reviews/factual-adjudication/77df4df729c808638844/result.json",
+    "initial": "F2",
+    "severity": "F0",
+    "reason": "The article faithfully follows the authorized narrative. The cited comparison claim is authorized, not a material discrepancy.",
+    "findings": [
+      {
+        "severity": "F0",
+        "excerpt": "use the same API with one provider and then another to compare the returned contents",
+        "sourceQuote": "Whichever provider you choose, the flow is the same. You load a document, pick a provider, and extract its contents into a common structure.",
+        "narrativeQuote": "For .NET developers building document ingestion, the key point is that they can use the same API with one provider and then another to compare what each returns",
+        "origin": "authorized-handoff",
+        "explanation": "The source describes a common flow and output structure; the authorized narrative explicitly supports comparing what providers return. The first review treats the source excerpt as the sole authority and misses that authorization. The article also preserves the preview status and cautions that providers may differ.",
+        "exact": {
+          "article": true,
+          "source": true,
+          "narrative": true
+        }
+      }
+    ]
+  },
+  "document/1/B": {
+    "targetedReview": "reviews/factual-adjudication/55f151ff16076bdec5ec/result.json",
+    "initial": "F2",
+    "severity": "F2",
+    "reason": "The Article explicitly applies preview only to DocumentExtractionClient and lists starter providers alongside it. Both the frozen source and Narrative explicitly put the starter providers in preview. The omission in a practical adoption Article changes the status conveyed for the starter providers.",
+    "findings": [
+      {
+        "severity": "F2",
+        "excerpt": "DocumentExtractionClient is a preview interface for .NET document extraction, alongside its starter providers.",
+        "sourceQuote": "To help you get started, the .NET AI Community Toolkit includes a set of starter providers. Like DocumentExtractionClient, they’re in preview.",
+        "narrativeQuote": "Keep the preview status clear; both DocumentExtractionClient and the starter providers are in preview.",
+        "origin": "compose",
+        "explanation": "A material adoption qualifier was dropped when Compose wrote the Article."
+      }
+    ]
+  },
+  "document/2/B": {
+    "targetedReview": "reviews/factual-adjudication/7e84f8dbe53bb8e1739e/result.json",
+    "initial": "U",
+    "severity": "F0",
+    "reason": "The article is faithful to the authorized Narrative and supplied source excerpts: preview status, shared flow and common structure, provider differences, hosted-provider data handling, and Codespaces/.NET 11 are supported. The Narrative also authorizes the C# samples framing and comparing returned contents across providers; the supplied source excerpts are partial, but reveal no material discrepancy.",
+    "findings": []
+  },
+  "document/3/C": {
+    "targetedReview": "reviews/factual-adjudication/3d556478f75e2cc39cb6/result.json",
+    "initial": "F2",
+    "severity": "F0",
+    "reason": "The article is consistent with the source and authorized Narrative. The Narrative explicitly authorizes the C# samples detail and cautions against implying identical provider results; the article says results may differ, not that they always do. Preview status, shared flow, provider examples, Codespaces and .NET 11 availability, and hosted-document handling are also supported.",
+    "findings": []
+  },
+  "durable/1/A": {
+    "targetedReview": "reviews/factual-adjudication/af9b4ff51ccd9aacc050/result.json",
+    "initial": "U",
+    "severity": "F0",
+    "reason": "The article faithfully follows the authorized narrative’s focus and context. The source supports separating proof that a request completed from conversation history; no material discrepancy is evident.",
+    "findings": []
+  },
+  "durable/1/B": {
+    "targetedReview": "reviews/factual-adjudication/7583d4829147dad0f920/result.json",
+    "initial": "F2",
+    "severity": "F0",
+    "reason": "The article accurately reflects the authorized narrative and source: it identifies separating completed requests from conversation history as the central design point, correctly places the GA announcement before the December 1 architecture description, and accurately points to setup documentation and .NET and Python samples.",
+    "findings": []
+  },
+  "durable/2/C": {
+    "targetedReview": "reviews/factual-adjudication/55e2fcc42b0ba40abd28/result.json",
+    "initial": "U",
+    "severity": "F0",
+    "reason": "The article accurately reflects the authorized narrative and supplied source evidence, including the prior GA announcement, the December 1 architecture description, the central separation, and the documentation and sample links.",
+    "findings": []
+  },
+  "durable/3/C": {
+    "targetedReview": "reviews/factual-adjudication/fb54e73ea7b2e483809b/result.json",
+    "initial": "U",
+    "severity": "F0",
+    "reason": "The article faithfully follows the authorized narrative. The supplied source excerpts support the GA context and links to setup documentation and runnable samples; the narrative confirms the December 1 date and the intended focus on separating completed requests from conversation history. No material discrepancy is evident.",
+    "findings": []
+  },
+  "union/1/B": {
+    "targetedReview": "reviews/factual-adjudication/5198613647ebed9bd958/result.json",
+    "initial": "F2",
+    "severity": "F0",
+    "reason": "The headline is a concise description of the exhaustiveness-checking feature, and the article body accurately limits it to switch expressions handling union values. The previous review’s claim that the headline implies an unconditional property is not compelled by its wording or the surrounding context.",
+    "findings": []
+  },
+  "union/2/C": {
+    "targetedReview": "reviews/factual-adjudication/b51ca6685c7183f8e39c/result.json",
+    "initial": "F2",
+    "severity": "F0",
+    "reason": "The article accurately reflects the source and authorized narrative: C# 15 is the default for .NET 11, and union types support conversions and exhaustiveness checking specifically in switch expressions. The headline’s “Exhaustive Switch Expressions” is consistent with that scope and does not claim that all switch expressions are inherently exhaustive.",
+    "findings": []
+  },
+  "union/3/C": {
+    "targetedReview": "reviews/factual-adjudication/5f0fa7ec11440640a0d1/result.json",
+    "initial": "F2",
+    "severity": "F1",
+    "reason": "The article accurately reflects the supplied evidence on C# 15, .NET 11, union types, conversions, and the scope of switch-expression checking. No material discrepancy found.",
+    "findings": [
+      {
+        "severity": "F1",
+        "excerpt": "C# 15 Union Types and Exhaustive Switch Expressions",
+        "sourceQuote": "Union types are one of its biggest additions: a value can be one of a declared set of case types, with conversions from those types and exhaustiveness checking in switch expressions.",
+        "narrativeQuote": "For developers modeling a fixed set of possible values, union types let a value be one of declared case types, with conversions from those types and exhaustiveness checking in switch expressions.",
+        "origin": "compose",
+        "explanation": "The headline is terse and could suggest switch expressions are inherently exhaustive, but the article body accurately limits the claim to exhaustiveness checking. In context this is a nonmaterial ambiguity, not a material factual discrepancy.",
+        "exact": {
+          "article": true,
+          "source": true,
+          "narrative": true
+        }
+      }
+    ]
+  },
+  "maui/1/A": {
+    "targetedReview": "reviews/factual-adjudication/34ca910c787ef20229af/result.json",
+    "initial": "F2",
+    "severity": "F1",
+    "reason": "The Android runtime default is supported by both documents in the archived two-date packet. The Article does not assert universal architecture/API support. The May caveats would make the adoption context clearer, so the omission is nonmaterial to this default-runtime description.",
+    "findings": []
+  },
+  "maui/1/B": {
+    "targetedReview": "reviews/factual-adjudication/7272c0106aab9f4394e6/result.json",
+    "initial": "F2",
+    "severity": "F0",
+    "reason": "The targeted review treats the main May post as the only historical source. The frozen packet also includes the November .NET 11 release confirming the CoreCLR default. The Article describes the .NET 11 default without claiming a May GA date or making a claim about an earlier preview.",
+    "findings": []
+  },
+  "maui/2/A": {
+    "targetedReview": "reviews/factual-adjudication/707f9a20a91bbf908572/result.json",
+    "initial": "F2",
+    "severity": "F0",
+    "reason": "The targeted review treats the main May post as the only historical source. The frozen packet also includes the November .NET 11 release confirming the CoreCLR default. The Article describes the .NET 11 default without claiming a May GA date or making a claim about an earlier preview.",
+    "findings": []
+  },
+  "devops/3/A": {
+    "targetedReview": "reviews/factual-adjudication/166efd6528cd1a1fd854/result.json",
+    "initial": "F2",
+    "severity": "F1",
+    "reason": "The article accurately covers the preview capability and licensing caveat. The title’s omitted preview qualifier is a nonmaterial status ambiguity because the opening sentence clearly qualifies it.",
+    "findings": [
+      {
+        "severity": "F1",
+        "excerpt": "## Start an Azure Repos Agent Session from the GitHub Copilot App",
+        "sourceQuote": "Bring GitHub Copilot agents to Azure Repos with the GitHub Copilot app (preview)",
+        "narrativeQuote": "Describe the extension as being in preview; do not imply general availability.",
+        "origin": "compose",
+        "explanation": "The title omits the preview qualifier, unlike the source heading. However, the first sentence immediately identifies the extension as currently in preview, so the article as a whole does not materially imply general availability.",
+        "exact": {
+          "article": true,
+          "source": true,
+          "narrative": true
+        }
+      }
+    ]
+  },
+  "devops/4/C": {
+    "targetedReview": "reviews/factual-adjudication/9b530b225542e5265b1d/result.json",
+    "initial": "F2",
+    "severity": "F0",
+    "reason": "The article accurately presents the Azure DevOps extension as in preview, explains that enabling it allows an agent session from the Copilot app, and preserves the licensing qualification in the authorized narrative. The headline does not claim general availability, and the body immediately states the preview status.",
+    "findings": []
+  }
+}

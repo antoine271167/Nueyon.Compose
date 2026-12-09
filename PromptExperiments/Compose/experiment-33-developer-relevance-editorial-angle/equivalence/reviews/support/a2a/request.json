@@ -1,0 +1,64 @@
+{
+  "instruction": "Independently audit the proposed format-neutral editorial question and each selected enrichment against the historical evidence. Check each premise, eligibility G0 distinctive and supported, G1 weak or generic but valid, G2 unsupported or GU unresolved. Return {grade,supported:boolean,units:[{id,supported:boolean,reason}],rationale}. Do not add any facts.",
+  "payload": {
+    "question": "How can .NET developers call a remote A2A agent through the same methods as a local AIAgent?",
+    "announcement": {
+      "id": "a2a",
+      "phase": "holdout",
+      "category": ".NET agent SDK",
+      "slug": "a2a-agent-for-net-reaches-release-candidate",
+      "sourceTitle": "A2A Agent for .NET Reaches Release Candidate",
+      "published": "2026-12-08",
+      "title": "Using a remote A2A agent as a regular AIAgent in .NET",
+      "audience": ".NET developers integrating A2A-compliant remote agents",
+      "status": "Client release candidate, hosting packages remain preview",
+      "section": "What Release Candidate means for you",
+      "url": "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate/",
+      "evidence": [],
+      "supplementarySource": null
+    },
+    "evidence": [
+      "dotnet add package Microsoft.Agents.AI.A2A --prerelease",
+      "The Agent2Agent (A2A) protocol is an open standard for this kind of cross-agent communication. The A2A Agent lets you use any A2A-compliant remote agent as a regular AIAgent in your code. You call it with the same RunAsync and RunStreamingAsync methods you use for a local agent, and you can use it in the same workflows, tools, and sessions. You don’t write custom integration code for each partner, and you don’t rewrite anything if the remote agent later moves to another platform – as long as it stays A2A-compliant.",
+      "The release candidate covers the client-side A2A Agent package (Microsoft.Agents.AI.A2A). The A2A hosting packages (Microsoft.Agents.AI.Hosting.A2A and Microsoft.Agents.AI.Hosting.A2A.AspNetCore) remain in preview.",
+      "In this example, the legal department runs a contract-review agent, and your procurement application connects to it. The code follows the A2A Agent Basic Usage sample. The remote agent could be built with Agent Framework, another SDK, or a different language entirely – your code doesn’t change."
+    ],
+    "selected": [
+      {
+        "id": "a2a-1",
+        "category": "V3",
+        "quote": [
+          "dotnet add package Microsoft.Agents.AI.A2A --prerelease"
+        ],
+        "survival": "absent",
+        "relevant": true,
+        "usefulness": "Identify the exact client package and prerelease flag.",
+        "caveat": "Documentation only, command not run.",
+        "supported": true,
+        "selected": true,
+        "addition": "The announcement’s documented installation step is `dotnet add package Microsoft.Agents.AI.A2A --prerelease`.",
+        "propositions": 1,
+        "qualification": false,
+        "inManualSynthesis": false
+      },
+      {
+        "id": "a2a-2",
+        "category": "V1",
+        "quote": [
+          "The Agent2Agent (A2A) protocol is an open standard for this kind of cross-agent communication. The A2A Agent lets you use any A2A-compliant remote agent as a regular AIAgent in your code. You call it with the same RunAsync and RunStreamingAsync methods you use for a local agent, and you can use it in the same workflows, tools, and sessions. You don’t write custom integration code for each partner, and you don’t rewrite anything if the remote agent later moves to another platform – as long as it stays A2A-compliant."
+        ],
+        "survival": "partial",
+        "relevant": true,
+        "usefulness": "Make the existing API integration story concrete.",
+        "caveat": "Remote agent must be A2A-compliant.",
+        "supported": true,
+        "selected": true,
+        "addition": "An A2A-compliant remote agent can be called via the same RunAsync and RunStreamingAsync methods as a local AIAgent.",
+        "propositions": 1,
+        "qualification": false,
+        "inManualSynthesis": false
+      }
+    ],
+    "authorized": "### Selected Story\nThe story is about using a remote A2A agent in .NET as a regular AIAgent. Its release context has two parts: the client is a release candidate, while the hosting packages remain in preview. The reader should understand the integration focus alongside this difference in release status.\n\n### Story Progression\n- **Context:** Establish the subject: using a remote A2A agent in .NET as a regular AIAgent.\n- **Development:** Clarify the release status: the client is a release candidate, while hosting packages remain in preview.\n- **Endpoint:** Leave the reader with the integration focus and the distinction between the client’s and hosting packages’ release status.\n\n### Supporting Context\n- The announcement’s documented installation step is `dotnet add package Microsoft.Agents.AI.A2A --prerelease`.\n- An A2A-compliant remote agent can be called via the same RunAsync and RunStreamingAsync methods as a local AIAgent.\n\n### Critical Constraints\n- Do not add technical implementation details, benefits, or outcomes not established by the supplied material."
+  }
+}

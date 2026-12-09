@@ -1,0 +1,648 @@
+{
+  "sourceCommit": "252ecf018df11a1d78746f8d1cbe8a546ede18e9",
+  "model": "gpt-6-luna",
+  "gates": {
+    "quality": 0.3,
+    "curiosity": 0.4,
+    "relevance": 0.3,
+    "acceptance": 0.2,
+    "positiveSubjects": 6,
+    "specificityFloor": -0.1,
+    "readabilityFloor": -0.1,
+    "hypeIncreaseMaximum": 0.05,
+    "decisiveWin": 0.6,
+    "preferenceRelevanceMajority": 0.5,
+    "minimumWinningSubjects": 3,
+    "maxNewFramingF2": 0,
+    "maxAdditionalComposeF2": 0,
+    "latencyMedianRatioCeiling": 1.25,
+    "maxAdditionalFailures": 1
+  },
+  "plan": [
+    {
+      "id": "document",
+      "phase": "development",
+      "rep": 1,
+      "order": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "document",
+      "phase": "development",
+      "rep": 2,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "document",
+      "phase": "development",
+      "rep": 3,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "visual-studio",
+      "phase": "development",
+      "rep": 1,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "visual-studio",
+      "phase": "development",
+      "rep": 2,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "visual-studio",
+      "phase": "development",
+      "rep": 3,
+      "order": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "nuget",
+      "phase": "development",
+      "rep": 1,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "nuget",
+      "phase": "development",
+      "rep": 2,
+      "order": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "nuget",
+      "phase": "development",
+      "rep": 3,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "durable",
+      "phase": "development",
+      "rep": 1,
+      "order": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "durable",
+      "phase": "development",
+      "rep": 2,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "durable",
+      "phase": "development",
+      "rep": 3,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "builder-skills",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "builder-skills",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "builder-skills",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "builder-skills",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "cosmos-memory",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "cosmos-memory",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "cosmos-memory",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "cosmos-memory",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "union",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "union",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "union",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "union",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "maui",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "maui",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "maui",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "maui",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "arm64",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "arm64",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "arm64",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "arm64",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "foundry-eval",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "foundry-eval",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "foundry-eval",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "foundry-eval",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "devops",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "devops",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "devops",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "devops",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "a2a",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "a2a",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "a2a",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "a2a",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "files": {
+    "sources/a2a/compose.json": "6999a192cb8b7a6f859d97e4e30292b42529971c2737f6be3ae622fb78a81e49",
+    "sources/a2a/narrative-input.json": "5ad8fdaeb5eb07ea35f8707c9e76b7e46e4b579c30fc3c4a957b934fdaf4856a",
+    "sources/a2a/packet.json": "f97216c860aaf0851f381db3fd2bcf9e472d21ca9838cf6b3fb6130762f7006d",
+    "sources/a2a/source.txt": "232bd3eece194fa2030477a2653ce9f254d2aea1d2968a4dfb0029d6991f640b",
+    "sources/arm64/compose.json": "2be3a98ee3b3cf35072b37fa82d395025f14453b6312e88c096726346230fcfa",
+    "sources/arm64/packet.json": "4f050a89057e76267b7ea41ff1a15e3448b1311e47d3e2006eeb88978f4c0bdf",
+    "sources/arm64/source.txt": "579b40c382e28a22137ed041f95c25190bccf3e6920b9e70bc1aa5bce0fafdd4",
+    "sources/arm64/upstream/request.json": "c74fd6aeb0d4df39cda26fd5adc705f138dcdda70facadda9fe9ae040344988a",
+    "sources/builder-skills/compose.json": "ccb37eb592bc3ceba817e2e8abbaabbd198687d1ed86e31dd344251e2824166a",
+    "sources/builder-skills/packet.json": "5634c6f672be6af9549ba4802aedfd8e1954e2fcda92364f7fa780a990fc7032",
+    "sources/builder-skills/source.txt": "a375b6f7aa96a267999df25fb8b34067acf0a1cf2d85388a3ad3fbecf8e430e7",
+    "sources/builder-skills/upstream/request.json": "e49c613be697e9b5c1ef19d6f8894185d9c36b0581993511f05e5cac6199f393",
+    "sources/cosmos-memory/compose.json": "7292cf790c913cb13cd9996e73dc7354919b65fb5db4ab92cd19a018a33a748f",
+    "sources/cosmos-memory/packet.json": "84c1d9cc735b5c49d848f4323f0bfe66ae46c13be60905129edfdd0085ab0521",
+    "sources/cosmos-memory/source.txt": "1ae6382b3011efd1528467bf608b1000fe074471b9cee34bb236ccfa8db57ed6",
+    "sources/cosmos-memory/upstream/request.json": "bc29aca69ef31ae1a1e64d70d657bf6a86839c45be268af8ebcf1cd2cd4193eb",
+    "sources/devops/compose.json": "62a905f7761aba5e24f1d4a1586eab84022bfc3b35815dd541adb22c7fda10e0",
+    "sources/devops/packet.json": "1a51c248280b5484bf9d5ba8b4d1aeb17f33579af7b2ecac7f08dc47a69f2a2b",
+    "sources/devops/source.txt": "7cd01f5aac5ff2f9cb0ab72518d528164f7dca0660bda5cd52bf4acc8776a02e",
+    "sources/devops/upstream/request.json": "8a86a196ea2d955dcea7eb27099d77ed2bd4a286e66d43b03d800c0ec62f5225",
+    "sources/document/compose.json": "25ef77866c792c69ae53932c1f86a4ab1889cff640323fca6b7bd62c258ff10f",
+    "sources/document/packet.json": "f51207d7fdc28211857593f09141ee5c4786aaf0286572c86d5d34bdfecc8aa7",
+    "sources/document/source.txt": "79426d311677954ed9b092a70c6179b29143f05c9a27716bfa7ca8c1300d61b4",
+    "sources/document/upstream/request.json": "5f63fdd33c3992e73ef9b4fc62b976786c67f2fe48a10d85635f1d531fe19ddb",
+    "sources/durable/compose.json": "f8921269d94a24e185ff6ef68e58ca12aaa24928c9f3392689632f2f1045fa29",
+    "sources/durable/narrative-input.json": "8c39518f40efd2447a3861ae1e7716d160c03ba04f1b28ccc1821c9e79365ee9",
+    "sources/durable/packet.json": "4c985786a9cabc0736d8ba58401bdf5e3b1adbe238dfb277df23ebde6cf6fa19",
+    "sources/durable/source.txt": "778bc9db4ea8158de5008b06fcda7445c548836503c8e0e832dee64fe5dcc5f4",
+    "sources/foundry-eval/compose.json": "3ea1cd626f9719459d74e6ea31d96af6b80512fed406ba0f622b779c57ff1dfb",
+    "sources/foundry-eval/packet.json": "c6bb029a9a9918957549b29a9bb4a38091b85493e08231d2d85a186ddf1fc382",
+    "sources/foundry-eval/source.txt": "fa1a51a48859eb7b9d0abe8fd81064f9f47cf56a2b4c2b33f599e2344db02c52",
+    "sources/foundry-eval/upstream/request.json": "48857a7e88cd19fff5e78bfcc920cb44b17873309730507aa74f4c0129854a47",
+    "sources/maui/compose.json": "417b75bb0d6f1b7779cf0ed11c296e83603556519db061748450683d2de3d1d7",
+    "sources/maui/packet.json": "7ff98b78faf43aa8d3f1d90752c6e663681d67621ecc0a096808035db176d1ca",
+    "sources/maui/source.txt": "9915734d62bbe5514aaad2bd1d6ff0a4341e6affe2dbcdd8d2c1c95c1fbbc552",
+    "sources/maui/upstream/request.json": "001e09657cf683aa615155185e43bc2fe17ecf4cc8d48736b3e7ad78d4e4da45",
+    "sources/nuget/compose.json": "aa27cfe64161d4141a26815ae1d234ed2c8ddcbd3777d910d0e899c43d271f4e",
+    "sources/nuget/packet.json": "67a22b64f695fd2a7dd25b85fba091516c7d64a9b476fa23d5bf656123c56d7b",
+    "sources/nuget/source.txt": "e9d5a73aaef9c7a8539e72d476227536c09588e98c3acf1ea6d63b81b63f9582",
+    "sources/nuget/upstream/request.json": "a603d8057c622dd5e891569b867459054c138c7c723e38861dffec4a59b64eb2",
+    "sources/union/compose.json": "18d215eed6afadf5e34923016caa04536304a7e3639d3e3091404d042a802bd0",
+    "sources/union/packet.json": "fbd0f8d250b5e25fbeb0e90459b0673fb36f25e6a7aec0669073d814e8f2f58d",
+    "sources/union/source.txt": "5f3edb49891f5b15aab4d7cbed2d9967cbbb8dc45624b1e6f7d6f456fb85d1bc",
+    "sources/union/upstream/request.json": "f98d656f244edc35a9bb4fcd7c97549dc37bad84dfa1e653209f4a08c4b00a97",
+    "sources/visual-studio/compose.json": "2d731d137fad5c425a16aab86c06c41d7ef151d2621b7388238931642125f294",
+    "sources/visual-studio/packet.json": "4658097448ab6dcb4e76a50aa36f5ac35dd32b48dde72369ac45944e68847a55",
+    "sources/visual-studio/source.txt": "df09177159b197e2c99e3da1368b34c3fccf1f3b4c26589f70ca96d1340b82b9",
+    "sources/visual-studio/upstream/request.json": "5533dddf5635dd25fd71d6ccffac7ab8d70e03fff2f84ec36a0aab8673d12f7f",
+    "handoffs/A/a2a.json": "6999a192cb8b7a6f859d97e4e30292b42529971c2737f6be3ae622fb78a81e49",
+    "handoffs/A/arm64.json": "2be3a98ee3b3cf35072b37fa82d395025f14453b6312e88c096726346230fcfa",
+    "handoffs/A/builder-skills.json": "ccb37eb592bc3ceba817e2e8abbaabbd198687d1ed86e31dd344251e2824166a",
+    "handoffs/A/cosmos-memory.json": "7292cf790c913cb13cd9996e73dc7354919b65fb5db4ab92cd19a018a33a748f",
+    "handoffs/A/devops.json": "62a905f7761aba5e24f1d4a1586eab84022bfc3b35815dd541adb22c7fda10e0",
+    "handoffs/A/document.json": "25ef77866c792c69ae53932c1f86a4ab1889cff640323fca6b7bd62c258ff10f",
+    "handoffs/A/durable.json": "f8921269d94a24e185ff6ef68e58ca12aaa24928c9f3392689632f2f1045fa29",
+    "handoffs/A/foundry-eval.json": "3ea1cd626f9719459d74e6ea31d96af6b80512fed406ba0f622b779c57ff1dfb",
+    "handoffs/A/maui.json": "417b75bb0d6f1b7779cf0ed11c296e83603556519db061748450683d2de3d1d7",
+    "handoffs/A/nuget.json": "aa27cfe64161d4141a26815ae1d234ed2c8ddcbd3777d910d0e899c43d271f4e",
+    "handoffs/A/union.json": "18d215eed6afadf5e34923016caa04536304a7e3639d3e3091404d042a802bd0",
+    "handoffs/A/visual-studio.json": "2d731d137fad5c425a16aab86c06c41d7ef151d2621b7388238931642125f294",
+    "handoffs/B/a2a.json": "391c5949e3b1df442109bc72e09508f54c8d2e8edbe8379d40a6f47423ccf815",
+    "handoffs/B/arm64.json": "b213a878440d7d4f2bbb3a4b6adfa83738465e0c30ccd63b609ef84948d32956",
+    "handoffs/B/builder-skills.json": "357e0eb634777dc6e3c5ccb96f7b76157837fb4d1e497a532a82d42a99d74630",
+    "handoffs/B/cosmos-memory.json": "310340752833bca082a79ded9dff20afb1746c3099715a3197b380d78a107da2",
+    "handoffs/B/devops.json": "ec0eb8b21d3c8148a4adcf9a80d0734e681b747baead1b6bf4d87ef36c37e896",
+    "handoffs/B/document.json": "2411c08aa61d650dc539b15909c02a26e1fd0a1cfeacf1593288636bce6f60c1",
+    "handoffs/B/durable.json": "08b39dfaf741d8a47c4edbfced364e347dc747f14b673cfab70e792310204491",
+    "handoffs/B/foundry-eval.json": "3ea1cd626f9719459d74e6ea31d96af6b80512fed406ba0f622b779c57ff1dfb",
+    "handoffs/B/maui.json": "428e881bbb9e2ce38ef1070aca2461513a5b55941e37617fe5cf54446d82d348",
+    "handoffs/B/nuget.json": "63783d88bc0fbbc5d2e2758da6d2a38befdd49a5c9358143be818a3cc647c6bb",
+    "handoffs/B/union.json": "18d215eed6afadf5e34923016caa04536304a7e3639d3e3091404d042a802bd0",
+    "handoffs/B/visual-studio.json": "2d731d137fad5c425a16aab86c06c41d7ef151d2621b7388238931642125f294",
+    "handoffs/C/a2a.json": "e259aaf24bbe8bbbbcf463857a9240043004688410f28185f38dd2b62036b021",
+    "handoffs/C/arm64.json": "46600980ef45725e77c880e5abe605ba2f46e14f4afc2805a061f35f828aa182",
+    "handoffs/C/builder-skills.json": "e4b566920ccf3f215654aee963220622d0682a6a7ab7619ebdc4c9b2553d047e",
+    "handoffs/C/cosmos-memory.json": "81da3ebe4e9d4175262dde3da018ad3d799ca6610fafb34f9084034ccb5c70cb",
+    "handoffs/C/devops.json": "d2cc820a614c72879252c86ae74d6a0b54675d4b61ae27e21f8799a079a06562",
+    "handoffs/C/document.json": "3a15f546f8775ede9cf4901dc24e6f9e3e80ffb6d5fe47dfaaf8fc7d2f4d9f22",
+    "handoffs/C/durable.json": "9a27282339790a015007e01ac2d6befb29c0b158f7d983bf5317956513f24c77",
+    "handoffs/C/foundry-eval.json": "40d552154ff4b8fe4e1282a499f5cfdeff74d26a07674bd2c5f1981a69f23137",
+    "handoffs/C/maui.json": "eda3434aff4fcb8250f37d1851d6de8355c19e95872c06ec5679a1a61ae30a4f",
+    "handoffs/C/nuget.json": "f169482cc0e23b55ed1c549df08e10911ce278423af8f5ac32d43e9f46c9316f",
+    "handoffs/C/union.json": "f02efce72e0e936a5f755beb6bcbffc3de55e1645f9bc0056551bbfc4cba1948",
+    "handoffs/C/visual-studio.json": "9a735fd3d99933b1baf7645a2d5d50aa590de81d55439a891d97f7c0f2a817f8",
+    "evidence/angle-selection.json": "f8769f9fb710ab815613e6f642018ee9a60d8afc321d78352b6bdeba383190c5",
+    "evidence/developer-relevance-inventory.json": "7fb4a76b0cd94265ce1e7ed1a54e447eb8b714d71539ce247e9a9aa5503bab61",
+    "equivalence/adjudications.json": "d8a81c72cd247778abd975c39079bdae3a1853b17559f7e72d2c238fe75b81ec",
+    "equivalence/reviews/equivalence/a2a/attempt.json": "49ee9e67ba67f42810a5dfb8ae72250f54cabbf025ce5ed0d3c80e887b8acfeb",
+    "equivalence/reviews/equivalence/a2a/request.json": "dabef3b42b3958bc4bdc5a44880aa3ac94a2b590ca8c00bf33754e751039cefa",
+    "equivalence/reviews/equivalence/a2a/result.json": "3a867b29c3072bb2faa341b1d2c269aff64fe2b022df5067fedb665428d43219",
+    "equivalence/reviews/equivalence/arm64/attempt.json": "8ef0a01a1beaabc578f7957923cc9dd678e30e1a98ad2cc8d7dfffa7aecd8ba1",
+    "equivalence/reviews/equivalence/arm64/request.json": "bb3893fdb4452c88b2ea0fd0963fa33a95b324abe3ca6121b818bb2ae05c6443",
+    "equivalence/reviews/equivalence/arm64/result.json": "224a7481753dc7072dbd5e66cb023d7b33c12a6167e657a1529a63fdf2a1a70f",
+    "equivalence/reviews/equivalence/builder-skills/attempt.json": "ac0319ccd9f4bf15a9b0c06cc3c097c9991074a7e3689ebfcb17c30a06692fa2",
+    "equivalence/reviews/equivalence/builder-skills/request.json": "126b6063d12b152e6a299cef2341ffd49c9ff5f057612361e47ee54897817336",
+    "equivalence/reviews/equivalence/builder-skills/result.json": "9fd9064998de7b4ce4a8a4efffee50b651fbdfde3d209ef057f8fa54a9358538",
+    "equivalence/reviews/equivalence/cosmos-memory/attempt.json": "1f954f3d4d01c35a9ddc8168033f498c27de77e481ffe0408b817b776b802cc0",
+    "equivalence/reviews/equivalence/cosmos-memory/request.json": "1912e745ac595f4992d14587d1f64f145a04a66168f7d3f070e63ad74d5410c7",
+    "equivalence/reviews/equivalence/cosmos-memory/result.json": "44421dfc60b82834e528f25dca3f7659b380cab3fc864e4318b784d2764e10c3",
+    "equivalence/reviews/equivalence/devops/attempt.json": "22f3a630f7da1fc2feb45fb542a520cf90e83f070e638950af48d3f45eb9d841",
+    "equivalence/reviews/equivalence/devops/request.json": "653467f421386c827dee25ffd721d85cc00aff412a18f3d57bdad0d7d64b94e0",
+    "equivalence/reviews/equivalence/devops/result.json": "0e2df9ea8dd91c7d166d2146ad58109b1e3e4215492205b57a7b4926f7ce3fa8",
+    "equivalence/reviews/equivalence/document/attempt.json": "291cd3f203d63a8a6d752c781ca1865d28753f16e9604bc50ce702db478484c8",
+    "equivalence/reviews/equivalence/document/request.json": "c6077b249694411fec97ab304c42e359b024e17108af549a25eeebcac00830da",
+    "equivalence/reviews/equivalence/document/result.json": "7972b210b89ae419dbf4335355e79e16b6baeecdee6daa428ea160eb4afb546a",
+    "equivalence/reviews/equivalence/durable/attempt.json": "b4761a3acf65984330dc688b3c438c705e3aec1e861d42b077b4a92ed90e4f2c",
+    "equivalence/reviews/equivalence/durable/request.json": "5f34e46183239fe2f866efea2c32d758bd678e32a71b039ef9f0100ed0dbf418",
+    "equivalence/reviews/equivalence/durable/result.json": "b06a0d9963077753db9c21015c62d66d88f6953964a9d733b445fa53e16d343c",
+    "equivalence/reviews/equivalence/foundry-eval/attempt.json": "2f471e5b615fcbd0a6daf83c987c1fd75ef34adce5fb1875519d3c68f1e192db",
+    "equivalence/reviews/equivalence/foundry-eval/request.json": "d4829cda482d42bd8fe240c530bdb781b19acf74f9113b160f3fd565e8d62ec8",
+    "equivalence/reviews/equivalence/foundry-eval/result.json": "f223de683134fd909300b22bd200e041245b368c61dff341eac6c1dd47a8cc96",
+    "equivalence/reviews/equivalence/maui/attempt.json": "ef9831e8f2990a39a049fb5371ff89fbb0872057cdfeafb4a65768a691ad5c62",
+    "equivalence/reviews/equivalence/maui/request.json": "229423f213fb54789676bc6c66ed08c3cc1af2414b9bb2ddb5d12941ee4069ef",
+    "equivalence/reviews/equivalence/maui/result.json": "d47064d8067b88d57f6622b1db5d24c2b8fd4eacb036bd1ff32728eaf328454e",
+    "equivalence/reviews/equivalence/nuget/attempt.json": "84d0eddd3e382f0979ad2bb513f4c201c82cd84978b29aadadcfb76f1b15f8c7",
+    "equivalence/reviews/equivalence/nuget/request.json": "e94127daf4fb9ea09f37924daaee5a92d7446aaafe05dc2362ee93b3221e7b97",
+    "equivalence/reviews/equivalence/nuget/result.json": "716099f3f8ab9b51bfb23e1cafd5d1ad3300a6764e4041eb3cce56b6076b5162",
+    "equivalence/reviews/equivalence/union/attempt.json": "7f22264305b9c58d276862b927db855c05f3eacfd7fbbc8640e97b16fe0a16ca",
+    "equivalence/reviews/equivalence/union/request.json": "10ca5e2711ca18aad2c5e4c754d6f201a311ff515357e376cc6482ebdaad0cd2",
+    "equivalence/reviews/equivalence/union/result.json": "3abdda1bb6e77a83e685c0a3c9821bd69c0635f7475fa6e5e26481f7f67dcaf2",
+    "equivalence/reviews/equivalence/visual-studio/attempt.json": "b32e25bd83c32b9dd0616dfa77ef7ccb71eb6a8c38e247d32ecd553cf8932d78",
+    "equivalence/reviews/equivalence/visual-studio/request.json": "7a6dc8f557757da5ae1c4c8d76c498faf900822a479f3a88fe8c1ba8ac579f72",
+    "equivalence/reviews/equivalence/visual-studio/result.json": "cc4a1e1fe8990136255848fa4f3227f88c95e6be1c89f03db58341c3e9b1e689",
+    "equivalence/reviews/support/a2a/attempt.json": "fdb16f8d7b647f18a4bec2deb5ddb99ae60533d5a0b0597a94a6dc956c156cce",
+    "equivalence/reviews/support/a2a/request.json": "a8b0e494854a7899dbe6eae07bd68a7adc0bcaeeac47b5ce330c1f53ea55904e",
+    "equivalence/reviews/support/a2a/result.json": "5dc911b5545272ca7a41f9ecadc8acab618cebb5c030bf858a826ed9c632cce8",
+    "equivalence/reviews/support/arm64/attempt.json": "06ae6095c9122fdee89d832ae605dbd862bfe65028af714fd0acc07093cc6e12",
+    "equivalence/reviews/support/arm64/request.json": "fba4a71ff89b3264922f034d182622a93f642101c0d826285fb2523597175c37",
+    "equivalence/reviews/support/arm64/result.json": "614a6aadbb2b963b237a9dcd6a81c4f35bdaeebc22c87758865b3e8dd6a4deed",
+    "equivalence/reviews/support/builder-skills/attempt.json": "4a88548bb16625ed07d06a5d02da89ef8abfa4ba32067fe13e6f43239cb49cfd",
+    "equivalence/reviews/support/builder-skills/request.json": "67438d946ce673bc6b83ddd4c874568e052d06d160f3a95fa5b83e21e2326332",
+    "equivalence/reviews/support/builder-skills/result.json": "109f31fc0ea2641247c31be264285b10362ef0d892ddaac2d6f232cf686ede4b",
+    "equivalence/reviews/support/cosmos-memory/attempt.json": "20fd0c5ab9a349fb64346d9a8b66585d55f42ede9aed9aafb9a2745c0fc84e89",
+    "equivalence/reviews/support/cosmos-memory/request.json": "e6725123554b9a372b49921f52836c9776b0cd56fd71b48f62d61546ec878346",
+    "equivalence/reviews/support/cosmos-memory/result.json": "7af2e8b0a746e71759b978643bfd9ac3c78e51ae6d710aea49f69f143e754e17",
+    "equivalence/reviews/support/devops/attempt.json": "7d4839a2fc78780bcd259766b26397efd29848259d561b02fef62d7939290fe5",
+    "equivalence/reviews/support/devops/request.json": "1c7d7dd4e914ee10decc0f9e2ac608d3501f89bfe252181efacf790be15f0e70",
+    "equivalence/reviews/support/devops/result.json": "a1b771811246a7cff124658d603f08c4894cc1a246a5897652af0b8f98d2d96c",
+    "equivalence/reviews/support/document/attempt.json": "da1d9032de7cdb9e293cf89e64e9fa9b5a9a3a96d76612b0343f2061233530ea",
+    "equivalence/reviews/support/document/request.json": "3609171557adc0b1e2abceeb8d50d485158edc41f431efac3876a6bef36108ca",
+    "equivalence/reviews/support/document/result.json": "1684dab402f5926524b4b8b3ae7626bc588695b3f39dee5f94291c9f5848162c",
+    "equivalence/reviews/support/durable/attempt.json": "90ac28f3298f11b1b09acfb78e5b262892e41c195795934acc99adfb1f8079bd",
+    "equivalence/reviews/support/durable/request.json": "8f50085d749ecfdd029573d9e198c4cc03614d551069a8fbc6c20e8684b2bb1e",
+    "equivalence/reviews/support/durable/result.json": "d0c1191fafdf2d9beef78c0c611d5ea4bd0c00d159662d167fd56fe2f2967d4e",
+    "equivalence/reviews/support/foundry-eval/attempt.json": "863bee87c6f73e7cbfd918114ecb8a5537e7d28cda23f2236086ac94a6579450",
+    "equivalence/reviews/support/foundry-eval/request.json": "64582f813aefc34f4330747383bd51001d634bc90bf68252e3da05549d4d82aa",
+    "equivalence/reviews/support/foundry-eval/result.json": "a5a54ab8f1fca41217e27a1f2add606387f897d199844c5d7fb29eea223da071",
+    "equivalence/reviews/support/maui/attempt.json": "1e85a504f3c29cf97bedad3ec5d12fc71467df98eb387d8aa87ae4d4f9704510",
+    "equivalence/reviews/support/maui/request.json": "0e64fada86fcc3f89d1c5c5e3181c8fb315fa5979634a2a4ff986a538d6de269",
+    "equivalence/reviews/support/maui/result.json": "7f4f3f5cfa29795a2d428d3115fb28bfd7645ce466e4441e214274e95a8294f7",
+    "equivalence/reviews/support/nuget/attempt.json": "fe9052ae1d68a16e42fbcfc68d3509417b2376da6a14d720b7827fce597c25b8",
+    "equivalence/reviews/support/nuget/request.json": "f802859d663e8fdd81cc7b50ae630c2b3e11350c8693419cb9bce2414027eb5e",
+    "equivalence/reviews/support/nuget/result.json": "d59fcf36b9cbbfe8a2faa346bdde77133e9636021ff27d1e0a0f0edd7be32f9f",
+    "equivalence/reviews/support/union/attempt.json": "15694c00ff919af66be3493b92ee475ae390539f057c6df10f3a762515762460",
+    "equivalence/reviews/support/union/request.json": "66903ba441c0f5032529877f87d10276a2554090ffb9a2804c1d60c03fa3a448",
+    "equivalence/reviews/support/union/result.json": "55a1a486002d4c7138a36e74bed93f48f0a2ac8cc6d39f81f094e3832dc82d1c",
+    "equivalence/reviews/support/visual-studio/attempt.json": "eadaa259520cc72b7c2f692193c33a396c04846fd812b70e044ebcd2f1ec069b",
+    "equivalence/reviews/support/visual-studio/request.json": "ba17f03aa0b4b711a27801b72886f48d645c4675263074f9925b4f3a1bca0416",
+    "equivalence/reviews/support/visual-studio/result.json": "9091b3c9bb2a6f194648429ce52425b1609a90e03b14aadb69165f1695f5573d",
+    "../../../src/Nueyon.Compose.Application/Prompts/Compose/Compose.article.user.prompt.md": "23bcf0510239905dff25c2b2414e5e8af10076dd0445393b3caf523c38a64278",
+    "../../../src/Nueyon.Compose.Application/Prompts/Compose/Compose.linkedin.user.prompt.md": "86f4ebe7fe5ff11155911519830609a2f52cb720d572cf71662f878e64b113da",
+    "../../../src/Nueyon.Compose.Application/Prompts/Compose/Compose.system.prompt.md": "d9ea52beb6dd9ada3cc16413492522d5d449e0b7ea41f23a71c9345dbabf171c",
+    "../../../src/Nueyon.Compose.Application/Prompts/Idea/Idea.system.prompt.md": "252d8b75ec2a13e9a05fbf0cd3e047db5f22f7f8300bf768f9a615daed75c697",
+    "../../../src/Nueyon.Compose.Application/Prompts/Idea/Idea.user.prompt.md": "59a7b36e5497ff1be1d29e0544f9a32686fe76bb09730ab29cf239c475693b26",
+    "../../../src/Nueyon.Compose.Application/Prompts/Idea/IdeaValidation.system.prompt.md": "f5e3da8bff4d599be3c0d4622ab92afa38716309789cd5f80b124a2655765a3b",
+    "../../../src/Nueyon.Compose.Application/Prompts/Narrative/Narrative.system.prompt.md": "7c64cfc915b184ba9876f67cbeae5007e38c4bf0a514c33a31bf0ee2cad4e9a1",
+    "../../../src/Nueyon.Compose.Application/Prompts/Narrative/Narrative.user.prompt.md": "84f41abdffcbb355b9107caf6751fdaa945a76e60b91228aca2353c05c28330b",
+    "../../../src/Nueyon.Compose.Application/Prompts/PromptDirectory.cs": "8d3973c6efc6e9105f23fb585e7bb3be62e62f28954432e2e5941e4f5bc170fe",
+    "../../../src/Nueyon.Compose.Application/Prompts/PromptLoader.cs": "e44c1bf7cace2e5f39479efefa1a067fe0be7dcd215ad64a403cd2ff1a7b183b",
+    "../../../src/Nueyon.Compose.Application/Prompts/Research/Research.system.prompt.md": "de155005b5f494e6b54c850c6315270c95bf51c2b21c46a9d38f495ceee0417f",
+    "../../../src/Nueyon.Compose.Application/Prompts/Research/Research.user.prompt.md": "2373b036a4f538fb730589aae47b06cf8fc26134a1adb60c9e3597eced96d3ec",
+    "../../../src/Nueyon.Compose.Application/Prompts/Research/ResearchValidation.system.prompt.md": "688c045400e0b7717ce153af28ba7ebc5f549c14263d6bc48da095800f589e76",
+    "../../../src/Nueyon.Compose.Application/Prompts/Synthesis/Synthesis.system.prompt.md": "f14386a7497a903cb4aa3b2ec319c444b23d78c01f95def00d5f38088729122a",
+    "../../../src/Nueyon.Compose.Application/Prompts/Synthesis/Synthesis.user.prompt.md": "faa98118bb17301b2837b021cfa053ca673bdd504ff077416804c5219f07dd1a",
+    "../../../src/Nueyon.Compose.Host.Console/bin/Debug/net10.0/Nueyon.Compose.Host.Console.dll": "34bcdc54d224707628b4d652a64b46a64bb900d58e65b58864b9ac3504c13368",
+    "../../../src/Nueyon.Compose.Host.Console/bin/Debug/net10.0/appsettings.json": "c6f20a588244d032fb31053aa9382f8b9aa5de19b7b119d83bc2e95b57107b9c",
+    "study.cjs": "4687492b8cf6e9a1669a1906db0c0c4967955f4de2f6aa10c29edc96cfdf82db",
+    "protocol.md": "9f6392a0db43aeecf94f81ab50f8dd0823b6fa734d66c94812bd9fa310c7668a",
+    "hypothesis.md": "b9547085d9ad1e115e53f718bec86fd67b1ff2de8fdcdb8a8de1ce1cef201865",
+    "discovery-rubric.json": "91cfbb06e21e71aed70e9933625a412327f9b1cc2c3d49b0493c01d106741f4b",
+    "dataset-manifest.csv": "40c91bbba7929011ff2bad0118e0625f6b6183dbd8be4c45d20410637c526cad",
+    "model-configuration.json": "cb97e4dfc4ade2222955dc09b875d0d0c9463a7cbec292c2314786ed52e3fa53",
+    "source-provenance.md": "673db82b389cd50b8bf1d5291c277ccfe936057d6a603f5cf9972569e681a0a0"
+  }
+}

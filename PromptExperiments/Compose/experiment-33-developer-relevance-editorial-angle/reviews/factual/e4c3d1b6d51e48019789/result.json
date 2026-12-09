@@ -1,0 +1,15 @@
+{
+  "severity": "F2",
+  "findings": [
+    {
+      "severity": "F2",
+      "excerpt": "use the same API with one provider and then another to compare the returned contents",
+      "sourceQuote": "Whichever provider you choose, the flow is the same. You load a document, pick a provider, and extract its contents into a common structure.",
+      "narrativeQuote": "For .NET developers building document ingestion, the key point is that they can use the same API with one provider and then another to compare what each returns",
+      "origin": "narrative",
+      "kind": "capability",
+      "explanation": "The comparison claim is authorized by the narrative but not stated in the source evidence. A common flow and structure do not establish that comparing returned contents is a documented capability."
+    }
+  ],
+  "coverage": "Audited the title and all article claims about preview status, interface flow, provider use, comparison, and provider differences against the narrative and supplied source evidence."
+}

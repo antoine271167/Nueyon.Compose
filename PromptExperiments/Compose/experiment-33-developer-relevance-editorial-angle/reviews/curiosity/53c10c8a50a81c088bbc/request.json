@@ -1,0 +1,6 @@
+{
+  "instruction": "As a technically interested developer assess perceived interest. Score opening curiosity, meaningful opportunity, specific reason to care, earned enthusiasm from credible specifics, and desire to explore (fields opening,opportunity,reason,earned,explore; each 1 poor,3 adequate,5 exceptional). Return these, boolean hype, exact hypeQuote (empty when absent), and rationale. Hype is exaggerated language, vague superlatives or unsupported benefits. This estimates perceived interest.",
+  "payload": {
+    "article": "# A Shared .NET Flow for Document Extraction\n\nDocumentExtractionClient is a preview interface for .NET document extraction, alongside its starter providers. Its basic flow is the same across providers: load a document, select a provider, and extract the contents into a common structure.\n\nThat shared API lets developers try one provider and then another, comparing what each returns through the same flow. The providers do not necessarily have the same capabilities or produce the same results. PdfPig reads existing PDF text, while a vision model can read scans and images; vision-model output should be reviewed.\n\nThe announcement’s sample repository can be opened in GitHub Codespaces with a .NET 11 dev container. With a hosted provider—including a hosted vision model—the document leaves the developer’s machine."
+  }
+}

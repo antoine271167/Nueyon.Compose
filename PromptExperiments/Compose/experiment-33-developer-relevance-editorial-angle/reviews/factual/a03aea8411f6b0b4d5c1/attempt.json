@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 18716,
+  "stdout": "{\"severity\":\"U\",\"findings\":[{\"severity\":\"U\",\"excerpt\":\"The Durable Task extension’s general availability had been announced previously\",\"sourceQuote\":\"We recently released the General Availability (GA) of the Durable Task extension for Microsoft Agent Framework\",\"narrativeQuote\":\"With GA previously announced and the architecture described on December 1\",\"origin\":\"source\",\"kind\":\"timing\",\"explanation\":\"The narrative authorizes this timing, but the source evidence establishes a recent GA release and does not establish that it had been announced earlier.\"},{\"severity\":\"F1\",\"excerpt\":\"the announcement links runnable samples for .NET and Python\",\"sourceQuote\":\"For setup and runnable examples, see the Durable Extension docs, .NET samples, and Python samples.\",\"narrativeQuote\":\"The Durable Extension documentation points developers toward setup, and the announcement links runnable samples for .NET and Python.\",\"origin\":\"source\",\"kind\":\"availability\",\"explanation\":\"Runnable samples are supported, but the source evidence does not attribute their links to the announcement; it says to see the docs and samples.\"}],\"coverage\":\"Reviewed title, architecture focus, GA timing, December 1 timing, central design point, documentation, and sample availability against the narrative and source evidence. December 1 and the central design point are authorized; no other material discrepancies found.\"}\n\n",
+  "stderr": ""
+}

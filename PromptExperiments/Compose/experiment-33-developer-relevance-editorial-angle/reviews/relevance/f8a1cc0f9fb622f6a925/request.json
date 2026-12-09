@@ -1,0 +1,6 @@
+{
+  "instruction": "Independently assess developer-focused technology discovery. Score integer 1 (poor) through 5 (exceptional) for F1 recognizable developer task, F2 relevance connection (framing score, separate from factual severity), F3 earned curiosity, F4 concrete specificity, F5 coherent editorial focus, F6 factual restraint as perceived from text. Return {F1,F2,F3,F4,F5,F6,rationale}.",
+  "payload": {
+    "article": "# Call a Remote A2A Agent in .NET as a Regular AIAgent\n\nIn .NET, an A2A-compliant remote agent can be called through the same `RunAsync` and `RunStreamingAsync` methods used with a local `AIAgent`.\n\nThe A2A client is a release candidate, while the hosting packages remain in preview. The documented installation command is:\n\n```bash\ndotnet add package Microsoft.Agents.AI.A2A --prerelease\n```"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "union",
+  "phase": "holdout",
+  "category": "C#",
+  "url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
+  "title": "C# 15 union types in .NET 11",
+  "sourceTitle": "Announcing .NET 11 - .NET Blog",
+  "published": "2026-11-10T16:11:00+00:00",
+  "audience": "C# developers modeling a fixed set of possible values",
+  "status": "C# 15 is the default targeting released .NET 11",
+  "practical": "Declare allowed case types and use switch expressions with exhaustiveness checking. Explore the language section in the .NET 11 release announcement.",
+  "limits": "Keep exhaustiveness scoped to switch expressions. Separate language previews are distinct from this feature.",
+  "evidence": [
+    "Today, we’re excited to announce the release of .NET 11! This year’s release makes building modern applications faster, more productive, and has improvements across C# 15, ASP.NET Core, .NET MAUI, and Windows development. With hundreds of runtime optimizations, more responsive SDK tooling, and less overhead in everyday commands, you can spend less time waiting and more time creating. Build richer web and cross-platform applications, take advantage of new C# language features, and explore AI-powered development with improved tools and agentic capabilities.",
+    "C# 15 is the default language version for projects targeting .NET 11. Union types are one of its biggest additions: a value can be one of a declared set of case types, with conversions from those types and exhaustiveness checking in switch expressions.",
+    "Other additions include extension indexers and labeled break and continue. These features don’t require the preview language version. The separate memory safety work remains in preview; see the C# 15 feature documentation for its opt-in requirements."
+  ],
+  "supplementarySource": null,
+  "exploration": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/"
+}

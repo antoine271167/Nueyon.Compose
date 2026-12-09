@@ -1,0 +1,14 @@
+{
+  "severity": "F1",
+  "findings": [
+    {
+      "severity": "F1",
+      "excerpt": "C# 15 Union Types and Exhaustive Switch Expressions",
+      "sourceQuote": "Union types are one of its biggest additions: a value can be one of a declared set of case types, with conversions from those types and exhaustiveness checking in switch expressions.",
+      "narrativeQuote": "For developers modeling a fixed set of possible values, union types let a value be one of declared case types, with conversions from those types and exhaustiveness checking in switch expressions.",
+      "origin": "compose",
+      "explanation": "The headline is terse and could suggest switch expressions are inherently exhaustive, but the article body accurately limits the claim to exhaustiveness checking. In context this is a nonmaterial ambiguity, not a material factual discrepancy."
+    }
+  ],
+  "reason": "The article accurately reflects the supplied evidence on C# 15, .NET 11, union types, conversions, and the scope of switch-expression checking. No material discrepancy found."
+}

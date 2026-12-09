@@ -1,0 +1,22 @@
+{
+  "grade": "G0",
+  "supported": true,
+  "units": [
+    {
+      "id": "arm64-1",
+      "supported": true,
+      "reason": "The evidence identifies native dependencies without Arm64 binaries as a blocker."
+    },
+    {
+      "id": "arm64-2",
+      "supported": true,
+      "reason": "The evidence gives both steps for selecting the .NET Arm64 migration scenario."
+    },
+    {
+      "id": "arm64-3",
+      "supported": true,
+      "reason": "The evidence says the scenario focuses on portability and correctness, not Arm64-specific performance tuning."
+    }
+  ],
+  "rationale": "The question is supported: the announcement says the upgrade agent assesses .NET projects migrating from Windows x64 or x86 to Windows Arm64 and identifies blockers. The selected details are supported by the supplied evidence."
+}

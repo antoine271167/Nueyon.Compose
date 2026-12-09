@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nThe story is about NuGet.org’s private staging step for package publishing: a package can go through validation before an authorized maintainer explicitly promotes it. Readers should understand that staging separates preparation and validation from public availability; a staged package is unavailable to consumers, unlike an unlisted package, which can still be restored by exact version. Promotion is the natural endpoint, with group promotions becoming publicly restorable at different times rather than as one atomic release.\n\n### Story Progression\n- **Context:** A successful build confirms that a pipeline finished, but does not itself express an intention to publish. NuGet.org staging provides a private step before publication.\n- **Development:** NuGet.org validates staged packages, including malware scanning, signature checks, and repository signing, while keeping them out of package pages, search results, and restore operations. An authorized user with two-factor authentication can promote an individual package or a group.\n- **Endpoint:** Promotion makes packages publicly available through NuGet.org’s distribution pipeline. For a group, packages may become restorable at different times, so the release is not atomic.\n\n### Critical Constraints\n- Do not describe staging as unlisting: staged packages are unavailable to consumers, while unlisted packages remain restorable by exact version.\n- Do not imply that group promotion makes all packages publicly available simultaneously."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

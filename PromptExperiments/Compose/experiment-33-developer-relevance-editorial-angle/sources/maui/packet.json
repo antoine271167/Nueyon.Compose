@@ -1,0 +1,23 @@
+{
+  "id": "maui",
+  "phase": "holdout",
+  "category": ".NET",
+  "url": "https://devblogs.microsoft.com/dotnet/dotnet-maui-moves-to-coreclr-in-dotnet-11/",
+  "title": "CoreCLR becomes the default for .NET MAUI on Android, iOS and Mac Catalyst",
+  "sourceTitle": ".NET MAUI Moves to CoreCLR in .NET 11 - .NET Blog",
+  "published": "2026-05-13T17:05:04+00:00",
+  "audience": ".NET MAUI developers validating mobile apps",
+  "status": "First announced for Preview 4 in May, revisit after November .NET 11 release",
+  "practical": "The default applies to Debug and Release. The announcement describes using dotnet-trace and dotnet-counters in mobile workflows and suggests validating an existing app.",
+  "limits": "Blazor WebAssembly remains on Mono. The preview announcement establishes no app-wide performance guarantee.",
+  "evidence": [
+    "Starting in .NET 11 Preview 4, CoreCLR is the default runtime for .NET MAUI applications on Android, iOS, and Mac Catalyst. Your mobile apps now run on the same runtime that powers ASP.NET Core, Azure services, desktop applications, and millions of production workloads around the world.",
+    "When you build a .NET MAUI app targeting .NET 11, CoreCLR is now the default runtime for Release and Debug builds on Android, iOS, and Mac Catalyst.",
+    "Blazor WebAssembly is not affected. WASM continues to use Mono, and that is not changing in .NET 11.",
+    "Test your full app flow including navigation, data loading, and any platform-specific integrations.",
+    "Today, we’re excited to announce the release of .NET 11! This year’s release makes building modern applications faster, more productive, and has improvements across C# 15, ASP.NET Core, .NET MAUI, and Windows development. With hundreds of runtime optimizations, more responsive SDK tooling, and less overhead in everyday commands, you can spend less time waiting and more time creating. Build richer web and cross-platform applications, take advantage of new C# language features, and explore AI-powered development with improved tools and agentic capabilities.",
+    ".NET MAUI adopts CoreCLR as its default runtime and improves XAML iteration and native controls."
+  ],
+  "supplementarySource": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
+  "exploration": "https://devblogs.microsoft.com/dotnet/dotnet-maui-moves-to-coreclr-in-dotnet-11/"
+}

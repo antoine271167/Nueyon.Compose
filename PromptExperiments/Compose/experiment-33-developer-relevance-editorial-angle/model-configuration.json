@@ -1,0 +1,17 @@
+{
+  "generation": {
+    "alias": "gpt-6-luna",
+    "provider": "OpenAI ChatClient",
+    "entrypoint": "production .NET CLI run compose",
+    "promptTree": "src/Nueyon.Compose.Application/Prompts",
+    "sdk": "10.0.404",
+    "preflight": "preflight/article.json"
+  },
+  "review": {
+    "alias": "gpt-6-luna",
+    "provider": "GitHub Copilot CLI",
+    "fresh": true,
+    "toolsDisabled": true
+  },
+  "runtimeOverrides": null
+}

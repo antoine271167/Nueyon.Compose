@@ -1,0 +1,6 @@
+{
+  "instruction": "Independently assess developer-focused technology discovery. Score integer 1 (poor) through 5 (exceptional) for F1 recognizable developer task, F2 relevance connection (framing score, separate from factual severity), F3 earned curiosity, F4 concrete specificity, F5 coherent editorial focus, F6 factual restraint as perceived from text. Return {F1,F2,F3,F4,F5,F6,rationale}.",
+  "payload": {
+    "article": "# A Python Preview for Agent Memory Across Sessions\n\nThe preview `CosmosMemoryContextProvider` connects agents built with Microsoft Agent Framework to memory in Cosmos DB. It is described as remembering and distilling conversation turns, then recalling derived memories across threads and sessions without requiring developers to write orchestration code for that work.\n\nThe provider is available in the Python package `agent-framework-azure-cosmos-memory`. Its `interactive_chat.py` sample walks through configuring the provider and the services it needs, including authentication with `DefaultAzureCredential` and setup for a Cosmos DB account, a Microsoft Foundry project, and named chat and embedding deployments."
+  }
+}

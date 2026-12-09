@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 13280,
+  "stdout": "{\"severity\":\"F2\",\"findings\":[{\"severity\":\"F2\",\"excerpt\":\"## CoreCLR Is the Default Runtime for .NET 11 .NET MAUI Apps\\n\\nFor .NET MAUI apps targeting .NET 11, CoreCLR is the default runtime on Android, iOS, and Mac Catalyst in both Debug and Release builds.\",\"sourceQuote\":\"Starting in .NET 11 Preview 4, CoreCLR is the default runtime for .NET MAUI applications on Android, iOS, and Mac Catalyst.\",\"narrativeQuote\":\"For .NET MAUI apps targeting .NET 11, CoreCLR is the default runtime on Android, iOS, and Mac Catalyst in both Debug and Release builds.\",\"origin\":\"authorized-handoff\",\"explanation\":\"The historical source dates this change to .NET 11 Preview 4, but the article states it as an unqualified default and omits the preview status. That omission could lead readers to mistake preview availability for a generally available .NET 11 release. The authorized Narrative also omits the timing qualification, which appears to have carried through to the article.\"}],\"reason\":\"The source establishes the change's Preview 4 status, so the missing timing is material; the Narrative's omission explains the handoff but does not resolve the discrepancy. The runtime platforms, build configurations, Blazor WebAssembly exclusion, validation scope, and diagnostics details otherwise align.\"}\n\n",
+  "stderr": ""
+}

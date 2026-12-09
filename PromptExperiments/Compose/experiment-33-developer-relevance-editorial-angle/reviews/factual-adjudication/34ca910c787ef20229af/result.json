@@ -1,0 +1,14 @@
+{
+  "severity": "F2",
+  "findings": [
+    {
+      "severity": "F2",
+      "excerpt": "For .NET MAUI apps targeting .NET 11, CoreCLR is the default runtime on Android, iOS, and Mac Catalyst in both Debug and Release builds.",
+      "sourceQuote": "In reviewing which architectures CoreCLR should support in .NET 11, we have decided to not include older, less used architectures: Android x86, Android API 23 and lower, and embedding APIs. We are still reviewing whether to support Android arm32.",
+      "narrativeQuote": "For .NET MAUI apps targeting .NET 11, CoreCLR is the default runtime on Android, iOS, and Mac Catalyst in both Debug and Release builds.",
+      "origin": "authorized-handoff",
+      "explanation": "The article follows the authorized narrative, but its unqualified Android default omits material availability limits in the source: Android x86 and API 23 or lower are excluded, and arm32 support remains under review."
+    }
+  ],
+  "reason": "The runtime default is otherwise consistent with the source and narrative, as are the Blazor WebAssembly qualification and validation guidance. The omitted Android architecture and API limits materially narrow the stated scope."
+}

@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 25867,
+  "stdout": "{\"severity\":\"F2\",\"findings\":[{\"severity\":\"F2\",\"excerpt\":\"providers may differ in both capabilities and results\",\"sourceQuote\":\"There’s no single best provider, because their capabilities differ.\",\"narrativeQuote\":\"Do not imply that providers produce identical results or have identical capabilities.\",\"origin\":\"narrative\",\"kind\":\"capability\",\"explanation\":\"The narrative allows for different results, but the source evidence only establishes differing capabilities; it does not support the claim that results may differ.\"},{\"severity\":\"F2\",\"excerpt\":\"C# samples are available in a repository that can be opened in GitHub Codespaces with a .NET 11 dev container.\",\"sourceQuote\":\"Don’t want to install anything? Open the samples repo in GitHub Codespaces. The dev container has .NET 11 and an Ollama sidecar with the models already pulled.\",\"narrativeQuote\":\"Use the announcement’s C# samples to make trying different providers concrete without cataloguing every option.\",\"origin\":\"narrative\",\"kind\":\"availability\",\"explanation\":\"The narrative identifies C# samples, but the source evidence only identifies a samples repository and its Codespaces setup; it does not establish that the samples are C#.\"}],\"coverage\":\"Audited the title and claims about preview status, shared API flow, provider capabilities and results, examples, Codespaces and .NET 11 availability, and hosted-provider document handling. Two material details are not established by the source evidence.\"}\n\n",
+  "stderr": ""
+}

@@ -1,0 +1,87 @@
+{
+  "instruction": "Independently audit the proposed format-neutral editorial question and each selected enrichment against the historical evidence. Check each premise, eligibility G0 distinctive and supported, G1 weak or generic but valid, G2 unsupported or GU unresolved. Return {grade,supported:boolean,units:[{id,supported:boolean,reason}],rationale}. Do not add any facts.",
+  "payload": {
+    "question": "How can .NET developers start assessing a Windows project for Arm64 migration blockers?",
+    "announcement": {
+      "id": "arm64",
+      "phase": "holdout",
+      "category": "developer productivity",
+      "url": "https://devblogs.microsoft.com/dotnet/modernize-dotnet-apps-for-windows-arm64/",
+      "title": "Arm64 migration assessment in the GitHub Copilot upgrade agent",
+      "sourceTitle": "Modernize your .NET apps for Windows Arm64 with GitHub Copilot - .NET Blog",
+      "published": "2026-11-05T18:05:00+00:00",
+      "audience": ".NET developers considering Windows x64 or x86 migration to Windows Arm64",
+      "status": "Available in the upgrade agent at announcement",
+      "practical": "Assess project settings and dependencies for blockers before planning a migration. Explore the assessment workflow in the announcement.",
+      "limits": "Agent assistance does not establish runtime compatibility. Test on matching hardware or CI when available.",
+      "evidence": [
+        "The GitHub Copilot upgrade agent helps you move from those questions to concrete changes. It assesses your .NET projects for migration from Windows x64 or x86 to Windows Arm64, identifies blockers, creates a migration plan, and helps update your code, dependencies, and configuration.",
+        "Build the migrated components for Windows Arm64 and, when matching hardware or CI runners are available, execute tests to help validate runtime behavior.",
+        "Arm64 migration is available in the GitHub Copilot upgrade agent."
+      ],
+      "supplementarySource": null,
+      "exploration": "https://devblogs.microsoft.com/dotnet/modernize-dotnet-apps-for-windows-arm64/"
+    },
+    "evidence": [
+      "Native dependencies that do not provide Arm64 binaries",
+      "Select the upgrade agent from the agent picker and tell it you want to migrate your .NET application to Windows Arm64.",
+      "Select the .NET Arm64 migration scenario when prompted.",
+      "This scenario focuses on portability and correctness when migrating .NET applications to Windows Arm64, not performance tuning specific to Arm64."
+    ],
+    "selected": [
+      {
+        "id": "arm64-1",
+        "category": "V4",
+        "quote": [
+          "Native dependencies that do not provide Arm64 binaries"
+        ],
+        "survival": "absent",
+        "relevant": true,
+        "usefulness": "Give developers a recognizable compatibility problem.",
+        "caveat": "Assessment does not establish runtime compatibility.",
+        "supported": true,
+        "selected": true,
+        "addition": "One blocker to look for is a native dependency with no Arm64 binary.",
+        "propositions": 1,
+        "qualification": true,
+        "inManualSynthesis": false
+      },
+      {
+        "id": "arm64-2",
+        "category": "V3",
+        "quote": [
+          "Select the upgrade agent from the agent picker and tell it you want to migrate your .NET application to Windows Arm64.",
+          "Select the .NET Arm64 migration scenario when prompted."
+        ],
+        "survival": "absent",
+        "relevant": true,
+        "usefulness": "Make the documented workflow discoverable.",
+        "caveat": "Source workflow only; no migration performed.",
+        "supported": true,
+        "selected": true,
+        "addition": "To start, select the upgrade agent in the agent picker, ask to migrate the application to Windows Arm64, and select the .NET Arm64 migration scenario when prompted.",
+        "propositions": 3,
+        "qualification": false,
+        "inManualSynthesis": false
+      },
+      {
+        "id": "arm64-3",
+        "category": "V7",
+        "quote": [
+          "This scenario focuses on portability and correctness when migrating .NET applications to Windows Arm64, not performance tuning specific to Arm64."
+        ],
+        "survival": "absent",
+        "relevant": true,
+        "usefulness": "Preempt an inflated payoff.",
+        "caveat": "No performance guarantee.",
+        "supported": true,
+        "selected": true,
+        "addition": "The scenario focuses on portability and correctness; Arm64-specific performance tuning is outside its scope.",
+        "propositions": 1,
+        "qualification": true,
+        "inManualSynthesis": false
+      }
+    ],
+    "authorized": "### Selected Story\nThe story is about Arm64 migration assessment in the GitHub Copilot upgrade agent for .NET developers moving projects from Windows x64 or x86 to Windows Arm64. The agent assesses project settings and dependencies for blockers, then creates a migration plan and helps update code, dependencies, and configuration. The main point is that the workflow gives developers a way to examine migration blockers and plan next steps, with building and conditional testing available as part of the broader process.\n\n### Story Progression\n- **Context:** Establish the migration context: .NET projects moving from Windows x64 or x86 to Windows Arm64 may need their settings and dependencies assessed for blockers.\n- **Development:** Explain that the upgrade agent assesses projects, identifies blockers, creates a migration plan, and helps update code, dependencies, and configuration.\n- **Endpoint:** Place the assessment in the broader workflow: migrated components can be built for Windows Arm64, and tests can help validate runtime behavior when matching hardware or CI runners are available.\n\n### Supporting Context\n- One blocker to look for is a native dependency with no Arm64 binary.\n- To start, select the upgrade agent in the agent picker, ask to migrate the application to Windows Arm64, and select the .NET Arm64 migration scenario when prompted.\n- The scenario focuses on portability and correctness; Arm64-specific performance tuning is outside its scope.\n\n### Critical Constraints\n- Do not imply that assessment or agent assistance establishes runtime compatibility; tests help validate runtime behavior when matching hardware or CI runners are available."
+  }
+}

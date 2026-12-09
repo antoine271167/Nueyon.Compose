@@ -1,0 +1,6 @@
+{
+  "instruction": "Independently assess developer-focused technology discovery. Score integer 1 (poor) through 5 (exceptional) for F1 recognizable developer task, F2 relevance connection (framing score, separate from factual severity), F3 earned curiosity, F4 concrete specificity, F5 coherent editorial focus, F6 factual restraint as perceived from text. Return {F1,F2,F3,F4,F5,F6,rationale}.",
+  "payload": {
+    "article": "# Microsoft Announces Installable Agent Framework Skills for .NET and Python\n\nMicrosoft has announced installable builder skills for .NET and Python developers using Agent Framework. For coding agents that support the Agent Skills format, the Microsoft-maintained skills provide framework-specific guidance for building and modifying applications.\n\nThe guidance covers choosing patterns and setting up tools, sessions, workflows, and hosting. Developers can install the .NET skill with `gh skill install microsoft/agent-framework agent-framework-builder-dotnet@main`, or the Python skill with `gh skill install microsoft/agent-framework agent-framework-builder-python@main`. A tag or commit can be pinned for reproducible guidance.\n\nThe skills provide development-time guidance to the coding assistant; they are not loaded by the shipped application. Applications still require their own SDK packages and model credentials."
+  }
+}

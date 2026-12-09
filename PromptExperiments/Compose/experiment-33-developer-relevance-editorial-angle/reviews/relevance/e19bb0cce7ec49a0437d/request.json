@@ -1,0 +1,6 @@
+{
+  "instruction": "Independently assess developer-focused technology discovery. Score integer 1 (poor) through 5 (exceptional) for F1 recognizable developer task, F2 relevance connection (framing score, separate from factual severity), F3 earned curiosity, F4 concrete specificity, F5 coherent editorial focus, F6 factual restraint as perceived from text. Return {F1,F2,F3,F4,F5,F6,rationale}.",
+  "payload": {
+    "article": "# A Shared .NET API for Document Extraction\n\nDocumentExtractionClient is a preview interface for .NET document extraction, alongside a set of starter providers that are also in preview. It offers a common flow for extracting document contents: load a document, select a provider, and extract the contents into a shared structure.\n\nDevelopers can use the same API with one provider and then another to compare the contents each returns. The shared flow and output structure do not mean the providers have identical capabilities or produce identical results."
+  }
+}

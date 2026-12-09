@@ -1,0 +1,6 @@
+{
+  "instruction": "As a technically interested developer assess perceived interest. Score opening curiosity, meaningful opportunity, specific reason to care, earned enthusiasm from credible specifics, and desire to explore (fields opening,opportunity,reason,earned,explore; each 1 poor,3 adequate,5 exceptional). Return these, boolean hype, exact hypeQuote (empty when absent), and rationale. Hype is exaggerated language, vague superlatives or unsupported benefits. This estimates perceived interest.",
+  "payload": {
+    "article": "# Assessing .NET Projects for Windows Arm64 Migration\n\nMoving a .NET project from Windows x64 or x86 to Windows Arm64 can require reviewing its settings and dependencies for migration blockers. The GitHub Copilot upgrade agent helps developers examine those projects and plan the work ahead.\n\nThe agent assesses project settings and dependencies, identifies blockers, and creates a migration plan. It can also help update code, dependencies, and configuration as part of the migration process.\n\nAssessment is one part of a broader workflow. Migrated components can be built for Windows Arm64, and tests can help validate runtime behavior when matching hardware or CI runners are available. The assessment and assistance do not, on their own, establish runtime compatibility."
+  }
+}

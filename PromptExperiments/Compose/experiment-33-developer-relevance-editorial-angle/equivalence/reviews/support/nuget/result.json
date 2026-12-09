@@ -1,0 +1,17 @@
+{
+  "grade": "G0",
+  "supported": true,
+  "units": [
+    {
+      "id": "nuget-1",
+      "supported": true,
+      "reason": "The evidence says to select the staging option under Publishing Mode on the NuGet.org upload page."
+    },
+    {
+      "id": "nuget-2",
+      "supported": true,
+      "reason": "The evidence says staging provides no private restore feed, even for the owner, and recommends testing with a local or private feed first."
+    }
+  ],
+  "rationale": "The question’s premise is directly supported: NuGet.org lets maintainers prepare and validate packages privately before explicitly promoting them for publication."
+}

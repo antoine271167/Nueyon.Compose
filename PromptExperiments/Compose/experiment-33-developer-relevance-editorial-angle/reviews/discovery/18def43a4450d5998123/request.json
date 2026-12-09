@@ -1,0 +1,6 @@
+{
+  "instruction": "Act as an independent editorial reviewer of developer technology discovery. Score clarity of what is new, developer relevance, genuine curiosity, concrete useful specificity, readability/natural voice, and grounded exploration value. Each uses 1 missing/poor, 2 weak, 3 adequate, 4 strong, 5 exceptional. Reward brevity when effective. Consider only the body, excluding any renderer footer. Return integer clarity,relevance,curiosity,specificity,readability,exploration, boolean prose and rationale.",
+  "payload": {
+    "article": "# Using a Remote A2A Agent as a Regular .NET AIAgent\n\nIn .NET, an A2A-compliant remote agent can be used as a regular `AIAgent`. It can be called through the same `RunAsync` and `RunStreamingAsync` methods as a local `AIAgent`.\n\nThe A2A client is a release candidate, while the hosting packages remain in preview. The documented installation command is:\n\n```bash\ndotnet add package Microsoft.Agents.AI.A2A --prerelease\n```"
+  }
+}

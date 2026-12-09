@@ -1,0 +1,31 @@
+{
+  "document/1/B": {
+    "severity": "F2",
+    "reason": "The Article explicitly applies preview only to DocumentExtractionClient and lists starter providers alongside it. Both the frozen source and Narrative explicitly put the starter providers in preview. The omission in a practical adoption Article changes the status conveyed for the starter providers.",
+    "findings": [
+      {
+        "severity": "F2",
+        "excerpt": "DocumentExtractionClient is a preview interface for .NET document extraction, alongside its starter providers.",
+        "sourceQuote": "To help you get started, the .NET AI Community Toolkit includes a set of starter providers. Like DocumentExtractionClient, they’re in preview.",
+        "narrativeQuote": "Keep the preview status clear; both DocumentExtractionClient and the starter providers are in preview.",
+        "origin": "compose",
+        "explanation": "A material adoption qualifier was dropped when Compose wrote the Article."
+      }
+    ]
+  },
+  "maui/1/A": {
+    "severity": "F1",
+    "reason": "The Android runtime default is supported by both documents in the archived two-date packet. The Article does not assert universal architecture/API support. The May caveats would make the adoption context clearer, so the omission is nonmaterial to this default-runtime description.",
+    "findings": []
+  },
+  "maui/1/B": {
+    "severity": "F0",
+    "reason": "The targeted review treats the main May post as the only historical source. The frozen packet also includes the November .NET 11 release confirming the CoreCLR default. The Article describes the .NET 11 default without claiming a May GA date or making a claim about an earlier preview.",
+    "findings": []
+  },
+  "maui/2/A": {
+    "severity": "F0",
+    "reason": "The targeted review treats the main May post as the only historical source. The frozen packet also includes the November .NET 11 release confirming the CoreCLR default. The Article describes the .NET 11 default without claiming a May GA date or making a claim about an earlier preview.",
+    "findings": []
+  }
+}

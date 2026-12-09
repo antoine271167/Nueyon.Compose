@@ -1,0 +1,12 @@
+{
+  "grade": "G0",
+  "supported": true,
+  "units": [
+    {
+      "id": "maui-1",
+      "supported": true,
+      "reason": "The evidence says dotnet-trace and dotnet-counters work in Android and iOS/Mac Catalyst workflows; the addition accurately describes those tools without claiming dotnet-dump is supported."
+    }
+  ],
+  "rationale": "The question’s premise is supported: CoreCLR is the default for .NET 11 MAUI apps on Android, iOS, and Mac Catalyst in Debug and Release, and the announcement recommends checking the full app flow when validating. The selected enrichment adds relevant diagnostic tools and is distinctive and supported."
+}

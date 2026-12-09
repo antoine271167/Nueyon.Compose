@@ -1,0 +1,2282 @@
+{
+  "phase": "holdout",
+  "arms": {
+    "A": {
+      "quality": 3.093749999999999,
+      "curiosity": 1.9375,
+      "relevance": 3.53125,
+      "specificity": 2.71875,
+      "readability": 4.34375,
+      "exploration": 2.28125,
+      "framingRelevance": 3.78125,
+      "readerValue": 3.34375,
+      "independentCuriosity": 2.8249999999999993,
+      "words": 69.6875,
+      "acceptance": 0.0625,
+      "editorial": 0.0625,
+      "hype": 0,
+      "latency": 3789.8125,
+      "valid": 32,
+      "attempts": 32,
+      "scheduled": 32,
+      "reviewMissing": {
+        "discovery": 0,
+        "relevance": 0,
+        "curiosity": 0,
+        "reader-value": 0,
+        "factual": 0
+      },
+      "factual": {
+        "F0": 30,
+        "F1": 2,
+        "F2": 0,
+        "U": 0
+      },
+      "outputQualitySd": 0.4547921915556598
+    },
+    "B": {
+      "quality": 3.3354838709677406,
+      "curiosity": 2.032258064516129,
+      "relevance": 3.6451612903225805,
+      "specificity": 3.2903225806451615,
+      "readability": 4.483870967741935,
+      "exploration": 2.5483870967741935,
+      "framingRelevance": 4,
+      "readerValue": 3.5913978494623664,
+      "independentCuriosity": 3.019354838709677,
+      "words": 89.16129032258064,
+      "acceptance": 0.0625,
+      "editorial": 0.0625,
+      "hype": 0,
+      "latency": 3922.28125,
+      "valid": 31,
+      "attempts": 32,
+      "scheduled": 32,
+      "reviewMissing": {
+        "discovery": 1,
+        "relevance": 1,
+        "curiosity": 1,
+        "reader-value": 1,
+        "factual": 1
+      },
+      "factual": {
+        "F0": 31,
+        "F1": 0,
+        "F2": 0,
+        "U": 1
+      },
+      "outputQualitySd": 0.39720668796693326
+    },
+    "C": {
+      "quality": 3.28,
+      "curiosity": 2.033333333333333,
+      "relevance": 3.6333333333333333,
+      "specificity": 3.1666666666666665,
+      "readability": 4.4,
+      "exploration": 2.533333333333333,
+      "framingRelevance": 3.966666666666667,
+      "readerValue": 3.633333333333334,
+      "independentCuriosity": 3.0133333333333328,
+      "words": 89.8,
+      "acceptance": 0.03125,
+      "editorial": 0.03125,
+      "hype": 0,
+      "latency": 4100.84375,
+      "valid": 30,
+      "attempts": 32,
+      "scheduled": 32,
+      "reviewMissing": {
+        "discovery": 2,
+        "relevance": 2,
+        "curiosity": 2,
+        "reader-value": 2,
+        "factual": 2
+      },
+      "factual": {
+        "F0": 29,
+        "F1": 1,
+        "F2": 0,
+        "U": 2
+      },
+      "outputQualitySd": 0.36733272837215747
+    }
+  },
+  "bySubject": {
+    "builder-skills": {
+      "A": {
+        "quality": 3.125,
+        "curiosity": 2,
+        "relevance": 3.5,
+        "specificity": 3,
+        "readability": 4.25,
+        "exploration": 2,
+        "framingRelevance": 4,
+        "readerValue": 3.3333333333333335,
+        "independentCuriosity": 2.8,
+        "words": 79.75,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 3955,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.1299038105676657
+      },
+      "B": {
+        "quality": 3.9,
+        "curiosity": 2.5,
+        "relevance": 4,
+        "specificity": 4.5,
+        "readability": 4.75,
+        "exploration": 3.25,
+        "framingRelevance": 4,
+        "readerValue": 4.250000000000001,
+        "independentCuriosity": 3.25,
+        "words": 125,
+        "acceptance": 0.5,
+        "editorial": 0.5,
+        "hype": 0,
+        "latency": 3983,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.35355339059327406
+      },
+      "C": {
+        "quality": 3.75,
+        "curiosity": 2,
+        "relevance": 4,
+        "specificity": 4.25,
+        "readability": 5,
+        "exploration": 3,
+        "framingRelevance": 4,
+        "readerValue": 4.333333333333333,
+        "independentCuriosity": 3.2,
+        "words": 125.25,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 4266,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.16583123951777015
+      }
+    },
+    "cosmos-memory": {
+      "A": {
+        "quality": 3.6499999999999995,
+        "curiosity": 2.5,
+        "relevance": 4,
+        "specificity": 3.75,
+        "readability": 4.75,
+        "exploration": 3.25,
+        "framingRelevance": 4,
+        "readerValue": 3.791666666666667,
+        "independentCuriosity": 3.25,
+        "words": 95.25,
+        "acceptance": 0.5,
+        "editorial": 0.5,
+        "hype": 0,
+        "latency": 4370.25,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.22912878474779205
+      },
+      "B": {
+        "quality": 3.5,
+        "curiosity": 2,
+        "relevance": 4,
+        "specificity": 4,
+        "readability": 4,
+        "exploration": 3,
+        "framingRelevance": 4,
+        "readerValue": 3.8333333333333335,
+        "independentCuriosity": 3.1999999999999997,
+        "words": 95,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 4420,
+        "valid": 3,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 1,
+          "relevance": 1,
+          "curiosity": 1,
+          "reader-value": 1,
+          "factual": 1
+        },
+        "factual": {
+          "F0": 3,
+          "F1": 0,
+          "F2": 0,
+          "U": 1
+        },
+        "outputQualitySd": 0
+      },
+      "C": {
+        "quality": 3.625,
+        "curiosity": 2.5,
+        "relevance": 4,
+        "specificity": 4,
+        "readability": 4,
+        "exploration": 3.25,
+        "framingRelevance": 4,
+        "readerValue": 3.75,
+        "independentCuriosity": 3.2500000000000004,
+        "words": 97.25,
+        "acceptance": 0.25,
+        "editorial": 0.25,
+        "hype": 0,
+        "latency": 4511,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.12990381056766576
+      }
+    },
+    "union": {
+      "A": {
+        "quality": 3.0250000000000004,
+        "curiosity": 2,
+        "relevance": 3.25,
+        "specificity": 2.75,
+        "readability": 4.25,
+        "exploration": 2,
+        "framingRelevance": 3.75,
+        "readerValue": 3,
+        "independentCuriosity": 3.1,
+        "words": 76.5,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 3956.25,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.17853571071357124
+      },
+      "B": {
+        "quality": 3.175,
+        "curiosity": 2,
+        "relevance": 3.75,
+        "specificity": 3,
+        "readability": 4.25,
+        "exploration": 2,
+        "framingRelevance": 4,
+        "readerValue": 3.0416666666666665,
+        "independentCuriosity": 3,
+        "words": 70.25,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 3455.75,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.10897247358851676
+      },
+      "C": {
+        "quality": 3,
+        "curiosity": 2,
+        "relevance": 3.5,
+        "specificity": 2.5,
+        "readability": 4.25,
+        "exploration": 1.75,
+        "framingRelevance": 3.75,
+        "readerValue": 3.0416666666666665,
+        "independentCuriosity": 3.0999999999999996,
+        "words": 74.5,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 3584.25,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 3,
+          "F1": 1,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.25495097567963926
+      }
+    },
+    "maui": {
+      "A": {
+        "quality": 3.7,
+        "curiosity": 2,
+        "relevance": 4,
+        "specificity": 3.5,
+        "readability": 5,
+        "exploration": 3,
+        "framingRelevance": 4,
+        "readerValue": 4.208333333333333,
+        "independentCuriosity": 2.55,
+        "words": 62.75,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 3670.75,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 3,
+          "F1": 1,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.09999999999999964
+      },
+      "B": {
+        "quality": 3.825,
+        "curiosity": 2,
+        "relevance": 4,
+        "specificity": 4,
+        "readability": 5,
+        "exploration": 3.25,
+        "framingRelevance": 4.25,
+        "readerValue": 3.8333333333333335,
+        "independentCuriosity": 2.9,
+        "words": 89.5,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 4140.5,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.043301270189221974
+      },
+      "C": {
+        "quality": 3.4499999999999997,
+        "curiosity": 2,
+        "relevance": 4,
+        "specificity": 3.25,
+        "readability": 4.5,
+        "exploration": 3,
+        "framingRelevance": 4,
+        "readerValue": 3.7083333333333335,
+        "independentCuriosity": 2.8999999999999995,
+        "words": 93,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 4245.25,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.206155281280883
+      }
+    },
+    "arm64": {
+      "A": {
+        "quality": 3.25,
+        "curiosity": 2,
+        "relevance": 4,
+        "specificity": 2.75,
+        "readability": 4,
+        "exploration": 3,
+        "framingRelevance": 4,
+        "readerValue": 3.791666666666667,
+        "independentCuriosity": 2.7,
+        "words": 100.75,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 4186.5,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.08660254037844393
+      },
+      "B": {
+        "quality": 3.3499999999999996,
+        "curiosity": 2,
+        "relevance": 4,
+        "specificity": 3.25,
+        "readability": 4,
+        "exploration": 3,
+        "framingRelevance": 4,
+        "readerValue": 4.166666666666667,
+        "independentCuriosity": 3.3500000000000005,
+        "words": 149.25,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 4739.5,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.08660254037844393
+      },
+      "C": {
+        "quality": 3.3500000000000005,
+        "curiosity": 2,
+        "relevance": 4,
+        "specificity": 3,
+        "readability": 4.5,
+        "exploration": 3,
+        "framingRelevance": 4.25,
+        "readerValue": 4.25,
+        "independentCuriosity": 3.05,
+        "words": 141.5,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 4360,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.050000000000000266
+      }
+    },
+    "foundry-eval": {
+      "A": {
+        "quality": 2.9000000000000004,
+        "curiosity": 1.75,
+        "relevance": 3.5,
+        "specificity": 2,
+        "readability": 4.5,
+        "exploration": 2,
+        "framingRelevance": 3.5,
+        "readerValue": 2.9583333333333335,
+        "independentCuriosity": 2.75,
+        "words": 47.5,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 3100.5,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.1581138830084189
+      },
+      "B": {
+        "quality": 2.9000000000000004,
+        "curiosity": 1.75,
+        "relevance": 3.25,
+        "specificity": 2.25,
+        "readability": 4.5,
+        "exploration": 2,
+        "framingRelevance": 4,
+        "readerValue": 3.0833333333333335,
+        "independentCuriosity": 2.95,
+        "words": 50.25,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 2863,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.2549509756796393
+      },
+      "C": {
+        "quality": 2.825,
+        "curiosity": 1.75,
+        "relevance": 3,
+        "specificity": 2.25,
+        "readability": 4.5,
+        "exploration": 1.75,
+        "framingRelevance": 3.75,
+        "readerValue": 3.083333333333333,
+        "independentCuriosity": 2.8499999999999996,
+        "words": 43.75,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 3640.25,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.19202864369671538
+      }
+    },
+    "devops": {
+      "A": {
+        "quality": 2.7000000000000006,
+        "curiosity": 1.75,
+        "relevance": 3,
+        "specificity": 2,
+        "readability": 4.25,
+        "exploration": 1.75,
+        "framingRelevance": 3.75,
+        "readerValue": 3.125,
+        "independentCuriosity": 2.75,
+        "words": 52.75,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 3210.75,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 3,
+          "F1": 1,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.2345207879911715
+      },
+      "B": {
+        "quality": 2.9250000000000003,
+        "curiosity": 2,
+        "relevance": 3,
+        "specificity": 2.5,
+        "readability": 4.25,
+        "exploration": 2,
+        "framingRelevance": 4,
+        "readerValue": 3.2916666666666665,
+        "independentCuriosity": 2.75,
+        "words": 72.25,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 3811,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.08291561975888508
+      },
+      "C": {
+        "quality": 2.95,
+        "curiosity": 2,
+        "relevance": 3,
+        "specificity": 2.75,
+        "readability": 4,
+        "exploration": 2,
+        "framingRelevance": 4,
+        "readerValue": 3.4166666666666665,
+        "independentCuriosity": 2.85,
+        "words": 70.75,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 3749.25,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.08660254037844395
+      }
+    },
+    "a2a": {
+      "A": {
+        "quality": 2.4000000000000004,
+        "curiosity": 1.5,
+        "relevance": 3,
+        "specificity": 2,
+        "readability": 3.75,
+        "exploration": 1.25,
+        "framingRelevance": 3.25,
+        "readerValue": 2.5416666666666665,
+        "independentCuriosity": 2.7,
+        "words": 42.25,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 3868.5,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.27386127875258304
+      },
+      "B": {
+        "quality": 3.1500000000000004,
+        "curiosity": 2,
+        "relevance": 3.25,
+        "specificity": 3,
+        "readability": 5,
+        "exploration": 2,
+        "framingRelevance": 3.75,
+        "readerValue": 3.2916666666666665,
+        "independentCuriosity": 2.8000000000000003,
+        "words": 63.25,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 3965.5,
+        "valid": 4,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 0,
+          "relevance": 0,
+          "curiosity": 0,
+          "reader-value": 0,
+          "factual": 0
+        },
+        "factual": {
+          "F0": 4,
+          "F1": 0,
+          "F2": 0,
+          "U": 0
+        },
+        "outputQualitySd": 0.08660254037844375
+      },
+      "C": {
+        "quality": 3.3,
+        "curiosity": 2,
+        "relevance": 3.5,
+        "specificity": 3.5,
+        "readability": 4.5,
+        "exploration": 2.5,
+        "framingRelevance": 4,
+        "readerValue": 3.3333333333333335,
+        "independentCuriosity": 2.8,
+        "words": 55,
+        "acceptance": 0,
+        "editorial": 0,
+        "hype": 0,
+        "latency": 4450.75,
+        "valid": 2,
+        "attempts": 4,
+        "scheduled": 4,
+        "reviewMissing": {
+          "discovery": 2,
+          "relevance": 2,
+          "curiosity": 2,
+          "reader-value": 2,
+          "factual": 2
+        },
+        "factual": {
+          "F0": 2,
+          "F1": 0,
+          "F2": 0,
+          "U": 2
+        },
+        "outputQualitySd": 0.2999999999999996
+      }
+    }
+  },
+  "primary": [
+    "builder-skills",
+    "cosmos-memory",
+    "union",
+    "maui",
+    "arm64",
+    "a2a"
+  ],
+  "controls": [
+    "foundry-eval",
+    "devops"
+  ],
+  "contrasts": {
+    "AB": {
+      "perSubject": {
+        "builder-skills": {
+          "quality": 0.7749999999999999,
+          "curiosity": 0.5,
+          "relevance": 0.5,
+          "specificity": 1.5,
+          "readability": 0.5,
+          "exploration": 1.25,
+          "framingRelevance": 0,
+          "readerValue": 0.9166666666666674,
+          "independentCuriosity": 0.4500000000000002,
+          "words": 45.25,
+          "acceptance": 0.5,
+          "editorial": 0.5,
+          "hype": 0,
+          "latency": 28
+        },
+        "cosmos-memory": {
+          "quality": -0.14999999999999947,
+          "curiosity": -0.5,
+          "relevance": 0,
+          "specificity": 0.25,
+          "readability": -0.75,
+          "exploration": -0.25,
+          "framingRelevance": 0,
+          "readerValue": 0.04166666666666652,
+          "independentCuriosity": -0.050000000000000266,
+          "words": -0.25,
+          "acceptance": -0.5,
+          "editorial": -0.5,
+          "hype": 0,
+          "latency": 49.75
+        },
+        "union": {
+          "quality": 0.14999999999999947,
+          "curiosity": 0,
+          "relevance": 0.5,
+          "specificity": 0.25,
+          "readability": 0,
+          "exploration": 0,
+          "framingRelevance": 0.25,
+          "readerValue": 0.04166666666666652,
+          "independentCuriosity": -0.10000000000000009,
+          "words": -6.25,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": -500.5
+        },
+        "maui": {
+          "quality": 0.125,
+          "curiosity": 0,
+          "relevance": 0,
+          "specificity": 0.5,
+          "readability": 0,
+          "exploration": 0.25,
+          "framingRelevance": 0.25,
+          "readerValue": -0.37499999999999956,
+          "independentCuriosity": 0.3500000000000001,
+          "words": 26.75,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 469.75
+        },
+        "arm64": {
+          "quality": 0.09999999999999964,
+          "curiosity": 0,
+          "relevance": 0,
+          "specificity": 0.5,
+          "readability": 0,
+          "exploration": 0,
+          "framingRelevance": 0,
+          "readerValue": 0.375,
+          "independentCuriosity": 0.6500000000000004,
+          "words": 48.5,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 553
+        },
+        "foundry-eval": {
+          "quality": 0,
+          "curiosity": 0,
+          "relevance": -0.25,
+          "specificity": 0.25,
+          "readability": 0,
+          "exploration": 0,
+          "framingRelevance": 0.5,
+          "readerValue": 0.125,
+          "independentCuriosity": 0.20000000000000018,
+          "words": 2.75,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": -237.5
+        },
+        "devops": {
+          "quality": 0.22499999999999964,
+          "curiosity": 0.25,
+          "relevance": 0,
+          "specificity": 0.5,
+          "readability": 0,
+          "exploration": 0.25,
+          "framingRelevance": 0.25,
+          "readerValue": 0.16666666666666652,
+          "independentCuriosity": 0,
+          "words": 19.5,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 600.25
+        },
+        "a2a": {
+          "quality": 0.75,
+          "curiosity": 0.5,
+          "relevance": 0.25,
+          "specificity": 1,
+          "readability": 1.25,
+          "exploration": 0.75,
+          "framingRelevance": 0.5,
+          "readerValue": 0.75,
+          "independentCuriosity": 0.10000000000000009,
+          "words": 21,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 97
+        }
+      },
+      "estimates": {
+        "quality": {
+          "delta": 0.2468749999999999,
+          "interval": [
+            0.04999999999999993,
+            0.47500000000000003
+          ],
+          "subjects": 8
+        },
+        "curiosity": {
+          "delta": 0.09375,
+          "interval": [
+            -0.125,
+            0.3125
+          ],
+          "subjects": 8
+        },
+        "relevance": {
+          "delta": 0.125,
+          "interval": [
+            -0.03125,
+            0.28125
+          ],
+          "subjects": 8
+        },
+        "specificity": {
+          "delta": 0.59375,
+          "interval": [
+            0.34375,
+            0.90625
+          ],
+          "subjects": 8
+        },
+        "readability": {
+          "delta": 0.125,
+          "interval": [
+            -0.21875,
+            0.5
+          ],
+          "subjects": 8
+        },
+        "exploration": {
+          "delta": 0.28125,
+          "interval": [
+            0,
+            0.59375
+          ],
+          "subjects": 8
+        },
+        "framingRelevance": {
+          "delta": 0.21875,
+          "interval": [
+            0.09375,
+            0.34375
+          ],
+          "subjects": 8
+        },
+        "readerValue": {
+          "delta": 0.2552083333333334,
+          "interval": [
+            -0.005208333333333315,
+            0.53125
+          ],
+          "subjects": 8
+        },
+        "independentCuriosity": {
+          "delta": 0.20000000000000007,
+          "interval": [
+            0.03749999999999998,
+            0.38125000000000014
+          ],
+          "subjects": 8
+        },
+        "words": {
+          "delta": 19.65625,
+          "interval": [
+            6.9375,
+            32.6875
+          ],
+          "subjects": 8
+        },
+        "acceptance": {
+          "delta": 0,
+          "interval": [
+            -0.1875,
+            0.1875
+          ],
+          "subjects": 8
+        },
+        "editorial": {
+          "delta": 0,
+          "interval": [
+            -0.1875,
+            0.1875
+          ],
+          "subjects": 8
+        },
+        "hype": {
+          "delta": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "subjects": 8
+        },
+        "latency": {
+          "delta": 132.46875,
+          "interval": [
+            -123.25,
+            374.78125
+          ],
+          "subjects": 8
+        }
+      },
+      "positiveSubjects": 6
+    },
+    "BC": {
+      "perSubject": {
+        "builder-skills": {
+          "quality": -0.1499999999999999,
+          "curiosity": -0.5,
+          "relevance": 0,
+          "specificity": -0.25,
+          "readability": 0.25,
+          "exploration": -0.25,
+          "framingRelevance": 0,
+          "readerValue": 0.08333333333333215,
+          "independentCuriosity": -0.04999999999999982,
+          "words": 0.25,
+          "acceptance": -0.5,
+          "editorial": -0.5,
+          "hype": 0,
+          "latency": 283
+        },
+        "cosmos-memory": {
+          "quality": 0.125,
+          "curiosity": 0.5,
+          "relevance": 0,
+          "specificity": 0,
+          "readability": 0,
+          "exploration": 0.25,
+          "framingRelevance": 0,
+          "readerValue": -0.08333333333333348,
+          "independentCuriosity": 0.05000000000000071,
+          "words": 2.25,
+          "acceptance": 0.25,
+          "editorial": 0.25,
+          "hype": 0,
+          "latency": 91
+        },
+        "union": {
+          "quality": -0.17499999999999982,
+          "curiosity": 0,
+          "relevance": -0.25,
+          "specificity": -0.5,
+          "readability": 0,
+          "exploration": -0.25,
+          "framingRelevance": -0.25,
+          "readerValue": 0,
+          "independentCuriosity": 0.09999999999999964,
+          "words": 4.25,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 128.5
+        },
+        "maui": {
+          "quality": -0.37500000000000044,
+          "curiosity": 0,
+          "relevance": 0,
+          "specificity": -0.75,
+          "readability": -0.5,
+          "exploration": -0.25,
+          "framingRelevance": -0.25,
+          "readerValue": -0.125,
+          "independentCuriosity": -4.440892098500626e-16,
+          "words": 3.5,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 104.75
+        },
+        "arm64": {
+          "quality": 8.881784197001252e-16,
+          "curiosity": 0,
+          "relevance": 0,
+          "specificity": -0.25,
+          "readability": 0.5,
+          "exploration": 0,
+          "framingRelevance": 0.25,
+          "readerValue": 0.08333333333333304,
+          "independentCuriosity": -0.3000000000000007,
+          "words": -7.75,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": -379.5
+        },
+        "a2a": {
+          "quality": 0.14999999999999947,
+          "curiosity": 0,
+          "relevance": 0.25,
+          "specificity": 0.5,
+          "readability": -0.5,
+          "exploration": 0.5,
+          "framingRelevance": 0.25,
+          "readerValue": 0.04166666666666696,
+          "independentCuriosity": -4.440892098500626e-16,
+          "words": -8.25,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 485.25
+        }
+      },
+      "estimates": {
+        "quality": {
+          "delta": -0.0708333333333333,
+          "interval": [
+            -0.22083333333333352,
+            0.06666666666666665
+          ],
+          "subjects": 6
+        },
+        "curiosity": {
+          "delta": 0,
+          "interval": [
+            -0.25,
+            0.25
+          ],
+          "subjects": 6
+        },
+        "relevance": {
+          "delta": 0,
+          "interval": [
+            -0.125,
+            0.125
+          ],
+          "subjects": 6
+        },
+        "specificity": {
+          "delta": -0.20833333333333334,
+          "interval": [
+            -0.5,
+            0.125
+          ],
+          "subjects": 6
+        },
+        "readability": {
+          "delta": -0.041666666666666664,
+          "interval": [
+            -0.3333333333333333,
+            0.25
+          ],
+          "subjects": 6
+        },
+        "exploration": {
+          "delta": 0,
+          "interval": [
+            -0.20833333333333334,
+            0.25
+          ],
+          "subjects": 6
+        },
+        "framingRelevance": {
+          "delta": 0,
+          "interval": [
+            -0.16666666666666666,
+            0.16666666666666666
+          ],
+          "subjects": 6
+        },
+        "readerValue": {
+          "delta": -2.220446049250313e-16,
+          "interval": [
+            -0.06250000000000022,
+            0.06249999999999941
+          ],
+          "subjects": 6
+        },
+        "independentCuriosity": {
+          "delta": -0.03333333333333351,
+          "interval": [
+            -0.15000000000000027,
+            0.04999999999999997
+          ],
+          "subjects": 6
+        },
+        "words": {
+          "delta": -0.9583333333333334,
+          "interval": [
+            -5,
+            3
+          ],
+          "subjects": 6
+        },
+        "acceptance": {
+          "delta": -0.041666666666666664,
+          "interval": [
+            -0.25,
+            0.125
+          ],
+          "subjects": 6
+        },
+        "editorial": {
+          "delta": -0.041666666666666664,
+          "interval": [
+            -0.25,
+            0.125
+          ],
+          "subjects": 6
+        },
+        "hype": {
+          "delta": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "subjects": 6
+        },
+        "latency": {
+          "delta": 118.83333333333333,
+          "interval": [
+            -109.95833333333333,
+            318.4166666666667
+          ],
+          "subjects": 6
+        }
+      },
+      "positiveSubjects": 3
+    },
+    "BCAll": {
+      "perSubject": {
+        "builder-skills": {
+          "quality": -0.1499999999999999,
+          "curiosity": -0.5,
+          "relevance": 0,
+          "specificity": -0.25,
+          "readability": 0.25,
+          "exploration": -0.25,
+          "framingRelevance": 0,
+          "readerValue": 0.08333333333333215,
+          "independentCuriosity": -0.04999999999999982,
+          "words": 0.25,
+          "acceptance": -0.5,
+          "editorial": -0.5,
+          "hype": 0,
+          "latency": 283
+        },
+        "cosmos-memory": {
+          "quality": 0.125,
+          "curiosity": 0.5,
+          "relevance": 0,
+          "specificity": 0,
+          "readability": 0,
+          "exploration": 0.25,
+          "framingRelevance": 0,
+          "readerValue": -0.08333333333333348,
+          "independentCuriosity": 0.05000000000000071,
+          "words": 2.25,
+          "acceptance": 0.25,
+          "editorial": 0.25,
+          "hype": 0,
+          "latency": 91
+        },
+        "union": {
+          "quality": -0.17499999999999982,
+          "curiosity": 0,
+          "relevance": -0.25,
+          "specificity": -0.5,
+          "readability": 0,
+          "exploration": -0.25,
+          "framingRelevance": -0.25,
+          "readerValue": 0,
+          "independentCuriosity": 0.09999999999999964,
+          "words": 4.25,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 128.5
+        },
+        "maui": {
+          "quality": -0.37500000000000044,
+          "curiosity": 0,
+          "relevance": 0,
+          "specificity": -0.75,
+          "readability": -0.5,
+          "exploration": -0.25,
+          "framingRelevance": -0.25,
+          "readerValue": -0.125,
+          "independentCuriosity": -4.440892098500626e-16,
+          "words": 3.5,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 104.75
+        },
+        "arm64": {
+          "quality": 8.881784197001252e-16,
+          "curiosity": 0,
+          "relevance": 0,
+          "specificity": -0.25,
+          "readability": 0.5,
+          "exploration": 0,
+          "framingRelevance": 0.25,
+          "readerValue": 0.08333333333333304,
+          "independentCuriosity": -0.3000000000000007,
+          "words": -7.75,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": -379.5
+        },
+        "foundry-eval": {
+          "quality": -0.07500000000000018,
+          "curiosity": 0,
+          "relevance": -0.25,
+          "specificity": 0,
+          "readability": 0,
+          "exploration": -0.25,
+          "framingRelevance": -0.25,
+          "readerValue": -4.440892098500626e-16,
+          "independentCuriosity": -0.10000000000000053,
+          "words": -6.5,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 777.25
+        },
+        "devops": {
+          "quality": 0.02499999999999991,
+          "curiosity": 0,
+          "relevance": 0,
+          "specificity": 0.25,
+          "readability": -0.25,
+          "exploration": 0,
+          "framingRelevance": 0,
+          "readerValue": 0.125,
+          "independentCuriosity": 0.10000000000000009,
+          "words": -1.5,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": -61.75
+        },
+        "a2a": {
+          "quality": 0.14999999999999947,
+          "curiosity": 0,
+          "relevance": 0.25,
+          "specificity": 0.5,
+          "readability": -0.5,
+          "exploration": 0.5,
+          "framingRelevance": 0.25,
+          "readerValue": 0.04166666666666696,
+          "independentCuriosity": -4.440892098500626e-16,
+          "words": -8.25,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 485.25
+        }
+      },
+      "estimates": {
+        "quality": {
+          "delta": -0.05937500000000001,
+          "interval": [
+            -0.17187500000000028,
+            0.04687499999999972
+          ],
+          "subjects": 8
+        },
+        "curiosity": {
+          "delta": 0,
+          "interval": [
+            -0.1875,
+            0.1875
+          ],
+          "subjects": 8
+        },
+        "relevance": {
+          "delta": -0.03125,
+          "interval": [
+            -0.125,
+            0.0625
+          ],
+          "subjects": 8
+        },
+        "specificity": {
+          "delta": -0.125,
+          "interval": [
+            -0.375,
+            0.125
+          ],
+          "subjects": 8
+        },
+        "readability": {
+          "delta": -0.0625,
+          "interval": [
+            -0.28125,
+            0.15625
+          ],
+          "subjects": 8
+        },
+        "exploration": {
+          "delta": -0.03125,
+          "interval": [
+            -0.1875,
+            0.15625
+          ],
+          "subjects": 8
+        },
+        "framingRelevance": {
+          "delta": -0.03125,
+          "interval": [
+            -0.15625,
+            0.09375
+          ],
+          "subjects": 8
+        },
+        "readerValue": {
+          "delta": 0.015624999999999778,
+          "interval": [
+            -0.04166666666666691,
+            0.0677083333333332
+          ],
+          "subjects": 8
+        },
+        "independentCuriosity": {
+          "delta": -0.02500000000000019,
+          "interval": [
+            -0.12500000000000033,
+            0.04999999999999993
+          ],
+          "subjects": 8
+        },
+        "words": {
+          "delta": -1.71875,
+          "interval": [
+            -5.0625,
+            1.5625
+          ],
+          "subjects": 8
+        },
+        "acceptance": {
+          "delta": -0.03125,
+          "interval": [
+            -0.1875,
+            0.09375
+          ],
+          "subjects": 8
+        },
+        "editorial": {
+          "delta": -0.03125,
+          "interval": [
+            -0.1875,
+            0.09375
+          ],
+          "subjects": 8
+        },
+        "hype": {
+          "delta": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "subjects": 8
+        },
+        "latency": {
+          "delta": 178.5625,
+          "interval": [
+            -49.03125,
+            405.75
+          ],
+          "subjects": 8
+        }
+      },
+      "positiveSubjects": 4
+    },
+    "BCControls": {
+      "perSubject": {
+        "foundry-eval": {
+          "quality": -0.07500000000000018,
+          "curiosity": 0,
+          "relevance": -0.25,
+          "specificity": 0,
+          "readability": 0,
+          "exploration": -0.25,
+          "framingRelevance": -0.25,
+          "readerValue": -4.440892098500626e-16,
+          "independentCuriosity": -0.10000000000000053,
+          "words": -6.5,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 777.25
+        },
+        "devops": {
+          "quality": 0.02499999999999991,
+          "curiosity": 0,
+          "relevance": 0,
+          "specificity": 0.25,
+          "readability": -0.25,
+          "exploration": 0,
+          "framingRelevance": 0,
+          "readerValue": 0.125,
+          "independentCuriosity": 0.10000000000000009,
+          "words": -1.5,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": -61.75
+        }
+      },
+      "estimates": {
+        "quality": {
+          "delta": -0.025000000000000133,
+          "interval": [
+            -0.07500000000000018,
+            0.02499999999999991
+          ],
+          "subjects": 2
+        },
+        "curiosity": {
+          "delta": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "subjects": 2
+        },
+        "relevance": {
+          "delta": -0.125,
+          "interval": [
+            -0.25,
+            0
+          ],
+          "subjects": 2
+        },
+        "specificity": {
+          "delta": 0.125,
+          "interval": [
+            0,
+            0.25
+          ],
+          "subjects": 2
+        },
+        "readability": {
+          "delta": -0.125,
+          "interval": [
+            -0.25,
+            0
+          ],
+          "subjects": 2
+        },
+        "exploration": {
+          "delta": -0.125,
+          "interval": [
+            -0.25,
+            0
+          ],
+          "subjects": 2
+        },
+        "framingRelevance": {
+          "delta": -0.125,
+          "interval": [
+            -0.25,
+            0
+          ],
+          "subjects": 2
+        },
+        "readerValue": {
+          "delta": 0.06249999999999978,
+          "interval": [
+            -4.440892098500626e-16,
+            0.125
+          ],
+          "subjects": 2
+        },
+        "independentCuriosity": {
+          "delta": -2.220446049250313e-16,
+          "interval": [
+            -0.10000000000000053,
+            0.10000000000000009
+          ],
+          "subjects": 2
+        },
+        "words": {
+          "delta": -4,
+          "interval": [
+            -6.5,
+            -1.5
+          ],
+          "subjects": 2
+        },
+        "acceptance": {
+          "delta": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "subjects": 2
+        },
+        "editorial": {
+          "delta": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "subjects": 2
+        },
+        "hype": {
+          "delta": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "subjects": 2
+        },
+        "latency": {
+          "delta": 357.75,
+          "interval": [
+            -61.75,
+            777.25
+          ],
+          "subjects": 2
+        }
+      },
+      "positiveSubjects": 1
+    },
+    "AC": {
+      "perSubject": {
+        "builder-skills": {
+          "quality": 0.625,
+          "curiosity": 0,
+          "relevance": 0.5,
+          "specificity": 1.25,
+          "readability": 0.75,
+          "exploration": 1,
+          "framingRelevance": 0,
+          "readerValue": 0.9999999999999996,
+          "independentCuriosity": 0.40000000000000036,
+          "words": 45.5,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 311
+        },
+        "cosmos-memory": {
+          "quality": -0.024999999999999467,
+          "curiosity": 0,
+          "relevance": 0,
+          "specificity": 0.25,
+          "readability": -0.75,
+          "exploration": 0,
+          "framingRelevance": 0,
+          "readerValue": -0.04166666666666696,
+          "independentCuriosity": 4.440892098500626e-16,
+          "words": 2,
+          "acceptance": -0.25,
+          "editorial": -0.25,
+          "hype": 0,
+          "latency": 140.75
+        },
+        "union": {
+          "quality": -0.025000000000000355,
+          "curiosity": 0,
+          "relevance": 0.25,
+          "specificity": -0.25,
+          "readability": 0,
+          "exploration": -0.25,
+          "framingRelevance": 0,
+          "readerValue": 0.04166666666666652,
+          "independentCuriosity": -4.440892098500626e-16,
+          "words": -2,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": -372
+        },
+        "maui": {
+          "quality": -0.25000000000000044,
+          "curiosity": 0,
+          "relevance": 0,
+          "specificity": -0.25,
+          "readability": -0.5,
+          "exploration": 0,
+          "framingRelevance": 0,
+          "readerValue": -0.49999999999999956,
+          "independentCuriosity": 0.34999999999999964,
+          "words": 30.25,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 574.5
+        },
+        "arm64": {
+          "quality": 0.10000000000000053,
+          "curiosity": 0,
+          "relevance": 0,
+          "specificity": 0.25,
+          "readability": 0.5,
+          "exploration": 0,
+          "framingRelevance": 0.25,
+          "readerValue": 0.45833333333333304,
+          "independentCuriosity": 0.34999999999999964,
+          "words": 40.75,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 173.5
+        },
+        "foundry-eval": {
+          "quality": -0.07500000000000018,
+          "curiosity": 0,
+          "relevance": -0.5,
+          "specificity": 0.25,
+          "readability": 0,
+          "exploration": -0.25,
+          "framingRelevance": 0.25,
+          "readerValue": 0.12499999999999956,
+          "independentCuriosity": 0.09999999999999964,
+          "words": -3.75,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 539.75
+        },
+        "devops": {
+          "quality": 0.24999999999999956,
+          "curiosity": 0.25,
+          "relevance": 0,
+          "specificity": 0.75,
+          "readability": -0.25,
+          "exploration": 0.25,
+          "framingRelevance": 0.25,
+          "readerValue": 0.2916666666666665,
+          "independentCuriosity": 0.10000000000000009,
+          "words": 18,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 538.5
+        },
+        "a2a": {
+          "quality": 0.8999999999999995,
+          "curiosity": 0.5,
+          "relevance": 0.5,
+          "specificity": 1.5,
+          "readability": 0.75,
+          "exploration": 1.25,
+          "framingRelevance": 0.75,
+          "readerValue": 0.791666666666667,
+          "independentCuriosity": 0.09999999999999964,
+          "words": 12.75,
+          "acceptance": 0,
+          "editorial": 0,
+          "hype": 0,
+          "latency": 582.25
+        }
+      },
+      "estimates": {
+        "quality": {
+          "delta": 0.1874999999999999,
+          "interval": [
+            -0.0375000000000002,
+            0.45624999999999966
+          ],
+          "subjects": 8
+        },
+        "curiosity": {
+          "delta": 0.09375,
+          "interval": [
+            0,
+            0.21875
+          ],
+          "subjects": 8
+        },
+        "relevance": {
+          "delta": 0.09375,
+          "interval": [
+            -0.125,
+            0.3125
+          ],
+          "subjects": 8
+        },
+        "specificity": {
+          "delta": 0.46875,
+          "interval": [
+            0.0625,
+            0.90625
+          ],
+          "subjects": 8
+        },
+        "readability": {
+          "delta": 0.0625,
+          "interval": [
+            -0.3125,
+            0.40625
+          ],
+          "subjects": 8
+        },
+        "exploration": {
+          "delta": 0.25,
+          "interval": [
+            -0.0625,
+            0.625
+          ],
+          "subjects": 8
+        },
+        "framingRelevance": {
+          "delta": 0.1875,
+          "interval": [
+            0.03125,
+            0.375
+          ],
+          "subjects": 8
+        },
+        "readerValue": {
+          "delta": 0.2708333333333332,
+          "interval": [
+            -0.036458333333333315,
+            0.5729166666666665
+          ],
+          "subjects": 8
+        },
+        "independentCuriosity": {
+          "delta": 0.17499999999999988,
+          "interval": [
+            0.06874999999999998,
+            0.28749999999999987
+          ],
+          "subjects": 8
+        },
+        "words": {
+          "delta": 17.9375,
+          "interval": [
+            6.625,
+            30.25
+          ],
+          "subjects": 8
+        },
+        "acceptance": {
+          "delta": -0.03125,
+          "interval": [
+            -0.09375,
+            0
+          ],
+          "subjects": 8
+        },
+        "editorial": {
+          "delta": -0.03125,
+          "interval": [
+            -0.09375,
+            0
+          ],
+          "subjects": 8
+        },
+        "hype": {
+          "delta": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "subjects": 8
+        },
+        "latency": {
+          "delta": 311.03125,
+          "interval": [
+            81.875,
+            504.53125
+          ],
+          "subjects": 8
+        }
+      },
+      "positiveSubjects": 4
+    }
+  },
+  "preference": {
+    "AB": {
+      "scheduled": 32,
+      "a": 6,
+      "b": 25,
+      "ties": 0,
+      "missing": 1,
+      "unavailable": 1,
+      "bDecisive": 0.8064516129032258,
+      "bWinSubjects": [
+        "builder-skills",
+        "cosmos-memory",
+        "union",
+        "maui",
+        "arm64",
+        "foundry-eval",
+        "devops",
+        "a2a"
+      ],
+      "bRelevantWins": 1,
+      "bySubject": {
+        "builder-skills": [
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "cosmos-memory": [
+          "B",
+          "A",
+          "B",
+          null
+        ],
+        "union": [
+          "B",
+          "B",
+          "A",
+          "A"
+        ],
+        "maui": [
+          "B",
+          "A",
+          "B",
+          "A"
+        ],
+        "arm64": [
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "foundry-eval": [
+          "B",
+          "B",
+          "B",
+          "A"
+        ],
+        "devops": [
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "a2a": [
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      }
+    },
+    "BC": {
+      "scheduled": 24,
+      "a": 11,
+      "b": 10,
+      "ties": 0,
+      "missing": 3,
+      "unavailable": 3,
+      "bDecisive": 0.47619047619047616,
+      "bWinSubjects": [
+        "builder-skills",
+        "cosmos-memory",
+        "union",
+        "maui"
+      ],
+      "bRelevantWins": 3,
+      "bySubject": {
+        "builder-skills": [
+          "C",
+          "C",
+          "C",
+          "C"
+        ],
+        "cosmos-memory": [
+          "B",
+          "C",
+          "B",
+          null
+        ],
+        "union": [
+          "B",
+          "C",
+          "C",
+          "B"
+        ],
+        "maui": [
+          "B",
+          "C",
+          "C",
+          "C"
+        ],
+        "arm64": [
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "a2a": [
+          null,
+          "B",
+          "B",
+          null
+        ]
+      }
+    },
+    "BCAll": {
+      "scheduled": 32,
+      "a": 14,
+      "b": 15,
+      "ties": 0,
+      "missing": 3,
+      "unavailable": 3,
+      "bDecisive": 0.5172413793103449,
+      "bWinSubjects": [
+        "builder-skills",
+        "cosmos-memory",
+        "union",
+        "maui",
+        "foundry-eval",
+        "devops"
+      ],
+      "bRelevantWins": 3,
+      "bySubject": {
+        "builder-skills": [
+          "C",
+          "C",
+          "C",
+          "C"
+        ],
+        "cosmos-memory": [
+          "B",
+          "C",
+          "B",
+          null
+        ],
+        "union": [
+          "B",
+          "C",
+          "C",
+          "B"
+        ],
+        "maui": [
+          "B",
+          "C",
+          "C",
+          "C"
+        ],
+        "arm64": [
+          "B",
+          "B",
+          "B",
+          "B"
+        ],
+        "foundry-eval": [
+          "B",
+          "C",
+          "C",
+          "C"
+        ],
+        "devops": [
+          "C",
+          "B",
+          "C",
+          "B"
+        ],
+        "a2a": [
+          null,
+          "B",
+          "B",
+          null
+        ]
+      }
+    },
+    "BCControls": {
+      "scheduled": 8,
+      "a": 3,
+      "b": 5,
+      "ties": 0,
+      "missing": 0,
+      "unavailable": 0,
+      "bDecisive": 0.625,
+      "bWinSubjects": [
+        "foundry-eval",
+        "devops"
+      ],
+      "bRelevantWins": 0,
+      "bySubject": {
+        "foundry-eval": [
+          "B",
+          "C",
+          "C",
+          "C"
+        ],
+        "devops": [
+          "C",
+          "B",
+          "C",
+          "B"
+        ]
+      }
+    }
+  },
+  "planned": 96,
+  "attempts": 96,
+  "valid": 93,
+  "medianLatency": {
+    "A": 3629,
+    "B": 3932,
+    "C": 4053
+  },
+  "gates": {
+    "quality": 0.3,
+    "curiosity": 0.4,
+    "relevance": 0.3,
+    "acceptance": 0.2,
+    "positiveSubjects": 6,
+    "specificityFloor": -0.1,
+    "readabilityFloor": -0.1,
+    "hypeIncreaseMaximum": 0.05,
+    "decisiveWin": 0.6,
+    "preferenceRelevanceMajority": 0.5,
+    "minimumWinningSubjects": 3,
+    "maxNewFramingF2": 0,
+    "maxAdditionalComposeF2": 0,
+    "latencyMedianRatioCeiling": 1.25,
+    "maxAdditionalFailures": 1
+  }
+}

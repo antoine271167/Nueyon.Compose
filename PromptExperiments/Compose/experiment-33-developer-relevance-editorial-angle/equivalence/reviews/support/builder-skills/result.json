@@ -1,0 +1,22 @@
+{
+  "grade": "G0",
+  "supported": true,
+  "units": [
+    {
+      "id": "builder-skills-1",
+      "supported": true,
+      "reason": "The evidence says the .NET and Python builder skills give coding agents Microsoft-maintained guidance for building and modifying Agent Framework applications, including choosing patterns and wiring tools, sessions, workflows, and hosting."
+    },
+    {
+      "id": "builder-skills-2",
+      "supported": true,
+      "reason": "The evidence provides the GitHub CLI install commands for both languages and says a tag or commit can be pinned for a reproducible snapshot."
+    },
+    {
+      "id": "builder-skills-3",
+      "supported": true,
+      "reason": "The evidence identifies these as development-time skills for the coding assistant, not runtime skills loaded by the shipped application."
+    }
+  ],
+  "rationale": "The question’s premise is directly supported: developers can provide framework-specific guidance to coding agents that support the Agent Skills format using Microsoft’s installable .NET and Python builder skills."
+}

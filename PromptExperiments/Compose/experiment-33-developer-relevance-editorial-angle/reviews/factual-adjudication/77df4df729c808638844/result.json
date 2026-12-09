@@ -1,0 +1,14 @@
+{
+  "severity": "F0",
+  "findings": [
+    {
+      "severity": "F0",
+      "excerpt": "use the same API with one provider and then another to compare the returned contents",
+      "sourceQuote": "Whichever provider you choose, the flow is the same. You load a document, pick a provider, and extract its contents into a common structure.",
+      "narrativeQuote": "For .NET developers building document ingestion, the key point is that they can use the same API with one provider and then another to compare what each returns",
+      "origin": "authorized-handoff",
+      "explanation": "The source describes a common flow and output structure; the authorized narrative explicitly supports comparing what providers return. The first review treats the source excerpt as the sole authority and misses that authorization. The article also preserves the preview status and cautions that providers may differ."
+    }
+  ],
+  "reason": "The article faithfully follows the authorized narrative. The cited comparison claim is authorized, not a material discrepancy."
+}

@@ -1,0 +1,70 @@
+{
+  "instruction": "Independently audit the proposed format-neutral editorial question and each selected enrichment against the historical evidence. Check each premise, eligibility G0 distinctive and supported, G1 weak or generic but valid, G2 unsupported or GU unresolved. Return {grade,supported:boolean,units:[{id,supported:boolean,reason}],rationale}. Do not add any facts.",
+  "payload": {
+    "question": "How can package maintainers stage a package before making it public?",
+    "announcement": {
+      "id": "nuget",
+      "phase": "development",
+      "category": "package release engineering",
+      "url": "https://devblogs.microsoft.com/dotnet/nuget-staged-publishing/",
+      "title": "A private staging step before NuGet.org publishing",
+      "sourceTitle": "Introducing staged publishing on NuGet.org - .NET Blog",
+      "published": "2026-11-17T21:00:00+00:00",
+      "audience": "NuGet package maintainers",
+      "status": "Available to all package publishers at announcement",
+      "practical": "NuGet.org can validate an upload while it remains private. An authorized maintainer can then promote it on the website. Start with the staged-publishing walkthrough.",
+      "limits": "Group promotion is not atomic. Website promotion requires an authorized user with two-factor authentication.",
+      "evidence": [
+        "A successful build tells you that your pipeline finished. It does not tell you that you meant to release. Today, we are introducing staged publishing on NuGet.org, available to all package publishers, so you can prepare and validate packages privately before making an explicit decision to publish them.",
+        "Staging also differs from unlisting. An unlisted package can still be restored by its exact version. A staged package is not available to consumers at all.",
+        "NuGet.org runs the package through its validation pipeline, including malware scanning, signature checks, and repository signing. Once validation succeeds, the package is ready for promotion. It stays out of public package pages, search results, and restore operations.",
+        "When you are ready, choose Promote for an individual package or Promote group for a group on NuGet.org. Promotion requires an authorized user signed in with two-factor authentication enabled on their account. You can promote an individual package or approve a group in one action.",
+        "Group promotion is not an atomic release. Packages move through NuGet.org’s public distribution pipeline independently, so they may become restorable at different times. Account for that window when coordinating dependencies and announcements."
+      ],
+      "supplementarySource": null,
+      "exploration": "https://devblogs.microsoft.com/dotnet/nuget-staged-publishing/"
+    },
+    "evidence": [
+      "On the NuGet.org upload page, choose the staging option under Publishing Mode when uploading your package. You can also upload from your pipeline using the CLI example below.",
+      "Staging does not provide a private restore feed, even for the owner. Test your packages and their dependencies using a local or private feed first, then stage the release artifacts on NuGet.org.",
+      "Staging is opt-in. Existing dotnet nuget push workflows continue to work. You can adopt staging for a security-sensitive package or a coordinated release without changing every publishing workflow at once."
+    ],
+    "selected": [
+      {
+        "id": "nuget-1",
+        "category": "V3",
+        "quote": [
+          "On the NuGet.org upload page, choose the staging option under Publishing Mode when uploading your package. You can also upload from your pipeline using the CLI example below."
+        ],
+        "survival": "absent",
+        "relevant": true,
+        "usefulness": "Connect preparation to a specific starting point.",
+        "caveat": "Website upload path only.",
+        "supported": true,
+        "selected": true,
+        "addition": "On the NuGet.org upload page, choose staging under Publishing Mode.",
+        "propositions": 1,
+        "qualification": false,
+        "inManualSynthesis": false
+      },
+      {
+        "id": "nuget-2",
+        "category": "V7",
+        "quote": [
+          "Staging does not provide a private restore feed, even for the owner. Test your packages and their dependencies using a local or private feed first, then stage the release artifacts on NuGet.org."
+        ],
+        "survival": "absent",
+        "relevant": true,
+        "usefulness": "Clarify where a maintainer actually tests packages.",
+        "caveat": "Distinct from validation and post-promotion restore.",
+        "supported": true,
+        "selected": true,
+        "addition": "Use a local or private feed for testing before staging; NuGet.org staging itself offers no private restore feed, even to the owner.",
+        "propositions": 2,
+        "qualification": true,
+        "inManualSynthesis": false
+      }
+    ],
+    "authorized": "### Selected Story\nThe story is about NuGet.org’s private staging step for package publishing: a package can go through validation before an authorized maintainer explicitly promotes it. Readers should understand that staging separates preparation and validation from public availability; a staged package is unavailable to consumers, unlike an unlisted package, which can still be restored by exact version. Promotion is the natural endpoint, with group promotions becoming publicly restorable at different times rather than as one atomic release.\n\n### Story Progression\n- **Context:** A successful build confirms that a pipeline finished, but does not itself express an intention to publish. NuGet.org staging provides a private step before publication.\n- **Development:** NuGet.org validates staged packages, including malware scanning, signature checks, and repository signing, while keeping them out of package pages, search results, and restore operations. An authorized user with two-factor authentication can promote an individual package or a group.\n- **Endpoint:** Promotion makes packages publicly available through NuGet.org’s distribution pipeline. For a group, packages may become restorable at different times, so the release is not atomic.\n\n### Supporting Context\n- On the NuGet.org upload page, choose staging under Publishing Mode.\n- Use a local or private feed for testing before staging; NuGet.org staging itself offers no private restore feed, even to the owner.\n\n### Critical Constraints\n- Do not describe staging as unlisting: staged packages are unavailable to consumers, while unlisted packages remain restorable by exact version.\n- Do not imply that group promotion makes all packages publicly available simultaneously."
+  }
+}

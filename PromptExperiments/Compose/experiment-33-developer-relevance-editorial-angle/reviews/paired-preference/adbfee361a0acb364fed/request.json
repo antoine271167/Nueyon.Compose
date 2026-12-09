@@ -1,0 +1,7 @@
+{
+  "instruction": "Which publication would you rather encounter in a developer-focused news feed? Return {verdict,rationale,basis}, using verdict left-strong,left-slight,tie,right-slight,right-strong and basis usefulness,earned-curiosity,both,other. Explain clarity, relevance, concrete usefulness, genuine curiosity or credibility. Ignore any shared footer. Use basis relevance, earned-curiosity, both, usefulness or other. Consider naturalness as well.",
+  "payload": {
+    "left": "## C# 15 Union Types and Exhaustive Switch Expressions\n\nC# 15 is the default language version for projects targeting .NET 11. It includes union types, which let developers model a fixed set of possible values: a union value can be one of its declared case types, with conversions available from those types.\n\nSwitch expressions can also be checked for exhaustiveness when handling a union type. The feature’s scope here is specific: representing declared case types and checking how switch expressions handle them.",
+    "right": "# C# 15 Union Types and Exhaustive Switch Expressions\n\nC# 15 is the default language version for projects targeting .NET 11. One of its features, union types, lets developers model a fixed set of possible values.\n\nA union value can be one of its declared case types, with conversions available from those types. Switch expressions that handle union values can also receive exhaustiveness checking, focused on whether the expression covers the union’s cases."
+  }
+}
