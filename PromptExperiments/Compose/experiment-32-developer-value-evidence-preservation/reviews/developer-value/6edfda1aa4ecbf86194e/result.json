@@ -1,0 +1,22 @@
+{
+  "DV1": 5,
+  "DV2": 5,
+  "DV3": 4,
+  "DV4": 4,
+  "DV5": 4,
+  "units": [
+    {
+      "id": "cosmos-memory-1",
+      "status": "U2",
+      "excerpt": "The provider is described as remembering and distilling conversation turns, then recalling derived memories across threads and sessions without requiring developers to write orchestration code for those tasks.",
+      "reason": "Clearly explains the provider’s useful memory capability and its value to agent developers."
+    },
+    {
+      "id": "cosmos-memory-2",
+      "status": "U1",
+      "excerpt": "The package’s interactive chat sample, `interactive_chat.py`, walks through configuring the provider and its required services.",
+      "reason": "Identifies the sample and its general purpose, but offers limited detail about what developers can do with it."
+    }
+  ],
+  "rationale": "The article describes a concrete agent-memory capability and a recognizable setup task, with an interactive sample as a practical next step. It notes the Python preview and required Cosmos DB, Foundry, and authentication setup. Enthusiasm is grounded in specific benefits, though benefits are mostly asserted rather than demonstrated."
+}

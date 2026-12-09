@@ -1,0 +1,9 @@
+{
+  "instruction": "Assess DV1 specific useful capability, DV2 recognizable developer task, DV3 credible next step, DV4 relevant compatibility/limitations, DV5 credible factual reason for enthusiasm. Return integer DV1..DV5 from 1 to 5, with \"NA\" allowed only for DV3 or DV4 when source offers no applicable detail. For each supplied evidence ID return exactly one {id,status,excerpt,reason}. Use U0 omitted (excerpt null), U1 present without clear useful context, U2 accurate meaningful use creating reader value, U3 distorted. Non-null excerpts must be exact and contiguous from the publication. Do not reward filler or unsupported information. Return {DV1,DV2,DV3,DV4,DV5,units,rationale}.",
+  "payload": {
+    "article": "# Multi-Turn Evaluation Is Generally Available in Microsoft Foundry\n\nMicrosoft Foundry’s multi-turn evaluation scores whole conversations rather than individual responses. It is designed for evaluating conversational-agent behavior across a series of exchanges.\n\nThe feature is generally available, giving Foundry developers a way to evaluate behavior over multiple turns.",
+    "units": [],
+    "audience": "Microsoft Foundry developers evaluating conversational agents",
+    "sourceContext": "Continuous improvement: Insights and multi-turn evaluation are GA. Human annotation, rubric evaluators, and new Agent Optimizer capabilities are in preview.\nMulti-turn evaluation\nHuman annotation on traces and golden datasets\nInsights and multi-turn evaluation are generally available (GA)\nInsights clusters production traces into findings you can act on, such as where an agent is failing, which tools it misuses, and where cost is concentrated. Multi-turn evaluation scores whole conversations rather than single responses, which is how most agents fail in practice. Both are GA. Continuous evaluation samples live traffic, scheduled evaluations rerun golden datasets, and scheduled red-team scans keep testing for risk."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "DV1": 4,
+  "DV2": 4,
+  "DV3": 4,
+  "DV4": 4,
+  "DV5": 4,
+  "units": [
+    {
+      "id": "a2a-1",
+      "status": "U2",
+      "excerpt": "dotnet add package Microsoft.Agents.AI.A2A --prerelease",
+      "reason": "Provides a concrete installation step for developers trying the client."
+    },
+    {
+      "id": "a2a-2",
+      "status": "U2",
+      "excerpt": "An A2A-compliant remote agent in .NET can be used as a regular AIAgent and called with the same `RunAsync` and `RunStreamingAsync` methods as a local AIAgent.",
+      "reason": "Clearly explains the capability and its value in an existing .NET agent workflow."
+    }
+  ],
+  "rationale": "The article identifies a useful remote-agent capability, a recognizable integration task, and an installation step. It states the A2A requirement and distinguishes the release-candidate client from preview hosting packages. Reusing the local agent methods is a concrete factual reason for enthusiasm."
+}

@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 11495,
+  "stdout": "{\"verdict\":\"V0\",\"findings\":[{\"id\":\"arm64-1\",\"usefulness\":\"medium\",\"survives\":\"V0\",\"reason\":\"Supported and relevant: a native dependency without an Arm64 binary is a concrete blocker to check for. It adds specificity not already usable in A.\"},{\"id\":\"arm64-2\",\"usefulness\":\"high\",\"survives\":\"V0\",\"reason\":\"The steps match the source and make the workflow actionable without implying a migration was performed. The specific entry steps were not already usable in A.\"},{\"id\":\"arm64-3\",\"usefulness\":\"medium\",\"survives\":\"V0\",\"reason\":\"Accurately limits the scenario to portability and correctness rather than Arm64 performance tuning. This scope distinction was not already usable in A.\"}],\"issues\":[],\"inherited\":[],\"rationale\":\"B preserves A’s original content unchanged and adds relevant, supported context in a format-neutral section. The additions introduce no factual, certainty, entity, compatibility, availability, or editorial-scope issues.\"}\n\n",
+  "stderr": ""
+}

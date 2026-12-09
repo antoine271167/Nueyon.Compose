@@ -1,0 +1,37 @@
+{
+  "instruction": "Assess DV1 specific useful capability, DV2 recognizable developer task, DV3 credible next step, DV4 relevant compatibility/limitations, DV5 credible factual reason for enthusiasm. Return integer DV1..DV5 from 1 to 5, with \"NA\" allowed only for DV3 or DV4 when source offers no applicable detail. For each supplied evidence ID return exactly one {id,status,excerpt,reason}. Use U0 omitted (excerpt null), U1 present without clear useful context, U2 accurate meaningful use creating reader value, U3 distorted. Non-null excerpts must be exact and contiguous from the publication. Do not reward filler or unsupported information. Return {DV1,DV2,DV3,DV4,DV5,units,rationale}.",
+  "payload": {
+    "article": "# A Preview .NET Interface for Document Extraction\n\nDocumentExtractionClient and its starter providers are in preview, offering .NET developers a shared flow for extracting document contents through different providers.\n\nThe flow is the same at a basic level: load a document, select a provider, and extract its contents into a common structure. Developers can use the API with one provider and then another to compare what each returns.\n\nThe common API does not mean providers have identical capabilities or produce identical results. It gives developers the same basic flow for trying different providers and comparing their returned contents.",
+    "units": [
+      {
+        "id": "document-1",
+        "category": "V2",
+        "quote": [
+          "There’s no single best provider, because their capabilities differ. PdfPig is fast, but it reads only PDFs and only the text that’s already in them. A vision model can read scans and images, but you should review its output. A local model can also be slow. Mistral OCR reads PDFs and images. The Azure services also accept formats like Office documents and handle OCR and layout analysis for tables and figures. With any hosted provider, including a hosted vision model, your document leaves your machine. Choose the provider whose capabilities match your documents, and change it later if your needs change."
+        ],
+        "caveat": "Review vision output; provider capabilities differ.",
+        "detail": "PdfPig reads existing PDF text, while a vision model can read scans and images and its output should be reviewed."
+      },
+      {
+        "id": "document-2",
+        "category": "V3",
+        "quote": [
+          "Don’t want to install anything? Open the samples repo in GitHub Codespaces. The dev container has .NET 11 and an Ollama sidecar with the models already pulled."
+        ],
+        "caveat": "Documented only, no runtime check.",
+        "detail": "The announcement’s samples repository can be opened in GitHub Codespaces with a .NET 11 dev container."
+      },
+      {
+        "id": "document-3",
+        "category": "V7",
+        "quote": [
+          "There’s no single best provider, because their capabilities differ. PdfPig is fast, but it reads only PDFs and only the text that’s already in them. A vision model can read scans and images, but you should review its output. A local model can also be slow. Mistral OCR reads PDFs and images. The Azure services also accept formats like Office documents and handle OCR and layout analysis for tables and figures. With any hosted provider, including a hosted vision model, your document leaves your machine. Choose the provider whose capabilities match your documents, and change it later if your needs change."
+        ],
+        "caveat": "Applies to hosted providers.",
+        "detail": "With a hosted provider, including a hosted vision model, the document leaves the developer’s machine."
+      }
+    ],
+    "audience": ".NET developers building document ingestion",
+    "sourceContext": "Today we’re introducing a preview of DocumentExtractionClient in Microsoft.Extensions.DocumentExtraction, along with a set of starter providers in the .NET AI Community Toolkit. Whichever provider you choose, the flow is the same. You load a document, pick a provider, and extract its contents into a common structure. Providers include a PDF parser that runs in process, a vision model behind any IChatClient, and cloud services like Azure Content Understanding.\nTo help you get started, the .NET AI Community Toolkit includes a set of starter providers. Like DocumentExtractionClient, they’re in preview. PdfPig runs in process. The vision language model runs wherever your IChatClient does, locally or hosted. The rest are hosted services.\nDon’t want to install anything? Open the samples repo in GitHub Codespaces. The dev container has .NET 11 and an Ollama sidecar with the models already pulled.\nThere’s no single best provider, because their capabilities differ. PdfPig is fast, but it reads only PDFs and only the text that’s already in them. A vision model can read scans and images, but you should review its output. A local model can also be slow. Mistral OCR reads PDFs and images. The Azure services also accept formats like Office documents and handle OCR and layout analysis for tables and figures. With any hosted provider, including a hosted vision model, your document leaves your machine. Choose the provider whose capabilities match your documents, and change it later if your needs change."
+  }
+}

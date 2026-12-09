@@ -1,0 +1,18 @@
+﻿{
+  "generation": {
+    "alias": "gpt-6-luna",
+    "provider": "production OpenAI ChatClient",
+    "productionPromptPath": "src/Nueyon.Compose.Application/Prompts",
+    "sdk": "10.0.404",
+    "probe": "preflight/article.json"
+  },
+  "review": {
+    "alias": "gpt-6-luna",
+    "provider": "GitHub Copilot CLI",
+    "fresh": true,
+    "toolsDisabled": true
+  },
+  "credentials": "Configured locally. Successful model calls verify access without disclosing credentials.",
+  "seedOverride": null,
+  "temperatureOverride": null
+}

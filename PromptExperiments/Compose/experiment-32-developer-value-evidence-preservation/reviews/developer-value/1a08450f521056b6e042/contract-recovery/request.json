@@ -1,0 +1,15 @@
+{
+  "instruction": "Assess DV1 specific useful capability, DV2 recognizable developer task, DV3 credible next step, DV4 relevant compatibility/limitations, DV5 credible factual reason for enthusiasm. Return integer DV1..DV5 from 1 to 5, with \"NA\" allowed only for DV3 or DV4 when source offers no applicable detail. For each supplied evidence ID return exactly one {id,status,excerpt,reason}. Use U0 omitted (excerpt null), U1 present without clear useful context, U2 accurate meaningful use creating reader value, U3 distorted. Non-null excerpts must be exact and contiguous from the publication. Do not reward filler or unsupported information. Return {DV1,DV2,DV3,DV4,DV5,units,rationale}.\nReturn one JSON object. Preserve the requested schema and score range exactly. When asked for exact quotations, use only contiguous text from the publication without typographic changes. Use null or the designated empty value for absent quotation. Rate and quote only the article field, never the evidence descriptions. Do not copy candidate descriptions as excerpts. Use null for U0.",
+  "payload": {
+    "article": "# CoreCLR Is the Default Runtime for .NET 11 .NET MAUI Apps on Mobile Platforms\n\nFor .NET MAUI apps targeting .NET 11, CoreCLR is the default runtime on Android, iOS, and Mac Catalyst in both Debug and Release builds. The change applies to those platforms and build configurations; Blazor WebAssembly continues to use Mono.\n\nWhen validating an existing app, checks should cover the full app flow—not just whether it launches. That includes navigation, data loading, and platform-specific integrations.\n\nThe announcement also describes using `dotnet-trace` and `dotnet-counters` on an Android device and in the iOS and Mac Catalyst workflow.",
+    "audience": ".NET MAUI developers validating mobile apps",
+    "units": [
+      {
+        "id": "maui-1",
+        "category": "V2",
+        "caveat": "No claim that dotnet-dump is supported.",
+        "detail": "The announcement describes using dotnet-trace and dotnet-counters on an Android device and in the iOS/Mac Catalyst workflow."
+      }
+    ]
+  }
+}

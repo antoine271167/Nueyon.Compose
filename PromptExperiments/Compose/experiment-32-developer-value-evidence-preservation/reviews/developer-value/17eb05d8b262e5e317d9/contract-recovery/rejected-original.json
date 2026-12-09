@@ -1,0 +1,28 @@
+{
+  "DV1": 5,
+  "DV2": 5,
+  "DV3": 5,
+  "DV4": 5,
+  "DV5": 4,
+  "units": [
+    {
+      "id": "arm64-1",
+      "status": "U2",
+      "excerpt": "Native dependencies that do not provide Arm64 binaries",
+      "reason": "Identifies a concrete compatibility blocker developers should check."
+    },
+    {
+      "id": "arm64-2",
+      "status": "U2",
+      "excerpt": "Select the upgrade agent from the agent picker and tell it you want to migrate your .NET application to Windows Arm64.",
+      "reason": "Gives a specific way to start the migration workflow."
+    },
+    {
+      "id": "arm64-3",
+      "status": "U2",
+      "excerpt": "This scenario focuses on portability and correctness when migrating .NET applications to Windows Arm64, not performance tuning specific to Arm64.",
+      "reason": "Clearly sets the scenario’s scope and avoids implying performance tuning."
+    }
+  ],
+  "rationale": "The article describes a concrete .NET-to-Windows-Arm64 migration workflow, from blocker assessment through proposed changes and validation. It gives actionable next steps and relevant compatibility limits; the factual potential for lower compute costs and more efficient infrastructure supports enthusiasm without promising results."
+}

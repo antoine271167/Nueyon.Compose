@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 22903,
+  "stdout": "{\"severity\":\"F2\",\"findings\":[{\"severity\":\"F2\",\"excerpt\":\"The change applies to those platforms and build configurations; Blazor WebAssembly continues to use Mono.\",\"sourceQuote\":\"This applies to Android, iOS, Mac Catalyst, and tvOS. All of these move to CoreCLR.\",\"narrativeQuote\":\"For .NET MAUI apps targeting .NET 11, CoreCLR is the default runtime on Android, iOS, and Mac Catalyst in both Debug and Release builds.\",\"origin\":\"narrative\",\"kind\":\"scope\",\"explanation\":\"“Those platforms” refers to the three listed platforms, omitting tvOS even though the source explicitly includes it in the runtime change.\"}],\"coverage\":\"The earlier Preview 4 timing concern is resolved: the article limits its claim to apps targeting .NET 11 and does not claim GA availability; the source says the change starts in .NET 11 Preview 4, which is consistent with that scope. The Blazor WebAssembly, validation-flow, and diagnostics claims are supported. No licensing claim or installation command appears. The material scope issue is the omitted tvOS support.\"}\n\n",
+  "stderr": ""
+}

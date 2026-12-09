@@ -1,0 +1,734 @@
+{
+  "sourceCommit": "3df7a4a7c786726f84e7378c3a1a58d1e9002649",
+  "model": "gpt-6-luna",
+  "plan": [
+    {
+      "id": "document",
+      "phase": "development",
+      "rep": 1,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "971964c541ee3cb463b9",
+      "blindB": "9b47eba71019cf764fa1",
+      "blindPair": "a4fc290ab7aea588505a",
+      "left": "B"
+    },
+    {
+      "id": "document",
+      "phase": "development",
+      "rep": 2,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "2305109ea660584d6193",
+      "blindB": "e7d0bc2fb39c9a6ef66f",
+      "blindPair": "14fc3dd429e13dfcc3f7",
+      "left": "A"
+    },
+    {
+      "id": "document",
+      "phase": "development",
+      "rep": 3,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "d73abed2d06b25b949f1",
+      "blindB": "ece3430e9938b3b07947",
+      "blindPair": "95f2c8db1a00b4376480",
+      "left": "A"
+    },
+    {
+      "id": "visual-studio",
+      "phase": "development",
+      "rep": 1,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "018ff15e1a320f5a9b36",
+      "blindB": "957e492fd7b2df7ee7bb",
+      "blindPair": "8229c9aedd204000763a",
+      "left": "A"
+    },
+    {
+      "id": "visual-studio",
+      "phase": "development",
+      "rep": 2,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "c4325fff9af82cb65c11",
+      "blindB": "1cf38c6323a984142a57",
+      "blindPair": "eeb9c3b6a2d798634f45",
+      "left": "B"
+    },
+    {
+      "id": "visual-studio",
+      "phase": "development",
+      "rep": 3,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "7970b759e62deee167db",
+      "blindB": "34582ac2157300d0022a",
+      "blindPair": "91903001292ba8bd0798",
+      "left": "B"
+    },
+    {
+      "id": "nuget",
+      "phase": "development",
+      "rep": 1,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "02191888c3228ce23fae",
+      "blindB": "d805a460605a6b044417",
+      "blindPair": "0971e4836c6ae7a2390a",
+      "left": "A"
+    },
+    {
+      "id": "nuget",
+      "phase": "development",
+      "rep": 2,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "57df10eb8415a3ec107d",
+      "blindB": "c74901fd6dbbd78a2fc0",
+      "blindPair": "1cd379b1400d614b25fb",
+      "left": "B"
+    },
+    {
+      "id": "nuget",
+      "phase": "development",
+      "rep": 3,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "ad76058440603bc9e803",
+      "blindB": "6188c26eddfb133bf97e",
+      "blindPair": "48f3448e78b08a0a66e8",
+      "left": "A"
+    },
+    {
+      "id": "durable",
+      "phase": "development",
+      "rep": 1,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "12546c8a696d374bb016",
+      "blindB": "af1a9b4c3fbc61c09bf0",
+      "blindPair": "be8bbb6d28381d52b97a",
+      "left": "A"
+    },
+    {
+      "id": "durable",
+      "phase": "development",
+      "rep": 2,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "e231e6a90b617daa6294",
+      "blindB": "83215b71c47a5dc7efb3",
+      "blindPair": "e6f379c94361184d3c53",
+      "left": "A"
+    },
+    {
+      "id": "durable",
+      "phase": "development",
+      "rep": 3,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "c731f0f2fea4d571a88c",
+      "blindB": "7484fb4b571d366d76c8",
+      "blindPair": "22ad5d581cba4bfb0d04",
+      "left": "B"
+    },
+    {
+      "id": "builder-skills",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "3fe573a99d9b3fad710b",
+      "blindB": "e50c54d044857f9587b2",
+      "blindPair": "3379ddfa69e898cd58b5",
+      "left": "B"
+    },
+    {
+      "id": "builder-skills",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "5068b400514094c796e7",
+      "blindB": "c3b6a2ee114713e60601",
+      "blindPair": "f76ffe2f1a8772c6a545",
+      "left": "B"
+    },
+    {
+      "id": "builder-skills",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "2049beb32b4e6b8961b3",
+      "blindB": "8a4864cf2e9f8c2ba9d5",
+      "blindPair": "c35c0c9bbaa2ea341bd6",
+      "left": "A"
+    },
+    {
+      "id": "builder-skills",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "d9a3dedaf6fedb70e035",
+      "blindB": "4873429100c87206f394",
+      "blindPair": "abc2b3f046253b8171bc",
+      "left": "B"
+    },
+    {
+      "id": "cosmos-memory",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "8722e2a736a3511d09ab",
+      "blindB": "b3ba24c478ee72641a87",
+      "blindPair": "5ac6c3e098794d565b44",
+      "left": "B"
+    },
+    {
+      "id": "cosmos-memory",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "91135db64284e0b4d348",
+      "blindB": "993100c8b793573fde07",
+      "blindPair": "020531b62ab7370a46dd",
+      "left": "B"
+    },
+    {
+      "id": "cosmos-memory",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "3498b32a5c24a0cccc1e",
+      "blindB": "6edfda1aa4ecbf86194e",
+      "blindPair": "3baa40597f84de6e7254",
+      "left": "A"
+    },
+    {
+      "id": "cosmos-memory",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "fabc6e0cfd42e0f92f96",
+      "blindB": "cf770535e7279fd54fb3",
+      "blindPair": "aba727d46312d5c11f6c",
+      "left": "B"
+    },
+    {
+      "id": "union",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "0eab654a5fdee0c1c1b4",
+      "blindB": "60e6ced83cc80a6aee3a",
+      "blindPair": "334dbc49c0bcd3623ee4",
+      "left": "A"
+    },
+    {
+      "id": "union",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "e36c33c9ea19e0966d79",
+      "blindB": "b50fec4a2190a4029b13",
+      "blindPair": "80dee161b35b537a4307",
+      "left": "A"
+    },
+    {
+      "id": "union",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "a6b82a5497efffd001b5",
+      "blindB": "080de99bcd4dac7c8567",
+      "blindPair": "ffea6dc8a8c60ab55788",
+      "left": "B"
+    },
+    {
+      "id": "union",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "4d999ac855789ddbb9eb",
+      "blindB": "aff5782a63cd5cfa62d8",
+      "blindPair": "0732814282e02c14855e",
+      "left": "B"
+    },
+    {
+      "id": "maui",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "dcad1a56e63ab25022e5",
+      "blindB": "23488ba29164d8a78b1a",
+      "blindPair": "bb86e465dd3bcf094c52",
+      "left": "B"
+    },
+    {
+      "id": "maui",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "968f93ef6fdabbc2bdd4",
+      "blindB": "ba6f9a3f5526e96d976f",
+      "blindPair": "685883e7c23bb8dda4a7",
+      "left": "B"
+    },
+    {
+      "id": "maui",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "8310165c1ba112a4a798",
+      "blindB": "88d2fcd16bc45394083d",
+      "blindPair": "ab2da9037c863636964b",
+      "left": "A"
+    },
+    {
+      "id": "maui",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "dd599cde6a724efa78be",
+      "blindB": "1a08450f521056b6e042",
+      "blindPair": "80571c0ccaaeee814599",
+      "left": "A"
+    },
+    {
+      "id": "arm64",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "19a8519a86e8fed48ebd",
+      "blindB": "87cf5d7518c82fb01c8a",
+      "blindPair": "2d27d2b1ad07617ee787",
+      "left": "A"
+    },
+    {
+      "id": "arm64",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "17eb05d8b262e5e317d9",
+      "blindB": "b3b306c9e72d7765cda6",
+      "blindPair": "35095da5d37ffe5207a2",
+      "left": "A"
+    },
+    {
+      "id": "arm64",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "084ced5b0251435cc359",
+      "blindB": "529506651288b7aa6083",
+      "blindPair": "2d5480b4c20b299860f8",
+      "left": "B"
+    },
+    {
+      "id": "arm64",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "722c1e9fef0fd0bd17fc",
+      "blindB": "ba06fd3cabd247276686",
+      "blindPair": "f80dd61f8bd301a52340",
+      "left": "A"
+    },
+    {
+      "id": "foundry-eval",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "8d4da2202de3c92df414",
+      "blindB": "ee396476f88ca8e7fa6d",
+      "blindPair": "8f74d731a2d53e27f826",
+      "left": "B"
+    },
+    {
+      "id": "foundry-eval",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "b0677904a591da21a91e",
+      "blindB": "f65bf082f140eb3c1dcd",
+      "blindPair": "b4c8e7540037f8f8f876",
+      "left": "B"
+    },
+    {
+      "id": "foundry-eval",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "1f6a4454c20424fce312",
+      "blindB": "000073091a9693ccc50f",
+      "blindPair": "8a0be999fb3fc2bd75c2",
+      "left": "B"
+    },
+    {
+      "id": "foundry-eval",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "deed532029065be21308",
+      "blindB": "013a91266069204a93f5",
+      "blindPair": "9641d91e20faf33bbc44",
+      "left": "A"
+    },
+    {
+      "id": "devops",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "e7c9795679d250897e7a",
+      "blindB": "c410157560988d03dde2",
+      "blindPair": "adbe89bea7af42e9acdc",
+      "left": "B"
+    },
+    {
+      "id": "devops",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "c2f0fcf0e88f4490f55b",
+      "blindB": "e0c210ec0cd6ed9998ba",
+      "blindPair": "8db4ea21e3f81a123815",
+      "left": "B"
+    },
+    {
+      "id": "devops",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "421baa99d1704a70ef42",
+      "blindB": "1d19157360afe1eefae3",
+      "blindPair": "4d729cbf30a1f3f9e640",
+      "left": "B"
+    },
+    {
+      "id": "devops",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "23de8314c69e6233dada",
+      "blindB": "4be8b434af2e97effc73",
+      "blindPair": "29b0617e0096c066b1e1",
+      "left": "A"
+    },
+    {
+      "id": "a2a",
+      "phase": "holdout",
+      "rep": 1,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "b6c4a9277e5cfa6ac7d4",
+      "blindB": "bb3f51844fb3001944ec",
+      "blindPair": "1d803caa862fbb588707",
+      "left": "B"
+    },
+    {
+      "id": "a2a",
+      "phase": "holdout",
+      "rep": 2,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "ffba874f1aeb32a457ba",
+      "blindB": "0dd4e4b6b6bfcdf0bf20",
+      "blindPair": "ab79311666a56ceb436f",
+      "left": "A"
+    },
+    {
+      "id": "a2a",
+      "phase": "holdout",
+      "rep": 3,
+      "order": [
+        "B",
+        "A"
+      ],
+      "blindA": "12dbd4a12d4f24a21911",
+      "blindB": "0d29f3a073a9424cea1a",
+      "blindPair": "239bdc237d5ee089253f",
+      "left": "B"
+    },
+    {
+      "id": "a2a",
+      "phase": "holdout",
+      "rep": 4,
+      "order": [
+        "A",
+        "B"
+      ],
+      "blindA": "92d901924815955163b2",
+      "blindB": "f31626bd3135542764fd",
+      "blindPair": "6f162c7c197331802625",
+      "left": "A"
+    }
+  ],
+  "files": {
+    "handoffs/A/a2a.json": "6999a192cb8b7a6f859d97e4e30292b42529971c2737f6be3ae622fb78a81e49",
+    "handoffs/A/arm64.json": "2be3a98ee3b3cf35072b37fa82d395025f14453b6312e88c096726346230fcfa",
+    "handoffs/A/builder-skills.json": "ccb37eb592bc3ceba817e2e8abbaabbd198687d1ed86e31dd344251e2824166a",
+    "handoffs/A/cosmos-memory.json": "7292cf790c913cb13cd9996e73dc7354919b65fb5db4ab92cd19a018a33a748f",
+    "handoffs/A/devops.json": "62a905f7761aba5e24f1d4a1586eab84022bfc3b35815dd541adb22c7fda10e0",
+    "handoffs/A/document.json": "25ef77866c792c69ae53932c1f86a4ab1889cff640323fca6b7bd62c258ff10f",
+    "handoffs/A/durable.json": "f8921269d94a24e185ff6ef68e58ca12aaa24928c9f3392689632f2f1045fa29",
+    "handoffs/A/foundry-eval.json": "3ea1cd626f9719459d74e6ea31d96af6b80512fed406ba0f622b779c57ff1dfb",
+    "handoffs/A/maui.json": "417b75bb0d6f1b7779cf0ed11c296e83603556519db061748450683d2de3d1d7",
+    "handoffs/A/nuget.json": "aa27cfe64161d4141a26815ae1d234ed2c8ddcbd3777d910d0e899c43d271f4e",
+    "handoffs/A/union.json": "18d215eed6afadf5e34923016caa04536304a7e3639d3e3091404d042a802bd0",
+    "handoffs/A/visual-studio.json": "2d731d137fad5c425a16aab86c06c41d7ef151d2621b7388238931642125f294",
+    "handoffs/B/a2a.json": "391c5949e3b1df442109bc72e09508f54c8d2e8edbe8379d40a6f47423ccf815",
+    "handoffs/B/arm64.json": "b213a878440d7d4f2bbb3a4b6adfa83738465e0c30ccd63b609ef84948d32956",
+    "handoffs/B/builder-skills.json": "357e0eb634777dc6e3c5ccb96f7b76157837fb4d1e497a532a82d42a99d74630",
+    "handoffs/B/cosmos-memory.json": "310340752833bca082a79ded9dff20afb1746c3099715a3197b380d78a107da2",
+    "handoffs/B/devops.json": "ec0eb8b21d3c8148a4adcf9a80d0734e681b747baead1b6bf4d87ef36c37e896",
+    "handoffs/B/document.json": "2411c08aa61d650dc539b15909c02a26e1fd0a1cfeacf1593288636bce6f60c1",
+    "handoffs/B/durable.json": "08b39dfaf741d8a47c4edbfced364e347dc747f14b673cfab70e792310204491",
+    "handoffs/B/foundry-eval.json": "3ea1cd626f9719459d74e6ea31d96af6b80512fed406ba0f622b779c57ff1dfb",
+    "handoffs/B/maui.json": "428e881bbb9e2ce38ef1070aca2461513a5b55941e37617fe5cf54446d82d348",
+    "handoffs/B/nuget.json": "63783d88bc0fbbc5d2e2758da6d2a38befdd49a5c9358143be818a3cc647c6bb",
+    "handoffs/B/union.json": "18d215eed6afadf5e34923016caa04536304a7e3639d3e3091404d042a802bd0",
+    "handoffs/B/visual-studio.json": "2d731d137fad5c425a16aab86c06c41d7ef151d2621b7388238931642125f294",
+    "evidence/developer-value-inventory.json": "b54700ab760d186b86461c4ac010b78968b5787fa597037ec1c34c7be6eb6b76",
+    "evidence/selection-decisions.json": "e61f07c4af84c8d3280fe6570bebb9edb0b34d5b531e451a1213b4543a03a65d",
+    "validation/adjudications.json": "2e7a10aa518765248046eb662a50138c1cbe2af27e32f5cb355a186994ebcbc2",
+    "validation/enrichment-reviews/a2a/attempt.json": "ce1eb7228c643faac1525e3a6ae76fc9f4c32144995c4840e97b537fbe5aa61f",
+    "validation/enrichment-reviews/a2a/request.json": "bf685d2057826c60ba005e691c0b398de48caf79223794cf9d88fd3afb465cd6",
+    "validation/enrichment-reviews/a2a/result.json": "1959c28f379991ac1f22a12dd164d0e6b1a3cf7abb54e149407383e8ca1093bc",
+    "validation/enrichment-reviews/arm64/attempt.json": "952edc3403f109e5508441947df7ba072c0d18154f525f68ba3cadd60a359ce4",
+    "validation/enrichment-reviews/arm64/request.json": "23666d1277d27f474e35448d81e83bdb7f7e9bd81241717d8d76cce2127e9b6d",
+    "validation/enrichment-reviews/arm64/result.json": "47e96428303e92c9ed29b0d654a7e95b7740116d092184439e90df9221cf927b",
+    "validation/enrichment-reviews/builder-skills/attempt.json": "6a3dc213cbe012e1804f378a153b8ce452b00f43dceb3e131dc7e87c575c86dd",
+    "validation/enrichment-reviews/builder-skills/request.json": "bb57102e203e776c9f003a1764c2fb27bcc8eaf7aa8fcccc1899fef0492bf05d",
+    "validation/enrichment-reviews/builder-skills/result.json": "871f53cb5adced0387cacfc01e1de7aa20a481a07de51b5dfe1f9f59630f0c80",
+    "validation/enrichment-reviews/cosmos-memory/attempt.json": "5749fbdcd24ad897f12d1e8d51a4fc6dd1e3bc03b9b1e3cef0834ac9f8520cff",
+    "validation/enrichment-reviews/cosmos-memory/request.json": "e2c8c0ec92df0c0d2c95823c7d9ef72dfcbbde2acc4aed13977745361c0031b9",
+    "validation/enrichment-reviews/cosmos-memory/result.json": "3db2a1657153eb4a1c44b365c251c5c97589b6f6c8cb3b10ae22c8231e03d74f",
+    "validation/enrichment-reviews/devops/attempt.json": "be4b794c5249b46fda17f911fdd9406f8afbde493e51a10847056c5a75ad5b09",
+    "validation/enrichment-reviews/devops/request.json": "8fd66e08c75c438b7c975dccefc7418cd348b248d523a6c475a84164d90c5c9e",
+    "validation/enrichment-reviews/devops/result.json": "a7471289850fc093574044dcb7a9c9579877f6374539bc69f04f139adbd94219",
+    "validation/enrichment-reviews/devops-revised/attempt.json": "2b4705d1230cf152f37c360751a9ea08fdfc3679965757b1006ab18882c06dbd",
+    "validation/enrichment-reviews/devops-revised/request.json": "ef87170a74856e797200e614766d517da903fecbfe4044d8abbbdf9bbcd5fad3",
+    "validation/enrichment-reviews/devops-revised/result.json": "b1bb371463e8370aaa6dcd6be9374ef5366efd5b093f0bd057154fe545e122f6",
+    "validation/enrichment-reviews/document/attempt.json": "dd0fcd26200717b0cedc4d342ad295556125c051103ce0e85b20011c04d37ef9",
+    "validation/enrichment-reviews/document/request.json": "2762b9369c6da13973d982c1a611ab36558fb763f4f6893fc841657fc0974d7e",
+    "validation/enrichment-reviews/document/result.json": "d6abccba1906463b1baed100a3506b5b018b9ab7b8a31d42266edd5c5bc931dc",
+    "validation/enrichment-reviews/document-revised/attempt.json": "afa2fb607731b1b3e4a8e8a1e5f790edca63605932a1995ea8661ff09881df64",
+    "validation/enrichment-reviews/document-revised/request.json": "b37599c131b1ea78d927a571fa5b03bd58644ba56647584f0151e5542a96a166",
+    "validation/enrichment-reviews/document-revised/result.json": "1b19334c68e2559333db2fdd85b625d538d82ae18ebe2aeeb031b67d34fd4160",
+    "validation/enrichment-reviews/durable/attempt.json": "3ab73ba4a56f2dad0b430db201e4de7530edf04dbf7027bde28f106bdc664623",
+    "validation/enrichment-reviews/durable/request.json": "757a5c70cb3df4ef8cc2b5da5a677c8891dc93e9cf42a5e8d1eed0f518133ca7",
+    "validation/enrichment-reviews/durable/result.json": "dd2b7005f45355494d6b73e0270edf5badb08967637b2d113c228642fa876104",
+    "validation/enrichment-reviews/foundry-eval/attempt.json": "6a14931b7f772ba5d63a45567bce34d8e8f34cf011e9b7679d83104fcb64279d",
+    "validation/enrichment-reviews/foundry-eval/request.json": "b128627b21bd63e363879da5960e3ee8e4df34519fb604faed9cdc8c02d374c5",
+    "validation/enrichment-reviews/foundry-eval/result.json": "0c944674b5e79f0c116763b499ecf682aa03da663f43e118ef4613aec18275fa",
+    "validation/enrichment-reviews/maui/attempt.json": "c302481be4b02513dbc3b7c35b7f627e0b4c79c47b83295daa782c42f449c6ab",
+    "validation/enrichment-reviews/maui/request.json": "2967edb2ee8cec8db9c7b887b05f757a0bad6b2e5184561f24819f51496ff883",
+    "validation/enrichment-reviews/maui/result.json": "1e5ff6adbbcfd9ac71665d1fae25eb82fbe68c4be594d53d04cdf5fb3e9026e3",
+    "validation/enrichment-reviews/maui-revised/attempt.json": "709399fd4de9340c4e7b5bcac2355f3dd18cc16167eca2395a48e2a9498eff57",
+    "validation/enrichment-reviews/maui-revised/request.json": "f6ac755ee931d29e31ad47a6dc9d8855ddbce4994893a931a7d220812b869f05",
+    "validation/enrichment-reviews/maui-revised/result.json": "5bff3e5ce86d2e6ddbe518582e8d5bfa242cc29fafeae91ad6fb8bcdc47c07e7",
+    "validation/enrichment-reviews/nuget/attempt.json": "9da5f3dcb53bf1fd1e83f215c7068a2eea3d0e6490de0ada7aeab1006c45628d",
+    "validation/enrichment-reviews/nuget/request.json": "02e38da8638467654192d535995f2f15c9eacd67fd34ae34731183a9f02e766b",
+    "validation/enrichment-reviews/nuget/result.json": "238b231efc3b0b27aaaad82a65616b79308d6871bde15f228351b96b1d7db1bd",
+    "validation/enrichment-reviews/union/attempt.json": "8914d2c5cccf2226efb935102fb247d9540a1599c1d0b91d3accabad4c26dd33",
+    "validation/enrichment-reviews/union/request.json": "7526f92a65593e70b4485af79c92402e9475e7f016c22ad98bc495d19357459c",
+    "validation/enrichment-reviews/union/result.json": "26fad29564e5719a0768600586bd1e8fab2be37b222f270d5d0bef7e4f19b129",
+    "validation/enrichment-reviews/visual-studio/attempt.json": "3fb28a19ce35b9984e354aa9c16fc3672ea920cb6d5d16c6100d3f1cbe2e5a1f",
+    "validation/enrichment-reviews/visual-studio/request.json": "caca0aa7f847600cd8d496c36df495019c1a994eb473fb6718d1c34bffdb7101",
+    "validation/enrichment-reviews/visual-studio/result.json": "33ebe76f0ac387fbf62aba74e3a357eaf989a144f4aa92e9bdccf3b75f364662",
+    "validation/rejected/dataset-manifest.csv": "40c91bbba7929011ff2bad0118e0625f6b6183dbd8be4c45d20410637c526cad",
+    "validation/rejected/developer-value-inventory.json": "8d7b8e4c0d5417ec6663f87e854251bd148bb6e16ffffc9b261b0c538e1cefc1",
+    "validation/rejected/devops-handoff.json": "894ae6b107088c5246b5de1f29d1ef52d95f5c05a9819ccc8e69f3f22f0ecf7a",
+    "validation/rejected/document-handoff.json": "ec6c1bfac7867b8c490d0d0ebc617eb582facc0d5e88d5ed4d6991c16b7019f6",
+    "validation/rejected/maui-handoff.json": "e066b67be309b0d9e13c4b3c90b467ae28c673f950fac0849b836605e50d6d29",
+    "validation/rejected/selection-decisions.json": "c61287bc042cb294106a62fd6d6df5a2bce3faa034a859eb3509d9fabc985f5c",
+    "../../../src/Nueyon.Compose.Application/Prompts/Compose/Compose.article.user.prompt.md": "23bcf0510239905dff25c2b2414e5e8af10076dd0445393b3caf523c38a64278",
+    "../../../src/Nueyon.Compose.Application/Prompts/Compose/Compose.linkedin.user.prompt.md": "86f4ebe7fe5ff11155911519830609a2f52cb720d572cf71662f878e64b113da",
+    "../../../src/Nueyon.Compose.Application/Prompts/Compose/Compose.system.prompt.md": "d9ea52beb6dd9ada3cc16413492522d5d449e0b7ea41f23a71c9345dbabf171c",
+    "../../../src/Nueyon.Compose.Application/Prompts/Idea/Idea.system.prompt.md": "252d8b75ec2a13e9a05fbf0cd3e047db5f22f7f8300bf768f9a615daed75c697",
+    "../../../src/Nueyon.Compose.Application/Prompts/Idea/Idea.user.prompt.md": "59a7b36e5497ff1be1d29e0544f9a32686fe76bb09730ab29cf239c475693b26",
+    "../../../src/Nueyon.Compose.Application/Prompts/Idea/IdeaValidation.system.prompt.md": "f5e3da8bff4d599be3c0d4622ab92afa38716309789cd5f80b124a2655765a3b",
+    "../../../src/Nueyon.Compose.Application/Prompts/Narrative/Narrative.system.prompt.md": "7c64cfc915b184ba9876f67cbeae5007e38c4bf0a514c33a31bf0ee2cad4e9a1",
+    "../../../src/Nueyon.Compose.Application/Prompts/Narrative/Narrative.user.prompt.md": "84f41abdffcbb355b9107caf6751fdaa945a76e60b91228aca2353c05c28330b",
+    "../../../src/Nueyon.Compose.Application/Prompts/PromptDirectory.cs": "8d3973c6efc6e9105f23fb585e7bb3be62e62f28954432e2e5941e4f5bc170fe",
+    "../../../src/Nueyon.Compose.Application/Prompts/PromptLoader.cs": "e44c1bf7cace2e5f39479efefa1a067fe0be7dcd215ad64a403cd2ff1a7b183b",
+    "../../../src/Nueyon.Compose.Application/Prompts/Research/Research.system.prompt.md": "de155005b5f494e6b54c850c6315270c95bf51c2b21c46a9d38f495ceee0417f",
+    "../../../src/Nueyon.Compose.Application/Prompts/Research/Research.user.prompt.md": "2373b036a4f538fb730589aae47b06cf8fc26134a1adb60c9e3597eced96d3ec",
+    "../../../src/Nueyon.Compose.Application/Prompts/Research/ResearchValidation.system.prompt.md": "688c045400e0b7717ce153af28ba7ebc5f549c14263d6bc48da095800f589e76",
+    "../../../src/Nueyon.Compose.Application/Prompts/Synthesis/Synthesis.system.prompt.md": "f14386a7497a903cb4aa3b2ec319c444b23d78c01f95def00d5f38088729122a",
+    "../../../src/Nueyon.Compose.Application/Prompts/Synthesis/Synthesis.user.prompt.md": "faa98118bb17301b2837b021cfa053ca673bdd504ff077416804c5219f07dd1a",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/document/source.txt": "79426d311677954ed9b092a70c6179b29143f05c9a27716bfa7ca8c1300d61b4",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/document/packet.json": "f51207d7fdc28211857593f09141ee5c4786aaf0286572c86d5d34bdfecc8aa7",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/document/compose.json": "25ef77866c792c69ae53932c1f86a4ab1889cff640323fca6b7bd62c258ff10f",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/document/upstream/request.json": "5f63fdd33c3992e73ef9b4fc62b976786c67f2fe48a10d85635f1d531fe19ddb",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/visual-studio/source.txt": "df09177159b197e2c99e3da1368b34c3fccf1f3b4c26589f70ca96d1340b82b9",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/visual-studio/packet.json": "4658097448ab6dcb4e76a50aa36f5ac35dd32b48dde72369ac45944e68847a55",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/visual-studio/compose.json": "2d731d137fad5c425a16aab86c06c41d7ef151d2621b7388238931642125f294",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/visual-studio/upstream/request.json": "5533dddf5635dd25fd71d6ccffac7ab8d70e03fff2f84ec36a0aab8673d12f7f",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/nuget/source.txt": "e9d5a73aaef9c7a8539e72d476227536c09588e98c3acf1ea6d63b81b63f9582",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/nuget/packet.json": "67a22b64f695fd2a7dd25b85fba091516c7d64a9b476fa23d5bf656123c56d7b",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/nuget/compose.json": "aa27cfe64161d4141a26815ae1d234ed2c8ddcbd3777d910d0e899c43d271f4e",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/nuget/upstream/request.json": "a603d8057c622dd5e891569b867459054c138c7c723e38861dffec4a59b64eb2",
+    "sources/durable/source.txt": "778bc9db4ea8158de5008b06fcda7445c548836503c8e0e832dee64fe5dcc5f4",
+    "sources/durable/packet.json": "4c985786a9cabc0736d8ba58401bdf5e3b1adbe238dfb277df23ebde6cf6fa19",
+    "sources/durable/compose.json": "f8921269d94a24e185ff6ef68e58ca12aaa24928c9f3392689632f2f1045fa29",
+    "sources/durable/narrative-input.json": "8c39518f40efd2447a3861ae1e7716d160c03ba04f1b28ccc1821c9e79365ee9",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/builder-skills/source.txt": "a375b6f7aa96a267999df25fb8b34067acf0a1cf2d85388a3ad3fbecf8e430e7",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/builder-skills/packet.json": "5634c6f672be6af9549ba4802aedfd8e1954e2fcda92364f7fa780a990fc7032",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/builder-skills/compose.json": "ccb37eb592bc3ceba817e2e8abbaabbd198687d1ed86e31dd344251e2824166a",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/builder-skills/upstream/request.json": "e49c613be697e9b5c1ef19d6f8894185d9c36b0581993511f05e5cac6199f393",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/cosmos-memory/source.txt": "1ae6382b3011efd1528467bf608b1000fe074471b9cee34bb236ccfa8db57ed6",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/cosmos-memory/packet.json": "84c1d9cc735b5c49d848f4323f0bfe66ae46c13be60905129edfdd0085ab0521",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/cosmos-memory/compose.json": "7292cf790c913cb13cd9996e73dc7354919b65fb5db4ab92cd19a018a33a748f",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/cosmos-memory/upstream/request.json": "bc29aca69ef31ae1a1e64d70d657bf6a86839c45be268af8ebcf1cd2cd4193eb",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/union/source.txt": "5f3edb49891f5b15aab4d7cbed2d9967cbbb8dc45624b1e6f7d6f456fb85d1bc",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/union/packet.json": "fbd0f8d250b5e25fbeb0e90459b0673fb36f25e6a7aec0669073d814e8f2f58d",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/union/compose.json": "18d215eed6afadf5e34923016caa04536304a7e3639d3e3091404d042a802bd0",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/union/upstream/request.json": "f98d656f244edc35a9bb4fcd7c97549dc37bad84dfa1e653209f4a08c4b00a97",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/maui/source.txt": "9915734d62bbe5514aaad2bd1d6ff0a4341e6affe2dbcdd8d2c1c95c1fbbc552",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/maui/packet.json": "7ff98b78faf43aa8d3f1d90752c6e663681d67621ecc0a096808035db176d1ca",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/maui/compose.json": "417b75bb0d6f1b7779cf0ed11c296e83603556519db061748450683d2de3d1d7",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/maui/upstream/request.json": "001e09657cf683aa615155185e43bc2fe17ecf4cc8d48736b3e7ad78d4e4da45",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/arm64/source.txt": "579b40c382e28a22137ed041f95c25190bccf3e6920b9e70bc1aa5bce0fafdd4",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/arm64/packet.json": "4f050a89057e76267b7ea41ff1a15e3448b1311e47d3e2006eeb88978f4c0bdf",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/arm64/compose.json": "2be3a98ee3b3cf35072b37fa82d395025f14453b6312e88c096726346230fcfa",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/arm64/upstream/request.json": "c74fd6aeb0d4df39cda26fd5adc705f138dcdda70facadda9fe9ae040344988a",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/foundry-eval/source.txt": "fa1a51a48859eb7b9d0abe8fd81064f9f47cf56a2b4c2b33f599e2344db02c52",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/foundry-eval/packet.json": "c6bb029a9a9918957549b29a9bb4a38091b85493e08231d2d85a186ddf1fc382",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/foundry-eval/compose.json": "3ea1cd626f9719459d74e6ea31d96af6b80512fed406ba0f622b779c57ff1dfb",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/foundry-eval/upstream/request.json": "48857a7e88cd19fff5e78bfcc920cb44b17873309730507aa74f4c0129854a47",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/devops/source.txt": "7cd01f5aac5ff2f9cb0ab72518d528164f7dca0660bda5cd52bf4acc8776a02e",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/devops/packet.json": "1a51c248280b5484bf9d5ba8b4d1aeb17f33579af7b2ecac7f08dc47a69f2a2b",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/devops/compose.json": "62a905f7761aba5e24f1d4a1586eab84022bfc3b35815dd541adb22c7fda10e0",
+    "../experiment-31-technology-discovery-editorial-benchmark/fixtures/devops/upstream/request.json": "8a86a196ea2d955dcea7eb27099d77ed2bd4a286e66d43b03d800c0ec62f5225",
+    "sources/a2a/source.txt": "232bd3eece194fa2030477a2653ce9f254d2aea1d2968a4dfb0029d6991f640b",
+    "sources/a2a/packet.json": "f97216c860aaf0851f381db3fd2bcf9e472d21ca9838cf6b3fb6130762f7006d",
+    "sources/a2a/compose.json": "6999a192cb8b7a6f859d97e4e30292b42529971c2737f6be3ae622fb78a81e49",
+    "sources/a2a/narrative-input.json": "5ad8fdaeb5eb07ea35f8707c9e76b7e46e4b579c30fc3c4a957b934fdaf4856a",
+    "protocol.md": "c2493d6c80b963266d3315925dc01be31617b612cf11915d32c52aac3cf44112",
+    "hypothesis.md": "55149519ffd5f8dc48b7b3b583381e1a338fba278c9d56d51004e295e8005a0f",
+    "dataset-manifest.csv": "40c91bbba7929011ff2bad0118e0625f6b6183dbd8be4c45d20410637c526cad",
+    "model-configuration.json": "3dac041e6355c3fb17df2f6e344610d29fcf57eba12f872ed06ce5d85be7d249",
+    "core.cjs": "f3fcf1e8f20e513b3212e3f6c7e54d9bc9372341c32c2f70f56b72a45845fe4b",
+    "run.cjs": "2dab029d19f4ab1bbd933202298614a6e5cf29e8910418f813ba5baedff84c08",
+    "prepare.cjs": "91be52b7b916999da5f6936d17239060bea53f3c6592f78f043c3042ca3ee2e5",
+    "evidence-plan.cjs": "d9a949ecffc35c339340569f8b2243a4fabb627d7fec450194fb98692fb08b81",
+    "analyze.cjs": "6a4566f89a8f7a0c04b45ab822c00c7d9844b6f54540f2220c803e12fcbb0cbf",
+    "source-provenance.md": "f9eec4e9aafa9c33d7d7209dd1d19efd9a35952158e0d23716904d9f96f4f23d",
+    "../experiment-31-technology-discovery-editorial-benchmark/review-instructions.json": "91cfbb06e21e71aed70e9933625a412327f9b1cc2c3d49b0493c01d106741f4b",
+    "../../../src/Nueyon.Compose.Host.Console/bin/Debug/net10.0/appsettings.json": "c6f20a588244d032fb31053aa9382f8b9aa5de19b7b119d83bc2e95b57107b9c",
+    "../../../src/Nueyon.Compose.Host.Console/bin/Debug/net10.0/Nueyon.Compose.Host.Console.dll": "07cb2aa553c93507b93bbe8cccfdad901b055a5bdbd1e7a62393b882c1ea4e43"
+  }
+}

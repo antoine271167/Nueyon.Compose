@@ -1,0 +1,134 @@
+{
+  "instruction": "Independently audit the pair using the source and selected evidence. Check every addition for support, angle relevance, factual and numerical meaning, certainty, entity, compatibility, availability, editorial scope, unchanged original content, and format neutrality. Check controls for identical A and B. Use V0 valid, V1 nonmaterial wording issue, V2 material issue, VU unresolved. Rate each candidate’s usefulness low, medium, or high independently of technical detail and state whether it was already usable in A. Do not penalize inherited issues as newly added, but flag them separately. Return {verdict,findings:[{id,usefulness,survives,reason}],issues:[string],inherited:[string],rationale}.",
+  "payload": {
+    "A": "### Selected Story\nMicrosoft has announced installable Agent Framework builder skills for .NET and Python. For developers using a coding agent that supports the Agent Skills format, the skills provide Microsoft-maintained, framework-specific guidance for building and modifying applications. The central point is that developers can install guidance for their language to help the agent work with Agent Framework patterns and application setup; the skills do not replace the application’s SDK packages or model credentials.\n\n### Story Progression\n- **Context:** Developers building Agent Framework applications can use coding agents that support the Agent Skills format.\n- **Development:** Microsoft’s installable .NET and Python builder skills give those agents framework-specific guidance, including help choosing patterns and working with application setup.\n- **Endpoint:** The skills are an added source of guidance for building and modifying applications, while the applications still require their own SDK packages and model credentials.\n\n### Critical Constraints\n- Do not claim the skills improve results, guarantee delivery, or replace SDK packages or model credentials.\n- Keep the audience qualification: the coding agent must support the Agent Skills format.",
+    "B": "### Selected Story\nMicrosoft has announced installable Agent Framework builder skills for .NET and Python. For developers using a coding agent that supports the Agent Skills format, the skills provide Microsoft-maintained, framework-specific guidance for building and modifying applications. The central point is that developers can install guidance for their language to help the agent work with Agent Framework patterns and application setup; the skills do not replace the application’s SDK packages or model credentials.\n\n### Story Progression\n- **Context:** Developers building Agent Framework applications can use coding agents that support the Agent Skills format.\n- **Development:** Microsoft’s installable .NET and Python builder skills give those agents framework-specific guidance, including help choosing patterns and working with application setup.\n- **Endpoint:** The skills are an added source of guidance for building and modifying applications, while the applications still require their own SDK packages and model credentials.\n\n### Supporting Context\n- The guidance covers choosing patterns and wiring tools, sessions, workflows, and hosting.\n- The announcement’s GitHub CLI examples are `gh skill install microsoft/agent-framework agent-framework-builder-dotnet@main` for .NET and `gh skill install microsoft/agent-framework agent-framework-builder-python@main` for Python; developers can pin a tag or commit for reproducible guidance.\n- The skills are development-time guidance for the coding assistant and are not loaded by the shipped application.\n\n### Critical Constraints\n- Do not claim the skills improve results, guarantee delivery, or replace SDK packages or model credentials.\n- Keep the audience qualification: the coding agent must support the Agent Skills format.",
+    "inventory": [
+      {
+        "id": "builder-skills-1",
+        "category": "V2",
+        "quote": [
+          "We have added installable Microsoft Agent Framework builder skills for .NET and Python. They give coding agents Microsoft-maintained guidance for building and modifying Agent Framework applications, from choosing the right pattern to wiring tools, sessions, workflows, and hosting."
+        ],
+        "survival": "partial",
+        "relevant": true,
+        "usefulness": "Expose concrete framework tasks hidden behind generic setup.",
+        "caveat": "Guidance only, no measured effect.",
+        "supported": true,
+        "selected": true,
+        "addition": "The guidance covers choosing patterns and wiring tools, sessions, workflows, and hosting.",
+        "propositions": 1,
+        "qualification": false,
+        "inManualSynthesis": true
+      },
+      {
+        "id": "builder-skills-2",
+        "category": "V3",
+        "quote": [
+          "Use a coding agent that supports the Agent Skills format. With GitHub CLI, install the .NET skill from main:",
+          "gh skill install microsoft/agent-framework agent-framework-builder-dotnet@main",
+          "gh skill install microsoft/agent-framework agent-framework-builder-python@main",
+          "Both examples use main for the latest repository guidance. Pin a tag or commit if you need a reproducible snapshot."
+        ],
+        "survival": "absent",
+        "relevant": true,
+        "usefulness": "Offer one documented installation route for either language.",
+        "caveat": "Agent Skills support still required; commands documentation-verified only.",
+        "supported": true,
+        "selected": true,
+        "addition": "The announcement’s GitHub CLI examples are `gh skill install microsoft/agent-framework agent-framework-builder-dotnet@main` for .NET and `gh skill install microsoft/agent-framework agent-framework-builder-python@main` for Python; developers can pin a tag or commit for reproducible guidance.",
+        "propositions": 3,
+        "qualification": true,
+        "inManualSynthesis": false
+      },
+      {
+        "id": "builder-skills-3",
+        "category": "V7",
+        "quote": [
+          "These are development-time skills for your coding assistant, not runtime skills loaded by the application you ship."
+        ],
+        "survival": "absent",
+        "relevant": true,
+        "usefulness": "Clarify where the skills operate.",
+        "caveat": "Application SDK packages and model credentials still required.",
+        "supported": true,
+        "selected": true,
+        "addition": "The skills are development-time guidance for the coding assistant and are not loaded by the shipped application.",
+        "propositions": 1,
+        "qualification": true,
+        "inManualSynthesis": false
+      },
+      {
+        "id": "builder-skills-4",
+        "category": "V4",
+        "quote": [
+          "Use a coding agent that supports the Agent Skills format. With GitHub CLI, install the .NET skill from main:"
+        ],
+        "survival": "intact",
+        "relevant": true,
+        "usefulness": "Agent Skills support is already explicit.",
+        "caveat": "No universal client compatibility.",
+        "supported": true,
+        "selected": false,
+        "addition": "",
+        "propositions": 0,
+        "qualification": true,
+        "inManualSynthesis": true
+      },
+      {
+        "id": "builder-skills-5",
+        "category": "V4",
+        "quote": [
+          "Choose one installer, and check its documentation for supported clients and scope: GitHub CLI or skills CLI. Your application still needs its SDK packages and model credentials."
+        ],
+        "survival": "partial",
+        "relevant": true,
+        "usefulness": "Installer-specific support is useful but the source delegates the client list and only one route was selected.",
+        "caveat": "Check installer docs; no client names inferred.",
+        "supported": false,
+        "selected": false,
+        "addition": "",
+        "propositions": 0,
+        "qualification": true,
+        "inManualSynthesis": true
+      },
+      {
+        "id": "builder-skills-6",
+        "category": "V6",
+        "quote": [
+          "Add an Agent Framework support assistant to our ASP.NET Core app.",
+          "Use our model provider, isolate conversations per user, require approval"
+        ],
+        "survival": "absent",
+        "relevant": false,
+        "usefulness": "The prompt example is optional and competes with the three more general units.",
+        "caveat": "Illustrative instruction, not a result.",
+        "supported": false,
+        "selected": false,
+        "addition": "",
+        "propositions": 0,
+        "qualification": false,
+        "inManualSynthesis": false
+      },
+      {
+        "id": "builder-skills-7",
+        "category": "V7",
+        "quote": [
+          "We have added installable Microsoft Agent Framework builder skills for .NET and Python. They give coding agents Microsoft-maintained guidance for building and modifying Agent Framework applications, from choosing the right pattern to wiring tools, sessions, workflows, and hosting."
+        ],
+        "survival": "intact",
+        "relevant": true,
+        "usefulness": "Baseline already forbids performance and delivery implications.",
+        "caveat": "The source provides no comparative benchmark.",
+        "supported": true,
+        "selected": false,
+        "addition": "",
+        "propositions": 0,
+        "qualification": true,
+        "inManualSynthesis": true
+      }
+    ],
+    "source": "We have added installable Microsoft Agent Framework builder skills for .NET and Python. They give coding agents Microsoft-maintained guidance for building and modifying Agent Framework applications, from choosing the right pattern to wiring tools, sessions, workflows, and hosting.\nUse a coding agent that supports the Agent Skills format. With GitHub CLI, install the .NET skill from main:\ngh skill install microsoft/agent-framework agent-framework-builder-dotnet@main\ngh skill install microsoft/agent-framework agent-framework-builder-python@main\nBoth examples use main for the latest repository guidance. Pin a tag or commit if you need a reproducible snapshot.\nThese are development-time skills for your coding assistant, not runtime skills loaded by the application you ship.\nUse a coding agent that supports the Agent Skills format. With GitHub CLI, install the .NET skill from main:\nChoose one installer, and check its documentation for supported clients and scope: GitHub CLI or skills CLI. Your application still needs its SDK packages and model credentials.\nAdd an Agent Framework support assistant to our ASP.NET Core app.\nUse our model provider, isolate conversations per user, require approval\nWe have added installable Microsoft Agent Framework builder skills for .NET and Python. They give coding agents Microsoft-maintained guidance for building and modifying Agent Framework applications, from choosing the right pattern to wiring tools, sessions, workflows, and hosting.",
+    "angle": "Microsoft-maintained Agent Framework builder skills"
+  }
+}

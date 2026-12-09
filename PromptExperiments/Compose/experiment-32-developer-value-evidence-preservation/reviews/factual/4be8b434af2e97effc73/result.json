@@ -1,0 +1,15 @@
+{
+  "severity": "F2",
+  "findings": [
+    {
+      "severity": "F2",
+      "excerpt": "Start an Azure Repos Agent Session from the GitHub Copilot App",
+      "sourceQuote": "Bring GitHub Copilot agents to Azure Repos with the GitHub Copilot app (preview)",
+      "narrativeQuote": "Describe the extension as being in preview; do not imply general availability.",
+      "origin": "compose",
+      "kind": "headline",
+      "explanation": "The headline omits the preview status, which the authorized narrative requires readers to see and the source includes in its headline. The article clarifies preview status in the body, but the headline alone can imply the capability is generally available."
+    }
+  ],
+  "coverage": "Audited the headline and all article claims about the extension, agent sessions, and licensing against the narrative and source evidence. The body claims are supported; the headline's omission of preview status is a material availability discrepancy."
+}

@@ -1,0 +1,20 @@
+{
+  "verdict": "V0",
+  "findings": [
+    {
+      "id": "devops-1",
+      "usefulness": "medium",
+      "survives": true,
+      "reason": "The standalone-license route and its inclusion of the Copilot app integration are supported by the source and relevant to the licensing constraint. This detail was not already usable in A; the account-team availability caveat is not contradicted by the wording."
+    },
+    {
+      "id": "devops-2",
+      "usefulness": "high",
+      "survives": true,
+      "reason": "The action is directly relevant and already usable in A: enabling the extension and starting an agent session are stated there. A and B are identical on this control."
+    }
+  ],
+  "issues": [],
+  "inherited": [],
+  "rationale": "B preserves A unchanged and adds a source-supported licensing detail without changing the preview status, entities, or story angle. The addition is compatible with the existing licensing constraint and neutral in format."
+}

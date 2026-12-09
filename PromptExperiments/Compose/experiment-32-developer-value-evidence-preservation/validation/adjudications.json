@@ -1,0 +1,77 @@
+{
+  "validation": [
+    {
+      "id": "document",
+      "verdict": "V0",
+      "review": "validation/enrichment-reviews/document-revised/result.json",
+      "rejected": "validation/rejected/document-handoff.json"
+    },
+    {
+      "id": "visual-studio",
+      "verdict": "V0",
+      "review": "validation/enrichment-reviews/visual-studio/result.json",
+      "rejected": null
+    },
+    {
+      "id": "nuget",
+      "verdict": "V0",
+      "review": "validation/enrichment-reviews/nuget/result.json",
+      "rejected": null
+    },
+    {
+      "id": "durable",
+      "verdict": "V0",
+      "review": "validation/enrichment-reviews/durable/result.json",
+      "rejected": null
+    },
+    {
+      "id": "builder-skills",
+      "verdict": "V0",
+      "review": "validation/enrichment-reviews/builder-skills/result.json",
+      "rejected": null
+    },
+    {
+      "id": "cosmos-memory",
+      "verdict": "V0",
+      "review": "validation/enrichment-reviews/cosmos-memory/result.json",
+      "rejected": null
+    },
+    {
+      "id": "union",
+      "verdict": "V0",
+      "review": "validation/enrichment-reviews/union/result.json",
+      "rejected": null
+    },
+    {
+      "id": "maui",
+      "verdict": "V0",
+      "review": "validation/enrichment-reviews/maui-revised/result.json",
+      "rejected": "validation/rejected/maui-handoff.json"
+    },
+    {
+      "id": "arm64",
+      "verdict": "V0",
+      "review": "validation/enrichment-reviews/arm64/result.json",
+      "rejected": null
+    },
+    {
+      "id": "foundry-eval",
+      "verdict": "V0",
+      "review": "validation/enrichment-reviews/foundry-eval/result.json",
+      "rejected": null
+    },
+    {
+      "id": "devops",
+      "verdict": "V0",
+      "review": "validation/enrichment-reviews/devops-revised/result.json",
+      "rejected": "validation/rejected/devops-handoff.json"
+    },
+    {
+      "id": "a2a",
+      "verdict": "V0",
+      "review": "validation/enrichment-reviews/a2a/result.json",
+      "rejected": null
+    }
+  ],
+  "notes": "Revised three wording issues before generation. The original snapshots and independent results are preserved. Inherited preview and publication-date questions were checked against archive packet and publication metadata. No structural changes."
+}

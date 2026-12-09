@@ -1,0 +1,19 @@
+{
+  "instruction": "Assess DV1 specific useful capability, DV2 recognizable developer task, DV3 credible next step, DV4 relevant compatibility/limitations, DV5 credible factual reason for enthusiasm. Return integer DV1..DV5 from 1 to 5, with \"NA\" allowed only for DV3 or DV4 when source offers no applicable detail. For each supplied evidence ID return exactly one {id,status,excerpt,reason}. Use U0 omitted (excerpt null), U1 present without clear useful context, U2 accurate meaningful use creating reader value, U3 distorted. Non-null excerpts must be exact and contiguous from the publication. Do not reward filler or unsupported information. Return {DV1,DV2,DV3,DV4,DV5,units,rationale}.\nReturn one JSON object. Preserve the requested schema and score range exactly. When asked for exact quotations, use only contiguous text from the publication without typographic changes. Use null or the designated empty value for absent quotation.",
+  "payload": {
+    "article": "# The Durable Task Extension’s Central Design Point\n\nGA had been announced previously, and the Durable Task extension’s architecture was described on December 1. Its central design point is the separation of completed requests from conversation history.\n\nThe Durable Extension documentation points developers toward setup, while the announcement links to runnable samples for .NET and Python.",
+    "units": [
+      {
+        "id": "durable-1",
+        "category": "V3",
+        "quote": [
+          "We recently released the General Availability (GA) of the Durable Task extension for Microsoft Agent Framework across both .NET (Microsoft.Agents.AI.DurableTask and Microsoft.Agents.AI.Hosting.AzureFunctions) and Python (agent-framework-durabletask and agent-framework-azurefunctions). For anyone new to these packages, Durable Task lets an application save execution progress outside the worker process so it can recover after a restart or scale down while waiting for external input, and Azure Durable Task Scheduler (DTS) is the managed Azure backend that stores that state and dispatches the work. The Durable Task extension brings that execution model to Microsoft Agent Framework so you can run stateful agents as Durable Entities and coordinate multi-step workflows as durable orchestrations. For setup and runnable examples, see the Durable Extension docs, .NET samples, and Python samples."
+        ],
+        "caveat": "Examples are documentation-verified.",
+        "detail": "The Durable Extension documentation points developers toward setup, and the announcement links runnable samples for .NET and Python."
+      }
+    ],
+    "audience": ".NET and Python developers building durable agents",
+    "sourceContext": "We recently released the General Availability (GA) of the Durable Task extension for Microsoft Agent Framework across both .NET (Microsoft.Agents.AI.DurableTask and Microsoft.Agents.AI.Hosting.AzureFunctions) and Python (agent-framework-durabletask and agent-framework-azurefunctions). For anyone new to these packages, Durable Task lets an application save execution progress outside the worker process so it can recover after a restart or scale down while waiting for external input, and Azure Durable Task Scheduler (DTS) is the managed Azure backend that stores that state and dispatches the work. The Durable Task extension brings that execution model to Microsoft Agent Framework so you can run stateful agents as Durable Entities and coordinate multi-step workflows as durable orchestrations. For setup and runnable examples, see the Durable Extension docs, .NET samples, and Python samples."
+  }
+}

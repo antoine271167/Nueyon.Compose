@@ -1,0 +1,20 @@
+{
+  "verdict": "V0",
+  "findings": [
+    {
+      "id": "union-1",
+      "usefulness": "high",
+      "survives": true,
+      "reason": "Supported by the source and relevant to the angle. Its substance is already usable in A."
+    },
+    {
+      "id": "union-2",
+      "usefulness": "low",
+      "survives": false,
+      "reason": "The other-feature details and documentation referral are outside the union-types angle and absent from A. A already includes the relevant guard that memory-safety work remains in preview."
+    }
+  ],
+  "issues": [],
+  "inherited": [],
+  "rationale": "A and B are identical, so there are no additions or changes to assess. The claims in the shared text are supported by the selected source; controls are identical."
+}

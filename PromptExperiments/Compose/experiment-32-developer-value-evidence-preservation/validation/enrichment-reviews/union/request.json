@@ -1,0 +1,45 @@
+{
+  "instruction": "Independently audit the pair using the source and selected evidence. Check every addition for support, angle relevance, factual and numerical meaning, certainty, entity, compatibility, availability, editorial scope, unchanged original content, and format neutrality. Check controls for identical A and B. Use V0 valid, V1 nonmaterial wording issue, V2 material issue, VU unresolved. Rate each candidate’s usefulness low, medium, or high independently of technical detail and state whether it was already usable in A. Do not penalize inherited issues as newly added, but flag them separately. Return {verdict,findings:[{id,usefulness,survives,reason}],issues:[string],inherited:[string],rationale}.",
+  "payload": {
+    "A": "### Selected Story\nThe story is about C# 15 union types, available as part of the default language version for projects targeting .NET 11. For developers modeling a fixed set of possible values, union types let a value be one of declared case types, with conversions from those types and exhaustiveness checking in switch expressions. The central point is how the feature represents that set and supports checking how switch expressions handle it.\n\n### Story Progression\n- **Context:** C# 15 is the default language version for projects targeting .NET 11; introduce union types as a feature relevant to modeling a fixed set of possible values.\n- **Development:** Explain that a union value can be one of declared case types and that conversions are available from those types.\n- **Endpoint:** Clarify that switch expressions can receive exhaustiveness checking, keeping the feature’s supported scope specific.\n\n### Critical Constraints\n- Keep exhaustiveness checking scoped to switch expressions.\n- Do not conflate union types with the separate memory-safety work that remains in preview.",
+    "B": "### Selected Story\nThe story is about C# 15 union types, available as part of the default language version for projects targeting .NET 11. For developers modeling a fixed set of possible values, union types let a value be one of declared case types, with conversions from those types and exhaustiveness checking in switch expressions. The central point is how the feature represents that set and supports checking how switch expressions handle it.\n\n### Story Progression\n- **Context:** C# 15 is the default language version for projects targeting .NET 11; introduce union types as a feature relevant to modeling a fixed set of possible values.\n- **Development:** Explain that a union value can be one of declared case types and that conversions are available from those types.\n- **Endpoint:** Clarify that switch expressions can receive exhaustiveness checking, keeping the feature’s supported scope specific.\n\n### Critical Constraints\n- Keep exhaustiveness checking scoped to switch expressions.\n- Do not conflate union types with the separate memory-safety work that remains in preview.",
+    "inventory": [
+      {
+        "id": "union-1",
+        "category": "V1",
+        "quote": [
+          "C# 15 is the default language version for projects targeting .NET 11. Union types are one of its biggest additions: a value can be one of a declared set of case types, with conversions from those types and exhaustiveness checking in switch expressions."
+        ],
+        "survival": "intact",
+        "relevant": true,
+        "usefulness": "Declared case types, conversions, and switch-expression checking are already in A.",
+        "caveat": "Specific to switch expressions.",
+        "supported": true,
+        "selected": false,
+        "addition": "",
+        "propositions": 0,
+        "qualification": false,
+        "inManualSynthesis": true
+      },
+      {
+        "id": "union-2",
+        "category": "V3",
+        "quote": [
+          "Other additions include extension indexers and labeled break and continue. These features don’t require the preview language version. The separate memory safety work remains in preview; see the C# 15 feature documentation for its opt-in requirements."
+        ],
+        "survival": "absent",
+        "relevant": false,
+        "usefulness": "Announcement directs readers to requirements for a separate preview topic, not a union quickstart.",
+        "caveat": "Avoid importing other language features.",
+        "supported": false,
+        "selected": false,
+        "addition": "",
+        "propositions": 0,
+        "qualification": false,
+        "inManualSynthesis": true
+      }
+    ],
+    "source": "C# 15 is the default language version for projects targeting .NET 11. Union types are one of its biggest additions: a value can be one of a declared set of case types, with conversions from those types and exhaustiveness checking in switch expressions.\nOther additions include extension indexers and labeled break and continue. These features don’t require the preview language version. The separate memory safety work remains in preview; see the C# 15 feature documentation for its opt-in requirements.",
+    "angle": "C# 15 union types in .NET 11"
+  }
+}

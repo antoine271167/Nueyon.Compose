@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 12336,
+  "stdout": "{\"DV1\":4,\"DV2\":5,\"DV3\":5,\"DV4\":5,\"DV5\":4,\"units\":[{\"id\":\"builder-skills-1\",\"status\":\"U2\",\"excerpt\":\"They give coding agents Microsoft-maintained guidance for building and modifying Agent Framework applications, from choosing the right pattern to wiring tools, sessions, workflows, and hosting.\",\"reason\":\"Clearly describes the skills’ practical capabilities and the framework tasks they support.\"},{\"id\":\"builder-skills-2\",\"status\":\"U2\",\"excerpt\":\"With GitHub CLI, install the .NET skill from main:\\ngh skill install microsoft/agent-framework agent-framework-builder-dotnet@main\\nFor Python:\\ngh skill install microsoft/agent-framework agent-framework-builder-python@main\\nBoth examples use main for the latest repository guidance. Pin a tag or commit if you need a reproducible snapshot.\",\"reason\":\"Gives usable installation commands for both languages and a reproducibility option.\"},{\"id\":\"builder-skills-3\",\"status\":\"U2\",\"excerpt\":\"These are development-time skills for your coding assistant, not runtime skills loaded by the application you ship.\",\"reason\":\"Clarifies the skills’ scope and prevents mistaking them for application runtime components.\"}],\"rationale\":\"The publication explains specific capabilities, gives recognizable .NET and Python development tasks, and provides installation steps. It also states compatibility and deployment limitations, including Agent Skills support and separate application SDK and credential requirements. The concrete, Microsoft-maintained guidance and examples offer a credible benefit, though no measured impact is claimed.\"}\n\n",
+  "stderr": ""
+}

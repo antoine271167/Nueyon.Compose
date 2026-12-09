@@ -1,0 +1,22 @@
+{
+  "DV1": 5,
+  "DV2": 4,
+  "DV3": 4,
+  "DV4": 4,
+  "DV5": 5,
+  "units": [
+    {
+      "id": "cosmos-memory-1",
+      "status": "U2",
+      "excerpt": "Shipped in the `agent-framework-azure-cosmos-memory` Python package",
+      "reason": "Names the package that ships the preview provider."
+    },
+    {
+      "id": "cosmos-memory-2",
+      "status": "U2",
+      "excerpt": "In `interactive_chat.py`, the sample covers authentication with `DefaultAzureCredential`",
+      "reason": "Names the walkthrough and explains its practical configuration purpose; the article does not specify a sample directory."
+    }
+  ],
+  "rationale": "The article describes a concrete agent-memory capability, a recognizable setup task, and a walkthrough as a next step. It states the Python preview limitation and gives a specific benefit: recalling derived memories across threads and sessions without writing orchestration code."
+}

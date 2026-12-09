@@ -1,0 +1,22 @@
+{
+  "DV1": 5,
+  "DV2": 5,
+  "DV3": 5,
+  "DV4": 5,
+  "DV5": 4,
+  "units": [
+    {
+      "id": "a2a-1",
+      "status": "U2",
+      "excerpt": "dotnet add package Microsoft.Agents.AI.A2A --prerelease",
+      "reason": "Gives .NET developers a concrete package-install command to start integrating the client."
+    },
+    {
+      "id": "a2a-2",
+      "status": "U2",
+      "excerpt": "The A2A Agent lets you use any A2A-compliant remote agent as a regular AIAgent in your code.",
+      "reason": "Clearly states the core capability and its A2A-compliance requirement."
+    }
+  ],
+  "rationale": "The article explains a useful cross-agent integration, shows concrete .NET setup and usage, and identifies compatibility constraints, including A2A compliance and the hosting packages remaining in preview. Its enthusiasm is grounded in the client API being feature-complete and expected to require little change before GA."
+}

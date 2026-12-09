@@ -1,0 +1,7 @@
+﻿# Source provenance
+
+The dataset manifest identifies publication dates, audiences, official URLs, availability and archive hashes. Ten subjects reuse Experiment 31 snapshots, selected angles, and production Narrative calls. Their selected Idea and Synthesis were operator-prepared. The source commit used by Experiment 31 and the present production tree have identical src content. Two additional announcements were archived and run through the same production Narrative CLI, with operator-prepared selected angles and Synthesis excerpts. No subject has a production Research output. Archived Synthesis-to-Narrative attribution applies only to the material actually passed in those requests.
+
+The MAUI source originally covered Preview 4. Experiment 31 separately supplied the November .NET 11 release evidence, which was retained as provenance for the baseline. The MAUI enrichment uses the original May announcement. For the other cases, availability is described as of the frozen announcement. No broader live-status sweep is claimed. The live builder-skills article was checked against the archive for the selected guidance, commands, development-time scope and Agent Skills requirement. The protocol does not authorize later information as treatment input.
+
+Follow the source and input paths in evidence/selection-decisions.json. The source snapshots and exact source evidence are available there and in the evidence inventory. No installation or product sample was executed.

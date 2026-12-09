@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 10917,
+  "stdout": "{\"verdict\":\"V0\",\"findings\":[{\"id\":\"a2a-1\",\"usefulness\":\"medium\",\"survives\":\"V0\",\"reason\":\"The exact install command is supported by the source, identifies the client package, and uses the documented prerelease flag. It is relevant to using the remote A2A agent in .NET and is not already usable from A.\"},{\"id\":\"a2a-2\",\"usefulness\":\"high\",\"survives\":\"V0\",\"reason\":\"The source explicitly says an A2A-compliant remote agent uses the same RunAsync and RunStreamingAsync methods as a local agent. The compliance qualifier preserves the scope; this adds concrete API detail not already present in A.\"}],\"issues\":[],\"inherited\":[],\"rationale\":\"A and B are identical on the controls: B preserves A’s original content, release-status distinction, and editorial scope. Both additions are source-supported, angle-relevant, and format-neutral; neither overstates availability or certainty.\"}\n\n",
+  "stderr": ""
+}

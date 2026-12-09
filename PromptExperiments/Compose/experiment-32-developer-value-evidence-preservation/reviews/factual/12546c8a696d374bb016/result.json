@@ -1,0 +1,42 @@
+{
+  "severity": "F2",
+  "findings": [
+    {
+      "severity": "F2",
+      "excerpt": "Durable Task’s Separation of Completed Requests and Conversation History",
+      "sourceQuote": null,
+      "narrativeQuote": "The story centers on the Durable Task extension’s separation of completed requests from conversation history.",
+      "origin": "narrative",
+      "kind": "headline",
+      "explanation": "The headline presents this as a product design fact, but the supplied source evidence does not mention this separation."
+    },
+    {
+      "severity": "F2",
+      "excerpt": "GA had been announced previously",
+      "sourceQuote": "We recently released the General Availability (GA) of the Durable Task extension for Microsoft Agent Framework",
+      "narrativeQuote": "With GA previously announced",
+      "origin": "narrative",
+      "kind": "timing",
+      "explanation": "The narrative authorizes a prior announcement, but the source evidence establishes a recent GA release and does not establish when or whether GA was previously announced."
+    },
+    {
+      "severity": "F2",
+      "excerpt": "the Durable Task extension’s architecture was described on December 1",
+      "sourceQuote": null,
+      "narrativeQuote": "With GA previously announced and the architecture described on December 1",
+      "origin": "narrative",
+      "kind": "timing",
+      "explanation": "The narrative supplies this date, but the source evidence does not establish that the architecture was described on December 1."
+    },
+    {
+      "severity": "F2",
+      "excerpt": "Its central design point is the separation of completed requests from conversation history.",
+      "sourceQuote": null,
+      "narrativeQuote": "Keep the focus on that distinction as the central point of the extension’s architecture.",
+      "origin": "narrative",
+      "kind": "capability",
+      "explanation": "This repeats the narrative’s central claim, but the supplied source evidence does not describe this separation or establish it as the extension’s design point."
+    }
+  ],
+  "coverage": "Audited the headline and all article claims about GA timing, the architecture description date, and the extension’s central design point against the narrative and supplied source evidence. The source describes GA release and durable execution capabilities, but does not support the separation claim or the stated announcement/architecture timing."
+}

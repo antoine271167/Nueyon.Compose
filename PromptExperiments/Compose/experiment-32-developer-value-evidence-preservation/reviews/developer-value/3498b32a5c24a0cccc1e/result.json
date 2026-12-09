@@ -1,0 +1,22 @@
+{
+  "DV1": 4,
+  "DV2": 4,
+  "DV3": 4,
+  "DV4": 4,
+  "DV5": 4,
+  "units": [
+    {
+      "id": "cosmos-memory-1",
+      "status": "U2",
+      "excerpt": "The Python preview package for Microsoft Agent Framework includes `CosmosMemoryContextProvider`, which connects an agent to Cosmos DB memory. The provider is described as remembering and distilling conversation turns, then recalling derived memories across threads and sessions without requiring developers to write orchestration code for that process.",
+      "reason": "Clearly conveys the provider’s useful memory capability and its developer benefit."
+    },
+    {
+      "id": "cosmos-memory-2",
+      "status": "U1",
+      "excerpt": "An interactive chat walkthrough shows how to configure the provider and its required services.",
+      "reason": "The sample walkthrough is acknowledged, but its location and filename—and thus the evidence’s actionable discovery detail—are omitted."
+    }
+  ],
+  "rationale": "The article describes a concrete agent-memory capability and developer setup, including a credible configuration path. It notes the Python preview and Azure service requirements. The stated benefit of cross-session memory without orchestration provides a factual reason for enthusiasm."
+}

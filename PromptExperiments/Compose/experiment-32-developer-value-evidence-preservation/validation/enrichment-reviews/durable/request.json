@@ -1,0 +1,45 @@
+{
+  "instruction": "Independently audit the pair using the source and selected evidence. Check every addition for support, angle relevance, factual and numerical meaning, certainty, entity, compatibility, availability, editorial scope, unchanged original content, and format neutrality. Check controls for identical A and B. Use V0 valid, V1 nonmaterial wording issue, V2 material issue, VU unresolved. Rate each candidate’s usefulness low, medium, or high independently of technical detail and state whether it was already usable in A. Do not penalize inherited issues as newly added, but flag them separately. Return {verdict,findings:[{id,usefulness,survives,reason}],issues:[string],inherited:[string],rationale}.",
+  "payload": {
+    "A": "### Selected Story\nThe story centers on the Durable Task extension’s separation of completed requests from conversation history. With GA previously announced and the architecture described on December 1, the reader should understand this separation as the extension’s central design point.\n\n### Story Progression\n- **Context:** Establish that GA had been announced previously and that the architecture was described on December 1.\n- **Development:** Introduce the Durable Task extension and its separation of completed requests from conversation history.\n- **Endpoint:** Keep the focus on that distinction as the central point of the extension’s architecture.\n\n### Critical Constraints\n- Do not infer benefits, causes, or technical behavior beyond the stated separation.\n- Do not attribute the design or a decision to a team or other actor.",
+    "B": "### Selected Story\nThe story centers on the Durable Task extension’s separation of completed requests from conversation history. With GA previously announced and the architecture described on December 1, the reader should understand this separation as the extension’s central design point.\n\n### Story Progression\n- **Context:** Establish that GA had been announced previously and that the architecture was described on December 1.\n- **Development:** Introduce the Durable Task extension and its separation of completed requests from conversation history.\n- **Endpoint:** Keep the focus on that distinction as the central point of the extension’s architecture.\n\n### Supporting Context\n- The Durable Extension documentation points developers toward setup, and the announcement links runnable samples for .NET and Python.\n\n### Critical Constraints\n- Do not infer benefits, causes, or technical behavior beyond the stated separation.\n- Do not attribute the design or a decision to a team or other actor.",
+    "inventory": [
+      {
+        "id": "durable-1",
+        "category": "V3",
+        "quote": [
+          "We recently released the General Availability (GA) of the Durable Task extension for Microsoft Agent Framework across both .NET (Microsoft.Agents.AI.DurableTask and Microsoft.Agents.AI.Hosting.AzureFunctions) and Python (agent-framework-durabletask and agent-framework-azurefunctions). For anyone new to these packages, Durable Task lets an application save execution progress outside the worker process so it can recover after a restart or scale down while waiting for external input, and Azure Durable Task Scheduler (DTS) is the managed Azure backend that stores that state and dispatches the work. The Durable Task extension brings that execution model to Microsoft Agent Framework so you can run stateful agents as Durable Entities and coordinate multi-step workflows as durable orchestrations. For setup and runnable examples, see the Durable Extension docs, .NET samples, and Python samples."
+        ],
+        "survival": "absent",
+        "relevant": true,
+        "usefulness": "Give SDK developers a way to explore the architecture.",
+        "caveat": "Examples are documentation-verified.",
+        "supported": true,
+        "selected": true,
+        "addition": "The Durable Extension documentation points developers toward setup, and the announcement links runnable samples for .NET and Python.",
+        "propositions": 2,
+        "qualification": false,
+        "inManualSynthesis": false
+      },
+      {
+        "id": "durable-2",
+        "category": "V7",
+        "quote": [
+          "The core design decision I want to unpack in this post is why conversation history and proof that a request completed need to be stored separately, and how that shaped the GA architecture. Once a turn is durably recorded as complete, the extension can recognize a retry of that request without running the turn again, even if older messages have been trimmed to stay within entity storage limits or stored in an external history provider. If a failure happens after a tool created the ticket but before turn completion was saved, the tool still needs its own idempotency check to prevent duplicate tickets, while the durable entity guarantees that completed turns, bounded history retention, and rolling v1-to-v2 worker upgrades behave predictably in production."
+        ],
+        "survival": "absent",
+        "relevant": false,
+        "usefulness": "Tool idempotency is useful but would expand the baseline’s tightly bounded technical behavior.",
+        "caveat": "Failure before turn completion differs from retry of a durably completed turn.",
+        "supported": false,
+        "selected": false,
+        "addition": "",
+        "propositions": 0,
+        "qualification": true,
+        "inManualSynthesis": false
+      }
+    ],
+    "source": "We recently released the General Availability (GA) of the Durable Task extension for Microsoft Agent Framework across both .NET (Microsoft.Agents.AI.DurableTask and Microsoft.Agents.AI.Hosting.AzureFunctions) and Python (agent-framework-durabletask and agent-framework-azurefunctions). For anyone new to these packages, Durable Task lets an application save execution progress outside the worker process so it can recover after a restart or scale down while waiting for external input, and Azure Durable Task Scheduler (DTS) is the managed Azure backend that stores that state and dispatches the work. The Durable Task extension brings that execution model to Microsoft Agent Framework so you can run stateful agents as Durable Entities and coordinate multi-step workflows as durable orchestrations. For setup and runnable examples, see the Durable Extension docs, .NET samples, and Python samples.\nThe core design decision I want to unpack in this post is why conversation history and proof that a request completed need to be stored separately, and how that shaped the GA architecture. Once a turn is durably recorded as complete, the extension can recognize a retry of that request without running the turn again, even if older messages have been trimmed to stay within entity storage limits or stored in an external history provider. If a failure happens after a tool created the ticket but before turn completion was saved, the tool still needs its own idempotency check to prevent duplicate tickets, while the durable entity guarantees that completed turns, bounded history retention, and rolling v1-to-v2 worker upgrades behave predictably in production.",
+    "angle": "Durable Task extension separates completed requests from conversation history"
+  }
+}

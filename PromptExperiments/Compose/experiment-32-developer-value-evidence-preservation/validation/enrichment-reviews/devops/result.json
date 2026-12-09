@@ -1,0 +1,24 @@
+{
+  "verdict": "V1",
+  "findings": [
+    {
+      "id": "devops-1",
+      "usefulness": "medium",
+      "survives": "V1",
+      "reason": "The standalone-license option and its applicability to the Copilot app integration are supported and relevant to A’s licensing constraint. The attribution to Microsoft is not established by the supplied source. This specific licensing route was not already usable in A."
+    },
+    {
+      "id": "devops-2",
+      "usefulness": "high",
+      "survives": "V0",
+      "reason": "The source supports enabling the extension and starting an agent session, and A already states both points; this is an unchanged control."
+    }
+  ],
+  "issues": [
+    "devops-1 attributes the licensing statement to Microsoft, but the supplied source does not identify Microsoft as the speaker."
+  ],
+  "inherited": [
+    "A’s preview-status claim is not stated in the quoted source text; the inventory notes “Preview” as a caveat but provides no supporting quote."
+  ],
+  "rationale": "The sole addition is substantively supported and angle-relevant, but its unsupported attribution is a nonmaterial wording issue. Unchanged content is not treated as a new issue."
+}

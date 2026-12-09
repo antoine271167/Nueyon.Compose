@@ -1,0 +1,45 @@
+{
+  "instruction": "Independently audit the pair using the source and selected evidence. Check every addition for support, angle relevance, factual and numerical meaning, certainty, entity, compatibility, availability, editorial scope, unchanged original content, and format neutrality. Check controls for identical A and B. Use V0 valid, V1 nonmaterial wording issue, V2 material issue, VU unresolved. Rate each candidate’s usefulness low, medium, or high independently of technical detail and state whether it was already usable in A. Do not penalize inherited issues as newly added, but flag them separately. Return {verdict,findings:[{id,usefulness,survives,reason}],issues:[string],inherited:[string],rationale}.",
+  "payload": {
+    "A": "### Selected Story\nChange Groups is a Visual Studio feature for reviewing large pull requests. It uses GitHub Copilot to organize related changes into focused groups, with summaries and review guidance, so reviewers can see the pull request’s structure before opening every file. The central point is how the feature presents related changes for review, not a demonstrated improvement in review speed or quality.\n\n### Story Progression\n- **Context:** Large pull requests can contain features, tests, refactoring, and supporting changes across many files.\n- **Development:** Change Groups organizes related changes into focused groups and provides summaries and review guidance.\n- **Endpoint:** Reviewers can see how the pull request is structured before opening every file.\n\n### Critical Constraints\n- Do not claim that Change Groups makes reviews faster or guarantees review quality.\n- Do not imply that the feature is available to every account or repository.",
+    "B": "### Selected Story\nChange Groups is a Visual Studio feature for reviewing large pull requests. It uses GitHub Copilot to organize related changes into focused groups, with summaries and review guidance, so reviewers can see the pull request’s structure before opening every file. The central point is how the feature presents related changes for review, not a demonstrated improvement in review speed or quality.\n\n### Story Progression\n- **Context:** Large pull requests can contain features, tests, refactoring, and supporting changes across many files.\n- **Development:** Change Groups organizes related changes into focused groups and provides summaries and review guidance.\n- **Endpoint:** Reviewers can see how the pull request is structured before opening every file.\n\n### Critical Constraints\n- Do not claim that Change Groups makes reviews faster or guarantees review quality.\n- Do not imply that the feature is available to every account or repository.",
+    "inventory": [
+      {
+        "id": "visual-studio-1",
+        "category": "V1",
+        "quote": [
+          "Large pull requests can mix features, tests, refactoring, and supporting changes across many files. Change Groups uses GitHub Copilot to organize related changes into focused review units, so you can understand the structure before opening every file."
+        ],
+        "survival": "intact",
+        "relevant": true,
+        "usefulness": "Grouping with summaries is already the central capability.",
+        "caveat": "Do not promise speed or quality.",
+        "supported": true,
+        "selected": false,
+        "addition": "",
+        "propositions": 0,
+        "qualification": false,
+        "inManualSynthesis": true
+      },
+      {
+        "id": "visual-studio-2",
+        "category": "V3",
+        "quote": [
+          "The new Copilot Chat is now on by default for eligible accounts. It handles long sessions more smoothly, accepts files dragged directly into a prompt, keeps conversations in their own tabs, and remembers your conversation mode and tool permissions for each session. Copilot also helps when it’s time to review: Change Groups organizes large pull requests into focused groups with summaries and review guidance, so you can see the structure before opening every file. In the CSS editor, color swatches show stylesheet colors as you edit. Get the Visual Studio 2026 Stable Channel and let us know where these changes help you most."
+        ],
+        "survival": "absent",
+        "relevant": false,
+        "usefulness": "Stable Channel invitation is generic and is not a feature-specific entry point.",
+        "caveat": "Eligibility cannot be inferred.",
+        "supported": false,
+        "selected": false,
+        "addition": "",
+        "propositions": 0,
+        "qualification": false,
+        "inManualSynthesis": true
+      }
+    ],
+    "source": "Large pull requests can mix features, tests, refactoring, and supporting changes across many files. Change Groups uses GitHub Copilot to organize related changes into focused review units, so you can understand the structure before opening every file.\nThe new Copilot Chat is now on by default for eligible accounts. It handles long sessions more smoothly, accepts files dragged directly into a prompt, keeps conversations in their own tabs, and remembers your conversation mode and tool permissions for each session. Copilot also helps when it’s time to review: Change Groups organizes large pull requests into focused groups with summaries and review guidance, so you can see the structure before opening every file. In the CSS editor, color swatches show stylesheet colors as you edit. Get the Visual Studio 2026 Stable Channel and let us know where these changes help you most.",
+    "angle": "Change Groups for Visual Studio pull request review"
+  }
+}

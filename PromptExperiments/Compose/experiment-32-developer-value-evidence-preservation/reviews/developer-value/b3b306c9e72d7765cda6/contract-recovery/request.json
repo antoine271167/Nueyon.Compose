@@ -1,0 +1,27 @@
+{
+  "instruction": "Assess DV1 specific useful capability, DV2 recognizable developer task, DV3 credible next step, DV4 relevant compatibility/limitations, DV5 credible factual reason for enthusiasm. Return integer DV1..DV5 from 1 to 5, with \"NA\" allowed only for DV3 or DV4 when source offers no applicable detail. For each supplied evidence ID return exactly one {id,status,excerpt,reason}. Use U0 omitted (excerpt null), U1 present without clear useful context, U2 accurate meaningful use creating reader value, U3 distorted. Non-null excerpts must be exact and contiguous from the publication. Do not reward filler or unsupported information. Return {DV1,DV2,DV3,DV4,DV5,units,rationale}.\nReturn one JSON object. Preserve the requested schema and score range exactly. When asked for exact quotations, use only contiguous text from the publication without typographic changes. Use null or the designated empty value for absent quotation. Rate and quote only the article field, never the evidence descriptions. Do not copy candidate descriptions as excerpts. Use null for U0.",
+  "payload": {
+    "article": "## Assessing .NET Projects for Windows Arm64 Migration\n\nMoving a .NET project from Windows x64 or x86 to Windows Arm64 can require changes to project settings and dependencies. GitHub Copilot’s upgrade agent helps developers assess a project for migration blockers, create a plan, and update code, dependencies, and configuration.\n\nTo begin, select the upgrade agent in the agent picker and ask it to migrate the application to Windows Arm64. When prompted, select the .NET Arm64 migration scenario. The assessment can identify issues such as a native dependency that has no Arm64 binary. The scenario focuses on portability and correctness; Arm64-specific performance tuning is outside its scope.\n\nThe broader workflow also supports building migrated components for Windows Arm64. Tests can help validate runtime behavior when matching hardware or CI runners are available. Assessment and agent assistance, on their own, do not establish runtime compatibility.",
+    "audience": ".NET developers considering Windows x64 or x86 migration to Windows Arm64",
+    "units": [
+      {
+        "id": "arm64-1",
+        "category": "V4",
+        "caveat": "Assessment does not establish runtime compatibility.",
+        "detail": "One blocker to look for is a native dependency with no Arm64 binary."
+      },
+      {
+        "id": "arm64-2",
+        "category": "V3",
+        "caveat": "Source workflow only; no migration performed.",
+        "detail": "To start, select the upgrade agent in the agent picker, ask to migrate the application to Windows Arm64, and select the .NET Arm64 migration scenario when prompted."
+      },
+      {
+        "id": "arm64-3",
+        "category": "V7",
+        "caveat": "No performance guarantee.",
+        "detail": "The scenario focuses on portability and correctness; Arm64-specific performance tuning is outside its scope."
+      }
+    ]
+  }
+}

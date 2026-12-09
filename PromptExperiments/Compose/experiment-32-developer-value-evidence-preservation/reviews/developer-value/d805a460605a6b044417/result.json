@@ -1,0 +1,22 @@
+{
+  "DV1": 5,
+  "DV2": 5,
+  "DV3": 5,
+  "DV4": 5,
+  "DV5": 5,
+  "units": [
+    {
+      "id": "nuget-1",
+      "status": "U2",
+      "excerpt": "On the NuGet.org upload page, staging is selected under **Publishing Mode**.",
+      "reason": "Gives maintainers a concrete website path for staging a package."
+    },
+    {
+      "id": "nuget-2",
+      "status": "U2",
+      "excerpt": "Even the package owner cannot restore a staged package from NuGet.org, so testing should be done through a local or private feed before staging.",
+      "reason": "Clearly explains the restore limitation and the appropriate testing step."
+    }
+  ],
+  "rationale": "The publication describes specific staging and promotion capabilities, practical release tasks, actionable review and promotion steps, and relevant limitations including opt-in adoption, restore restrictions, and non-atomic group releases. It gives credible reasons for enthusiasm: controlled release timing, coordinated packages, and a human approval checkpoint."
+}

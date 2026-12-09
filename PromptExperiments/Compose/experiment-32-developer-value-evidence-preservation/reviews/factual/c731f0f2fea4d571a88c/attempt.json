@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 14959,
+  "stdout": "{\"severity\":\"F2\",\"findings\":[{\"severity\":\"F2\",\"excerpt\":\"The Durable Task Extension’s Central Design Point\",\"sourceQuote\":\"The Durable Task extension brings that execution model to Microsoft Agent Framework so you can run stateful agents as Durable Entities and coordinate multi-step workflows as durable orchestrations.\",\"narrativeQuote\":\"The story centers on the Durable Task extension’s separation of completed requests from conversation history.\",\"origin\":\"narrative\",\"kind\":\"headline\",\"explanation\":\"The headline presents this as the extension’s central design point, as authorized by the narrative, but the source evidence does not establish a separation between completed requests and conversation history.\"},{\"severity\":\"F2\",\"excerpt\":\"The Durable Task extension centers on separating completed requests from conversation history.\",\"sourceQuote\":\"For anyone new to these packages, Durable Task lets an application save execution progress outside the worker process so it can recover after a restart or scale down while waiting for external input\",\"narrativeQuote\":\"The story centers on the Durable Task extension’s separation of completed requests from conversation history.\",\"origin\":\"narrative\",\"kind\":\"capability\",\"explanation\":\"The narrative authorizes this claim, but the source describes saving execution progress outside the worker process, not separating completed requests from conversation history.\"}],\"coverage\":\"Audited headline, capability, availability, and timing claims against the narrative and source evidence. The GA and December 1 statements align with the narrative and are not contradicted by the source evidence.\"}\n\n",
+  "stderr": ""
+}

@@ -1,0 +1,45 @@
+{
+  "instruction": "Independently audit the pair using the source and selected evidence. Check every addition for support, angle relevance, factual and numerical meaning, certainty, entity, compatibility, availability, editorial scope, unchanged original content, and format neutrality. Check controls for identical A and B. Use V0 valid, V1 nonmaterial wording issue, V2 material issue, VU unresolved. Rate each candidate’s usefulness low, medium, or high independently of technical detail and state whether it was already usable in A. Do not penalize inherited issues as newly added, but flag them separately. Return {verdict,findings:[{id,usefulness,survives,reason}],issues:[string],inherited:[string],rationale}.",
+  "payload": {
+    "A": "### Selected Story\nThe GitHub Copilot app can connect to Azure Repos through the Azure DevOps extension, which is available in preview. The central point for Azure Repos developers is that enabling the extension lets them start an agent session against an Azure Repos repository from the Copilot app.\n\n### Story Progression\n- **Context:** The GitHub Copilot app supports working with Azure Repos through the Azure DevOps extension, currently in preview.\n- **Development:** Enabling the extension allows an agent session to be started against Azure Repos from the app.\n- **Endpoint:** Keep the focus on this preview capability and the step it enables: starting an agent session with Azure Repos.\n\n### Critical Constraints\n- Describe the extension as being in preview; do not imply general availability.\n- Access depends on licensing; do not imply that the integration is available to every user.",
+    "B": "### Selected Story\nThe GitHub Copilot app can connect to Azure Repos through the Azure DevOps extension, which is available in preview. The central point for Azure Repos developers is that enabling the extension lets them start an agent session against an Azure Repos repository from the Copilot app.\n\n### Story Progression\n- **Context:** The GitHub Copilot app supports working with Azure Repos through the Azure DevOps extension, currently in preview.\n- **Development:** Enabling the extension allows an agent session to be started against Azure Repos from the app.\n- **Endpoint:** Keep the focus on this preview capability and the step it enables: starting an agent session with Azure Repos.\n\n### Supporting Context\n- Microsoft describes a stand-alone GitHub Copilot license as an option for organizations without GitHub Enterprise Cloud on supported surfaces, including this integration.\n\n### Critical Constraints\n- Describe the extension as being in preview; do not imply general availability.\n- Access depends on licensing; do not imply that the integration is available to every user.",
+    "inventory": [
+      {
+        "id": "devops-1",
+        "category": "V4",
+        "quote": [
+          "GitHub Enterprise Cloud licenses already include Azure DevOps Basic usage rights. At GitHub Universe, we announced that GitHub Enterprise Cloud now also includes GitHub Copilot access at no additional Copilot seat charge, including use of the GitHub Copilot app with Azure DevOps. AI usage is billed separately through AI credits, and existing customers will be onboarded to this new model in phases. Without GitHub Enterprise Cloud, you can purchase a standalone GitHub Copilot license to use Copilot with Azure DevOps across supported surfaces, including the GitHub Copilot app integration. Ask your account team about availability and the option that fits your organization."
+        ],
+        "survival": "absent",
+        "relevant": true,
+        "usefulness": "Give teams a specific route to check eligibility.",
+        "caveat": "Source-date licensing; preview status unchanged.",
+        "supported": true,
+        "selected": true,
+        "addition": "Microsoft describes a stand-alone GitHub Copilot license as an option for organizations without GitHub Enterprise Cloud on supported surfaces, including this integration.",
+        "propositions": 1,
+        "qualification": true,
+        "inManualSynthesis": true
+      },
+      {
+        "id": "devops-2",
+        "category": "V3",
+        "quote": [
+          "Try the GitHub Copilot app with Azure Repos. Turn on the Azure DevOps extension and start your first agent session."
+        ],
+        "survival": "intact",
+        "relevant": true,
+        "usefulness": "Turning on the extension and starting a session are already explicit.",
+        "caveat": "Preview.",
+        "supported": true,
+        "selected": false,
+        "addition": "",
+        "propositions": 0,
+        "qualification": false,
+        "inManualSynthesis": true
+      }
+    ],
+    "source": "GitHub Enterprise Cloud licenses already include Azure DevOps Basic usage rights. At GitHub Universe, we announced that GitHub Enterprise Cloud now also includes GitHub Copilot access at no additional Copilot seat charge, including use of the GitHub Copilot app with Azure DevOps. AI usage is billed separately through AI credits, and existing customers will be onboarded to this new model in phases. Without GitHub Enterprise Cloud, you can purchase a standalone GitHub Copilot license to use Copilot with Azure DevOps across supported surfaces, including the GitHub Copilot app integration. Ask your account team about availability and the option that fits your organization.\nTry the GitHub Copilot app with Azure Repos. Turn on the Azure DevOps extension and start your first agent session.",
+    "angle": "Work with Azure Repos from the GitHub Copilot app"
+  }
+}

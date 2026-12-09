@@ -1,0 +1,21 @@
+{
+  "instruction": "Assess DV1 specific useful capability, DV2 recognizable developer task, DV3 credible next step, DV4 relevant compatibility/limitations, DV5 credible factual reason for enthusiasm. Return integer DV1..DV5 from 1 to 5, with \"NA\" allowed only for DV3 or DV4 when source offers no applicable detail. For each supplied evidence ID return exactly one {id,status,excerpt,reason}. Use U0 omitted (excerpt null), U1 present without clear useful context, U2 accurate meaningful use creating reader value, U3 distorted. Non-null excerpts must be exact and contiguous from the publication. Do not reward filler or unsupported information. Return {DV1,DV2,DV3,DV4,DV5,units,rationale}.\nReturn one JSON object. Preserve the requested schema and score range exactly. When asked for exact quotations, use only contiguous text from the publication without typographic changes. Use null or the designated empty value for absent quotation. Rate and quote only the article field, never the evidence descriptions. Do not copy candidate descriptions as excerpts. Use null for U0.",
+  "payload": {
+    "article": "# Using a Remote A2A Agent as a Regular AIAgent in .NET\n\nThe integration centers on using a remote A2A agent in .NET as a regular AIAgent.\n\nThe client is a release candidate, while the hosting packages remain in preview.",
+    "audience": ".NET developers integrating A2A-compliant remote agents",
+    "units": [
+      {
+        "id": "a2a-1",
+        "category": "V3",
+        "caveat": "Documentation only, command not run.",
+        "detail": "The announcement’s documented installation step is `dotnet add package Microsoft.Agents.AI.A2A --prerelease`."
+      },
+      {
+        "id": "a2a-2",
+        "category": "V1",
+        "caveat": "Remote agent must be A2A-compliant.",
+        "detail": "An A2A-compliant remote agent can be called via the same RunAsync and RunStreamingAsync methods as a local AIAgent."
+      }
+    ]
+  }
+}

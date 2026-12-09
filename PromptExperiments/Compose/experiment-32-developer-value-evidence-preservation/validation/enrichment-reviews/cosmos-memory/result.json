@@ -1,0 +1,20 @@
+{
+  "verdict": "V0",
+  "findings": [
+    {
+      "id": "cosmos-memory-1",
+      "usefulness": "medium",
+      "survives": "V0",
+      "reason": "The source identifies the Python preview package by this exact name. It is relevant and adds a useful way to locate the provider; the package name was not already usable from A."
+    },
+    {
+      "id": "cosmos-memory-2",
+      "usefulness": "medium",
+      "survives": "V0",
+      "reason": "The source names interactive_chat.py and says it is in the package’s samples folder on GitHub. This makes the walkthrough more findable; the filename and location were not already usable from A."
+    }
+  ],
+  "issues": [],
+  "inherited": [],
+  "rationale": "Both additions are supported, angle-relevant, and preserve the original content. Controls are identical in A and B; the shared authentication and service details are not new additions."
+}

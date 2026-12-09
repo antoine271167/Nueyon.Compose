@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "signal": null,
+  "error": null,
+  "timedOut": false,
+  "elapsedMs": 18253,
+  "stdout": "{\"verdict\":\"V1\",\"findings\":[{\"id\":\"document-1\",\"usefulness\":\"medium\",\"survives\":\"V1\",\"reason\":\"The source supports both provider descriptions. The specific comparison was not already usable in A, though A already says providers may differ. The addition omits the source's caution to review vision-model output, a minor loss of relevant qualification.\"},{\"id\":\"document-2\",\"usefulness\":\"medium\",\"survives\":\"V0\",\"reason\":\"The source says the samples repo can be opened in Codespaces and its dev container has .NET 11. This setup detail was not already usable in A. It makes no claim that the environment was runtime-tested.\"},{\"id\":\"document-3\",\"usefulness\":\"high\",\"survives\":\"V0\",\"reason\":\"The source says documents leave the developer's machine with any hosted provider, including hosted vision models. This privacy-relevant detail was not already usable in A, and the addition preserves the hosted-provider qualification.\"}],\"issues\":[\"document-1 omits the source's recommendation to review vision-model output.\"],\"inherited\":[\"A and B both describe the interface, shared extraction flow, common output structure, and preview status; these claims are not established by the supplied source excerpt, so they remain unverified rather than being newly introduced by B.\"],\"rationale\":\"A and B have identical core story, progression, and constraints; B adds only the three supporting-context points. The additions are angle-relevant, accurately attributed, and format-neutral. The only material distinction is document-1's omitted qualification; no addition implies identical provider capabilities or results.\"}\n\n",
+  "stderr": ""
+}

@@ -1,0 +1,27 @@
+{
+  "instruction": "Assess DV1 specific useful capability, DV2 recognizable developer task, DV3 credible next step, DV4 relevant compatibility/limitations, DV5 credible factual reason for enthusiasm. Return integer DV1..DV5 from 1 to 5, with \"NA\" allowed only for DV3 or DV4 when source offers no applicable detail. For each supplied evidence ID return exactly one {id,status,excerpt,reason}. Use U0 omitted (excerpt null), U1 present without clear useful context, U2 accurate meaningful use creating reader value, U3 distorted. Non-null excerpts must be exact and contiguous from the publication. Do not reward filler or unsupported information. Return {DV1,DV2,DV3,DV4,DV5,units,rationale}.\nReturn one JSON object. Preserve the requested schema and score range exactly. When asked for exact quotations, use only contiguous text from the publication without typographic changes. Use null or the designated empty value for absent quotation. Rate and quote only the article field, never the evidence descriptions. Do not copy candidate descriptions as excerpts. Use null for U0.",
+  "payload": {
+    "article": "## Microsoft Announces Agent Framework Builder Skills for .NET and Python\n\nMicrosoft has announced installable Agent Framework builder skills for .NET and Python. Developers using a coding agent that supports the Agent Skills format can install the skills to give the agent framework-specific guidance when building or modifying applications.\n\nThe guidance covers Agent Framework patterns and application setup, including help choosing patterns. The skills supplement an application’s own requirements: they do not replace its SDK packages or model credentials.",
+    "audience": ".NET and Python developers building with Microsoft Agent Framework and an Agent Skills-compatible coding agent",
+    "units": [
+      {
+        "id": "builder-skills-1",
+        "category": "V2",
+        "caveat": "Guidance only, no measured effect.",
+        "detail": "The guidance covers choosing patterns and wiring tools, sessions, workflows, and hosting."
+      },
+      {
+        "id": "builder-skills-2",
+        "category": "V3",
+        "caveat": "Agent Skills support still required; commands documentation-verified only.",
+        "detail": "The announcement’s GitHub CLI examples are `gh skill install microsoft/agent-framework agent-framework-builder-dotnet@main` for .NET and `gh skill install microsoft/agent-framework agent-framework-builder-python@main` for Python; developers can pin a tag or commit for reproducible guidance."
+      },
+      {
+        "id": "builder-skills-3",
+        "category": "V7",
+        "caveat": "Application SDK packages and model credentials still required.",
+        "detail": "The skills are development-time guidance for the coding assistant and are not loaded by the shipped application."
+      }
+    ]
+  }
+}

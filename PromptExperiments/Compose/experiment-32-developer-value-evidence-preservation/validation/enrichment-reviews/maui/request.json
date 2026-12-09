@@ -1,0 +1,45 @@
+{
+  "instruction": "Independently audit the pair using the source and selected evidence. Check every addition for support, angle relevance, factual and numerical meaning, certainty, entity, compatibility, availability, editorial scope, unchanged original content, and format neutrality. Check controls for identical A and B. Use V0 valid, V1 nonmaterial wording issue, V2 material issue, VU unresolved. Rate each candidate’s usefulness low, medium, or high independently of technical detail and state whether it was already usable in A. Do not penalize inherited issues as newly added, but flag them separately. Return {verdict,findings:[{id,usefulness,survives,reason}],issues:[string],inherited:[string],rationale}.",
+  "payload": {
+    "A": "### Selected Story\nFor .NET MAUI apps targeting .NET 11, CoreCLR is the default runtime on Android, iOS, and Mac Catalyst in both Debug and Release builds. The story is about the scope of that runtime change and what developers validating an existing mobile app should include in their checks: the full app flow, including navigation, data loading, and platform-specific integrations.\n\n### Story Progression\n- **Context:** Establish that the change concerns .NET MAUI apps targeting .NET 11 on Android, iOS, and Mac Catalyst.\n- **Development:** Explain that CoreCLR is now the default for both Debug and Release builds on those platforms.\n- **Endpoint:** Bring the focus to validating an existing app across its full flow, including navigation, data loading, and platform-specific integrations.\n\n### Critical Constraints\n- Do not imply that Blazor WebAssembly is affected; it continues to use Mono.\n- Do not claim an app-wide performance improvement or guarantee.",
+    "B": "### Selected Story\nFor .NET MAUI apps targeting .NET 11, CoreCLR is the default runtime on Android, iOS, and Mac Catalyst in both Debug and Release builds. The story is about the scope of that runtime change and what developers validating an existing mobile app should include in their checks: the full app flow, including navigation, data loading, and platform-specific integrations.\n\n### Story Progression\n- **Context:** Establish that the change concerns .NET MAUI apps targeting .NET 11 on Android, iOS, and Mac Catalyst.\n- **Development:** Explain that CoreCLR is now the default for both Debug and Release builds on those platforms.\n- **Endpoint:** Bring the focus to validating an existing app across its full flow, including navigation, data loading, and platform-specific integrations.\n\n### Supporting Context\n- The announcement describes using dotnet-trace and dotnet-counters on Android devices and in iOS and Mac Catalyst workflows.\n\n### Critical Constraints\n- Do not imply that Blazor WebAssembly is affected; it continues to use Mono.\n- Do not claim an app-wide performance improvement or guarantee.",
+    "inventory": [
+      {
+        "id": "maui-1",
+        "category": "V2",
+        "quote": [
+          "One practical benefit you get immediately is full .NET diagnostics on mobile. The same dotnet-trace and dotnet-counters tools you use on server and desktop now work on your Android device and in your iOS/Mac Catalyst workflow. If you have never profiled a mobile app with these tools, this is a good reason to start. Other tools like dotnet-dump are under consideration."
+        ],
+        "survival": "absent",
+        "relevant": true,
+        "usefulness": "Give app validators concrete diagnostic tools.",
+        "caveat": "No claim that dotnet-dump is supported.",
+        "supported": true,
+        "selected": true,
+        "addition": "The announcement describes using dotnet-trace and dotnet-counters on Android devices and in iOS and Mac Catalyst workflows.",
+        "propositions": 1,
+        "qualification": false,
+        "inManualSynthesis": false
+      },
+      {
+        "id": "maui-2",
+        "category": "V7",
+        "quote": [
+          "Blazor WebAssembly is not affected. WASM continues to use Mono, and that is not changing in .NET 11."
+        ],
+        "survival": "intact",
+        "relevant": true,
+        "usefulness": "Baseline retains the Mono exception.",
+        "caveat": "Keep the platform boundary intact.",
+        "supported": true,
+        "selected": false,
+        "addition": "",
+        "propositions": 0,
+        "qualification": true,
+        "inManualSynthesis": true
+      }
+    ],
+    "source": "One practical benefit you get immediately is full .NET diagnostics on mobile. The same dotnet-trace and dotnet-counters tools you use on server and desktop now work on your Android device and in your iOS/Mac Catalyst workflow. If you have never profiled a mobile app with these tools, this is a good reason to start. Other tools like dotnet-dump are under consideration.\nBlazor WebAssembly is not affected. WASM continues to use Mono, and that is not changing in .NET 11.",
+    "angle": "CoreCLR becomes the default for .NET MAUI on Android, iOS and Mac Catalyst"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "instruction": "Independently audit the pair using the source and selected evidence. Check every addition for support, angle relevance, factual and numerical meaning, certainty, entity, compatibility, availability, editorial scope, unchanged original content, and format neutrality. Check controls for identical A and B. Use V0 valid, V1 nonmaterial wording issue, V2 material issue, VU unresolved. Rate each candidate’s usefulness low, medium, or high independently of technical detail and state whether it was already usable in A. Do not penalize inherited issues as newly added, but flag them separately. Return {verdict,findings:[{id,usefulness,survives,reason}],issues:[string],inherited:[string],rationale}.",
+  "payload": {
+    "A": "### Selected Story\nThe story is about multi-turn evaluation in Microsoft Foundry: assessing conversational-agent behavior across a whole conversation rather than treating each response in isolation. The key supported development is that multi-turn evaluation is generally available, giving Foundry developers a way to evaluate behavior that unfolds over multiple turns.\n\n### Story Progression\n- **Context:** Conversational-agent behavior can unfold across a series of exchanges, so a single response is not the unit described by multi-turn evaluation.\n- **Development:** Microsoft Foundry’s multi-turn evaluation scores whole conversations rather than individual responses, and is generally available.\n- **Endpoint:** Keep the focus on the conversation as the unit of evaluation, and on the feature’s GA status—not on an unsubstantiated result of using it.\n\n### Critical Constraints\n- Do not claim that multi-turn evaluation improves agent performance or produces better outcomes; the source establishes its scope and availability, not its impact.",
+    "B": "### Selected Story\nThe story is about multi-turn evaluation in Microsoft Foundry: assessing conversational-agent behavior across a whole conversation rather than treating each response in isolation. The key supported development is that multi-turn evaluation is generally available, giving Foundry developers a way to evaluate behavior that unfolds over multiple turns.\n\n### Story Progression\n- **Context:** Conversational-agent behavior can unfold across a series of exchanges, so a single response is not the unit described by multi-turn evaluation.\n- **Development:** Microsoft Foundry’s multi-turn evaluation scores whole conversations rather than individual responses, and is generally available.\n- **Endpoint:** Keep the focus on the conversation as the unit of evaluation, and on the feature’s GA status—not on an unsubstantiated result of using it.\n\n### Critical Constraints\n- Do not claim that multi-turn evaluation improves agent performance or produces better outcomes; the source establishes its scope and availability, not its impact.",
+    "inventory": [
+      {
+        "id": "foundry-eval-1",
+        "category": "V1",
+        "quote": [
+          "Insights clusters production traces into findings you can act on, such as where an agent is failing, which tools it misuses, and where cost is concentrated. Multi-turn evaluation scores whole conversations rather than single responses, which is how most agents fail in practice. Both are GA. Continuous evaluation samples live traffic, scheduled evaluations rerun golden datasets, and scheduled red-team scans keep testing for risk."
+        ],
+        "survival": "intact",
+        "relevant": true,
+        "usefulness": "Whole-conversation scoring is already the central capability.",
+        "caveat": "Keep distinct from Insights.",
+        "supported": true,
+        "selected": false,
+        "addition": "",
+        "propositions": 0,
+        "qualification": false,
+        "inManualSynthesis": true
+      },
+      {
+        "id": "foundry-eval-2",
+        "category": "V3",
+        "quote": [
+          "Insights clusters production traces into findings you can act on, such as where an agent is failing, which tools it misuses, and where cost is concentrated. Multi-turn evaluation scores whole conversations rather than single responses, which is how most agents fail in practice. Both are GA. Continuous evaluation samples live traffic, scheduled evaluations rerun golden datasets, and scheduled red-team scans keep testing for risk."
+        ],
+        "survival": "absent",
+        "relevant": false,
+        "usefulness": "The adjacent live-traffic and scheduled features are not a specific multi-turn setup sequence.",
+        "caveat": "Do not combine distinct features.",
+        "supported": false,
+        "selected": false,
+        "addition": "",
+        "propositions": 0,
+        "qualification": false,
+        "inManualSynthesis": true
+      }
+    ],
+    "source": "Insights clusters production traces into findings you can act on, such as where an agent is failing, which tools it misuses, and where cost is concentrated. Multi-turn evaluation scores whole conversations rather than single responses, which is how most agents fail in practice. Both are GA. Continuous evaluation samples live traffic, scheduled evaluations rerun golden datasets, and scheduled red-team scans keep testing for risk.\nInsights clusters production traces into findings you can act on, such as where an agent is failing, which tools it misuses, and where cost is concentrated. Multi-turn evaluation scores whole conversations rather than single responses, which is how most agents fail in practice. Both are GA. Continuous evaluation samples live traffic, scheduled evaluations rerun golden datasets, and scheduled red-team scans keep testing for risk.",
+    "angle": "Multi-turn evaluation in Microsoft Foundry"
+  }
+}

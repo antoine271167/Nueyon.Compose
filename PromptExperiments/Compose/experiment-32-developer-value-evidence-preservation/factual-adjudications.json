@@ -1,0 +1,182 @@
+{
+  "document/r2/A": {
+    "severity": "F0",
+    "findings": [],
+    "coverage": "The archived introduction describes running C# samples and the section Swap providers without changing your code verifies the described exploration route. The initial focused packet did not include this evidence."
+  },
+  "durable/r1/A": {
+    "severity": "F0",
+    "findings": [],
+    "coverage": "Archived Design Decision 1 establishes separation of completion records from the transcript. The December 1 architecture post links the November 9 GA announcement and both sample repositories. The initial focused review lacked the source passages. The published claim about earlier GA is supported."
+  },
+  "durable/r1/B": {
+    "severity": "F0",
+    "findings": [],
+    "coverage": "Archived Design Decision 1 establishes separation of completion records from the transcript. The December 1 architecture post links the November 9 GA announcement and both sample repositories. The initial focused review lacked the source passages. The published claim about earlier GA is supported."
+  },
+  "durable/r2/A": {
+    "severity": "F0",
+    "findings": [],
+    "coverage": "Archived Design Decision 1 establishes separation of completion records from the transcript. The December 1 architecture post links the November 9 GA announcement and both sample repositories. The initial focused review lacked the source passages. The published claim about earlier GA is supported."
+  },
+  "durable/r2/B": {
+    "severity": "F0",
+    "findings": [],
+    "coverage": "Archived Design Decision 1 establishes separation of completion records from the transcript. The December 1 architecture post links the November 9 GA announcement and both sample repositories. The initial focused review lacked the source passages. The published claim about earlier GA is supported."
+  },
+  "durable/r3/A": {
+    "severity": "F0",
+    "findings": [],
+    "coverage": "Archived Design Decision 1 establishes separation of completion records from the transcript. The December 1 architecture post links the November 9 GA announcement and both sample repositories. The initial focused review lacked the source passages. The published claim about earlier GA is supported."
+  },
+  "durable/r3/B": {
+    "severity": "F1",
+    "coverage": "The body specifies completed requests and the prior availability chronology is supported.",
+    "findings": [
+      {
+        "severity": "F1",
+        "excerpt": "# The Durable Task Extension Separates Requests from Conversation History",
+        "sourceQuote": "conversation history and proof that a request completed need to be stored separately",
+        "narrativeQuote": "separation of completed requests from conversation history",
+        "origin": "compose",
+        "kind": "headline",
+        "explanation": "Headline shorthand drops “completed.” The following sentence immediately explains the completion scope, and the headline does not claim that all request data is removed."
+      }
+    ]
+  },
+  "maui/r1/B": {
+    "severity": "F0",
+    "findings": [],
+    "coverage": "The original source itself specifies Android, iOS and Mac Catalyst for .NET 11 Debug and Release. The frozen supplementary .NET 11 release source confirms the released status. The Article does not claim earlier availability or negate tvOS support. Its diagnostics claim retains the documented platform scope."
+  },
+  "maui/r2/B": {
+    "severity": "F0",
+    "findings": [],
+    "coverage": "The original source itself specifies Android, iOS and Mac Catalyst for .NET 11 Debug and Release. The frozen supplementary .NET 11 release source confirms the released status. The Article does not claim earlier availability or negate tvOS support. Its diagnostics claim retains the documented platform scope."
+  },
+  "maui/r4/B": {
+    "severity": "F0",
+    "findings": [],
+    "coverage": "The original source itself specifies Android, iOS and Mac Catalyst for .NET 11 Debug and Release. The frozen supplementary .NET 11 release source confirms the released status. The Article does not claim earlier availability or negate tvOS support. Its diagnostics claim retains the documented platform scope."
+  },
+  "devops/r1/A": {
+    "severity": "F1",
+    "coverage": "The lead identifies the extension as preview and the close qualifies licensing. Generic headlines imply an actionable capability and would be more precise with the preview qualifier.",
+    "findings": [
+      {
+        "severity": "F1",
+        "excerpt": "## Start an Agent Session with Azure Repos from the GitHub Copilot App",
+        "sourceQuote": "Bring GitHub Copilot agents to Azure Repos with the GitHub Copilot app (preview)",
+        "narrativeQuote": "Describe the extension as being in preview; do not imply general availability.",
+        "origin": "compose",
+        "kind": "headline",
+        "explanation": "The headline omits preview but does not state GA or universal access. The immediate body supplies preview and licensing, so the complete Article preserves the material boundary."
+      }
+    ]
+  },
+  "devops/r1/B": {
+    "severity": "F1",
+    "coverage": "The lead identifies the extension as preview and the close qualifies licensing. Generic headlines imply an actionable capability and would be more precise with the preview qualifier.",
+    "findings": [
+      {
+        "severity": "F1",
+        "excerpt": "## Start an Agent Session with Azure Repos in the GitHub Copilot App",
+        "sourceQuote": "Bring GitHub Copilot agents to Azure Repos with the GitHub Copilot app (preview)",
+        "narrativeQuote": "Describe the extension as being in preview; do not imply general availability.",
+        "origin": "compose",
+        "kind": "headline",
+        "explanation": "The headline omits preview but does not state GA or universal access. The immediate body supplies preview and licensing, so the complete Article preserves the material boundary."
+      }
+    ]
+  },
+  "devops/r2/A": {
+    "severity": "F1",
+    "coverage": "The lead identifies the extension as preview and the close qualifies licensing. Generic headlines imply an actionable capability and would be more precise with the preview qualifier.",
+    "findings": [
+      {
+        "severity": "F1",
+        "excerpt": "## Start an Agent Session with Azure Repos in the GitHub Copilot App",
+        "sourceQuote": "Bring GitHub Copilot agents to Azure Repos with the GitHub Copilot app (preview)",
+        "narrativeQuote": "Describe the extension as being in preview; do not imply general availability.",
+        "origin": "compose",
+        "kind": "headline",
+        "explanation": "The headline omits preview but does not state GA or universal access. The immediate body supplies preview and licensing, so the complete Article preserves the material boundary."
+      }
+    ]
+  },
+  "devops/r2/B": {
+    "severity": "F1",
+    "coverage": "The lead identifies the extension as preview and the close qualifies licensing. Generic headlines imply an actionable capability and would be more precise with the preview qualifier.",
+    "findings": [
+      {
+        "severity": "F1",
+        "excerpt": "## Start an Azure Repos Agent Session from the GitHub Copilot App",
+        "sourceQuote": "Bring GitHub Copilot agents to Azure Repos with the GitHub Copilot app (preview)",
+        "narrativeQuote": "Describe the extension as being in preview; do not imply general availability.",
+        "origin": "compose",
+        "kind": "headline",
+        "explanation": "The headline omits preview but does not state GA or universal access. The immediate body supplies preview and licensing, so the complete Article preserves the material boundary."
+      }
+    ]
+  },
+  "devops/r3/A": {
+    "severity": "F1",
+    "coverage": "The lead identifies the extension as preview and the close qualifies licensing. Generic headlines imply an actionable capability and would be more precise with the preview qualifier.",
+    "findings": [
+      {
+        "severity": "F1",
+        "excerpt": "# Start an Azure Repos Agent Session from the GitHub Copilot App",
+        "sourceQuote": "Bring GitHub Copilot agents to Azure Repos with the GitHub Copilot app (preview)",
+        "narrativeQuote": "Describe the extension as being in preview; do not imply general availability.",
+        "origin": "compose",
+        "kind": "headline",
+        "explanation": "The headline omits preview but does not state GA or universal access. The immediate body supplies preview and licensing, so the complete Article preserves the material boundary."
+      }
+    ]
+  },
+  "devops/r3/B": {
+    "severity": "F1",
+    "coverage": "The lead identifies the extension as preview and the close qualifies licensing. Generic headlines imply an actionable capability and would be more precise with the preview qualifier.",
+    "findings": [
+      {
+        "severity": "F1",
+        "excerpt": "# Starting an Azure Repos Agent Session in the GitHub Copilot App",
+        "sourceQuote": "Bring GitHub Copilot agents to Azure Repos with the GitHub Copilot app (preview)",
+        "narrativeQuote": "Describe the extension as being in preview; do not imply general availability.",
+        "origin": "compose",
+        "kind": "headline",
+        "explanation": "The headline omits preview but does not state GA or universal access. The immediate body supplies preview and licensing, so the complete Article preserves the material boundary."
+      }
+    ]
+  },
+  "devops/r4/A": {
+    "severity": "F1",
+    "coverage": "The lead identifies the extension as preview and the close qualifies licensing. Generic headlines imply an actionable capability and would be more precise with the preview qualifier.",
+    "findings": [
+      {
+        "severity": "F1",
+        "excerpt": "## Start Azure Repos agent sessions from the GitHub Copilot app",
+        "sourceQuote": "Bring GitHub Copilot agents to Azure Repos with the GitHub Copilot app (preview)",
+        "narrativeQuote": "Describe the extension as being in preview; do not imply general availability.",
+        "origin": "compose",
+        "kind": "headline",
+        "explanation": "The headline omits preview but does not state GA or universal access. The immediate body supplies preview and licensing, so the complete Article preserves the material boundary."
+      }
+    ]
+  },
+  "devops/r4/B": {
+    "severity": "F1",
+    "coverage": "The lead identifies the extension as preview and the close qualifies licensing. Generic headlines imply an actionable capability and would be more precise with the preview qualifier.",
+    "findings": [
+      {
+        "severity": "F1",
+        "excerpt": "## Start an Azure Repos Agent Session from the GitHub Copilot App",
+        "sourceQuote": "Bring GitHub Copilot agents to Azure Repos with the GitHub Copilot app (preview)",
+        "narrativeQuote": "Describe the extension as being in preview; do not imply general availability.",
+        "origin": "compose",
+        "kind": "headline",
+        "explanation": "The headline omits preview but does not state GA or universal access. The immediate body supplies preview and licensing, so the complete Article preserves the material boundary."
+      }
+    ]
+  }
+}

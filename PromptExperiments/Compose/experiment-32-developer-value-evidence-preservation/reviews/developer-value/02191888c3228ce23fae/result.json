@@ -1,0 +1,22 @@
+{
+  "DV1": 5,
+  "DV2": 4,
+  "DV3": 4,
+  "DV4": 4,
+  "DV5": 4,
+  "units": [
+    {
+      "id": "nuget-1",
+      "status": "U0",
+      "excerpt": null,
+      "reason": "The article describes promotion but omits the upload-page staging option."
+    },
+    {
+      "id": "nuget-2",
+      "status": "U0",
+      "excerpt": null,
+      "reason": "It does not mention that staging provides no private restore feed or recommend testing on a local or private feed first."
+    }
+  ],
+  "rationale": "Clearly explains private validation and explicit promotion, with useful distinctions from unlisting and the non-atomic timing of group releases. The workflow is recognizable but lacks concrete staging instructions and the private-feed limitation."
+}

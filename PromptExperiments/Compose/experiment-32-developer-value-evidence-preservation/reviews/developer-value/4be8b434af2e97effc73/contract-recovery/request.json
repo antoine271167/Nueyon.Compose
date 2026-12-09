@@ -1,0 +1,15 @@
+{
+  "instruction": "Assess DV1 specific useful capability, DV2 recognizable developer task, DV3 credible next step, DV4 relevant compatibility/limitations, DV5 credible factual reason for enthusiasm. Return integer DV1..DV5 from 1 to 5, with \"NA\" allowed only for DV3 or DV4 when source offers no applicable detail. For each supplied evidence ID return exactly one {id,status,excerpt,reason}. Use U0 omitted (excerpt null), U1 present without clear useful context, U2 accurate meaningful use creating reader value, U3 distorted. Non-null excerpts must be exact and contiguous from the publication. Do not reward filler or unsupported information. Return {DV1,DV2,DV3,DV4,DV5,units,rationale}.\nReturn one JSON object. Preserve the requested schema and score range exactly. When asked for exact quotations, use only contiguous text from the publication without typographic changes. Use null or the designated empty value for absent quotation. Rate and quote only the article field, never the evidence descriptions. Do not copy candidate descriptions as excerpts. Use null for U0.",
+  "payload": {
+    "article": "## Start an Azure Repos Agent Session from the GitHub Copilot App\n\nThe GitHub Copilot app can connect to Azure Repos through the Azure DevOps extension, which is currently in preview. Enabling the extension lets developers start an agent session in the app against an Azure Repos repository.\n\nAccess depends on licensing. Organizations without GitHub Enterprise Cloud can purchase a standalone GitHub Copilot license for use on supported surfaces, including this integration.",
+    "audience": "Azure Repos developers who want to start Copilot agent sessions",
+    "units": [
+      {
+        "id": "devops-1",
+        "category": "V4",
+        "caveat": "Source-date licensing; preview status unchanged.",
+        "detail": "Organizations without GitHub Enterprise Cloud can purchase a standalone GitHub Copilot license for use on supported surfaces, including this integration."
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "DV1": 4,
+  "DV2": 4,
+  "DV3": 4,
+  "DV4": 5,
+  "DV5": 4,
+  "units": [
+    {
+      "id": "document-1",
+      "status": "U2",
+      "excerpt": "PdfPig reads existing text in PDFs, while a vision model can read scans and images. The vision model’s output should be reviewed.",
+      "reason": "Clearly distinguishes useful provider capabilities and flags a relevant limitation."
+    },
+    {
+      "id": "document-2",
+      "status": "U2",
+      "excerpt": "The announcement’s sample repository can be opened in GitHub Codespaces with a .NET 11 dev container.",
+      "reason": "Gives developers a concrete, accessible next step for trying the samples."
+    },
+    {
+      "id": "document-3",
+      "status": "U2",
+      "excerpt": "When using a hosted provider—including a hosted vision model—the document leaves the developer’s machine.",
+      "reason": "Clearly communicates a relevant data-handling limitation of hosted providers."
+    }
+  ],
+  "rationale": "The article describes a concrete .NET document-extraction workflow, a practical way to explore it, and meaningful provider differences and limitations. The shared API and ability to compare provider results are credible reasons for interest."
+}

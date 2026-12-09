@@ -1,0 +1,26 @@
+{
+  "verdict": "V0",
+  "findings": [
+    {
+      "id": "builder-skills-1",
+      "usefulness": "high",
+      "survives": "V0",
+      "reason": "Supported by the source. It adds relevant examples of what the guidance covers; A already mentions patterns and application setup generally, but not tools, sessions, workflows, or hosting."
+    },
+    {
+      "id": "builder-skills-2",
+      "usefulness": "medium",
+      "survives": "V0",
+      "reason": "Both GitHub CLI commands and the advice to pin a tag or commit are supported. The GitHub CLI route is clearly identified, and A did not already provide installation instructions."
+    },
+    {
+      "id": "builder-skills-3",
+      "usefulness": "medium",
+      "survives": "V0",
+      "reason": "Supported and relevant clarification that the skills guide the coding assistant rather than run in the shipped application. A implies they do not replace application dependencies, but does not state this runtime distinction explicitly."
+    }
+  ],
+  "issues": [],
+  "inherited": [],
+  "rationale": "B preserves A unchanged and adds only source-supported, relevant context. The coding-agent compatibility qualification remains intact; commands, scope, certainty, entities, and wording are appropriately specific. The A/B controls are identical."
+}
