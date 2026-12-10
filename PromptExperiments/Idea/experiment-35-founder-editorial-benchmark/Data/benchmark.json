@@ -1,0 +1,181 @@
+{
+  "version": "1",
+  "topics": [
+    {
+      "id": "59505475816ecf28",
+      "title": "Build for What\u2019s Next: A New Compatibility Model for Visual Studio Extensions",
+      "description": "Visual Studio 2026 version 18.12 supports publishing multiple SDK-targeted VSIX payloads under one Marketplace entry. Visual Studio selects the matching payload during installation and updates. Multiple payloads are available for Marketplace entries supporting Visual Studio 2022 or later.",
+      "published": "2026-11-30",
+      "url": "https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/"
+    },
+    {
+      "id": "25d4132d37d2aee6",
+      "title": "AI is Changing the Cross-Platform Decision Matrix",
+      "description": "Microsoft reports rebuilding a .NET MAUI app with platform UI using AI coding agents and compares implementation, maintenance considerations and runtime measurements for that app.",
+      "published": "2026-11-20",
+      "url": "https://devblogs.microsoft.com/dotnet/ai-cross-platform-decision-matrix/"
+    },
+    {
+      "id": "d9451399fd8f5364",
+      "title": "Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales",
+      "description": "Azure Speech LLM 11-2026 supports 103 languages across 166 locales through enhanced mode on the fast transcription API. For mixed-language audio, the LLM Speech model can detect supported languages when locales are omitted. Existing LLM Speech integrations receive the service-managed update without code changes.",
+      "published": "2026-12-07",
+      "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/"
+    },
+    {
+      "id": "4d0320d43b0ddefa",
+      "title": "Build locally with Azure SQL Database container, now in public preview",
+      "description": "Azure SQL Database has a public-preview Linux container for local development and testing on x64 or ARM64. It works offline after the image is downloaded. Windows command examples run inside WSL. Microsoft advises validating in Azure before deployment because the container does not fully replicate the managed service.",
+      "published": "2026-11-17",
+      "url": "https://devblogs.microsoft.com/azure-sql/build-locally-with-azure-sql-database-container-now-in-public-preview/"
+    },
+    {
+      "id": "f798078535e43984",
+      "title": "Customize Visual Studio with our latest settings updates!",
+      "description": "Visual Studio 2026\u2019s unified settings offers Fonts \u0026 Colors in the November update, with changes synchronized to settings.json. Keyboard Shortcuts is available in the latest Insiders release at the time of the announcement.",
+      "published": "2026-12-02",
+      "url": "https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/"
+    },
+    {
+      "id": "d0bfa20b4fdd3c0e",
+      "title": "Enterprise Live Migrations is now generally available",
+      "description": "Azure DevOps Enterprise Live Migrations (ELM) is generally available for moving repositories to GitHub Enterprise Cloud with data residency. It synchronizes changes while the Azure DevOps repository stays available, then performs a final sync during a team-initiated cutover.",
+      "published": "2026-12-01",
+      "url": "https://devblogs.microsoft.com/devops/elm/"
+    },
+    {
+      "id": "81d193a712864d34",
+      "title": "Live technical training, wherever you are: A VSLive! benefit for Visual Studio subscribers",
+      "description": "Microsoft describes VSLive! technical training on topics including .NET and AI. Eligible Visual Studio subscribers can access discounts of up to $900 off standard event pricing for virtual training and in-person conferences.",
+      "published": "2026-11-19",
+      "url": "https://devblogs.microsoft.com/visualstudio/live-technical-training-wherever-you-are-a-vslive-benefit-for-visual-studio-subscribers/"
+    },
+    {
+      "id": "34cb5b7fbf760d00",
+      "title": "New guidance to optimize Git performance in Azure Repos",
+      "description": "Microsoft published Azure Repos guidance on repository size and clone costs. It discusses storage and compression, large files and how much history clients download.",
+      "published": "2026-11-23",
+      "url": "https://devblogs.microsoft.com/devops/new-guidance-to-optimize-git-performance-in-azure-repos/"
+    },
+    {
+      "id": "df1f262298119593",
+      "title": "Introducing staged publishing on NuGet.org",
+      "description": "NuGet.org introduced opt-in staged publishing for all package publishers. A single package or a staging group stays private during validation and review until an authorized maintainer promotes it through the website.",
+      "published": "2026-11-17",
+      "url": "https://devblogs.microsoft.com/dotnet/nuget-staged-publishing/"
+    },
+    {
+      "id": "bc5c074bac369d37",
+      "title": "Give your coding agent a head start with Microsoft Agent Framework skills for .NET and Python",
+      "description": "Microsoft added installable Microsoft Agent Framework builder skills for .NET and Python. They provide development-time guidance for coding assistants that support the Agent Skills format, covering choices such as tools, sessions, workflows and hosting.",
+      "published": "2026-11-04",
+      "url": "https://devblogs.microsoft.com/agent-framework/give-your-coding-agent-a-head-start-with-microsoft-agent-framework-skills-for-net-and-python/"
+    }
+  ],
+  "pairs": [
+    {
+      "topicId": "59505475816ecf28",
+      "articles": [
+        {
+          "id": "452f4fa5c19e4989",
+          "body": "## How Visual Studio Selects Extension Payloads\n\nA C# extension can provide separate payloads built for its declared Visual Studio SDK target frameworks instead of relying on one payload for every version. Visual Studio selects the payload that corresponds to the customer\u2019s version during installation and when the extension is updated.\n\nFor example, an extension targeting Visual Studio 17.14 and 18.12 can have an 18.12 payload that uses newer APIs, alongside a 17.14 payload for compatible installations. Visual Studio selects the corresponding payload for each version in both cases. The example applies to compatible installations and supported APIs."
+        },
+        {
+          "id": "caebda3b9b3586ef",
+          "body": "## One Marketplace Entry, Multiple Visual Studio Extension Payloads\n\nVisual Studio 2026 version 18.12 supports publishing multiple SDK-targeted extension payloads under a single Marketplace entry. This allows an extension to offer different payloads for different Visual Studio versions, with Visual Studio selecting the matching one.\n\nFor example, an extension could include an 18.12 payload that uses newer APIs alongside a 17.14 payload for compatible earlier installations. The earlier payload is intended for installations it supports; the model does not mean that every extension using newer APIs can run on every earlier version.\n\nThe central feature is that version-targeted payloads for newer and compatible earlier Visual Studio installations can be offered through one Marketplace entry."
+        }
+      ]
+    },
+    {
+      "topicId": "25d4132d37d2aee6",
+      "articles": [
+        {
+          "id": "47e75a74222d03ff",
+          "body": "# Barista Notes Benchmark Results Depend on Build Settings and Routes\n\nBarista Notes\u2019 comparison of .NET MAUI and platform UI measured startup, Android package size, and navigation. The results differ depending on the build configuration and route, so they describe specific comparisons rather than a general performance ranking.\n\nIn matched tests with full ReadyToRun, platform UI had lower startup medians on the tested iPhone 15 Pro and Pixel 5. Android package-size results depended on how the builds were configured: platform UI\u2019s package was smaller in the matched comparison, but its APK was larger when each implementation\u2019s defaults were compared. Those default builds used different ReadyToRun settings and profile coverage.\n\nNavigation medians also varied across routes and configurations. The package sizes include app-specific dependencies, and navigation timings include more than navigation itself, so neither measurement isolates framework overhead. Together, the results show how the comparison turned out for the tested app, devices, configurations, and routes\u2014not a single verdict on which UI approach performs better."
+        },
+        {
+          "id": "8b949e3ff3db661a",
+          "body": "## A Second UI, and the Work After It\n\nIn one app experiment, agents produced a platform-specific UI alongside an existing .NET MAUI app with less than four hours of the author\u2019s prompting and validation. That measure describes the author\u2019s effort on the rewrite; it is separate from the worker model time recorded in a later feature snapshot.\n\nBefore either version was signed off, that snapshot recorded 121.2 minutes of worker model time for the platform UI and 87.6 minutes for the MAUI version. The author also reports reviewing and testing the app platform by platform, validating it on devices, and making follow-up fixes.\n\nThe experiment shows that producing a second UI with AI assistance did not remove the work of checking and maintaining it. These figures describe one app and one pre-sign-off snapshot, not a general or lifetime comparison of costs."
+        }
+      ]
+    },
+    {
+      "topicId": "d9451399fd8f5364",
+      "articles": [
+        {
+          "id": "2e7592f87d2a6fa3",
+          "body": "## LLM Speech Expands Coverage to 103 Languages\n\nMicrosoft\u2019s 11-2026 LLM Speech release expands stated language coverage from 50 languages to 103 across 166 locales. It also describes support for using long-tail languages in the same transcription workflow customers use for languages such as English, Spanish, or Hindi.\n\nThe expanded coverage is connected to an existing workflow for education, public-sector, and global contact-center customers. Availability is limited to regions where LLM Speech is offered, through enhanced mode on the fast transcription API.\n\nThe release more than doubles LLM Speech\u2019s stated language coverage while placing long-tail languages within the same workflow direction."
+        },
+        {
+          "id": "b97c06ef2b6f808e",
+          "body": "## Choosing Whether to Add a Locale Hint for Azure LLM Speech\n\nAzure LLM Speech supports multilingual detection by default, so a locale hint is not needed for every transcription request. For audio containing more than one supported language, omit \u0060locales\u0060.\n\nUse a locale hint for genuinely single-language audio. It is not a way to force recognition of a mixed-language conversation."
+        }
+      ]
+    },
+    {
+      "topicId": "4d0320d43b0ddefa",
+      "articles": [
+        {
+          "id": "353bd3015e8d74e4",
+          "body": "# A Local Development Container for Azure SQL Database\n\nA public-preview container lets developers run the Azure SQL Database engine locally. Microsoft\u2019s stated aim is to bring the engine\u2019s behavior closer to the local development environment so developers can identify compatibility issues earlier. This is an intended use, not a reported comparative result.\n\nThe container is a development and testing environment, not a complete replica of the managed service or a production environment. Local testing does not replace validating applications in Azure."
+        },
+        {
+          "id": "cd72c16a6065ac92",
+          "body": "# Isolated Database Environments for CI Integration Tests\n\nCI integration tests can use isolated, disposable database environments to exercise real queries, constraints, and transactions without sharing database state across runs. The approach is guidance for testing against Azure SQL Database behavior, not evidence of improved test outcomes.\n\nA suggested setup is to start an isolated database, wait until a SQL connection succeeds, load deterministic test data, and then run the tests. Pinning the image version or digest is also recommended for repeatable runs.\n\nThe container is a development and testing environment, not a complete replica of Azure SQL Database. The application should still be validated in Azure before deployment."
+        }
+      ]
+    },
+    {
+      "topicId": "f798078535e43984",
+      "articles": [
+        {
+          "id": "a4a5b059e088c83e",
+          "body": "# Visual Studio 2026 Extends Unified Settings to Customization\n\nVisual Studio 2026 introduced a more unified settings experience intended to make settings easier to find, understand, and change. Two features extend that experience to everyday customization: Fonts \u0026 Colors, available to everyone in the November update, and Keyboard Shortcuts, available to try in the latest Insiders release.\n\nFonts \u0026 Colors lets users search and browse by category, then customize settings directly. Keyboard Shortcuts lets Insiders apply a keyboard scheme, find commands, and manage bindings.\n\nThe features bring appearance and keyboard customization into the unified settings experience, with Fonts \u0026 Colors available to everyone and Keyboard Shortcuts currently available in Insiders."
+        },
+        {
+          "id": "f6f386fd52a934aa",
+          "body": "## Keyboard Shortcuts in Visual Studio Insiders\n\nVisual Studio\u2019s latest Insiders release includes Keyboard Shortcuts as part of its unified settings experience. It brings together applying a keyboard scheme, finding commands and their current shortcuts, and managing key bindings in one place.\n\nTry the experience in Insiders and report what works or where you encounter gaps."
+        }
+      ]
+    },
+    {
+      "topicId": "d0bfa20b4fdd3c0e",
+      "articles": [
+        {
+          "id": "a6907e0ad6d1cf7c",
+          "body": "## ELM\u2019s Two-Stage Repository Migration\n\nELM supports migration from Azure DevOps repositories to GitHub Enterprise Cloud with data residency through a staged process.\n\nFirst, repository data synchronizes in the background while the Azure DevOps repository remains available to developers. Customers then initiate a final synchronization and cutover, with a brief downtime window reserved for that final stage.\n\nELM\u2019s intended approach is to make migration more predictable and minimize disruption; these are goals, not guaranteed or measured outcomes."
+        },
+        {
+          "id": "bb01e81f815d706d",
+          "body": "## Migrating Repositories Without Replacing Azure DevOps Services\n\nELM supports migrating repository data and pull-request metadata from Azure DevOps to GitHub Enterprise Cloud with data residency. The migration covers repository content, not the entire Azure DevOps platform.\n\nRepository history and pull-request metadata move to GitHub. Work items and pipeline definitions do not. Azure Pipelines can be rewired to use the migrated GitHub repository, while Azure Boards and Azure Pipelines can remain in use through separate arrangements.\n\nThe repository migration and continued use of these Azure DevOps services are compatible, but keeping the services does not migrate their associated work items or pipeline definitions."
+        }
+      ]
+    },
+    {
+      "topicId": "81d193a712864d34",
+      "articles": [
+        {
+          "id": "3266d91ca1687a2c",
+          "body": "# The Reasoning Behind Technical Choices\n\nTechnical documentation can explain how a technology is intended to work. Instructor-led workshops offer another kind of engagement: developers can explore how an experienced practitioner approaches a problem and ask questions about the choices involved.\n\nParticipants can discuss why particular decisions were made and consider alternatives. Azure design offers a brief illustration: priorities such as scalability, performance, and cost may need to be balanced against specific requirements. The right choices depend on the context rather than serving as one-size-fits-all answers.\n\nLive workshops can make the reasoning and trade-offs behind technical choices available for discussion, beyond the technical explanation itself."
+        },
+        {
+          "id": "3a1abe4defa9ab8f",
+          "body": "# VSLive! Virtual Training Covers .NET and AI Agents\n\nVSLive!\u2019s virtual training listings include programs for Visual Studio subscribers across .NET development and AI agents. Options range from a four-day .NET full-stack course with Copilot to a two-day workshop on modernizing legacy systems with AI coding agents, as well as a multi-week course on Microsoft Foundry.\n\nEligible Visual Studio subscribers can check the Subscriber Portal for the benefit and discount code available for a specific event before registering. Discounts vary by event, with savings of up to $900 possible."
+        }
+      ]
+    },
+    {
+      "topicId": "34cb5b7fbf760d00",
+      "articles": [
+        {
+          "id": "02bbcd82f19b5f45",
+          "body": "# Azure Repos: Repository Growth and Clone Transfers\n\nThe Azure Repos performance guide addresses two distinct parts of repository performance: the data stored in a repository and the data downloaded by clients.\n\nBinary changes can be less amenable to delta compression, while inconsistent ordering in generated text can lead Git to store extra data. These are contributors to stored-data growth. Separately, the default \u0060git clone\u0060 downloads data for all remote branches.\n\nThe guide covers identifying contributors to repository growth and reducing clone and fetch transfers. It treats stored data and client downloads as separate concerns."
+        },
+        {
+          "id": "ea079543f03b7baf",
+          "body": "## How Repository Contents Can Add to Git History\n\nThe contents of a repository can affect how much data Git stores across versions. Two examples are binaries that differ substantially from one version to another, which may delta-compress less effectively, and generated text with inconsistent ordering, which can cause Git to store extra data even when an update is small.\n\nFor repositories in Azure Repos, the \u201COptimize repository performance\u201D guide offers information on checking repository health, identifying contributors to growth, and reducing the data transferred during clones and fetches."
+        }
+      ]
+    }
+  ]
+}

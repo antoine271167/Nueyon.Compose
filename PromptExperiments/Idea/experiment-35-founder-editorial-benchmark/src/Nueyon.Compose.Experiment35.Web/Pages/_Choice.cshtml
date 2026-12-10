@@ -1,0 +1,11 @@
+@model ChoiceField
+<fieldset>
+    <legend>@Model.Label</legend>
+    <div class="choices">
+        @foreach (var choice in Model.Options)
+        {
+            <label><input type="radio" name="@Model.Name" value="@choice.Value" checked="@(Model.Value == choice.Value)" /> @choice.Label</label>
+        }
+        <label class="skip"><input type="radio" name="@Model.Name" value="" checked="@(Model.Value is null)" /> Skip</label>
+    </div>
+</fieldset>

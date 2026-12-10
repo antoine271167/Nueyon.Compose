@@ -1,0 +1,138 @@
+@page
+@model IndexModel
+@{
+    var state = Model.State;
+    var active = state is { Finalized: null };
+}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Founder editorial benchmark</title>
+    <link rel="stylesheet" href="~/benchmark.css" />
+</head>
+<body>
+<header class="masthead">
+    <div class="brand">Nuëyon.Compose <span>Experiment 35</span></div>
+    @if (state is not null)
+    {
+        <a class="button secondary" asp-page-handler="Export">@(active ? "Export Progress" : "Export Results")</a>
+    }
+</header>
+<main class="@(state?.Round == 2 && active && !Model.Reviewing ? "wide" : "")">
+    @if (Model.Error is not null)
+    {
+        <p role="alert" class="notice">@Model.Error</p>
+    }
+    @if (state is null)
+    {
+        <h1>Founder editorial benchmark</h1>
+        <p class="intro">Judge which technology announcements make you curious, then compare two publications for each paired subject.</p>
+        <p>@Model.TopicCount announcements · @Model.PairCount publication pairs</p>
+        <p>Every question is optional. Give your first impression before opening source links. Your answers save locally when you submit each screen.</p>
+        <form method="post" asp-page-handler="Start"><button>Start evaluation</button></form>
+    }
+    else if (!active)
+    {
+        <p class="eyebrow">Assessment finalized</p>
+        <h1>Your evaluation is saved</h1>
+        <p>@state.News.Count of @Model.TopicCount news screens and @state.Publications.Count of @Model.PairCount publication screens submitted, including skips.</p>
+        <p>Export your results and follow the README analysis command to reveal the Idea origins and compare historical judgments.</p>
+        <a class="button" asp-page-handler="Export">Export Results</a>
+    }
+    else if (Model.Reviewing)
+    {
+        <p class="eyebrow">Review submission</p>
+        <h1>Finalize your evaluation</h1>
+        <p>@state.News.Count of @Model.TopicCount news screens and @state.Publications.Count of @Model.PairCount publication screens submitted, including skips.</p>
+        <form method="post" asp-page-handler="Finalize">
+            <input type="hidden" name="Revision" value="@state.Revision" />
+            <label class="confirm"><input type="checkbox" name="confirm" value="true" required /> Lock these answers and finish the evaluation.</label>
+            <div class="actions"><a class="button secondary" asp-page="/Index">Return to answers</a><button>Finalize evaluation</button></div>
+        </form>
+    }
+    else
+    {
+        <div class="round">
+            <p class="eyebrow">Round @state.Round of 2 · @(state.Round == 1 ? "News Interest" : "Publication Preference")</p>
+            <span class="saved">Saved locally</span>
+        </div>
+        <div class="progress">
+            <progress aria-label="Round position" value="@(state.Position + 1)" max="@Model.Count"></progress>
+            <span>@(state.Position + 1) / @Model.Count</span>
+        </div>
+        @if (Model.Topic is { } topic)
+        {
+            <section class="source">
+                <h1>@topic.Title</h1>
+                <p class="intro">@topic.Description</p>
+                <p class="metadata"><time datetime="@topic.Published.ToString("yyyy-MM-dd")">@topic.Published.ToString("d MMMM yyyy")</time> ·
+                    <a href="@topic.Url" target="_blank" rel="noopener noreferrer">Official Microsoft announcement</a></p>
+            </section>
+        }
+        else
+        {
+            <h1>Compare the publications</h1>
+            <p>Read both Articles about the same announcement before answering.</p>
+            <div class="articles">
+                <article><h2>Publication X</h2>@ArticleMarkdown.Render(Model.X!.Body)</article>
+                <article><h2>Publication Y</h2>@ArticleMarkdown.Render(Model.Y!.Body)</article>
+            </div>
+        }
+
+        <form method="post" asp-page-handler="Save" class="questions">
+            <input type="hidden" name="Revision" value="@state.Revision" />
+            @if (state.Round == 1)
+            {
+                <partial name="_Choice" model='ChoiceField.Rating("Interest", "How interesting is this announcement? (1 low, 5 high)", Model.Interest)' />
+                <partial name="_Choice" model='ChoiceField.Enum("Novelty", "Is this new to you?", Model.Novelty)' />
+                <partial name="_Choice" model='ChoiceField.Enum("Click", "Would you open the official announcement to learn more?", Model.Click)' />
+            }
+            else
+            {
+                <partial name="_Choice" model='ChoiceField.Enum("Preference", "Which publication would you rather read?", Model.Preference)' />
+                <div class="article-questions">
+                    <div>
+                        <partial name="_Choice" model='ChoiceField.Rating("InterestX", "How interesting is X? (1 low, 5 high)", Model.InterestX)' />
+                        <partial name="_Choice" model='ChoiceField.Enum("ClickX", "Would you click through after reading X?", Model.ClickX)' />
+                    </div>
+                    <div>
+                        <partial name="_Choice" model='ChoiceField.Rating("InterestY", "How interesting is Y? (1 low, 5 high)", Model.InterestY)' />
+                        <partial name="_Choice" model='ChoiceField.Enum("ClickY", "Would you click through after reading Y?", Model.ClickY)' />
+                    </div>
+                </div>
+            }
+            <label for="comment">@(state.Round == 1 ? "Why does it interest you, or why not?" : "What makes one publication better or worse?") <span class="muted">(optional)</span></label>
+            <textarea id="comment" name="Comment" rows="2" maxlength="2000">@Model.Comment</textarea>
+            <div class="actions">
+                @if (state.Position > 0) { <button class="secondary" name="move" value="previous">Previous</button> }
+                <button class="secondary" name="move" value="save">Save answers</button>
+                @if (state.Position < Model.Count - 1) { <button name="move" value="next">Next</button> }
+                else if (state.Round == 1) { <button name="move" value="publications">Submit news round</button> }
+                else { <button name="move" value="review">Review submission</button> }
+            </div>
+            @if (state.Round == 2 || state.NewsSubmitted is not null && state.Position < Model.Count - 1)
+            {
+                <div class="actions">
+                    @if (state.Round == 2) { <button class="secondary" name="move" value="news">Revisit news round</button> }
+                    else { <button class="secondary" name="move" value="publications">Return to publications</button> }
+                </div>
+            }
+        </form>
+    }
+    <details class="import" open="@(Model.Error is not null)">
+        <summary>Import Progress</summary>
+        <form method="post" asp-page-handler="Import" enctype="multipart/form-data">
+            <label for="export">Choose a progress or results JSON file</label>
+            <input id="export" name="export" type="file" accept=".json,application/json" required />
+            @if (state is not null)
+            {
+                <label class="confirm"><input name="replace" type="checkbox" value="true" required /> Replace the evaluation open in this browser.</label>
+            }
+            <button class="secondary">Import evaluation</button>
+        </form>
+    </details>
+</main>
+</body>
+</html>
