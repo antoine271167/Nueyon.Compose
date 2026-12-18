@@ -1,0 +1,14 @@
+{
+  "input": {
+    "content": "--- BEGIN SOURCE: source.md ---\r\n\r\n# Nu\u00EByon.Compose CLI input capture\n\nNu\u00EByon.Compose provides a command-line host for a five-agent workflow: Idea, Research, Synthesis, Narrative and Compose. The CLI also supports running these agents individually with JSON input and output files.\n\nThe run workflow command accepts an optional --capture-inputs directory. When enabled, it creates a unique run directory and writes the input passed to each agent at its boundary. Capture is disabled by default. These captured inputs can be supplied to the individual agent commands for replay. Input and captured files can contain source material and generated content.\n\nThe describe --format json command reports commands, accepted options, agent input and result schemas, exit codes, prompt defaults and credential requirements. Discovery commands do not load model configuration or invoke model services. Runtime commands use configured model services.\n\nThis source describes CLI behavior from the repository CLI-README.md. It makes no measured claim about productivity, reliability or editorial quality. This is an administrative pipeline smoke check, not an Experiment 36 article variant.\r\n\r\n--- END SOURCE: source.md ---\r\n\r\n"
+  },
+  "selectedIdea": {
+    "idea": {
+      "title": "Opt-in capture makes agent inputs replayable",
+      "description": "The workflow can save the input passed to each agent at its boundary in a unique run directory, and those captures can be used with individual-agent commands for replay. This offers a way to inspect and rerun the inputs used in a workflow; the source makes no claim about resulting improvements in reliability or quality.",
+      "audience": "Users of the Nu\u00EByon.Compose CLI who run multi-agent workflows or individual agents.",
+      "rationale": "It connects a specific workflow option to a concrete capability\u2014replaying captured agent inputs\u2014while clarifying that capture is disabled by default and does not establish any measured benefit.",
+      "evidence": "The source states that \u0060run\u0060 accepts an optional \u0060--capture-inputs\u0060 directory, creates a unique run directory when enabled, and writes input passed to each agent at its boundary. Captured inputs can be supplied to individual-agent commands. Capture is disabled by default. The source does not report measured effects or explain retention or access controls; because captured files can contain source material and generated content, handling them as content-bearing files is a reasonable inference, not a stated policy."
+    }
+  }
+}

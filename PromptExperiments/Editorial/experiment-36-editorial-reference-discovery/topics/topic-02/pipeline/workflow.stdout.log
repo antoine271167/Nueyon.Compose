@@ -1,0 +1,90 @@
+
+========================================
+          Nueyon.Compose
+       AI Idea Composition
+========================================
+
+Loading Markdown files from: C:\Workspaces\Nueyon.Compose\PromptExperiments\Editorial\experiment-36-editorial-reference-discovery\topics\topic-02\pipeline\input
+
+Processing...
+
+Selected Idea
+-------------
+
+Turn an Aspire resource graph into a diagram you can share
+Aspire 17's `aspire describe --format mermaid` exports a running AppHost's resource graph as Mermaid text. That creates a documented way to include a compact diagram in places such as a pull request; the source gives a PR example as an illustration, not a measured outcome.
+
+Research
+--------
+
+### Facts
+1. Aspire's 17 November 2026 blog post by Maddy Montaquila describes `aspire describe --format mermaid` as printing a running application's resource graph in Mermaid; it cites pull-request descriptions, presentations, and coding-agent context as uses. The dashboard can also export the graph. [F01; S1]
+2. The CLI reference documents `aspire describe --format Mermaid > resources.mmd`: `aspire describe` works with a running AppHost, and Mermaid format outputs diagram text rather than the default table. The format name is case-insensitive; output is a `flowchart LR` without surrounding Markdown fences. [F02, F04; S2]
+3. The exported graph represents the AppHost resource graph. Its directed connections are based on resource references, not a network-traffic trace of all actual runtime calls. [F05; S2]
+4. GitHub renders Mermaid in pull requests and other supported locations when the definition is inside a fenced code block labelled `mermaid`. Since Aspire's export omits that wrapper, it must be added when pasting the text into a GitHub description. [F08; S2, S4]
+5. The documented pull-request workflow-start the AppHost, export its graph, and include the diagram with an explanation-is illustrative, not a reported execution or measured result. The source bundle reports no test, benchmark, time saving, or complete architecture review. [F09, F11; S1-S4]
+6. The export is a per-invocation snapshot; Mermaid format does not support `--follow`. Parameters, endpoints, configuration values, and resource status are not included. Hidden resources can be included with `--include-hidden`; references to resources outside the chosen selection are omitted. [F06-F07; S2]
+
+### Interpretations
+1. The command provides a documented way to turn a running AppHost's resource-reference graph into shareable Mermaid source, but the diagram should not be presented as a complete account of runtime behavior. [Facts 2-4, 6]
+
+### Unknowns
+- The sources do not establish that using the diagram improves review, onboarding, understanding, or saves time; they provide no measured outcome or independent test. [Facts 5]
+- The exact resources and connections in any particular diagram depend on that application's AppHost and the selected resources; the illustrative examples are not actual captured exports. [Facts 3, 6; F10]
+- The sources do not establish that the snapshot stays current after export; it is not automatically updated. [Fact 6; F07]
+
+### Development sequence
+- In the explicitly illustrative pull-request scenario: start the AppHost, export its resource graph as Mermaid text, add the required Mermaid Markdown fence when placing it in a GitHub description, and have GitHub render it. This is a documented workflow illustration, not a reported completed test. [Facts 2, 4, 5; F09]
+
+### Editorial relevance
+Facts 1-6; Interpretation 1.
+
+Synthesis
+---------
+
+### Central insight
+Aspire 17's `aspire describe --format mermaid` provides a way to export a running AppHost's resource graph as Mermaid text that can be shared in a pull request.
+
+### Evidence
+1. The CLI reference documents `aspire describe --format Mermaid` for a running AppHost; Mermaid format outputs diagram text rather than the default table. [F02, F04]
+2. Aspire's blog names pull-request descriptions as one use for the exported graph. The described pull-request workflow is illustrative, not a reported execution or measured result. [F01, F09]
+3. GitHub requires Mermaid text in a fenced code block labelled `mermaid` to render it in a pull request. Aspire's export omits that wrapper, which must be added when pasting the text into a GitHub description. [F08]
+4. The diagram represents the AppHost resource graph, with directed connections based on resource references-not a trace of all runtime network traffic. [F05]
+
+### What the narrative should emphasize
+Keep the story on the specific path from exporting the AppHost resource graph to sharing it in a pull request. The GitHub code-fence requirement is a useful practical detail. Explain the documented capability and use case, not a recommendation to readers or a claim that the diagram improves reviews.
+
+### What should be de-emphasized
+Presentations and coding-agent context are other cited uses, but are not needed for this pull-request-focused story. The dashboard export and additional CLI options are also outside its scope.
+
+### Gaps and uncertainty
+The sources report no test or measured outcome, so do not claim that sharing the diagram improves review, understanding, or saves time. The graph should not be described as a complete runtime-traffic view.
+
+Narrative
+---------
+
+### Selected Story
+Aspire 17's `aspire describe --format mermaid` exports a running AppHost's resource graph as Mermaid text, creating a way to share the diagram in a pull request. The practical step is that GitHub needs the text wrapped in a fenced code block labelled `mermaid` to render it; the export itself does not include that wrapper. The reader should understand how the export can be used in a pull request and what the diagram represents.
+
+### Story Progression
+- **Context:** An Aspire AppHost has a resource graph, and Aspire 17 can export that graph in Mermaid format.
+- **Development:** The command outputs Mermaid diagram text. To render it in a GitHub pull request, the text needs a fenced code block labelled `mermaid` around it.
+- **Endpoint:** With that wrapper added, the exported graph can be shared in a pull request as a diagram of resource references.
+
+### Critical Constraints
+- Do not claim that sharing the diagram improves reviews, understanding, or saves time; the pull-request example is illustrative, not a measured outcome.
+- Do not describe the diagram as a view of all runtime network traffic.
+
+Compose
+-------
+
+An Aspire AppHost's resource graph can be shared in a GitHub pull request as a rendered diagram.
+
+In Aspire 17, `aspire describe --format mermaid` exports the running AppHost's graph as Mermaid text. To have GitHub render it, wrap the output in a fenced code block labelled `mermaid`:
+
+```mermaid
+... exported Mermaid text ...
+```
+
+The resulting diagram shows the AppHost's resource references, ready to include in the pull request.
+

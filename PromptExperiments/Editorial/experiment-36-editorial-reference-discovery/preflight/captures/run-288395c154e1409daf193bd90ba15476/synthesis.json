@@ -1,0 +1,12 @@
+{
+  "selectedIdea": {
+    "title": "Opt-in capture makes agent inputs replayable",
+    "description": "The workflow can save the input passed to each agent at its boundary in a unique run directory, and those captures can be used with individual-agent commands for replay. This offers a way to inspect and rerun the inputs used in a workflow; the source makes no claim about resulting improvements in reliability or quality.",
+    "audience": "Users of the Nu\u00EByon.Compose CLI who run multi-agent workflows or individual agents.",
+    "rationale": "It connects a specific workflow option to a concrete capability\u2014replaying captured agent inputs\u2014while clarifying that capture is disabled by default and does not establish any measured benefit.",
+    "evidence": "The source states that \u0060run\u0060 accepts an optional \u0060--capture-inputs\u0060 directory, creates a unique run directory when enabled, and writes input passed to each agent at its boundary. Captured inputs can be supplied to individual-agent commands. Capture is disabled by default. The source does not report measured effects or explain retention or access controls; because captured files can contain source material and generated content, handling them as content-bearing files is a reasonable inference, not a stated policy."
+  },
+  "research": {
+    "content": "### Facts\r\n\r\n1. The \u0060run\u0060 workflow command accepts an optional \u0060--capture-inputs\u0060 directory; capture is disabled by default. (CLI behavior)\n2. When capture is enabled, the CLI creates a unique run directory and writes the input passed to each agent at that agent\u2019s boundary. (CLI behavior)\n3. Captured inputs can be supplied to individual-agent commands for replay. (CLI behavior)\n4. Input and captured files can contain source material and generated content. (CLI behavior)\n5. The source reports no measured claim about productivity, reliability, or editorial quality; it characterizes itself as an administrative pipeline smoke check, not an Experiment 36 article variant. (Source qualification)\r\n\r\n### Unknowns\r\n\r\n- The source does not specify retention, deletion, or access controls for captured files.\n- It establishes that inputs are written to files and can be replayed, but does not describe an inspection interface or establish that replay produces identical results.\n- No measured effect of capture or replay on reliability, quality, or productivity is reported."
+  }
+}

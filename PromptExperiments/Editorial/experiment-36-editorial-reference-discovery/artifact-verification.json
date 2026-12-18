@@ -1,0 +1,4021 @@
+{
+  "checkedAt": "2026-12-18T11:47:19.4006036+00:00",
+  "passed": true,
+  "checkCount": 800,
+  "failureCount": 0,
+  "fileCount": 266,
+  "productionFileCount": 101,
+  "topics": 3,
+  "initialVariants": 9,
+  "approvedReferences": 3,
+  "finalFindingsApproved": true,
+  "knownLimitations": [
+    "Workflow raw provider/retry/alternative-Idea telemetry unavailable",
+    "C Article format adaptation for all topics",
+    "C translations in topics 01/02",
+    "Formatting evolved during early readings",
+    "One participant and one generation per condition/topic"
+  ],
+  "checks": [
+    {
+      "name": "root/experiment-36-prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "root/experiment-36.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "root/experiment-36.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "root/editorial-profile.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "root/editorial-findings.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "root/final-approval.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "root/article-inventory.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "root/progress-history.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/topic-selection.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/sources.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/source-bundle.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/freeze.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/model-configuration.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/feedback.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/factual-review.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/condition-mapping.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/condition-mapping.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/reference-article.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/reference-approval.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/editorial-rationale.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/pipeline/workflow.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/pipeline/workflow.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/pipeline/workflow-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/pipeline/compose-article-input.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/pipeline/compose-article-result.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/pipeline/compose-article-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/source-freeze",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/evidence/announcement-extracted.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/evidence/samples-readme.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/explicit-approval",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/reference-receipt-hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/reference-equals-approved-revision",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/A/raw-content-preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/A/article-hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/A/request-hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/A/same-model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/A/common-evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/B/raw-content-preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/B/article-hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/B/request-hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/B/same-model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/B/common-evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/profile-present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/workflow-success",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/article-composition-success",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/C-original-preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/one-workflow-capture",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/capture/idea",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/capture/research",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/capture/synthesis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/capture/narrative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/capture/compose",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/same-narrative-for-article",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/three-unique-conditions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/mapping/Artikel-01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/mapping/Artikel-02",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-1/mapping/Artikel-03",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/topic-selection.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/sources.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/source-bundle.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/freeze.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/model-configuration.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/feedback.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/factual-review.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/condition-mapping.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/condition-mapping.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/reference-article.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/reference-approval.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/editorial-rationale.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/pipeline/workflow.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/pipeline/workflow.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/pipeline/workflow-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/pipeline/compose-article-input.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/pipeline/compose-article-result.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/pipeline/compose-article-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/source-freeze",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/evidence/aspire-17-announcement.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/evidence/aspire-describe.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/evidence/github-diagrams.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/evidence/mermaid-intro.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/explicit-approval",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/reference-receipt-hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/reference-equals-approved-revision",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/A/raw-content-preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/A/article-hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/A/request-hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/A/same-model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/A/common-evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/B/raw-content-preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/B/article-hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/B/request-hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/B/same-model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/B/common-evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/profile-present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/workflow-success",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/article-composition-success",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/C-original-preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/one-workflow-capture",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/capture/idea",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/capture/research",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/capture/synthesis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/capture/narrative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/capture/compose",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/same-narrative-for-article",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/three-unique-conditions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/mapping/Artikel-01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/mapping/Artikel-02",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-2/mapping/Artikel-03",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/topic-selection.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/sources.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/source-bundle.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/freeze.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/model-configuration.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/feedback.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/factual-review.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/condition-mapping.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/condition-mapping.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/reference-article.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/reference-approval.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/editorial-rationale.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/pipeline/workflow.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/pipeline/workflow.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/pipeline/workflow-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/pipeline/compose-article-input.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/pipeline/compose-article-result.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/pipeline/compose-article-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/source-freeze",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/evidence/source-evidence\\file-based-apps.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/evidence/source-evidence\\file-based-tutorial.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/evidence/source-evidence\\example\\fixture.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/evidence/source-evidence\\example\\pretty-no-aot.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/evidence/source-evidence\\example\\pretty.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/evidence/source-evidence\\example\\run-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/evidence/source-evidence\\example\\run-no-aot-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/evidence/source-evidence\\example\\run-no-aot.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/evidence/source-evidence\\example\\run-no-aot.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/evidence/source-evidence\\example\\run.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/evidence/source-evidence\\example\\run.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/explicit-approval",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/reference-receipt-hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/reference-equals-approved-revision",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/A/raw-content-preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/A/article-hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/A/request-hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/A/same-model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/A/common-evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/B/raw-content-preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/B/article-hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/B/request-hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/B/same-model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/B/common-evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/profile-present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/workflow-success",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/article-composition-success",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/C-original-preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/one-workflow-capture",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/capture/idea",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/capture/research",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/capture/synthesis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/capture/narrative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/capture/compose",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/same-narrative-for-article",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/three-unique-conditions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/mapping/Artikel-01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/formatted/Artikel-01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/mapping/Artikel-02",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/formatted/Artikel-02",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/mapping/Artikel-03",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "topic-3/formatted/Artikel-03",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "same-profile-treatment-across-topics",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Agents/AgentCancellationTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Agents/ComposeAgentResponseParsingTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Agents/FakeIdeaAgent.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Agents/IdeaAgentResponseParsingTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Agents/IdeaValidationLoopEvaluatorTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Agents/IdeaWorkflowTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Agents/NarrativeAgentResponseParsingTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Agents/NarrativeComposeBoundaryTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Agents/ResearchAgentEvidenceTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Agents/ResearchJudgeTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Agents/SynthesisResearchFilterTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Agents/SynthesizerAgentBoundaryTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Nueyon.Compose.Application.Tests.csproj",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Prompts/PromptLoaderTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Services/SourceContextLoaderTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Validation/IdeaValidatorTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Workflows/StoryWorkflowResultExtractorTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application.Tests/Workflows/StoryWorkflowTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Compose/ComposeAgent.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Compose/ComposeAgentInstructions.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/IAgent.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Idea/IdeaAgent.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Idea/IdeaAgentInstructions.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Idea/IdeaPrompts.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Idea/IdeaResponse.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Idea/IdeaSemanticJudge.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Idea/IdeaValidationException.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Idea/IdeaValidationLoopEvaluator.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Narrative/NarrativeAgent.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Narrative/NarrativeAgentInstructions.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Research/ResearchAgent.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Research/ResearchAgentInstructions.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Research/ResearchInput.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Research/ResearchSemanticJudge.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Research/ResearchValidationException.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Synthesis/SynthesisResearchFilter.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Synthesis/SynthesizerAgent.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Agents/Synthesis/SynthesizerAgentInstructions.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Nueyon.Compose.Application.csproj",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Prompts/Compose/Compose.article.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Prompts/Compose/Compose.linkedin.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Prompts/Compose/Compose.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Prompts/Idea/Idea.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Prompts/Idea/Idea.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Prompts/Idea/IdeaValidation.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Prompts/Narrative/Narrative.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Prompts/Narrative/Narrative.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Prompts/PromptDirectory.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Prompts/PromptLoader.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Prompts/Research/Research.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Prompts/Research/Research.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Prompts/Research/ResearchValidation.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Prompts/Synthesis/Synthesis.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Prompts/Synthesis/Synthesis.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Services/ISourceContextLoader.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Services/SourceContextLoader.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Validation/IIdeaValidator.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Validation/IdeaValidator.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Workflows/IStoryWorkflow.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Workflows/SelectedIdea.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Workflows/StoryWorkflow.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Workflows/StoryWorkflowResult.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Workflows/StoryWorkflowResultExtractor.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Application/Workflows/StoryWorkflowState.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain.Tests/Nueyon.Compose.Domain.Tests.csproj",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/AgentExecutionContext.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/ComposeInput.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/ComposeResult.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/CompositionSpec.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/ContentFormat.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/Idea.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/NarrativeForCompose.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/NarrativeInput.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/NarrativeResult.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/Nueyon.Compose.Domain.csproj",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/ResearchForSynthesis.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/ResearchResult.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/StoryInput.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/SynthesisForNarrative.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/SynthesisInput.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Domain/SynthesisResult.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Host.Console.Tests/CliTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Host.Console.Tests/ConsoleApplicationTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Host.Console.Tests/Nueyon.Compose.Host.Console.Tests.csproj",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Host.Console/Cli.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Host.Console/CliContracts.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Host.Console/ConsoleApplication.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Host.Console/IConsole.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Host.Console/Nueyon.Compose.Host.Console.csproj",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Host.Console/Program.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Host.Console/SystemConsole.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Host.Console/appsettings.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Infrastructure.Tests/InfrastructureServiceExtensionsTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Infrastructure.Tests/Nueyon.Compose.Infrastructure.Tests.csproj",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Infrastructure.Tests/Options/OpenAiOptionsTests.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Infrastructure/Agents/AgentFactory.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Infrastructure/Agents/OpenAIAgentFactory.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Infrastructure/Nueyon.Compose.Infrastructure.csproj",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Infrastructure/Options/OpenAiOptions.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.Infrastructure/ServiceExtensions.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "production/src/Nueyon.Compose.slnx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "explicit-final-findings-approval",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/article-inventory.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/article-inventory.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/cli-discovery.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/cli-discovery.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/editorial-findings.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/editorial-findings.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/editorial-profile.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/editorial-profile.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/experiment-35-source-hashes.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/experiment-35-source-hashes.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/experiment-36-prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/experiment-36-prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/experiment-36.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/experiment-36.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/experiment-36.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/experiment-36.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/final-approval.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/final-approval.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/git-delivery-status.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/git-delivery-status.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/model-availability.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/model-availability.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/model-smoke-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/model-smoke-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/model-smoke-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/model-smoke-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/preflight-build-no-server.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/preflight-build-no-server.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/preflight-build-single-process.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/preflight-build-single-process.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/preflight-build.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/preflight-build.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/production-file-hashes.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/production-file-hashes.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/progress-history.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/progress-history.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topic-shortlist.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topic-shortlist.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/verify-artifacts.ps1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/verify-artifacts.ps1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/workspace-verification.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/workspace-verification.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/preflight/workflow-status.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/preflight/workflow-status.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/preflight/workflow.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/preflight/workflow.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw-log-preservation/preflight/workflow.stdout.log",
+      "passed": true,
+      "detail": "Original non-UTF-8 preflight log; preserve bytes and upload as base64 blob, not re-encoded text"
+    },
+    {
+      "name": "no-key-material/preflight/workflow.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/preflight/captures/run-288395c154e1409daf193bd90ba15476/compose.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/preflight/captures/run-288395c154e1409daf193bd90ba15476/compose.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/preflight/captures/run-288395c154e1409daf193bd90ba15476/idea.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/preflight/captures/run-288395c154e1409daf193bd90ba15476/idea.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/preflight/captures/run-288395c154e1409daf193bd90ba15476/narrative.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/preflight/captures/run-288395c154e1409daf193bd90ba15476/narrative.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/preflight/captures/run-288395c154e1409daf193bd90ba15476/research.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/preflight/captures/run-288395c154e1409daf193bd90ba15476/research.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/preflight/captures/run-288395c154e1409daf193bd90ba15476/synthesis.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/preflight/captures/run-288395c154e1409daf193bd90ba15476/synthesis.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/preflight/input/source.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/preflight/input/source.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/condition-mapping.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/condition-mapping.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/condition-mapping.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/condition-mapping.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/editorial-rationale.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/editorial-rationale.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/factual-review.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/factual-review.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/feedback.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/feedback.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/freeze.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/freeze.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generate-initial.ps1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generate-initial.ps1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/model-configuration.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/model-configuration.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/reference-approval.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/reference-approval.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/reference-article.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/reference-article.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/source-bundle.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/source-bundle.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/sources.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/sources.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/topic-selection.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/topic-selection.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/A-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/A-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/B-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/B-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/C-presentation-translation-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/C-presentation-translation-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/production/Compose/Compose.article.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/production/Compose/Compose.article.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/production/Compose/Compose.linkedin.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/production/Compose/Compose.linkedin.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/production/Compose/Compose.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/production/Compose/Compose.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/production/Idea/Idea.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/production/Idea/Idea.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/production/Idea/Idea.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/production/Idea/Idea.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/production/Idea/IdeaValidation.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/production/Idea/IdeaValidation.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/production/Narrative/Narrative.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/production/Narrative/Narrative.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/production/Narrative/Narrative.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/production/Narrative/Narrative.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/production/Research/Research.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/production/Research/Research.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/production/Research/Research.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/production/Research/Research.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/production/Research/ResearchValidation.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/production/Research/ResearchValidation.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/production/Synthesis/Synthesis.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/production/Synthesis/Synthesis.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/production/Synthesis/Synthesis.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/production/Synthesis/Synthesis.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/rendered-production/compose-article-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/rendered-production/compose-article-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/rendered-production/compose-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/rendered-production/compose-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/rendered-production/idea-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/rendered-production/idea-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/rendered-production/narrative-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/rendered-production/narrative-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/rendered-production/research-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/rendered-production/research-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/generation-prompts/rendered-production/synthesis-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/generation-prompts/rendered-production/synthesis-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/pipeline/compose-article-input.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/pipeline/compose-article-input.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/pipeline/compose-article-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/pipeline/compose-article-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/pipeline/compose-article-result.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/pipeline/compose-article-result.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/pipeline/compose-article.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/pipeline/compose-article.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/pipeline/compose-article.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/pipeline/compose-article.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/pipeline/workflow-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/pipeline/workflow-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/pipeline/workflow.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/pipeline/workflow.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/pipeline/workflow.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/pipeline/workflow.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/pipeline/captures/run-707c8a2d1c7a4cadb8a7e04b39fec94d/compose.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/pipeline/captures/run-707c8a2d1c7a4cadb8a7e04b39fec94d/compose.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/pipeline/captures/run-707c8a2d1c7a4cadb8a7e04b39fec94d/idea.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/pipeline/captures/run-707c8a2d1c7a4cadb8a7e04b39fec94d/idea.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/pipeline/captures/run-707c8a2d1c7a4cadb8a7e04b39fec94d/narrative.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/pipeline/captures/run-707c8a2d1c7a4cadb8a7e04b39fec94d/narrative.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/pipeline/captures/run-707c8a2d1c7a4cadb8a7e04b39fec94d/research.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/pipeline/captures/run-707c8a2d1c7a4cadb8a7e04b39fec94d/research.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/pipeline/captures/run-707c8a2d1c7a4cadb8a7e04b39fec94d/synthesis.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/pipeline/captures/run-707c8a2d1c7a4cadb8a7e04b39fec94d/synthesis.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/pipeline/input/source-bundle.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/pipeline/input/source-bundle.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/presentation/Artikel-01.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/presentation/Artikel-01.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/presentation/Artikel-02.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/presentation/Artikel-02.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/presentation/Artikel-03.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/presentation/Artikel-03.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/revisions/revision-01.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/revisions/revision-01.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/revisions/revision-02.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/revisions/revision-02.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/source-evidence/announcement-extracted.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/source-evidence/announcement-extracted.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/source-evidence/samples-readme.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/source-evidence/samples-readme.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/variants/A-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/variants/A-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/variants/A-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/variants/A-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/variants/A-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/variants/A-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/variants/B-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/variants/B-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/variants/B-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/variants/B-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/variants/B-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/variants/B-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/variants/C-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/variants/C-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/variants/C-presentation-nl.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/variants/C-presentation-nl.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/variants/C-presentation-translation-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/variants/C-presentation-translation-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-01/variants/C-presentation-translation-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-01/variants/C-presentation-translation-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/capture-pipeline-artifacts.ps1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/capture-pipeline-artifacts.ps1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/condition-mapping.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/condition-mapping.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/condition-mapping.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/condition-mapping.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/editorial-rationale.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/editorial-rationale.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/factual-review.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/factual-review.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/feedback.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/feedback.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/freeze.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/freeze.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generate-initial.ps1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generate-initial.ps1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/model-configuration.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/model-configuration.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/presentation-formatting.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/presentation-formatting.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/presentation-terminology.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/presentation-terminology.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/reference-approval.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/reference-approval.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/reference-article.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/reference-article.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/source-bundle.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/source-bundle.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/sources.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/sources.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/topic-selection.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/topic-selection.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/A-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/A-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/B-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/B-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/C-presentation-translation-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/C-presentation-translation-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/production/Compose/Compose.article.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/production/Compose/Compose.article.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/production/Compose/Compose.linkedin.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/production/Compose/Compose.linkedin.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/production/Compose/Compose.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/production/Compose/Compose.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/production/Idea/Idea.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/production/Idea/Idea.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/production/Idea/Idea.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/production/Idea/Idea.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/production/Idea/IdeaValidation.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/production/Idea/IdeaValidation.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/production/Narrative/Narrative.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/production/Narrative/Narrative.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/production/Narrative/Narrative.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/production/Narrative/Narrative.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/production/Research/Research.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/production/Research/Research.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/production/Research/Research.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/production/Research/Research.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/production/Research/ResearchValidation.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/production/Research/ResearchValidation.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/production/Synthesis/Synthesis.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/production/Synthesis/Synthesis.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/production/Synthesis/Synthesis.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/production/Synthesis/Synthesis.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/rendered-production/compose-article-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/rendered-production/compose-article-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/rendered-production/compose-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/rendered-production/compose-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/rendered-production/idea-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/rendered-production/idea-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/rendered-production/narrative-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/rendered-production/narrative-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/rendered-production/research-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/rendered-production/research-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/generation-prompts/rendered-production/synthesis-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/generation-prompts/rendered-production/synthesis-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/compose-article-input.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/compose-article-input.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/compose-article-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/compose-article-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/compose-article-result.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/compose-article-result.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/compose-article.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/compose-article.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/compose-article.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/compose-article.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/narrative-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/narrative-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/original-linkedin-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/original-linkedin-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/research-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/research-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/selected-idea.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/selected-idea.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/synthesis-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/synthesis-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/workflow-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/workflow-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/workflow.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/workflow.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/workflow.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/workflow.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/captures/run-fc74d3ddfc534a1daff761bb680e34f3/compose.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/captures/run-fc74d3ddfc534a1daff761bb680e34f3/compose.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/captures/run-fc74d3ddfc534a1daff761bb680e34f3/idea.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/captures/run-fc74d3ddfc534a1daff761bb680e34f3/idea.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/captures/run-fc74d3ddfc534a1daff761bb680e34f3/narrative.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/captures/run-fc74d3ddfc534a1daff761bb680e34f3/narrative.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/captures/run-fc74d3ddfc534a1daff761bb680e34f3/research.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/captures/run-fc74d3ddfc534a1daff761bb680e34f3/research.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/captures/run-fc74d3ddfc534a1daff761bb680e34f3/synthesis.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/captures/run-fc74d3ddfc534a1daff761bb680e34f3/synthesis.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/pipeline/input/source-bundle.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/pipeline/input/source-bundle.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/presentation/Artikel-01-opgemaakt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/presentation/Artikel-01-opgemaakt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/presentation/Artikel-01-woordkeuze.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/presentation/Artikel-01-woordkeuze.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/presentation/Artikel-01.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/presentation/Artikel-01.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/presentation/Artikel-02-opgemaakt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/presentation/Artikel-02-opgemaakt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/presentation/Artikel-02-woordkeuze.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/presentation/Artikel-02-woordkeuze.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/presentation/Artikel-02.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/presentation/Artikel-02.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/presentation/Artikel-03-opgemaakt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/presentation/Artikel-03-opgemaakt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/presentation/Artikel-03-woordkeuze.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/presentation/Artikel-03-woordkeuze.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/presentation/Artikel-03.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/presentation/Artikel-03.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/revisions/revision-01.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/revisions/revision-01.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/revisions/revision-02.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/revisions/revision-02.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/revisions/revision-03.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/revisions/revision-03.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/source-evidence/aspire-17-announcement.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/source-evidence/aspire-17-announcement.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/source-evidence/aspire-describe.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/source-evidence/aspire-describe.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/source-evidence/github-diagrams.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/source-evidence/github-diagrams.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/source-evidence/mermaid-intro.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/source-evidence/mermaid-intro.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/variants/A-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/variants/A-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/variants/A-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/variants/A-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/variants/A-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/variants/A-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/variants/B-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/variants/B-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/variants/B-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/variants/B-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/variants/B-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/variants/B-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/variants/C-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/variants/C-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/variants/C-presentation-nl-raw.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/variants/C-presentation-nl-raw.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/variants/C-presentation-nl.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/variants/C-presentation-nl.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/variants/C-presentation-translation-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/variants/C-presentation-translation-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-02/variants/C-presentation-translation-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-02/variants/C-presentation-translation-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/capture-pipeline-artifacts.ps1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/capture-pipeline-artifacts.ps1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/condition-mapping.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/condition-mapping.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/condition-mapping.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/condition-mapping.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/direct-generation-verification.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/direct-generation-verification.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/editorial-rationale.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/editorial-rationale.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/factual-review.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/factual-review.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/feedback.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/feedback.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/freeze.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/freeze.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generate-initial.ps1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generate-initial.ps1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-plan.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-plan.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/model-configuration.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/model-configuration.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/reference-approval.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/reference-approval.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/reference-article.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/reference-article.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/source-bundle.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/source-bundle.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/sources.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/sources.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/topic-selection.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/topic-selection.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/A-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/A-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/B-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/B-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/editorial-profile-treatment.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/editorial-profile-treatment.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/prepared-A-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/prepared-A-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/prepared-B-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/prepared-B-request.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/production/Compose/Compose.article.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/production/Compose/Compose.article.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/production/Compose/Compose.linkedin.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/production/Compose/Compose.linkedin.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/production/Compose/Compose.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/production/Compose/Compose.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/production/Idea/Idea.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/production/Idea/Idea.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/production/Idea/Idea.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/production/Idea/Idea.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/production/Idea/IdeaValidation.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/production/Idea/IdeaValidation.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/production/Narrative/Narrative.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/production/Narrative/Narrative.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/production/Narrative/Narrative.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/production/Narrative/Narrative.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/production/Research/Research.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/production/Research/Research.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/production/Research/Research.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/production/Research/Research.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/production/Research/ResearchValidation.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/production/Research/ResearchValidation.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/production/Synthesis/Synthesis.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/production/Synthesis/Synthesis.system.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/production/Synthesis/Synthesis.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/production/Synthesis/Synthesis.user.prompt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/rendered-production/compose-article-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/rendered-production/compose-article-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/rendered-production/compose-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/rendered-production/compose-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/rendered-production/idea-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/rendered-production/idea-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/rendered-production/narrative-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/rendered-production/narrative-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/rendered-production/research-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/rendered-production/research-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/generation-prompts/rendered-production/synthesis-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/generation-prompts/rendered-production/synthesis-user.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/compose-article-input.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/compose-article-input.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/compose-article-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/compose-article-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/compose-article-result.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/compose-article-result.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/compose-article.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/compose-article.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/compose-article.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/compose-article.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/narrative-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/narrative-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/original-linkedin-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/original-linkedin-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/research-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/research-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/selected-idea.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/selected-idea.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/synthesis-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/synthesis-output.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/workflow-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/workflow-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/workflow.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/workflow.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/workflow.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/workflow.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/captures/run-74cfa83cb43f423f89328d1247365772/compose.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/captures/run-74cfa83cb43f423f89328d1247365772/compose.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/captures/run-74cfa83cb43f423f89328d1247365772/idea.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/captures/run-74cfa83cb43f423f89328d1247365772/idea.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/captures/run-74cfa83cb43f423f89328d1247365772/narrative.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/captures/run-74cfa83cb43f423f89328d1247365772/narrative.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/captures/run-74cfa83cb43f423f89328d1247365772/research.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/captures/run-74cfa83cb43f423f89328d1247365772/research.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/captures/run-74cfa83cb43f423f89328d1247365772/synthesis.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/captures/run-74cfa83cb43f423f89328d1247365772/synthesis.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/pipeline/input/source-bundle.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/pipeline/input/source-bundle.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/presentation/Artikel-01-opgemaakt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/presentation/Artikel-01-opgemaakt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/presentation/Artikel-01.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/presentation/Artikel-01.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/presentation/Artikel-02-opgemaakt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/presentation/Artikel-02-opgemaakt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/presentation/Artikel-02.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/presentation/Artikel-02.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/presentation/Artikel-03-opgemaakt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/presentation/Artikel-03-opgemaakt.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/presentation/Artikel-03.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/presentation/Artikel-03.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/revisions/revision-01.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/revisions/revision-01.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/source-evidence/file-based-apps.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/source-evidence/file-based-apps.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/source-evidence/file-based-tutorial.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/source-evidence/file-based-tutorial.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/source-evidence/example/fixture.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/source-evidence/example/fixture.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/source-evidence/example/pretty-no-aot.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/source-evidence/example/pretty-no-aot.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/source-evidence/example/pretty.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/source-evidence/example/pretty.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/source-evidence/example/run-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/source-evidence/example/run-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/source-evidence/example/run-no-aot-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/source-evidence/example/run-no-aot-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/source-evidence/example/run-no-aot.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/source-evidence/example/run-no-aot.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/source-evidence/example/run-no-aot.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/source-evidence/example/run-no-aot.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/source-evidence/example/run.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/source-evidence/example/run.stderr.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/source-evidence/example/run.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/source-evidence/example/run.stdout.log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/variants/A-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/variants/A-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/variants/A-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/variants/A-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/variants/A-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/variants/A-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/variants/B-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/variants/B-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/variants/B-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/variants/B-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/variants/B-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/variants/B-response.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "utf8/topics/topic-03/variants/C-initial.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-key-material/topics/topic-03/variants/C-initial.md",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

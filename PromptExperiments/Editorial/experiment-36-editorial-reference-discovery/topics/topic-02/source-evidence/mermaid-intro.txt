@@ -1,0 +1,558 @@
+
+
+  
+    
+    
+    Quickstart | Mermaid
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  
+  
+    Skip to contentMermaid
+
+SearchK
+
+ Main Navigation QuickstartInstall & APISyntaxIntegrationsContributingContributing Guide
+Discord
+
+
+
+
+v13.0.0v12 vs v13
+Migrating from v12 to v13
+Latest News
+Changelog
+
+
+
+
+Live Editor
+
+Appearance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DocumentationReturn to top
+
+
+
+ Sidebar Navigation 
+Getting started
+
+
+
+Quickstart
+
+
+
+Syntax Basics
+
+
+
+Common Label Handling
+
+
+
+Embedded Diagrams New
+
+
+
+Examples Gallery
+
+
+
+
+
+
+Diagram syntax
+
+
+
+Flowchart
+
+
+
+Sequence Diagram
+
+
+
+Class Diagram
+
+
+
+State Diagram
+
+
+
+Entity Relationship Diagram
+
+
+
+More diagrams (A–Z)
+
+
+
+Agentflow
+
+
+
+Architecture
+
+
+
+Block Diagram
+
+
+
+C4 Diagram
+
+
+
+Cynefin
+
+
+
+Event Modeling
+
+
+
+Gantt
+
+
+
+GitGraph (Git) Diagram
+
+
+
+Ishikawa
+
+
+
+JSON & YAML Beta
+
+
+
+Kanban
+
+
+
+Mindmaps
+
+
+
+Packet
+
+
+
+Pie Chart
+
+
+
+Quadrant Chart
+
+
+
+Radar
+
+
+
+Railroad
+
+
+
+Requirement Diagram
+
+
+
+Sankey
+
+
+
+Swimlanes Diagram
+
+
+
+Timeline
+
+
+
+Treemap
+
+
+
+TreeView
+
+
+
+Use Case Diagram
+
+
+
+User Journey
+
+
+
+Venn
+
+
+
+Wardley
+
+
+
+XY Chart
+
+
+
+ZenUML
+
+
+
+
+
+
+
+
+Install & API
+
+
+
+Install & API
+
+
+
+CLI
+
+
+
+Packages & Bundles
+
+
+
+Web Workers & Timeouts
+
+
+
+
+
+
+Customization
+
+
+
+Plugins & Layouts
+
+
+
+Grid Layout
+
+
+
+TeX Math
+
+
+
+Configuration
+
+
+
+Configuration Reference
+
+
+
+Themes
+
+
+
+Fonts
+
+
+
+
+
+
+Integrations
+
+
+
+Editor Tooling
+
+
+
+Community Integrations
+
+
+
+Mermaid Chart
+
+
+
+
+
+
+Agentflow
+
+
+
+Overview
+
+
+
+Learn
+
+
+
+Your first agent
+
+
+
+Steps in a flow
+
+
+
+Branching with decisions
+
+
+
+Loops
+
+
+
+Using connectors
+
+
+
+Starting a flow
+
+
+
+Cheat sheet
+
+
+
+
+
+Shapes
+
+
+
+Overview
+
+
+
+Flow
+
+
+
+Task
+
+
+
+Decision
+
+
+
+Input
+
+
+
+Connector
+
+
+
+Arrow
+
+
+
+Dotted link
+
+
+
+
+
+Triggers
+
+
+
+Diagnostics
+
+
+
+
+
+
+Contributing
+
+
+
+Contributing Guide
+
+
+
+Repository Layout
+
+
+
+Architecture
+
+
+
+Testing
+
+
+
+Adding Diagrams
+
+
+
+Writing a Parser
+
+
+
+Adding Layouts
+
+
+
+Adding Shapes
+
+
+
+Plugin Maker's Guide
+
+
+
+Security
+
+
+
+
+
+
+Releases
+
+
+
+v12 vs v13
+
+
+
+Migrating from v12
+
+
+
+Announcements
+
+
+
+Blog
+
+
+
+
+
+
+
+On this page
+
+
+
+
+
+
+Quickstart ​
+Mermaid renders text definitions into SVG or plain-text (ascii) diagrams across Markdown tools, browsers, Node.js (>= 20), workers, and terminals.
+
+
+flowchart LR
+    Text[Diagram text] --> Engine[Mermaid]
+    Engine --> SVG[SVG]
+    Engine --> ASCII[ASCII / Unicode]
+Try editing the code
+
+
+
+1. Markdown & Live Editor ​
+In GitHub, GitLab, Notion, Obsidian, VitePress, Docusaurus, and Astro, use a mermaid fenced code block:
+markdown```mermaid
+flowchart LR
+  A[Client] --> B[API] --> C[(Database)]
+```
+
+To sketch and share in the browser with no setup, open Mermaid Live Editor.
+2. HTML (CDN) ​
+Drop <pre class="mermaid"> elements into a page and import the ES module build. It renders them on page load and fetches each diagram type on demand:
+html<pre class="mermaid">
+  sequenceDiagram
+    Alice->>Server: POST /orders
+    Server-->>Alice: 201 Created
+</pre>
+<script type="module">
+  import 'https://cdn.jsdelivr.net/npm/mermaid@13/dist/mermaid.esm.min.mjs';
+</script>
+
+Pages that cannot load ES modules can use the classic single-file script instead, dist/mermaid.min.js, which bundles every diagram type (see Packages & Bundles).
+3. npm & CLI ​
+bashnpm install mermaid
+
+jsimport mermaid from 'mermaid';
+
+const { svg } = await mermaid.render('id-flow', 'flowchart LR\n  A --> B');
+const { text } = await mermaid.render('id-flow-text', 'flowchart LR\n  A --> B', {
+  format: 'ascii',
+});
+
+Or render directly from a terminal:
+bashnpx mermaid render diagram.mmd --format ascii
+npx mermaid render diagram.mmd --format svg > diagram.svg
+
+For optional plugins, React/Vue mount(), SSR, or minimal-install @mermaid-js/mermaid-base, see Install & JS API.
+Mermaid ships in three tiers: mermaid (Standard), @mermaid-js/mermaid-base (Custom, you register the diagram types you use) and @mermaid-js/mermaid-max (every browser-compatible first-party plugin and layout registered, on a CDN as dist/mermaid-max.esm.min.mjs). Packages & Bundles compares them.
+
+
+ Edit this page on GitHub
+
+Pager
+Next pageSyntax Basics
+
+
+
+
+
+ Opens in mermaid.ai 
+
+
+
+    
+    
+  

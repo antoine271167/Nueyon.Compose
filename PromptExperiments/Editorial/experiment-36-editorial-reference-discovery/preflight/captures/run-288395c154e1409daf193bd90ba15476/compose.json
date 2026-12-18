@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nThe Nu\u00EByon.Compose CLI offers an optional way to capture the input each agent receives during a workflow and use those saved inputs with individual-agent commands. The central idea is the link between enabling capture and having per-agent inputs available for replay: capture is off by default, and when enabled, the inputs are saved in a unique run directory.\n\n### Story Progression\n- **Context:** In a multi-agent workflow, each agent receives input at its own boundary; the CLI\u2019s input capture is optional and disabled by default.\n- **Development:** When capture is enabled, the CLI creates a unique run directory and saves the input passed to each agent.\n- **Endpoint:** Those captured inputs can be supplied to individual-agent commands for replay, connecting workflow capture with individual-agent runs.\n\n### Critical Constraints\n- Do not claim that capture or replay improves reliability, quality, or productivity.\n- Do not claim replay produces identical results."
+  },
+  "composition": {
+    "format": "LinkedInPost"
+  }
+}

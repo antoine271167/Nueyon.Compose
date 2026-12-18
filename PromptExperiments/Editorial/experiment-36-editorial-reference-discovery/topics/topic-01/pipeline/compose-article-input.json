@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\n`IDecisionClient` is a typed .NET abstraction for sending models questions whose answers come from a predefined set—not a general-purpose chatbot or an autonomous decision-maker. Its typed definitions and responses make that bounded-question role concrete, while the shared interface connects calls to a provider. The reader should understand the distinction Microsoft draws: closed questions belong to decision models; open-ended writing, summaries, and explanations belong to chat models.\n\n### Story Progression\n- **Context:** Establish that decision models address closed questions with predefined options, such as binary, multiple-choice, or ordered-scale answers.\n- **Development:** Explain how the .NET API uses typed definitions and responses to represent a question and its result, with `IDecisionClient` serving as an interface to a provider’s model rather than being a model itself.\n- **Endpoint:** Clarify the boundary of the API’s role: predefined-answer questions are distinct from open-ended tasks such as writing, summarizing, and explaining, which Microsoft directs to chat models.\n\n### Critical Constraints\n- Do not describe `IDecisionClient` as a model or autonomous decision-maker.\n- Do not present returned probabilities as verified measures of correctness or as necessarily calibrated."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-EvqbunGu5hvv0gqmHNVixoipkX3p9",
+  "object": "chat.completion",
+  "created": 1797455638,
+  "model": "gpt-6-luna",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "# Een Aspire-resourcegrafiek exporteren naar een pull request\n\nAspire 17 kan de resourcegrafiek van een actieve AppHost exporteren als Mermaid-tekst met `aspire describe --format mermaid`. De grafiek geeft resourceverwijzingen weer.\n\nDe opdracht voert Mermaid-tekst uit zonder Markdown-wrapper. Om deze als diagram weer te geven in een GitHub-pull-request, plaats je de tekst in een fenced code block met het label `mermaid`. Met die wrapper kan de geëxporteerde grafiek als diagram worden gedeeld in de pull request.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 158,
+    "completion_tokens": 166,
+    "total_tokens": 324,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 41,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

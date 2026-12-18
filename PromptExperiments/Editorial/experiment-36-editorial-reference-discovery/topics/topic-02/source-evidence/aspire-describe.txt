@@ -1,0 +1,776 @@
+aspire describe command | AspireSkip to contentAspireTypeScriptC#GoTypeScriptTypeScriptC#Go
+
+
+
+SearchCtrlKCancel
+
+
+API references are intentionally omitted from this search. To find API references, please search these dedicated API pages instead:
+C# API ReferenceTypeScript API ReferenceGo API Reference
+
+↑↓Navigate↵OpenEscClose
+
+v17.0.0Watch Aspire live streams
+  
+  
+Cookie PreferencesDocsTry Aspire
+Try
+
+Install Aspire CLI
+
+Installs Aspire 17.0.0 · Released November 17, 2026Release notes
+macOS
+
+curl -sSL https://aspire.dev/install.sh | bash
+
+
+
+
+
+
+
+curl -sSL https://aspire.dev/install.sh | bash -s -- -q staging
+
+
+
+
+
+
+
+curl -sSL https://aspire.dev/install.sh | bash -s -- -q dev
+
+
+
+
+
+
+
+
+Linux
+
+curl -sSL https://aspire.dev/install.sh | bash
+
+
+
+
+
+
+
+curl -sSL https://aspire.dev/install.sh | bash -s -- -q staging
+
+
+
+
+
+
+
+curl -sSL https://aspire.dev/install.sh | bash -s -- -q dev
+
+
+
+
+
+
+
+
+Windows
+
+irm https://aspire.dev/install.ps1 | iex
+
+
+
+
+
+
+
+iex "& { $(irm https://aspire.dev/install.ps1) } -Quality staging"
+
+
+
+
+
+
+
+iex "& { $(irm https://aspire.dev/install.ps1) } -Quality dev"
+
+
+
+
+
+
+
+
+Note
+
+          Staging builds are prerelease versions. Not recommended for production.
+        
+
+Caution
+
+          Hot off the press! Dev builds are the latest versions and may be unstable.
+        
+
+
+More installation optionsChannel:StableStagingDevStableStableLatest stable release for production useStagingPrerelease builds from the current release branchDevLatest builds from main, frequently built and not fully tested
+
+
+
+
+Aspire is live
+Choose how to watch
+
+
+Picture-in-picture
+Open YouTube Picture-in-PictureKeep watching while browsing docs.Open Twitch Picture-in-PictureKeep watching while browsing docs.
+Provider apps and sites
+Watch on YouTubeUse YouTube’s player and mobile app when available.Watch on TwitchUse Twitch’s player and mobile app when available.
+Watch on aspire.dev
+Open embedded playersKeep the YouTube and Twitch embeds on this site.
+
+
+Dismiss notification
+
+Docs
+
+  
+  
+Aspire resources
+Watch Aspire live streams
+Install Aspire
+Manage Cookies
+
+
+Foundations
+
+
+Integrations
+
+
+Dashboard
+
+
+Deployment
+
+
+Reference
+
+
+Community
+
+Search sidebar article titles
+
+
+
+Try another term, or clear your search to browse all results.
+Clear search
+
+Aspire referenceOverview
+Reference samples
+Container images
+
+API referenceOverview
+Search C# APIs
+Search TypeScript APIs
+Search Go APIs
+
+CLI referenceOverview
+Install script
+Search and filter
+Configuration
+Shell completion
+Security considerations
+Microsoft telemetry
+Commandsaspire
+aspire add
+aspire agentaspire agent
+aspire agent init
+aspire agent mcp
+
+aspire cacheaspire cache
+aspire cache clear
+
+aspire certsaspire certs
+aspire certs clean
+aspire certs trust
+
+aspire completionsaspire completions
+aspire completions script
+
+aspire configaspire config
+aspire config delete
+aspire config get
+aspire config list
+aspire config set
+
+aspire dashboardaspire dashboardPreview
+aspire dashboard runPreview
+
+aspire deployPreview
+aspire describe
+aspire destroyPreview
+aspire doPreview
+aspire docsaspire docs
+aspire docs get
+aspire docs list
+aspire docs search
+aspire docs apiaspire docs api
+aspire docs api get
+aspire docs api list
+aspire docs api search
+
+
+aspire doctor
+aspire export
+aspire init
+aspire ls
+aspire logs
+aspire mcpaspire mcp
+aspire mcp call
+aspire mcp tools
+
+aspire new
+aspire otelaspire otelPreview
+aspire otel logsPreview
+aspire otel spansPreview
+aspire otel tracesPreview
+
+aspire ps
+aspire publishPreview
+aspire resource
+aspire resources
+aspire restore
+aspire run
+aspire secretaspire secret
+aspire secret delete
+aspire secret get
+aspire secret list
+aspire secret path
+aspire secret set
+
+aspire start
+aspire stop
+aspire templateaspire template
+aspire template source
+aspire template source add
+aspire template source list
+aspire template source remove
+
+aspire terminalaspire terminalPreview
+aspire terminal attachPreview
+aspire terminal psPreview
+aspire terminal tapePreview
+aspire terminal tape playPreview
+
+aspire trayaspire trayPreview
+aspire tray startPreview
+aspire tray stopPreview
+
+aspire updatePreview
+aspire wait
+
+
+DiagnosticsOverview
+WarningsASPIRE001
+ASPIRE002
+ASPIRE003
+ASPIRE004
+ASPIRE010
+ASPIRE012
+ASPIREEXPORT005
+ASPIREEXPORT006
+ASPIREEXPORT007
+ASPIREEXPORT008
+ASPIREEXPORT009
+ASPIREEXPORT010
+ASPIREEXPORT013
+ASPIREEXPORT016
+ASPIREACANAMING001
+ASPIREBLAZOR001
+ASPIRECERTIFICATES001
+ASPIRECOMMAND001
+ASPIRECOMPUTE002
+ASPIRECOMPUTE003
+ASPIRECONTAINERRUNTIME001
+ASPIRECONTAINERSHELLEXECUTION001
+ASPIREDOCKERFILEBUILDER001
+ASPIREDOTNETPROJECT001
+ASPIREDOTNETTOOL001
+ASPIREDURABLETASK001
+ASPIREEXTENSION001
+ASPIREFILESYSTEM001
+ASPIREINTERACTION001
+ASPIREJAVASCRIPT001
+ASPIREMCP001
+ASPIREPIPELINES004
+ASPIREPROBES001
+ASPIREPOSTGRES001
+ASPIREPROCESSCOMMAND001
+ASPIREPROJECTS001
+ASPIRERADIUS003
+ASPIRERADIUS004
+ASPIRERADIUS006
+ASPIRERADIUS057
+ASPIRETERMINAL001
+ASPIREUSERSECRETS001
+ASPIREWATCH001
+
+ErrorsASPIRE006
+ASPIRE007
+ASPIRE008
+ASPIRE009
+ASPIRE011
+ASPIRE013
+ASPIREACADOMAINS001
+ASPIREACAEXPRESS001
+ASPIRECOMPUTE001
+ASPIREACANAMING002
+ASPIRECSHARPAPPS001
+ASPIRECOSMOSDB001
+ASPIREEXPORT001
+ASPIREEXPORT002
+ASPIREEXPORT003
+ASPIREEXPORT004
+ASPIREEXPORT015
+ASPIREHOSTINGPYTHON001
+ASPIREPERSISTENCE001
+ASPIREPIPELINES001
+ASPIREPIPELINES002
+ASPIREPIPELINES003
+ASPIREPIPELINES005
+ASPIREPROXYENDPOINTS001
+ASPIREPUBLISHERS001
+ASPIREAZURE001
+ASPIREAZURE002
+ASPIREAZURE003
+ASPIREAZURE004
+ASPIREAZURE005
+ASPIREAZURE006
+ASPIREAZURE007
+ASPIREAZUREFUNCTIONS001
+ASPIREBROWSERLOGS001
+
+
+Support
+
+
+aspire.dev
+
+
+
+On this pageOverview
+Name
+Synopsis
+Description
+Arguments
+Options
+Examples
+See also
+
+
+On this page
+Overview
+Name
+Synopsis
+Description
+Arguments
+Options
+Examples
+See also
+
+
+Edit page
+ Translate this page
+
+
+
+
+
+
+Reference
+/CLI reference
+/aspire describe
+
+aspire describe command
+Copy MarkdownOpenOpen in ChatGPTOpen in ClaudeOpen in GitHub CopilotView in Markdown
+
+ShareShare on LinkedInShare on XShare on ThreadsShare on BlueskyShare on FacebookShare on RedditShare on Hacker NewsShare on EmailShare on WhatsAppShare on Telegram
+
+
+
+
+
+
+Name
+Section titled “Name”
+
+aspire describe - Describe resources in a running AppHost.
+
+Synopsis
+Section titled “Synopsis”
+
+Aspire CLIaspire describe [<resource>] [options]
+
+
+
+] [options]">
+
+
+
+Description
+Section titled “Description”
+
+The aspire describe command displays resource details for a running Aspire AppHost. It shows a table of resources with their name, type, state, health status, and URLs. Hidden resources are excluded by default; use the --include-hidden option to show them. Use the --follow option to continuously stream resource state changes in real time.
+
+When a specific resource name is provided, only matching resources are displayed. If no matching resource is found, the command returns an error.
+
+When executed without the --apphost option, the command:
+
+
+Scans for all running AppHost processes.
+
+If multiple AppHosts are running within the current directory scope, prompts you to select which one to target.
+
+If only one AppHost is running in scope, connects to it directly.
+
+If no in-scope AppHosts are found but out-of-scope AppHosts exist, displays all running AppHosts for selection.
+
+
+Tip
+The aspire resources command is a backward-compatible alias for aspire describe. Both names invoke the same command.
+
+
+Note
+Environment-variable values that exactly match a resolved secret parameter—such as a generated PostgreSQL, Redis, or SQL Server password—are redacted from every referencing resource. Secrets embedded within larger values, such as connection strings, are not redacted.
+
+
+Arguments
+Section titled “Arguments”
+
+
+
+<resource>
+
+The name of the resource to display. If not specified, all resources are shown.
+
+
+
+
+Options
+Section titled “Options”
+
+The following options are available:
+
+
+
+-f, --follow
+
+Continuously stream resource state changes. The current state of every resource is emitted immediately when streaming starts, even if no further changes occur, and then each subsequent update is emitted as it happens. In table mode, each update prints a line showing the resource name, state, health, and endpoints. In JSON mode, each update emits a single JSON object per line (Newline Delimited JSON (NDJSON) format).
+
+
+
+
+--apphost <path>
+
+The path to the Aspire AppHost project file. When specified, the command connects to the AppHost running from that project file without prompting for selection.
+
+
+
+
+--format <Json|Mermaid|Table>
+
+Output format. Use Json for machine-readable output suitable for scripting and automation, or Mermaid to export a resource graph snapshot. Defaults to Table. Values are case-insensitive.
+
+JSON output includes both resourceType (the technical type) and resourceTypeDisplayName (the friendly type label shown in the table’s Type column). Older AppHosts that don’t provide a label fall back to the technical type.
+
+In snapshot mode (without --follow), JSON output wraps resources in a { "resources": [...] } object. In follow mode, JSON output uses Newline Delimited JSON (NDJSON) for streaming, emitting one JSON object per line.
+
+Mermaid output is an unfenced flowchart LR diagram with deterministic node identifiers, escaped resource labels, and directed relationships based on resource references. Parameters, endpoints, configuration values, and resource state are not exported, and references outside the selected resource set are omitted. Progress and informational messages are written to stderr, so redirecting stdout captures only the diagram source. --follow isn’t supported with Mermaid output. Each invocation captures one snapshot.
+
+Starting with Aspire 17.0, the properties object of a .NET project resource describes how the project was launched:
+
+
+project.launchCommand is run for dotnet run, watch for dotnet watch, ide for an IDE-managed launch, or direct when Aspire builds the project and then starts the built app directly. The value is null when the launch command can’t be classified.
+
+project.configuration and project.targetFramework report the build configuration and target framework, when they’re known.
+
+
+For ide and direct launches, executable.pid identifies the app process rather than a dotnet run or dotnet watch launcher.
+
+
+
+
+--include-hidden
+
+Includes resources that are marked as hidden. By default, hidden resources are not shown. When a specific resource name is provided, hidden resources are always included regardless of this option.
+
+
+
+
+-?, -h, --help
+
+Prints help and usage documentation for the available commands and options.
+
+
+
+
+-l, --log-level <Critical|Debug|Error|Information|None|Trace|Warning>
+
+Set the minimum log level for console output. Use this option to increase diagnostics while troubleshooting or reduce output in scripted runs.
+
+
+
+
+--non-interactive
+
+Run the command in non-interactive mode, disabling all interactive prompts and spinners.
+
+
+
+
+--nologo
+
+Suppress the startup banner and telemetry notice.
+
+
+
+
+--banner
+
+Display the animated Aspire CLI welcome banner.
+
+
+
+
+--wait-for-debugger
+
+Wait for a debugger to attach before running a command.
+
+
+
+
+Examples
+Section titled “Examples”
+
+
+
+Show all resources in a running AppHost:
+
+Aspire CLIaspire describe
+
+
+
+
+
+
+
+Example output:
+
+OutputName            Type        State    Health    Endpoints
+
+cache           Redis       Running  Healthy   tcp://localhost:63122
+
+webfrontend     Project     Running  Healthy   https://localhost:17015, http://localhost:15099
+
+apiservice      Project     Running  Healthy   https://localhost:17016, http://localhost:15100
+
+migrations      Project     Finished (exit code: 0)  -  -
+
+
+
+
+
+
+
+For resources in the Finished or Exited state, the State column includes the exit code when it’s available, such as Finished (exit code: 0). A nonzero exit code is shown in red so that failed resources stand out.
+
+
+
+
+Show details for a specific resource:
+
+Aspire CLIaspire describe webfrontend
+
+
+
+
+
+
+
+
+
+
+Continuously stream resource state changes:
+
+Aspire CLIaspire describe --follow
+
+
+
+
+
+
+
+
+
+
+Stream state changes for a specific resource:
+
+Aspire CLIaspire describe webfrontend --follow
+
+
+
+
+
+
+
+
+
+
+Output resource details as JSON:
+
+Aspire CLIaspire describe --format Json
+
+
+
+
+
+
+
+
+
+
+Stream resource changes as Newline Delimited JSON (NDJSON) for scripting:
+
+Aspire CLIaspire describe --follow --format Json
+
+
+
+
+
+
+
+
+
+
+Export a resource graph as Mermaid diagram source:
+
+Aspire CLIaspire describe --format Mermaid > resources.mmd
+
+
+
+ resources.mmd">
+
+
+
+Each invocation exports one diagram. Appending repeated invocations with >> produces multiple diagrams in the file, not a merged diagram.
+
+
+
+
+Target a specific AppHost project:
+
+Aspire CLIaspire describe --apphost './src/MyApp.AppHost/MyApp.AppHost.csproj'
+
+
+
+
+
+
+
+
+
+
+Show all resources including hidden ones:
+
+Aspire CLIaspire describe --include-hidden
+
+
+
+
+
+
+
+
+
+
+See also
+Section titled “See also”
+
+
+aspire run
+
+aspire ps
+
+aspire wait
+
+aspire stop
+
+
+Source: https://aspire.dev/reference/cli/commands/aspire-describe/
+
+
+Edit page
+ Translate this page
+
+Previousaspire deployNextaspire destroy
+AspireAspire is a code-first way to define services, databases, containers, and dependencies together in one place.
+
+Resources
+Aspire resources
+Blog
+Glossary
+Reference
+Contributor guide
+Releases
+Aspire brand
+Contact
+Legal
+Aspire software: MIT License
+
+    Your Privacy Choices Opt-Out Icon
+    
+    
+    
+    
+Your Privacy Choices
+Privacy & Cookies
+Manage Cookies
+Terms of Use
+Trademarks
+Support
+
+
+Community
+GitHub
+Discord
+X
+BlueSky
+YouTube
+Twitch
+Blog
+Reddit
+RSS
+Email the Aspire team
+
+
+Preferences
+
+
+EnglishDeutschEspañol日本語FrançaisItalianoBahasa Indonesia简体中文Português do Brasil한국어TürkçeРусскийहिंदीDanskУкраїнськаEnglishEnglishDeutschEspañol日本語FrançaisItalianoBahasa Indonesia简体中文Português do Brasil한국어TürkçeРусскийहिंदीDanskУкраїнська
+
+
+macOSWindowsLinuxWindowsmacOSWindowsLinux
+
+
+
+
+
+SHA f509ccd© Microsoft 
+
+
+
+Scroll to top
+
+
+
+
+

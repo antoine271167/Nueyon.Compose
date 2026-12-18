@@ -1,0 +1,88 @@
+
+========================================
+          Nueyon.Compose
+       AI Idea Composition
+========================================
+
+Loading Markdown files from: C:\Workspaces\Nueyon.Compose\PromptExperiments\Editorial\experiment-36-editorial-reference-discovery\topics\topic-01\pipeline\input
+
+Processing...
+
+Selected Idea
+-------------
+
+A typed .NET interface for bounded decisions-not a general-purpose chatbot
+IDecisionClient gives .NET applications a shared way to ask models questions with predefined answers, using typed definitions and responses. It is an abstraction for calling a provider's model, not a model or an autonomous decision-maker; open-ended writing and summarization remain chat-model tasks.
+
+Research
+--------
+
+### Facts
+1. Microsoft describes a decision model as answering closed questions about input with predefined possible answers. The described forms are binary, multiple-choice, and ordered-scale questions; the model provides probabilities for the possible answers. [F04; S1: "What is a decision model?"; S3: README]
+2. Microsoft.Extensions.AI adds typed APIs including `DecisionDefinition<T>` and `DecisionResponse<T>`, allowing a developer to define questions from a C# record and receive a populated result. [F03; S2: "typed decisions"; S3: README]
+3. `IDecisionClient` is in Microsoft.Extensions.AI.Abstractions; `GetDecisionAsync` takes questions and input and returns answers. Implementations connect the shared interface to a provider. The source characterizes it as an abstraction for a model call, not a standalone model. [F02; S1: "Introducing IDecisionClient"; S2: "abstractions"]
+4. Microsoft says decision models suit closed-answer decisions, while free-form writing, document summaries, and explanations are different tasks for a chat model; an application can combine the two. [F09; S1: "When to use a decision model"]
+5. Microsoft introduced `IDecisionClient` in a .NET Blog article dated December 15, 2026. The API is experimental, identified with diagnostic code MEAI001 in the dotnet/extensions 11.1.0 release notes, and its shape may change. [F01; S1: introduction; S2: "Experimental API Changes"]
+6. Microsoft says providers and models differ: some models do not accept images or audio, option counts may be limited, and a model may refuse to answer. The application must handle such cases; changing providers does not guarantee equivalent answers, quality, or capabilities. [F07; S1: "Pick a protocol and a provider"; "When a model won't answer"]
+7. Microsoft says the result can help an application distinguish automatic handling from routing to a person, and that the application determines the appropriate threshold. The source bundle reports no independent validation that a probability reflects correctness on a particular business's data, and no validated threshold or guaranteed accuracy. [F06; S1: introduction; "Why decisions?"; bundle research limitation]
+
+### Interpretations
+1. The API's defining scope is typed model calls over predefined answer choices, rather than unrestricted text generation. [Facts 1-4]
+2. "Shared interface" describes a common calling abstraction, not uniform model behavior or an autonomous decision-maker: provider/model differences remain, and the application determines how to use results. [Facts 3, 6-7]
+
+### Unknowns
+- The source does not establish that every provider or model supports `IDecisionClient`, or that switching providers preserves answers, quality, or capabilities; it explicitly notes provider/model variation and possible refusals. [Fact 6]
+- The source does not establish that returned probabilities are calibrated or predict real-world correctness for a given application, nor does it specify a generally valid routing threshold. [Fact 7]
+- The source establishes an abstraction for model calls and application use of returned answers, but does not explicitly characterize every possible degree of application autonomy. The narrower claim that the API itself is a standalone model is contradicted by the source. [Fact 3]
+
+### Development sequence
+- The dotnet/extensions 11.1.0 release notes are dated December 9, 2026, and identify the API as experimental; Microsoft's .NET Blog introduction is dated December 15, 2026. The source gives no publication date for the linked sample repository. [Fact 5; F01]
+
+### Editorial relevance
+Facts 1-5 establish the bounded-decision scope, typed API, provider abstraction, chat-model distinction, and experimental status. Facts 6-7 and Unknowns preserve provider variation and limits on claims about probabilities and application outcomes.
+
+Synthesis
+---------
+
+### Central insight
+`IDecisionClient` is a typed .NET abstraction for asking models closed questions with predefined answers; Microsoft distinguishes this task from open-ended work intended for chat models.
+
+### Evidence
+1. Microsoft describes decision models as answering closed questions with predefined binary, multiple-choice, or ordered-scale answers, with probabilities for the possible answers. [Fact 1]
+2. Microsoft.Extensions.AI provides typed APIs such as `DecisionDefinition<T>` and `DecisionResponse<T>` for defining questions from a C# record and receiving a populated result. [Fact 2]
+3. `IDecisionClient` is a shared interface whose implementations connect calls to a provider; Microsoft describes it as an abstraction for a model call, not a standalone model. [Fact 3]
+4. Microsoft directs free-form writing, summaries, and explanations to chat models rather than decision models. [Fact 4]
+
+### What the narrative should emphasize
+Keep the distinction between bounded, predefined answers and open-ended chat tasks at the center. The typed API and provider abstraction explain what `IDecisionClient` is, without implying that it is itself a model or autonomous decision-maker. Explain Microsoft's documented direction rather than prescribing an approach to readers.
+
+### What should be de-emphasized
+The API's experimental status and potential shape changes are a separate adoption caveat, not necessary to explain the central distinction. Avoid expanding into provider compatibility or the broader workflow.
+
+### Gaps and uncertainty
+The returned probabilities should not be presented as verified measures of correctness: the research does not establish that they are calibrated or predict correctness for a particular application. API shape may change because the API is experimental.
+
+Narrative
+---------
+
+### Selected Story
+`IDecisionClient` is a typed .NET abstraction for sending models questions whose answers come from a predefined set-not a general-purpose chatbot or an autonomous decision-maker. Its typed definitions and responses make that bounded-question role concrete, while the shared interface connects calls to a provider. The reader should understand the distinction Microsoft draws: closed questions belong to decision models; open-ended writing, summaries, and explanations belong to chat models.
+
+### Story Progression
+- **Context:** Establish that decision models address closed questions with predefined options, such as binary, multiple-choice, or ordered-scale answers.
+- **Development:** Explain how the .NET API uses typed definitions and responses to represent a question and its result, with `IDecisionClient` serving as an interface to a provider's model rather than being a model itself.
+- **Endpoint:** Clarify the boundary of the API's role: predefined-answer questions are distinct from open-ended tasks such as writing, summarizing, and explaining, which Microsoft directs to chat models.
+
+### Critical Constraints
+- Do not describe `IDecisionClient` as a model or autonomous decision-maker.
+- Do not present returned probabilities as verified measures of correctness or as necessarily calibrated.
+
+Compose
+-------
+
+Some questions have a fixed set of valid answers: yes or no, one option from a list, or a value on an ordered scale. These are the kinds of closed questions decision models are designed to handle.
+
+In .NET, `IDecisionClient` provides a typed way to send a question to a provider's model and represent both the question definition and its response. The interface connects the call to the provider; it is not itself a model or an autonomous decision-maker.
+
+The distinction is about the kind of answer needed: predefined choices belong to decision models, while open-ended writing, summaries, and explanations belong to chat models.
+

@@ -1,0 +1,85 @@
+
+========================================
+          Nueyon.Compose
+       AI Idea Composition
+========================================
+
+Loading Markdown files from: C:\Workspaces\Nueyon.Compose\PromptExperiments\Editorial\experiment-36-editorial-reference-discovery\preflight\input
+
+Processing...
+
+Selected Idea
+-------------
+
+Opt-in capture makes agent inputs replayable
+The workflow can save the input passed to each agent at its boundary in a unique run directory, and those captures can be used with individual-agent commands for replay. This offers a way to inspect and rerun the inputs used in a workflow; the source makes no claim about resulting improvements in reliability or quality.
+
+Research
+--------
+
+### Facts
+1. The `run` workflow command accepts an optional `--capture-inputs` directory; capture is disabled by default. (CLI behavior)
+2. When capture is enabled, the CLI creates a unique run directory and writes the input passed to each agent at that agent's boundary. (CLI behavior)
+3. Captured inputs can be supplied to individual-agent commands for replay. (CLI behavior)
+4. Input and captured files can contain source material and generated content. (CLI behavior)
+5. The source reports no measured claim about productivity, reliability, or editorial quality; it characterizes itself as an administrative pipeline smoke check, not an Experiment 36 article variant. (Source qualification)
+
+### Interpretations
+None.
+
+### Unknowns
+- The source does not specify retention, deletion, or access controls for captured files.
+- It establishes that inputs are written to files and can be replayed, but does not describe an inspection interface or establish that replay produces identical results.
+- No measured effect of capture or replay on reliability, quality, or productivity is reported.
+
+### Development sequence
+1. If enabled for a workflow run, capture creates a unique run directory and writes each agent's input at its boundary (Facts 1-2).
+2. The captured inputs can then be supplied to individual-agent commands for replay (Fact 3). The source does not describe replay outcomes.
+
+### Editorial relevance
+Facts 1-4 support the opt-in capture and replay capability; Fact 5 and Unknowns delimit claims about benefits, handling, inspection, and replay outcomes.
+
+Synthesis
+---------
+
+### Central insight
+The CLI's opt-in input capture saves each agent's boundary input in a unique run directory, and those captured inputs can be supplied to individual-agent commands for replay.
+
+### Evidence
+1. `run` accepts an optional `--capture-inputs` directory; capture is disabled by default.
+2. When enabled, the CLI creates a unique run directory and writes the input passed to each agent at that agent's boundary.
+3. Captured inputs can be supplied to individual-agent commands for replay.
+
+### What the narrative should emphasize
+Focus on the connection between enabling capture, saving per-agent inputs, and being able to supply those inputs to individual-agent commands. Explain the CLI's documented capability rather than recommending an approach or claiming that capture or replay improves outcomes.
+
+### What should be de-emphasized
+File contents and their handling are secondary to the capture-and-replay capability. Avoid turning the story into a discussion of retention, access controls, or data-handling policy.
+
+### Gaps and uncertainty
+The source reports no measured effects on reliability, quality, or productivity. It does not establish that replay produces identical results, or specify retention, deletion, or access controls for captured files.
+
+Narrative
+---------
+
+### Selected Story
+The Nu‰yon.Compose CLI offers an optional way to capture the input each agent receives during a workflow and use those saved inputs with individual-agent commands. The central idea is the link between enabling capture and having per-agent inputs available for replay: capture is off by default, and when enabled, the inputs are saved in a unique run directory.
+
+### Story Progression
+- **Context:** In a multi-agent workflow, each agent receives input at its own boundary; the CLI's input capture is optional and disabled by default.
+- **Development:** When capture is enabled, the CLI creates a unique run directory and saves the input passed to each agent.
+- **Endpoint:** Those captured inputs can be supplied to individual-agent commands for replay, connecting workflow capture with individual-agent runs.
+
+### Critical Constraints
+- Do not claim that capture or replay improves reliability, quality, or productivity.
+- Do not claim replay produces identical results.
+
+Compose
+-------
+
+In a multi-agent workflow, each agent receives its own input. Nu‰yon.Compose's CLI can optionally capture those inputs as a workflow runs.
+
+Capture is off by default. When enabled, the CLI saves each agent's input in a unique run directory.
+
+Those saved inputs can then be supplied to individual-agent commands for replay-linking what an agent received in the workflow to a run of that agent on its own.
+

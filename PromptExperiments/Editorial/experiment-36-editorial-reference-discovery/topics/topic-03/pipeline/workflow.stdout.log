@@ -1,0 +1,80 @@
+
+========================================
+          Nueyon.Compose
+       AI Idea Composition
+========================================
+
+Loading Markdown files from: C:\Workspaces\Nueyon.Compose\PromptExperiments\Editorial\experiment-36-editorial-reference-discovery\topics\topic-03\pipeline\input
+
+Processing...
+
+Selected Idea
+-------------
+
+'C# als script' betekent minder projectwerk, niet een interpreter
+Met file-based apps kun je een C#-bestand uitvoeren zonder zelf een traditioneel .csproj-bestand te maken. De .NET SDK genereert de projectconfiguratie en compileert het bestand tot een gewone C#-applicatie; 'script' beschrijft hier het lichte gebruik, niet een nieuwe interpreter.
+
+Research
+--------
+
+### Facts
+1. File-based apps are available with the .NET 10 SDK and later; Microsoft describes scripts, small tools, and small applications as suitable uses. [F01; S1 introduction; S2 introduction and requirements]
+2. A developer can build and run a C# source file without creating a traditional `.csproj` file. The SDK generates the required project configuration and compiles the source into an ordinary C# application. [F01-F02; S1 introduction and "Build applications"; S2 "Create a file-based app"]
+3. "C# as script" is an informal description of this lightweight use: the source says this feature does not introduce a C# interpreter. Its described components are the source file, .NET CLI/SDK, generated project configuration, compiler, and executable result. [F02; S1 introduction; S2 "Create a file-based app"]
+4. The evidence gives no performance benchmark for file-based apps. [F09; S3]
+5. A local check with SDK 10.0.404 had a first run stop because writing to a local `ilcompiler` package cache was denied; a separately saved version using `#:property PublishAot=false` then ran successfully on a synthetic JSON fixture. The check was one session experiment, not a test by the named author or general validation. [F11; S3]
+### Interpretations
+- The reduced project setup means not having to create a traditional `.csproj` oneself; it does not mean project configuration or compilation is absent. [Facts 2-3]
+### Unknowns
+- The source does not quantify how much time or project work this saves compared with a conventional project workflow.
+- The source provides no performance comparison. The single local check in Fact 5 does not establish general reliability or performance.
+- The interpreter claim is limited to what this .NET feature introduces; the source does not support broader claims about interpreters outside this feature.
+### Development sequence
+- As documented, a developer supplies a C# source file; the SDK generates project configuration and compiles it, producing an ordinary C# application. [Facts 2-3]
+### Editorial relevance
+- Core claim and distinction: Facts 1-3; Interpretation 1.
+- Scope and evidence limits: Facts 4-5; Unknowns.
+
+Synthesis
+---------
+
+### Central insight
+Bij file-based apps betekent 'C# als script' dat je een C#-bestand kunt bouwen en uitvoeren zonder zelf een traditioneel `.csproj`-bestand te maken; de .NET SDK genereert de projectconfiguratie en compileert het bestand tot een gewone C#-applicatie, geen interpreter.
+
+### Evidence
+1. Een ontwikkelaar kan een C#-bronbestand bouwen en uitvoeren zonder zelf een traditioneel `.csproj`-bestand te maken; de SDK genereert de benodigde projectconfiguratie en compileert de broncode tot een gewone C#-applicatie.
+2. De bron gebruikt 'C# als script' als informele beschrijving van dit lichte gebruik en zegt dat file-based apps geen C#-interpreter introduceren.
+
+### What the narrative should emphasize
+Leg de betekenis van 'minder projectwerk' uit aan de hand van het ontbreken van een zelfgemaakt traditioneel `.csproj`-bestand, en maak duidelijk dat de SDK nog steeds configuratie genereert en de code compileert. Beschrijf de specifieke werking van file-based apps; maak er geen algemeen advies over C#-ontwikkeling van.
+
+### What should be de-emphasized
+De ondersteunde toepassingen (scripts, kleine hulpmiddelen en kleine applicaties) en de beschikbaarheid vanaf de .NET 10 SDK zijn context, geen noodzakelijke onderdelen van de centrale uitleg. Werk de overige SDK- of CLI-stappen niet uit tenzij dat nodig is om het onderscheid met een interpreter helder te maken.
+
+### Gaps and uncertainty
+De bron kwantificeert niet hoeveel tijd of projectwerk dit bespaart. Beschrijf dus het concrete verschil - geen traditioneel `.csproj`-bestand zelf hoeven maken - maar claim geen gemeten tijdwinst. De uitspraak over een interpreter geldt voor wat deze .NET-functie introduceert; generaliseer die niet naar C# of interpreters in het algemeen.
+
+Narrative
+---------
+
+### Selected Story
+File-based apps laten een ontwikkelaar een C#-bestand bouwen en uitvoeren zonder zelf een traditioneel `.csproj`-bestand te maken. De .NET SDK genereert daarbij de projectconfiguratie en compileert de code tot een gewone C#-applicatie. De kern is dat 'C# als script' hier slaat op het lichte gebruik zonder zelf een projectbestand op te zetten, niet op uitvoering door een nieuwe interpreter.
+
+### Story Progression
+- **Context:** Introduceer file-based apps als een manier om een C#-bestand te bouwen en uit te voeren zonder zelf een traditioneel `.csproj`-bestand te maken.
+- **Development:** Maak concreet wat er achter dat gebruik zit: de SDK genereert de projectconfiguratie en compileert de broncode tot een gewone applicatie.
+- **Endpoint:** Verduidelijk dat 'script' dit lichte gebruik beschrijft; file-based apps introduceren geen C#-interpreter.
+
+### Critical Constraints
+- Claim geen gemeten tijdwinst of gekwantificeerde besparing van projectwerk.
+- Beperk de uitspraak over een interpreter tot file-based apps; generaliseer die niet naar C# of interpreters in het algemeen.
+
+Compose
+-------
+
+Met file-based apps kun je een C#-bestand bouwen en uitvoeren zonder zelf een traditioneel `.csproj`-bestand aan te maken.
+
+Dat klinkt misschien als C#-scripts, maar hier slaat dat op de lichte manier van werken. De .NET SDK genereert de projectconfiguratie en compileert de code tot een gewone C#-applicatie.
+
+File-based apps voegen dus geen nieuwe C#-interpreter toe: het projectbestand hoef je niet zelf op te zetten, maar de code wordt nog steeds door de SDK gecompileerd.
+

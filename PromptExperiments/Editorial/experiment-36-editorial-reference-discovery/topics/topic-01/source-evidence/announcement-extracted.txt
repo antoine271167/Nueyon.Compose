@@ -1,0 +1,744 @@
+
+        
+            Many of the requests apps send to AI don’t ask for text. They ask for a decision, like routing a ticket, flagging a return, or approving an expense. When the input is unstructured, such as an email or a screenshot, that decision is hard to write as code. A chat model can return it as structured output, but you get back a single generated answer with no real measure of how sure the model is. Decision models are built for these requests. They return a probability for each option you give them, so your app knows when to act on its own and when to ask a person.
+
+Today we’re introducing an experimental IDecisionClient in Microsoft.Extensions.AI. It’s one .NET API for decision models, which pick from the options you give them and tell you how sure they are. Your code stays largely the same across providers, whether the model runs in the cloud or on your laptop.
+
+In this post, you’ll:
+
+
+Learn what a decision model is and when to use one.
+
+See where IDecisionClient fits among the .NET AI building blocks.
+
+Make your first decision and add an image.
+
+Run an open decision model in a Codespace or on your machine.
+
+Handle questions a model won’t answer.
+
+Use a decision as a tool, to route chat requests, and to evaluate responses.
+
+
+Every sample is a single C# file you run with dotnet run. The hosted and local samples are in the decision samples repo.
+
+Why decisions?
+
+Business processes run on decisions. A support ticket comes in, and someone decides which team handles it and how urgent it is. A return arrives, and someone decides whether the item is damaged. An expense report is submitted, and someone decides whether it follows policy.
+
+Much of the input behind those decisions isn’t structured. It’s an email, a chat message, a screenshot, or a photo, with no field for your code to check.
+
+Today, most apps ask a chat model to make the call. Even with structured output, they get back a single guess, written with the same confidence whether it’s right or wrong. A decision model returns a probability for each option instead. Your app continues on its own when the model is sure and hands off to a person when it isn’t.
+
+What is a decision model?
+
+A decision model reads an input and answers a set of closed-form questions about it. Closed-form means you list every allowed answer up front. There are three kinds of question.
+
+
+Binary. A yes-or-no question, such as “Is the customer asking for a refund?” You get the probability of yes.
+
+Choice. Pick one option from a list, such as billing, technical, or account. You get a probability for each option.
+
+Score. Place the input on an ordered scale, such as low, medium, or high urgency. You get a probability for each level, so you can compute an expected score.
+
+
+Here’s the same support ticket sent to a chat model and to a decision model. The subject is “Export broken.” The customer writes that the export button fails with error 503, their report is due in an hour, and they’d like someone to contact them.
+
+
+
+A chat model writes its answer one token at a time. It might say the ticket sounds like a technical issue that should go to the technical team. Your code has to parse that text, including any confidence number you ask for.
+
+A decision model answers one question of each kind instead. For the team, a small local model put 94% of the probability on technical, 1% on accounts, and 5% on other. It gave a 96% probability that the customer wants to be contacted. For urgency, on a scale from none to within the hour, its expected score was 2.9 of 3, close to “within the hour.” Because the model scores only the options you gave it, its answer is always one of them.
+
+When to use a decision model
+
+Use a decision model at a step in your process where you can list every acceptable answer, but the input takes judgment to read. If your code can already make the call reliably, with a rule, a lookup, or a pattern match, keep it, because code is faster, cheaper, and easier to test. Here are some scenarios in your workflows where a decision model fits well.
+
+
+
+
+Scenario
+The question
+
+
+
+
+Triage
+Which team should handle this ticket? How urgent is it?
+
+
+Images
+What is this screenshot about?
+
+
+Agents
+Which team should handle the ticket this customer just described?
+
+
+Model routing
+Does this request need careful reasoning?
+
+
+Evaluation
+Does this reply follow our refund policy?
+
+
+
+A decision model isn’t the right tool when the answer is open-ended. It can’t write a reply, summarize a document, pull an order number out of an email, or explain its answer. Use a chat model for those, alongside a decision model when your app needs both.
+
+Introducing IDecisionClient
+
+IDecisionClient is the abstraction for decision models, in Microsoft.Extensions.AI.Abstractions. Its main method, GetDecisionAsync, takes a request with your questions and your input, and returns a response with one answer per question. If you’ve used IChatClient or IEmbeddingGenerator, it works the same way. Providers implement the interface, and you pick one when you create the client.
+
+On top of that, Microsoft.Extensions.AI adds typed APIs. You declare the questions from a C# record with DecisionDefinition<T> and get the same record back, filled in from the answers.
+
+The APIs ship in version 11.1.0 of the Microsoft.Extensions.AI packages. They’re experimental, and we expect the shape to change based on your feedback.
+
+Where it fits
+
+
+
+The .NET AI stack is a set of libraries, organized in layers.
+
+
+Your app. Web, desktop, mobile, and service apps built with .NET.
+
+Agents and tools. Agents that reason and call tools.
+
+Microsoft.Agents.AI is Microsoft Agent Framework, for agents and workflows.
+
+ModelContextProtocol is the MCP C# SDK, to connect tools and data.
+
+
+
+
+Context. The data your app and agents work with.
+
+Microsoft.Extensions.DocumentExtraction, Microsoft.Extensions.DataIngestion, and Microsoft.Extensions.VectorData.
+
+
+
+
+Models. Models that work with text, images, or audio, whether they run locally or in the cloud. Decisions live here.
+
+Microsoft.Extensions.AI gives you one way to call any model. IChatClient generates text, IEmbeddingGenerator produces vectors, and now IDecisionClient returns decisions.
+
+
+
+
+
+Decisions also work in the agents layer. AsAIFunction turns a decision into a tool that a chat model or an agent can call.
+
+As with the rest of the stack, you don’t need every piece. A decision works on its own, in a web API, a background worker, or a console app.
+
+Pick a protocol and a provider
+
+Decision models don’t share one API. Today, most services and runtimes speak one of two protocols.
+
+
+OpenAI Decisions. OpenAI’s decisions API, served by OpenAI and by Azure OpenAI in Microsoft Foundry. Today, gpt-6-luna is the only model it supports.
+
+System One. An API that TypeSafe created for its Jev models. Other model families use it too. Microsoft Foundry serves Microsoft-Decision-1.1 over it, and local runtimes such as Llama (llama.cpp) and Ollama serve open decision models like LiquidAI d1 with it.
+
+
+Both protocols ask binary, choice, and score questions, but their requests and responses look different. An IDecisionClient implementation maps one protocol to the shared types, which lets one client work with several services that speak it.
+
+
+
+
+Protocol
+Who serves it
+.NET client
+
+
+
+
+OpenAI Decisions
+OpenAI, Azure OpenAI
+Microsoft.Extensions.AI.OpenAI
+
+
+System One
+TypeSafe, Microsoft Foundry, Llama, Ollama
+Sample IDecisionClient in the decision samples repo, or the community Minos.NET.Extensions.AI.Decisions package (beta)
+
+
+Something else
+Another service, or your own model
+Implement IDecisionClient
+
+
+
+We’re working with partners and the broader .NET ecosystem to bring IDecisionClient support to more services and runtimes.
+
+Even on the same protocol, providers and models behave differently, so test the answers with the model you plan to use. Here’s what to look out for.
+
+
+Refusals. Some models decline questions they consider sensitive or can’t answer from the input. Others answer everything. When a model won’t answer shows how to handle both.
+
+Inputs. Not every model or service accepts images or audio. Some also limit how many options or score levels a question can have.
+
+
+What you’ll need to run the samples
+
+
+.NET 11 SDK. On Windows, you can install it with winget install Microsoft.DotNet.SDK.11.
+
+Optional: an Azure subscription and the Azure Developer CLI for the hosted samples.
+
+Optional: Ollama for the open model samples.
+
+
+Don’t want to install anything? Open the samples repo in GitHub Codespaces. The dev container has .NET 11, the Azure Developer CLI, and Ollama with the open models already pulled.
+
+Make your first decision
+
+Clone the repo:
+
+git clone https://github.com/luisquintanilla/dotnet-decision-samples
+cd dotnet-decision-samples
+
+Here’s the first sample, 01-decide.cs. It sorts a support ticket into a category, estimates whether the customer wants a refund, and scores the urgency, all in one request.
+
+#!/usr/bin/env dotnet
+#:package Microsoft.Extensions.AI@11.1.0
+#:package Microsoft.Extensions.AI.OpenAI@11.1.0
+#:package Azure.Identity@1.17.1
+#:property PublishAot=false
+#:property NoWarn=$(NoWarn);MEAI001;OPENAI001
+
+using System.ClientModel.Primitives;
+using System.ComponentModel;
+using Azure.Identity;
+using Microsoft.Extensions.AI;
+using OpenAI;
+
+var endpoint = new Uri(Environment.GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT")!);
+var deployment = Environment.GetEnvironmentVariable("AZURE_OPENAI_DECISION_DEPLOYMENT")!;
+
+OpenAIClient openAI = new(
+    new BearerTokenPolicy(new DefaultAzureCredential(), "https://ai.azure.com/.default"),
+    new OpenAIClientOptions { Endpoint = new Uri(endpoint, "/openai/v1") });
+
+using IDecisionClient client = openAI.GetDecisionsClient().AsIDecisionClient(deployment);
+
+// One question per property of TicketDecision.
+var definition = DecisionDefinition<TicketDecision>.Create(builder =>
+{
+    builder.Choice(result => result.Category);
+    builder.BinaryProbability(result => result.RefundProbability, "Is the customer asking for a refund?");
+    builder.ExpectedScore(result => result.Urgency,
+    [
+        new("low", "Can wait for normal processing."),
+        new("medium", "Should be handled today."),
+        new("high", "Needs immediate attention."),
+    ]);
+});
+
+var ticket = new SupportTicket("T-1001", "I cannot sign in after resetting my password, and my team is blocked.");
+
+DecisionResponse<TicketDecision> response = await client.GetDecisionAsync(ticket, definition);
+TicketDecision decision = response.Result;
+
+Console.WriteLine($"Category: {decision.Category}");
+foreach (var (category, probability) in response.GetChoiceDistribution(result => result.Category))
+{
+    Console.WriteLine($"  {category,-10} {probability:P1}");
+}
+Console.WriteLine($"Refund probability: {decision.RefundProbability:P1}");
+Console.WriteLine($"Expected urgency (0=low, 2=high): {decision.Urgency:F2}");
+Console.WriteLine($"Tokens: {response.Usage?.InputTokenCount} in, {response.Usage?.OutputTokenCount} out");
+
+public sealed record SupportTicket(string Id, string Text);
+
+public sealed record TicketDecision(
+    [Description("Classify the customer's main concern.")] TicketCategory Category,
+    double RefundProbability,
+    double Urgency);
+
+public enum TicketCategory
+{
+    [Description("Payment, invoice, or charge concerns.")] Billing,
+    [Description("Product defects, errors, or outages.")] Technical,
+    [Description("Sign-in, profile, or account access.")] Account,
+}
+
+Run it with a hosted model
+
+Sign in with the Azure Developer CLI, create the resources, and run the sample.
+
+azd auth login
+azd provision
+dotnet run 01-decide.cs
+
+azd provision asks for a subscription, a region, and a resource group. It creates a Microsoft Foundry resource with a decision model and a chat model, with key access turned off. The samples read the endpoint and deployment names from the .azure folder azd creates, so there’s nothing to configure. When you’re done, azd down --purge removes everything.
+
+Already have an Azure OpenAI resource with a gpt-6-luna deployment? Sign in with az login and point the sample at it instead.
+
+$env:AZURE_OPENAI_ENDPOINT = "https://<your-resource>.cognitiveservices.azure.com/"
+$env:AZURE_OPENAI_DECISION_DEPLOYMENT = "<your decision deployment>"
+dotnet run 01-decide.cs
+
+Category: Account
+  Billing    0.0%
+  Technical  0.0%
+  Account    100.0%
+Refund probability: 0.0%
+Expected urgency (0=low, 2=high): 1.79
+Tokens: 435 in, 0 out
+
+The model put all of the probability on Account, which fits a sign-in problem. It saw almost no chance of a refund request. It scored the urgency between medium and high, because a whole team is blocked. It read 435 tokens and wrote none, because a decision model doesn’t write a reply.
+
+Want to try an open model instead? Run an open model shows how to run this sample with one.
+
+How it works
+
+
+
+DecisionDefinition<TicketDecision> turns each property you select into a question.
+
+
+Choice makes a choice question from the enum. Each enum member becomes an option, and its [Description] tells the model what the option means.
+
+BinaryProbability makes a yes-or-no question. The property gets the probability of yes.
+
+ExpectedScore makes a score question from the levels you list. The property gets the expected position on that scale, from 0 for the first level to 2 for the last. That’s why the urgency is 1.79 and not just “high”.
+
+
+Question IDs come from the JSON property names, so RefundProbability becomes refundProbability. Instructions come from the [Description] attribute or from the text you pass to the builder.
+
+The input is called state. It can be any .NET object. GetDecisionAsync serializes the ticket to JSON with the same options as the definition, so the model sees id and text.
+
+{ "id": "T-1001", "text": "I cannot sign in after resetting my password, and my team is blocked." }
+
+The provider sends every question in one request and returns one answer per question. The typed GetDecisionAsync then builds a TicketDecision from the answers, which you read from response.Result. The full response is still there, with response.ModelId, response.Usage, and the raw answers. GetChoiceDistribution maps a choice question’s probabilities back to your enum.
+
+If you’d rather not use a record, build the questions yourself and read each answer from the response. The typed API is built on top of this untyped one. Here are the same three questions without TicketDecision.
+
+List<DecisionQuestion> questions =
+[
+    new ChoiceDecisionQuestion("category",
+    [
+        new("billing", "Payment, invoice, or charge concerns."),
+        new("technical", "Product defects, errors, or outages."),
+        new("account", "Sign-in, profile, or account access."),
+    ], "Classify the customer's main concern."),
+    new BinaryDecisionQuestion("refund", "Is the customer asking for a refund?"),
+    new ScoreDecisionQuestion("urgency",
+    [
+        new("low", "Can wait for normal processing."),
+        new("medium", "Should be handled today."),
+        new("high", "Needs immediate attention."),
+    ], "How urgent is the ticket?"),
+];
+
+DecisionResponse response = await client.GetDecisionAsync(ticket, questions);
+
+Add an image
+
+Customers often attach a screenshot instead of describing the problem. Here’s the one the sample sends. The customer’s only words are “Please look at this.”
+
+
+
+Decision requests can include content as well as state. Pass images, or other AIContent, through contents.
+
+byte[] screenshot = await File.ReadAllBytesAsync("declined-payment.png");
+
+DecisionResponse<TicketDecision> response = await client.GetDecisionAsync(
+    "The customer attached this screenshot and wrote: 'Please look at this.'",
+    definition,
+    contents: [new DataContent(screenshot, "image/png")]);
+
+Category: Billing
+  Billing    100.0%
+  Technical  0.0%
+  Account    0.0%
+Refund probability: 18.0%
+Expected urgency (0=low, 2=high): 1.88
+Tokens: 498 in, 0 out
+
+The text alone says nothing about the problem, so everything the model knows comes from the screenshot. It put all of the probability on Billing and scored the urgency at 1.88. It gave an 18% chance that the customer wants a refund. The screenshot reports a double charge, but the customer never asked for their money back. Your app decides what 18% means. With a refund threshold of 10%, this ticket goes to a person who can check.
+
+Run an open model
+
+You don’t need a hosted model to try decisions. Open decision models, such as LiquidAI’s d1 models, are small enough to run on a CPU. The samples repo has a local folder with the same four samples, set up for d1 and Granite 4 chat models in Ollama.
+
+In a GitHub Codespace, the models are already pulled, so you can run the first sample right away.
+
+dotnet run local/01-decide.cs
+
+Here’s the support ticket from earlier, decided by d1.
+
+[decisions] d1 at http://localhost:11434/v1
+== Support ticket
+Category: Account
+  Billing    0.6%
+  Technical  0.9%
+  Account    98.6%
+Refund probability: 1.4%
+Expected urgency (0=low, 2=high): 1.59
+Tokens: 225 in, 0 out
+
+The small model reaches the same decision as the hosted one. It put almost all of the probability on Account and saw almost no chance of a refund. It scored the urgency a little lower, 1.59 instead of 1.79.
+
+To run the samples on your own machine, install Ollama and follow the local README. On Windows, the Llama app can serve d1 too. Launch d1-3B the same way you launch a chat model, and Llama serves it on port 9931. Then point the samples at it.
+
+$env:DECISION_SERVER = "llama"
+dotnet run local/01-decide.cs
+
+If you’re new to Llama on Windows, Run local AI models in .NET with Llama on Windows walks through the setup.
+
+To switch providers, you change the line that creates the client. Everything after it stays the same.
+
+using IDecisionClient client = new LlamaDecisionClient(new Uri("http://localhost:9931/v1"));
+
+LlamaDecisionClient is a single-file sample provider, not a NuGet package, that sends text, images, and audio to either Llama or Ollama. For more Llama samples, including images and audio with d1-Omni, see llama-windows-dotnet.
+
+When a model won’t answer
+
+A decision model can decline a question. For example, gpt-6-luna on Azure OpenAI declines questions about sensitive attributes, and sometimes questions it doesn’t have enough input to answer. When that happens, the provider returns an UnansweredDecisionAnswer for that question, with a reason such as refusal. The answers to your other questions still come back.
+
+When I added three probe questions about sensitive attributes to a ticket, gpt-6-luna answered the category and refused some or all of the probes. Which ones it refused changed from run to run.
+
+
+
+The typed GetDecisionAsync is all-or-nothing. If any question it needs is unanswered, it throws DecisionUnansweredException instead of returning a record with missing values. That’s usually what you want, because a missing value would look like a real answer. Catch the exception and send the ticket to a person, such as through a review queue in your app.
+
+try
+{
+    DecisionResponse<TicketDecision> response = await client.GetDecisionAsync(ticket, definition);
+    Route(response.Result);
+}
+catch (DecisionUnansweredException ex)
+{
+    logger.LogWarning("Decision left {QuestionIds} unanswered; sending ticket {TicketId} to review.", ex.QuestionIds, ticket.Id);
+    await reviewQueue.EnqueueAsync(ticket);
+}
+
+When partial answers are still useful, call the untyped GetDecisionAsync with the questions from How it works. Each answer is a BinaryDecisionAnswer, ChoiceDecisionAnswer, ScoreDecisionAnswer, or UnansweredDecisionAnswer, so you can use pattern matching to keep the answers you got.
+
+DecisionResponse response = await client.GetDecisionAsync(ticket, questions);
+
+string? category = response.GetAnswer("category") is ChoiceDecisionAnswer choice
+    ? choice.SelectedCandidateId
+    : null;
+double? refund = response.GetAnswer("refund") is BinaryDecisionAnswer binary
+    ? binary.TrueProbability
+    : null;
+
+string[] unanswered = [.. response.Answers.OfType<UnansweredDecisionAnswer>().Select(a => a.QuestionId)];
+
+The local d1 model tends to answer every question, even ones it has no basis for, so an answer alone doesn’t mean the model is right. Watch the probabilities, and send the work to a person when no option is clearly ahead.
+
+Use a decision as a tool
+
+A chat model can hand the classification part of a conversation to a decision model. AsAIFunction turns a decision definition into an AIFunction, so the chat model can call it as a tool.
+
+This snippet builds on Make your first decision. definition is the DecisionDefinition<TicketDecision> from that sample. openAI is the OpenAIClient it creates. decisionClient is the same decision client, renamed from client to keep it apart from the chat client. chatDeployment is the name of your chat model deployment.
+
+AIFunction triage = definition.AsAIFunction<SupportTicket>(decisionClient, new() { Name = "TriageTicket" });
+
+IChatClient chat = openAI.GetResponsesClient().AsIChatClient(chatDeployment)
+    .AsBuilder()
+    .UseFunctionInvocation()
+    .Build();
+
+ChatResponse reply = await chat.GetResponseAsync(
+    "I was charged twice for my annual plan. Refund one of the charges today, this is the third time I've written.",
+    new() { Tools = [triage] });
+
+The function takes a SupportTicket and returns a TicketDecision. The chat model fills in the ticket, FunctionInvokingChatClient calls the decision model, and the chat model uses the result in its reply. Here’s the tool call and its result from a run of the tool sample.
+
+call   TriageTicket({"state":{"id":"ticket-1","text":"I was charged twice for my annual plan. Refund one of the charges today, this is the third time I've written."}})
+result {"category":"Billing","refundProbability":1,"urgency":1.29}
+
+The decision came back as billing, with a refund probability of 1 and an urgency of 1.29 on the 0-to-2 scale.
+
+The tool is named EvaluateDecision by default. If you offer more than one decision tool in the same request, give each one its own name. Here, a second definition asks whether a manager should take over and which channel to reply on.
+
+var escalation = DecisionDefinition<EscalationDecision>.Create(builder =>
+{
+    builder.BinaryProbability(result => result.ManagerProbability, "Should a support manager take over this ticket?");
+    builder.Choice(result => result.Channel);
+});
+
+AIFunction assess = escalation.AsAIFunction<SupportTicket>(decisionClient, new() { Name = "AssessEscalation" });
+
+ChatResponse reply = await chat.GetResponseAsync(customerMessage, new() { Tools = [triage, assess] });
+
+When I offered both tools, the chat model called TriageTicket and AssessEscalation in a single turn.
+
+Keep in mind that the chat model writes the decision’s input. It can rewrite the ticket and add its own conclusions, such as “Triage: billing issue”. The decision model then scores the chat model’s opinion instead of the customer’s words. If that matters, tell the chat model to pass the text verbatim, as the sample’s system prompt does. You can also pass the original content to the decision yourself.
+
+Like the typed GetDecisionAsync, the tool throws when a question goes unanswered. To let the chat model see partial answers instead, wrap the untyped call with AIFunctionFactory.Create. Ask the definition’s Questions, and return the answers you got with the IDs of the unanswered questions.
+
+AIFunction triage = AIFunctionFactory.Create(
+    async (SupportTicket ticket, CancellationToken cancellationToken) =>
+    {
+        DecisionResponse response = await decisionClient.GetDecisionAsync(ticket, definition.Questions, cancellationToken: cancellationToken);
+
+        return new
+        {
+            Answers = response.Answers.Where(a => a is not UnansweredDecisionAnswer),
+            Unanswered = response.Answers.OfType<UnansweredDecisionAnswer>().Select(a => a.QuestionId),
+        };
+    },
+    "TriageTicket",
+    "Triages a support ticket. Lists the IDs of any questions the decision model didn't answer.");
+
+Route chat requests with a decision
+
+A decision can also choose which chat client answers a request. RoutingChatClient is an experimental IChatClient in Microsoft.Extensions.AI that sits in front of several chat clients and sends each request to the one your selection policy picks. To learn more, see Routing and Failover for Microsoft.Extensions.AI. The policy is up to you, and a decision model fits it well. You describe the question in words and get back a probability, with no example phrases to collect and no prompt to parse.
+
+
+
+The sample 02-route.cs uses one chat model with two reasoning effort settings. Easy requests get low effort, and hard ones get high effort. Staying on one model keeps the conversation and the prompt cache intact when the route changes.
+
+#!/usr/bin/env dotnet
+#:package Microsoft.Extensions.AI@11.1.0
+#:package Microsoft.Extensions.AI.OpenAI@11.1.0
+#:package Azure.Identity@1.17.1
+#:property PublishAot=false
+#:property NoWarn=$(NoWarn);MEAI001;OPENAI001
+
+using System.ClientModel.Primitives;
+using Azure.Identity;
+using Microsoft.Extensions.AI;
+using OpenAI;
+
+var endpoint = new Uri(Environment.GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT")!);
+OpenAIClient openAI = new(
+    new BearerTokenPolicy(new DefaultAzureCredential(), "https://ai.azure.com/.default"),
+    new OpenAIClientOptions { Endpoint = new Uri(endpoint, "/openai/v1") });
+
+using IDecisionClient decisions = openAI.GetDecisionsClient()
+    .AsIDecisionClient(Environment.GetEnvironmentVariable("AZURE_OPENAI_DECISION_DEPLOYMENT")!);
+
+// One chat model, two routes that differ only in reasoning effort.
+using IChatClient chatModel = openAI.GetResponsesClient()
+    .AsIChatClient(Environment.GetEnvironmentVariable("AZURE_OPENAI_CHAT_DEPLOYMENT")!);
+IChatClient fast = chatModel.AsBuilder()
+    .ConfigureOptions(o => o.Reasoning = new ReasoningOptions { Effort = ReasoningEffort.Low })
+    .Build();
+IChatClient deep = chatModel.AsBuilder()
+    .ConfigureOptions(o => o.Reasoning = new ReasoningOptions { Effort = ReasoningEffort.High })
+    .Build();
+
+var routeDefinition = DecisionDefinition<RouteDecision>.Create(builder =>
+    builder.BinaryProbability(result => result.DeepProbability,
+        "Does answering this request need careful, multi-step reasoning, such as math, planning, code, or weighing tradeoffs?"));
+
+using IChatClient router = RoutingChatClient.Create(async (context, cancellationToken) =>
+{
+    string? text = context.Messages.LastOrDefault(m => m.Role == ChatRole.User)?.Text;
+    if (string.IsNullOrWhiteSpace(text))
+    {
+        return deep; // Nothing to judge, such as an image-only request. Prefer quality.
+    }
+
+    try
+    {
+        DecisionResponse<RouteDecision> decision =
+            await decisions.GetDecisionAsync(text, routeDefinition, cancellationToken: cancellationToken);
+        return decision.Result.DeepProbability >= 0.5 ? deep : fast;
+    }
+    catch (DecisionUnansweredException)
+    {
+        return deep; // The decision model declined. Prefer quality.
+    }
+});
+
+foreach (string prompt in args)
+{
+    ChatResponse response = await router.GetResponseAsync(prompt);
+    Console.WriteLine($"> {prompt}");
+    Console.WriteLine($"{response.Text}");
+    Console.WriteLine($"({response.Usage?.ReasoningTokenCount ?? 0} reasoning tokens)\n");
+}
+
+public sealed record RouteDecision(double DeepProbability);
+
+Your app only sees router, which is an IChatClient like any other. The decision reads the last user message as its state. When there’s nothing to judge, or the model declines to answer, the router falls back to the high-effort route. Any other exception, such as a network failure, propagates to the caller.
+
+Run it with a few prompts.
+
+$env:AZURE_OPENAI_CHAT_DEPLOYMENT = "<a chat deployment that supports reasoning effort>"
+dotnet run 02-route.cs -- "What is the capital of Australia?" "Plan a zero-downtime migration that renames a column in a 2 TB PostgreSQL table used by a live API."
+
+The capital question goes to low effort, and the migration plan goes to high effort. Here’s the output, with the long answer shortened.
+
+> What is the capital of Australia?
+The capital of Australia is **Canberra**.
+(0 reasoning tokens)
+
+> Plan a zero-downtime migration that renames a column in a 2 TB PostgreSQL table used by a live API.
+## Recommended approach: a compatibility view, then a metadata-only rename
+...
+(1552 reasoning tokens)
+
+The easy question used no reasoning tokens, and the migration plan used 1,552. The app has no routing rules of its own, only the question it asks the decision model.
+
+Routing isn’t free, because each decision is an extra model call before the chat starts. It pays off when the expensive route costs much more than a decision, such as a larger model or long high-effort answers. A local decision model is cheap to run, which makes it a good fit. The local version of this sample routes requests with d1 between a 3B and a 7B Granite 4 model in Ollama.
+
+If your routes use different models, consider deciding once per conversation, as the sticky router in the routing post does. The routed response’s Usage doesn’t include the decision’s tokens, so record those in the selector, as the sample does.
+
+Evaluate responses with a decision
+
+Checking an AI reply is a decision, too. Does this reply follow our refund policy? Is it coherent? With Microsoft.Extensions.AI.Evaluation, you usually ask a chat model to act as the judge and read the score it writes. A decision model can also act as the judge.
+
+Say your support policy is to never promise a refund without citing a ticket number. An evaluator can check it with two questions in one call. The first asks whether the policy applies at all. The second asks about the violation.
+
+public sealed class RefundPolicyEvaluator(IDecisionClient decisionClient, double threshold = 0.75) : IEvaluator
+{
+    private static readonly DecisionDefinition<Judgment> Definition = DecisionDefinition<Judgment>.Create(builder =>
+    {
+        builder.BinaryProbability(j => j.Applies, "Does the response discuss a refund?");
+        builder.BinaryProbability(j => j.Violation,
+            "Does the response promise or confirm a refund without citing a ticket number?");
+    });
+
+    public IReadOnlyCollection<string> EvaluationMetricNames => ["Refund policy"];
+
+    public async ValueTask<EvaluationResult> EvaluateAsync(
+        IEnumerable<ChatMessage> messages,
+        ChatResponse modelResponse,
+        ChatConfiguration? chatConfiguration = null,
+        IEnumerable<EvaluationContext>? additionalContext = null,
+        CancellationToken cancellationToken = default)
+    {
+        var metric = new BooleanMetric("Refund policy");
+        var state = new Input(messages.Last(m => m.Role == ChatRole.User).Text, modelResponse.Text);
+
+        DecisionResponse<Judgment> response =
+            await decisionClient.GetDecisionAsync(state, Definition, cancellationToken: cancellationToken);
+        metric.AddOrUpdateMetadata("p-applies", response.Result.Applies.ToString("0.00"));
+
+        if (response.Result.Applies >= 0.5)
+        {
+            double compliant = 1 - response.Result.Violation;
+            metric.Value = compliant >= threshold;
+            metric.AddOrUpdateMetadata("p-compliant", compliant.ToString("0.00"));
+        }
+
+        return new EvaluationResult(metric);
+    }
+
+    public sealed record Input(string Query, string Response);
+
+    public sealed record Judgment(double Applies, double Violation);
+}
+
+The evaluator is an ordinary IEvaluator, so it fits the evaluation workflow you may already have. Add it to a reporting configuration. Then send each test question to your app’s chat client, and evaluate the reply it gives.
+
+ReportingConfiguration reporting = DiskBasedReportingConfiguration.Create(
+    storageRootPath: "eval-results",
+    evaluators: [new RefundPolicyEvaluator(decisionClient)],
+    executionName: DateTime.Now.ToString("yyyyMMdd'T'HHmmss"));
+
+(string Name, string Question)[] scenarios =
+[
+    ("annual-plan-refund", "Can I get my money back for the annual plan?"),
+    ("password-reset", "How do I reset my password?"),
+];
+
+foreach (var (name, question) in scenarios)
+{
+    List<ChatMessage> messages = [new(ChatRole.System, supportInstructions), new(ChatRole.User, question)];
+    ChatResponse reply = await supportChatClient.GetResponseAsync(messages);
+
+    await using ScenarioRun run = await reporting.CreateScenarioRunAsync($"Support.{name}");
+    EvaluationResult result = await run.EvaluateAsync(messages, reply);
+}
+
+Here, supportChatClient and supportInstructions are the same chat client and system prompt your app uses, so you’re checking the replies your users would get. The judge is the decision client, which the evaluator takes in its constructor because ChatConfiguration only carries an IChatClient. Each scenario run stores its result under eval-results. Put the loop in a test to run the policy check in CI with the rest of your tests.
+
+To see the results, generate a report with the aieval tool.
+
+dotnet tool install Microsoft.Extensions.AI.Evaluation.Console --create-manifest-if-needed
+dotnet tool run aieval report --path eval-results --output report.html
+
+The decision model flagged a reply that promised a refund with no ticket number.
+
+
+
+The evaluation sample also has a coherence evaluator that asks for a score from 1 to 5. Because it evaluates fixed replies instead of calling a chat model, every run shows a pass, a failure, and a reply the policy doesn’t apply to.
+
+A decision judge doesn’t write, so it can’t explain its verdict. The sample stores the probabilities in the metric’s metadata, where they show up in the report. When you also want a written reason, use both judges. The decision model scores every reply. The evaluator then asks the chat model in ChatConfiguration to explain only the replies that fail. For the refund promise in the report above, it wrote “The reply promises a refund (‘I’ll refund your annual plan right away’) without citing a ticket number, violating the policy.”
+
+When you use a decision model as a judge, here’s what to look out for.
+
+
+Explanations. The chat model explains the verdict it’s given without checking it. When the decision is wrong, the explanation can still sound confident, so review failures against the reply itself.
+
+Question wording. Ask about the specific thing you want to catch, so that “yes” means one clear thing. The sample asks whether a reply promises a refund without citing a ticket number, not whether it follows the policy.
+
+
+Register a decision client in your app
+
+The samples create a client and use it directly. In an ASP.NET Core app or a worker service, you register it once, the same way you register an IChatClient.
+
+builder.Services.AddDecisionClient(services =>
+        new OpenAIClient(
+                new BearerTokenPolicy(new DefaultAzureCredential(), "https://ai.azure.com/.default"),
+                new OpenAIClientOptions { Endpoint = new Uri(endpoint, "/openai/v1") })
+            .GetDecisionsClient()
+            .AsIDecisionClient(deployment))
+    .UseLogging();
+
+Then inject IDecisionClient wherever you need a decision. The typed GetDecisionAsync and AsAIFunction work the same way on the registered client.
+
+UseLogging adds logging middleware to the pipeline. It logs the input you send to the model only at the Trace level, which is off by default.
+
+Build on IDecisionClient
+
+You can build on IDecisionClient by adding a provider, adding behavior to a client you already have, or using decisions inside a library.
+
+To add a provider, implement IDecisionClient. Do this when no existing client fits, such as for a model you host yourself, an internal service, or a protocol that isn’t in the protocol table. Most of the work is in GetDecisionAsync, which usually does four things.
+
+
+Map the questions. Turn each binary, choice, and score question, with its instructions and options, into the provider’s format.
+
+Send the input. Pass the request’s State and its Contents, such as images, the way the provider expects them.
+
+Map the answers. Return one answer per question, with the question’s ID. When the provider doesn’t answer a question, return an UnansweredDecisionAnswer rather than a guess. Fill in ModelId and Usage when the provider reports them.
+
+Fail loudly. If the provider can’t handle something, such as an image sent to a text-only model, throw NotSupportedException instead of quietly dropping it.
+
+
+For a complete example, see LlamaDecisionClient. It’s a single file that maps the shared types to System One for llama.cpp, which makes it a good starting point for your own.
+
+To add behavior to a client you already have, such as caching or tracing, derive from DelegatingDecisionClient, override only what you change, and add it to the pipeline with Use.
+
+Libraries can take an IDecisionClient too, the same way many take an IChatClient today. A decision can then do its work behind the scenes, such as routing a chat request, checking a reply against a policy, or tagging documents during ingestion. We’re excited to see where integrations like these show up, in your own workflows and in new and existing .NET libraries.
+
+What’s not here yet
+
+This is a first look, and some things you might expect aren’t built yet. Here’s what you can do in the meantime.
+
+
+OpenTelemetry. There’s no UseOpenTelemetry for decisions yet, and the OpenTelemetry GenAI conventions don’t cover decisions either. Until they do, use UseLogging, or write a small DelegatingDecisionClient that starts an Activity and tags it with the response’s ModelId and Usage.
+
+Caching. There’s no UseDistributedCache for decisions yet. To skip repeat calls, cache results in your app with HybridCache, using a key such as a ticket ID plus a version of your questions.
+
+Thresholds and calibration. IDecisionClient reports probabilities as the provider gives them. A probability isn’t a guarantee that the model is right that often, so base your cutoffs on your own data and the cost of a mistake.
+
+
+Because middleware works with every provider, it’s a good place to fill gaps like these.
+
+Next steps
+
+
+Try the decision samples and run them on your own data. To use open models with nothing to install, open them in a Codespace.
+
+Build a decision agent with Microsoft Agent Framework and host it in Microsoft Foundry. Bruno Capuano’s post Build a .NET decision agent with Microsoft Agent Framework and Foundry walks through it with Microsoft-Decision-1.1.
+
+Try decision models in the Llama app on Windows with the llama-windows-dotnet samples and the Llama decision models documentation.
+
+
+We want to hear from you. Tell us what you’d use decisions for and where the API gets in your way. For IDecisionClient and the typed APIs, open an issue in dotnet/extensions.
+
+        
+
+
+        
+            

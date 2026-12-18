@@ -1,0 +1,3 @@
+{
+  "content": "# What \u0060IDecisionClient\u0060 Is Designed to Do\n\n\u0060IDecisionClient\u0060 is a typed .NET abstraction for asking models questions with answers drawn from a predefined set. Those questions may be binary, multiple-choice, or use an ordered scale. The API represents the question and its result through typed definitions and responses.\n\nThe interface connects calls to a provider\u2019s model; it is not itself a model or an autonomous decision-maker. Its role is bounded to questions with predefined answers.\n\nMicrosoft distinguishes these decision-model questions from open-ended tasks. Writing, summarizing, and explaining belong to chat models, rather than decision models."
+}

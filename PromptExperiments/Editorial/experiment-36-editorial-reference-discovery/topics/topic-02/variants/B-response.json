@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-EvqaUMCEJuaznCPa97l2xsKFEdAPD",
+  "object": "chat.completion",
+  "created": 1797455550,
+  "model": "gpt-6-luna",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "# Van Aspire-resourcegraaf naar Mermaid-diagram\n\nEen architectuurplaatje bij een pull request is handig — zolang iemand het ook bijwerkt. Aspire 17 biedt een kleine stap richting minder handwerk: de Aspire CLI kan de resourcegraaf van een draaiende applicatie exporteren als Mermaid-tekst. Die tekst kun je vervolgens laten weergeven als diagram. [Maddy Montaquila beschreef de mogelijkheid op het Aspire Blog](https://devblogs.microsoft.com/aspire/whats-new-aspire-17/).\n\nAspire brengt services, databases, containers en hun afhankelijkheden samen in code. De AppHost beschrijft hoe die onderdelen bij elkaar horen. Met `aspire describe` haalt de CLI informatie op over een draaiende AppHost. Standaard krijg je een tabel; met Mermaid als uitvoerformaat krijg je diagramtekst. [Mermaid](https://mermaid.js.org/intro/) zet zo’n tekstuele definitie om in een visuele weergave.\n\nBijvoorbeeld:\n\n```bash\naspire describe --format Mermaid > resources.mmd\n```\n\nDe uitvoer is Mermaid-syntaxis voor een flowchart, zonder Markdown-codeblok eromheen. Wil je het diagram in een GitHub-pull-requestbeschrijving plaatsen, voeg dan zelf de omlijsting toe:\n\n````markdown\n```mermaid\nflowchart LR\n...\n```\n````\n\nGitHub kan Mermaid-diagrammen weergeven in onder meer pull requests, issues en Markdown-bestanden; de [GitHub-documentatie](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams) beschrijft de vereiste codebloknotatie.\n\n## Handig bij wijzigingen aan je AppHost\n\nStel, een pull request verandert resources of verwijzingen in een Aspire-app. Je kunt de AppHost starten, de graaf exporteren en het diagram bij de toelichting zetten. Dat geeft reviewers een visueel overzicht van het resourcemodel zonder dat ze eerst alle relevante configuratiecode hoeven te reconstrueren. Dat is een praktische toepassing van de gedocumenteerde functies, geen gemeten tijdsbesparing.\n\nDe export toont resources en gerichte verbindingen op basis van verwijzingen in de AppHost. Dat onderscheid is belangrijk: het diagram is geen trace van alle aanroepen die tijdens runtime werkelijk over het netwerk lopen. Het is ook geen volledige architectuurcontrole.\n\n## Een momentopname, geen live document\n\nEr zijn een paar voorwaarden en grenzen. Er moet een passende AppHost draaien; met `--apphost` kun je een specifieke AppHost aanwijzen. Verborgen resources kun je desgewenst meenemen met `--include-hidden`. De uitvoer is een momentopname per aanroep: Mermaid ondersteunt hier geen `--follow`. Parameters, endpoints, configuratiewaarden en resourcestatus staan bovendien niet in de graaf. Verandert de applicatie, dan moet je dus opnieuw exporteren. [De CLI-reference](https://aspire.dev/reference/cli/commands/aspire-describe/) beschrijft de opties en uitvoer.\n\nVoor een pull request of onboardinggesprek kan zo’n diagram een compacte aanvulling op code en tekst zijn. Vooral aantrekkelijk is dat de bron uit je AppHost komt, terwijl de presentatie in een vertrouwde plek als GitHub kan staan. Verwacht alleen geen automatisch bijgewerkt of alomvattend plaatje: de export beantwoordt vooral de vraag *welke resources en verwijzingen beschrijft deze AppHost?*\n\n**Bronnen:** [Aspire Blog](https://devblogs.microsoft.com/aspire/whats-new-aspire-17/), [Aspire CLI-reference](https://aspire.dev/reference/cli/commands/aspire-describe/), [Mermaid Quickstart](https://mermaid.js.org/intro/), [GitHub Docs](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1845,
+    "completion_tokens": 1047,
+    "total_tokens": 2892,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1842,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 211,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
