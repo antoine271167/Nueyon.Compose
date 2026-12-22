@@ -1,0 +1,1 @@
+Schrijf een publiceerbaar Nederlandstalig technologieartikel over C# als script gebruiken met .NET file-based apps, voor de doelgroep en met het redactionele doel uit de system prompt. Gebruik uitsluitend het hieronder aangeleverde informatiepakket als feitelijke basis. Bepaal zelf een aansprekende invalshoek binnen wat dit pakket ondersteunt.

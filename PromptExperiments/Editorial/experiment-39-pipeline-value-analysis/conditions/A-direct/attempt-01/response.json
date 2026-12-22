@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-Ey0EflLE3lbuSjhAShx78MtxhYj0M",
+  "object": "chat.completion",
+  "created": 1797969293,
+  "model": "gpt-6-luna",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "# Een klein C#-hulpmiddel, zonder eerst een project op te tuigen\n\n**Even een JSON-bestand leesbaar maken, een terugkerend klusje automatiseren of een klein hulpmiddel voor je team schrijven: vaak is de code niet het lastige deel. Het is het project eromheen. Met file-based apps in de .NET 10 SDK en later kun je een C#-bestand uitvoeren zonder zelf eerst een `.csproj` aan te maken.**\n\nDat maakt C# bruikbaar voor kleine, eenmalige programma’s én voor hulpmiddelen die best wat langer mogen meegaan. De term *C# als script* past bij dat lichte gebruik, maar verwacht geen interpreter: de .NET SDK genereert de benodigde projectconfiguratie en compileert je code tot een gewone C#-applicatie. [Microsoft beschrijft de mogelijkheid hier](https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps).\n\n## Eén bestand en een herkenbare opdracht\n\nStel: je krijgt geregeld compacte JSON-bestanden die je liever ingesprongen bekijkt. Sla dit op als `pretty.cs`:\n\n```csharp\nusing System.Text.Json;\n\nusing var document = JsonDocument.Parse(File.ReadAllText(args[0]));\nConsole.WriteLine(JsonSerializer.Serialize(\n    document.RootElement,\n    new JsonSerializerOptions { WriteIndented = true }));\n```\n\nVoer het uit met:\n\n```bash\ndotnet run --file pretty.cs -- fixture.json\n```\n\n`--file` vertelt de CLI welk C#-bestand je bedoelt; alles na `--` is een argument voor je programma. In dit geval leest `args[0]` dus `fixture.json`, en verschijnt de geformatteerde JSON op de standaarduitvoer. De expliciete `--file` is handig als er in dezelfde map ook een traditioneel project staat: zonder die optie kan `dotnet run` dat project starten in plaats van je losse bestand.\n\n## Klein beginnen, later uitbreiden\n\nEen `.csproj` ontbreekt, maar je staat niet buiten het .NET-ecosysteem. Met directives bovenaan het bestand kun je de configuratie beïnvloeden. Zo voegt `#:package` een NuGet-package toe; dependencies worden bij build of run normaal automatisch hersteld. Is een benodigde package niet lokaal beschikbaar, dan heb je wel een package source of netwerktoegang nodig. Een voorbeeld uit de documentatie is `#:package Serilog@3.1.1` — een illustratie, geen aanbeveling voor een actuele versie.\n\nOok kun je met `#:project` naar een bestaand project verwijzen en met `#:property` een MSBuild-eigenschap instellen. Wil het hulpmiddel uiteindelijk een volwaardig project worden? Dan kan `dotnet project convert pretty.cs` de broncode en instellingen naar een nieuwe map met een `.csproj` kopiëren; het oorspronkelijke bestand blijft behouden.\n\nEen praktische kanttekening: de SDK kan bestandsbased apps beïnvloeden met omgevingsbestanden zoals `global.json` en `Directory.Build.props`. De documentatie raadt daarom aan ze buiten de mappenstructuur van een bestaand project te zetten. En als er al een project in je werkmap staat, blijft `--file` de duidelijkste keuze.\n\nIn een lokale controle met een synthetisch JSON-bestand werkte het voorbeeld na een omgevingsfout bij het schrijven naar een lokale compiler-cache met `#:property PublishAot=false`. Dat is geen algemene vereiste of universele oplossing, maar wel een herinnering dat de omgeving meespeelt.\n\nVoor een klein hulpmiddel is het aantrekkelijk om meteen met een bestand te beginnen, zonder te doen alsof dat een eindstation is. Probeer het eens voor een taakje dat nu een handvol shellcommando’s of een projectmap vraagt. [De tutorial van Microsoft](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/file-based-programs) laat de basis verder zien.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1785,
+    "completion_tokens": 1633,
+    "total_tokens": 3418,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1782,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 796,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
