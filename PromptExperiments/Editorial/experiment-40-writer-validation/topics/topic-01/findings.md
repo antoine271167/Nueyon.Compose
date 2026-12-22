@@ -1,0 +1,3 @@
+# Topic 01 - IDecisionClient
+
+Both baseline repetitions explain the interface accurately but resemble API summaries. The first omits experimental status. Both are English. The candidate uses Dutch, makes the bounded-choice workflow concrete and gives hypothetical ticket categories. The first repeats probability caveats and uses the phrase 'gekalibreerde zekerheid'. Antoine preferred it but would not publish it, estimating 80% could be retained. He found it boring and insufficiently personal. The second repetition has no participant rating. The source supports ticket categorization, while specific example labels were not supplied in the Narrative. Language and style differences prevent isolating a single cause.

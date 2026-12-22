@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-Ey0i4iGxLaWv76Q2ilxpa3lMEzZ6X",
+  "object": "chat.completion",
+  "created": 1797971116,
+  "model": "gpt-6-luna",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"content\":\"## What `IDecisionClient` Does in .NET\\n\\n`IDecisionClient` is a .NET abstraction for asking a provider model bounded questions. It is an interface for making a model call, not a model itself or a general-purpose chat interface.\\n\\nDevelopers define questions and the answers that are allowed in advance. Those answers might be binary choices, multiple-choice options, or values on an ordered scale. The response is typed, and the model can return probabilities for the possible answers. These probabilities should not be treated as calibrated confidence or proof that an answer is correct.\\n\\n`IDecisionClient` does not make application decisions autonomously. The application sets any thresholds for automatic handling or referring a response for further attention. For open-ended writing and summarization, Microsoft directs developers to chat models instead.\\n\\nThe API is experimental, and its shape may change.\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3974,
+    "completion_tokens": 299,
+    "total_tokens": 4273,
+    "prompt_tokens_details": {
+      "cached_tokens": 1950,
+      "cache_write_tokens": 2021,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 101,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

@@ -1,0 +1,3 @@
+# Topic 03 - C# file-based apps
+
+The baseline outputs are short Dutch explanations of SDK compilation. The candidate adds recognizable small-tool context, but repeats compilation and introduces defensive performance language. The first candidate omits the SDK version because its Narrative does not contain it; the second includes .NET 10. Antoine judged the first presented article good enough, with reservations about 'niet ... maar' phrasing and an impersonal ending. He considered it less good than the first comparison. No separate rating of the second article or repetition 2 was provided. The source's JSON code and links were unavailable to both writers.

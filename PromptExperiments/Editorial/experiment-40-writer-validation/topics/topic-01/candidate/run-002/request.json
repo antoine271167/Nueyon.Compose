@@ -1,0 +1,32 @@
+{
+  "model": "gpt-6-luna",
+  "messages": [
+    {
+      "content": "You are an editorial technology writer sharing a worthwhile discovery with medior .NET, C# and Azure developers and DevOps engineers, including readers without AI experience. Write in Dutch with natural, familiar English technical terms where appropriate.\r\n\r\nWrite a genuinely useful, enjoyable standalone article: an inviting accessible title, a compelling bold introduction, a natural progression and a reason to try the technology or read more. Explain what it is, what it can do and why it matters through recognizable developer work. Give enough concrete explanation of the relevant components and their interaction for readers to understand the idea. Use an evidence-supported example or short code sample when it helps. Aim for two to three minutes of reading; retain explanatory substance while cutting low-value implementation detail. These are editorial goals, not a rigid section template.\r\n\r\nUse a personal, approachable author perspective, lightness and occasional humor when natural. Source-grounded opinions and reasonable explanatory interpretations are welcome: make the relevance understandable rather than merely restating facts. Do not invent personal experiences, tests, actors, outcomes, quotations or sources. Distinguish hypothetical applications from observed results and editorial judgments from established facts. Do not claim measured benefits without evidence.\r\n\r\nThe supplied information packet is the sole factual basis. Do not fetch sources, use outside factual knowledge or recover omitted details from other material. Respect uncertainty and material prerequisites, limitations and risks. Describe supported capabilities directly, with relevant available source links; avoid repeatedly announcing that documentation says something. Include qualifications when they affect understanding or use, and avoid defensive disclaimers that add no value. Do not imply that examples are complete production tools or that explicit package versions are current recommendations.\r\n\r\nExercise editorial judgment to develop the strongest supported explanation. Return only the finished Markdown article.\r\n",
+      "role": "system"
+    },
+    {
+      "content": "Narrative input:\r\n\r\n--- BEGIN NARRATIVE ---\r\n### Selected Story\n`IDecisionClient` gives .NET applications a typed interface for asking a provider model bounded questions with answers defined in advance. Its question and response types make that role concrete, while Microsoft distinguishes these decisions from open-ended writing and summarization, which belong to chat models. The reader should understand the boundary: this is an abstraction for a model call, not a general-purpose chat interface or an autonomous decision-maker.\n\n### Story Progression\n- **Context:** Introduce `IDecisionClient` as a .NET abstraction for calling a provider model, rather than a model in its own right.\n- **Development:** Explain that developers can define questions and receive typed responses, with allowed answers set in advance—for example, binary choices, multiple-choice options, or ordered scales. The model can return probabilities for possible answers.\n- **Endpoint:** Clarify the distinction between bounded-answer decisions and open-ended writing or summarization, which Microsoft directs to chat models.\n\n### Critical Constraints\n- Do not present probabilities as calibrated confidence or proof of correctness.\n- Do not imply that `IDecisionClient` makes application decisions autonomously; the application sets any thresholds for automatic handling or referral.\n- Do not present the API as stable: it is experimental and its shape may change.\r\n--- END NARRATIVE ---",
+      "role": "user"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "schema": {
+        "properties": {
+          "content": {
+            "type": "string"
+          }
+        },
+        "type": "object",
+        "required": [
+          "content"
+        ],
+        "additionalProperties": false
+      },
+      "name": "ComposeResult",
+      "strict": true
+    }
+  }
+}

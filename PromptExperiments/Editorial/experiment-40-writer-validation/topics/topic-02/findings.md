@@ -1,0 +1,3 @@
+# Topic 02 - Aspire and Mermaid
+
+Both baseline repetitions are short English descriptions of the export and GitHub rendering. Candidates explain the command, Markdown embedding and resource-reference scope in Dutch. The first candidate calls the diagram an architecture picture before narrowing the scope. Neither claims a measured review benefit. Antoine judged the first presented article excellent and the second poor. No reasons were supplied for this pair. The second repetition has no participant rating.

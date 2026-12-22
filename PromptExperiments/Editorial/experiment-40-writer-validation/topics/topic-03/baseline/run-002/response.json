@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-Ey0iRZFNp4LTzibhkzFGY0oWcuR05",
+  "object": "chat.completion",
+  "created": 1797971139,
+  "model": "gpt-6-luna",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"content\":\"# Wat ‘C# als script’ betekent bij file-based apps\\n\\nVanaf de .NET 10 SDK kun je voor een file-based app een C#-bestand gebruiken zonder zelf een traditioneel `.csproj`-bestand aan te maken. De SDK genereert de benodigde projectconfiguratie en compileert de code tot een gewone C#-applicatie.\\n\\n‘Script’ slaat hier op het lichte gebruik van één bestand. Het betekent niet dat C# door een nieuwe interpreter wordt uitgevoerd.\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3953,
+    "completion_tokens": 203,
+    "total_tokens": 4156,
+    "prompt_tokens_details": {
+      "cached_tokens": 1950,
+      "cache_write_tokens": 2000,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 82,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

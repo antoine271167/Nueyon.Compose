@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-Ey0iAxQRSmgKKGXaONEuYNsAAGdG8",
+  "object": "chat.completion",
+  "created": 1797971122,
+  "model": "gpt-6-luna",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"content\":\"# Van Aspire-resourcegraph naar diagram in je pull request\\n\\n**Een resourcegraph hoeft niet in een terminalvenster te blijven staan. Met Aspire 17 kun je de graph van een draaiende AppHost als Mermaid-tekst exporteren en in een pull-requestbeschrijving zetten. GitHub rendert die daar als diagram.**\\n\\nDat is een kleine, concrete manier om een Aspire-graph te delen op een plek waar je al wijzigingen bespreekt. Geen extra diagram-editor nodig: de stap van export naar embedden bestaat uit tekst kopiëren.\\n\\n## De uitvoer is Mermaid-tekst\\n\\nAspire 17 biedt hiervoor dit CLI-commando:\\n\\n```bash\\naspire describe --format mermaid\\n```\\n\\nHet commando beschrijft de resourcegraph van een draaiende AppHost en geeft de uitvoer als Mermaid-tekst. Die tekst kun je opnemen in de pull-requestbeschrijving in een fenced code block met het label `mermaid`:\\n\\n````markdown\\n```mermaid\\n[plak hier de Mermaid-uitvoer van het commando]\\n```\\n````\\n\\nVervang de aanwijzing tussen de haakjes door de daadwerkelijke uitvoer. GitHub herkent het `mermaid`-label en rendert de inhoud als diagram.\\n\\n## Een gedeelde graph, geen totaalplaatje\\n\\nDe graph is gebaseerd op resourceverwijzingen. Zie hem dus niet als een complete architectuurtekening of als een verslag van interacties tijdens runtime. De waarde hier is juist bescheidener: je kunt de resourcegraph die Aspire weergeeft exporteren en als diagram delen in een pull request.\\n\\nWil je dit proberen, dan is de route eenvoudig: start je AppHost, voer het commando uit en plak de Mermaid-uitvoer in de beschrijving van een pull request. Zo wordt een CLI-export ook iets dat je rechtstreeks in je ontwikkelworkflow kunt opnemen.\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 641,
+    "completion_tokens": 1126,
+    "total_tokens": 1767,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 699,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

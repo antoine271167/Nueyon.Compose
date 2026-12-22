@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-Ey0hml1oznB7VVZy42vIZWZTFA0jY",
+  "object": "chat.completion",
+  "created": 1797971098,
+  "model": "gpt-6-luna",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"content\":\"# File-based apps in .NET\\n\\nMet file-based apps kunnen .NET-ontwikkelaars een C#-bestand uitvoeren zonder zelf een traditioneel `.csproj`-bestand aan te maken. De .NET SDK genereert de projectconfiguratie en compileert de code tot een gewone C#-applicatie.\\n\\nDe term ‘script’ verwijst hierbij naar het lichte gebruik van een bestand. De code wordt niet uitgevoerd door een nieuwe C#-interpreter, maar door de SDK gecompileerd.\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3952,
+    "completion_tokens": 210,
+    "total_tokens": 4162,
+    "prompt_tokens_details": {
+      "cached_tokens": 1950,
+      "cache_write_tokens": 1999,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 87,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

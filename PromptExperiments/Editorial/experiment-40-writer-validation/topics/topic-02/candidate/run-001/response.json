@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-Ey0hcRASyNvRpQr3GPFdEzHEfHaFe",
+  "object": "chat.completion",
+  "created": 1797971088,
+  "model": "gpt-6-luna",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"content\":\"# Van Aspire-resourcegraph naar een diagram in je pull request\\n\\n**Een architectuurplaatje maken hoeft niet te betekenen dat je eerst zelf blokjes en pijlen tekent. Aspire 17 kan de resourcegraph van een draaiende AppHost exporteren als Mermaid-tekst — klaar om in een pull-requestbeschrijving te zetten.**\\n\\nEen Aspire-app bestaat uit resources die met elkaar verbonden zijn. Denk aan de onderdelen van je applicatie en de relaties ertussen. Die resourcegraph geeft dus een overzicht van hoe de resources binnen de AppHost zich tot elkaar verhouden. Dat kan handig zijn wanneer je in een pull request wilt laten zien hoe een wijziging in die opzet past.\\n\\nMet deze opdracht exporteer je de graph als Mermaid:\\n\\n```bash\\naspire describe --format mermaid\\n```\\n\\nDe uitvoer is tekst in Mermaid-formaat, een manier om diagrammen te beschrijven. Kopieer die tekst naar de beschrijving van je pull request en zet hem in een code fence met het label `mermaid`:\\n\\n````markdown\\n```mermaid\\n<!-- plak hier de uitvoer van aspire describe -->\\n```\\n````\\n\\nGitHub rendert Mermaid in zo’n codeblok als diagram. Zo kun je de resourcegraph delen op de plek waar collega’s de wijziging bespreken, zonder dat je de diagramtekst eerst zelf hoeft om te zetten in een afbeelding.\\n\\nDat maakt de uitvoer een praktisch deelbaar overzicht, geen compleet verslag van wat je applicatie tijdens runtime doet. De graph beschrijft relaties tussen resources; het is geen trace van alle calls die tussen onderdelen plaatsvinden. Zie het diagram daarom als context bij je wijziging, niet als bewijs dat iedere vraag over de werking van de applicatie ermee beantwoord is.\\n\\nVoor teams die hun Aspire-opzet in pull requests willen bespreken, is dit een kleine maar bruikbare stap: één CLI-opdracht levert tekst op die GitHub als diagram kan tonen. Probeer het eens bij een wijziging waarbij de relaties tussen resources relevant zijn — en kijk of dat overzicht precies de context geeft die je wilt delen.\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 611,
+    "completion_tokens": 726,
+    "total_tokens": 1337,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 268,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

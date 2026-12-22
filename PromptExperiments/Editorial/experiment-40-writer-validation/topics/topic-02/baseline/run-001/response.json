@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-Ey0hkPTun6gte2T8a5ruCFW3O4IhX",
+  "object": "chat.completion",
+  "created": 1797971096,
+  "model": "gpt-6-luna",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"content\":\"# Share an Aspire Resource Graph as Mermaid\\n\\nAspire 17’s `aspire describe --format mermaid` command exports the resource graph of a running AppHost as Mermaid text. The graph represents relationships among the AppHost’s resources.\\n\\nThe exported text can be added to a pull-request description inside a fenced code block labelled `mermaid`. GitHub renders the diagram from that block, providing a way to share an Aspire resource graph in a pull request.\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3929,
+    "completion_tokens": 204,
+    "total_tokens": 4133,
+    "prompt_tokens_details": {
+      "cached_tokens": 1950,
+      "cache_write_tokens": 1976,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 92,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
