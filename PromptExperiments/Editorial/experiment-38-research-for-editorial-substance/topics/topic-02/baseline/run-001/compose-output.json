@@ -1,0 +1,3 @@
+{
+  "content": "## Share an Aspire AppHost Resource Graph in a Pull Request\n\nAspire 17 can export a running AppHost\u2019s resource graph as Mermaid text with \u0060aspire describe --format mermaid\u0060. The exported text can be used to include a compact diagram in a GitHub pull request.\n\nTo render it there, place the command\u2019s output inside a fenced code block marked \u0060mermaid\u0060. The command does not include that wrapper, so it must be added separately.\n\nThe diagram shows connections based on resource references. It does not represent every runtime interaction or network call."
+}

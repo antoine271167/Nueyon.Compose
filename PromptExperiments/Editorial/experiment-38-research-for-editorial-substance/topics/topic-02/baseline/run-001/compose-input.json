@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nAspire 17 can export a running AppHost’s resource graph as Mermaid text, providing a way to include a compact diagram in a pull request. The central point is how this CLI capability makes the resource graph shareable in that setting, while the diagram represents resource references rather than every runtime or network interaction.\n\n### Story Progression\n- **Context:** Aspire applications have an AppHost resource graph that can be represented visually.\n- **Development:** The `aspire describe --format mermaid` command exports a running AppHost’s graph as Mermaid text. To render it in a GitHub pull request, the text needs to be placed in a fenced code block marked `mermaid`; the command output does not include that wrapper.\n- **Endpoint:** The exported diagram offers a way to share the AppHost resource graph in a pull request, with its scope limited to connections based on resource references.\n\n### Critical Constraints\n- Do not claim the diagram improves reviews or provides any other measured benefit.\n- Do not imply that the graph depicts all runtime behavior or network calls."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

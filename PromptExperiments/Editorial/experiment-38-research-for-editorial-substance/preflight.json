@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-18",
+  "timezone": "Europe/Amsterdam",
+  "localProductionCommit": "729514331eae7b68525e4a91b18cdd31f5fc8143",
+  "remoteMainAtStart": "ba274b0f89a4c2bc4e74dfcc89800896f245bc2f",
+  "remoteAheadCommits": 2,
+  "remoteChanges": "E36 and E37 experiment artifacts only; no src changes",
+  "historicalPromptComparisons": 39,
+  "historicalPromptDifferences": 0,
+  "sdk": "10.0.404",
+  "build": {
+    "errors": 0,
+    "exitCode": 0,
+    "warnings": 0,
+    "command": "dotnet build src/Nueyon.Compose.Host.Console/Nueyon.Compose.Host.Console.csproj --no-restore --disable-build-servers -m:1 -v:q"
+  },
+  "modelSmoke": {
+    "content": "OK",
+    "configuredModel": "gpt-6-luna",
+    "finishReason": "stop",
+    "totalTokens": 26,
+    "returnedModel": "gpt-6-luna"
+  },
+  "limitations": [
+    "dotnet --info Service Control Manager access denied; normal build/runtime works",
+    "original .git metadata write denied; GitHub connector delivery needed",
+    "CLI hides raw provider responses, returned model, tokens, finish reason and SDK retries",
+    "Library scratch reservation unavailable; instructions preserved as text read through Library"
+  ]
+}

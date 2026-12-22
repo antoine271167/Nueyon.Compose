@@ -1,0 +1,23 @@
+### Facts
+1. **FACT:** File-based apps are available in the .NET 10 SDK and later. Microsoft describes scripts, small tools, and small applications as suitable uses; this need not be framed as a newly released feature. [S1, Introduction; S2, Introduction and requirements: https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps ; https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/file-based-programs]
+2. **FACT:** A developer can build and run a C# source file without creating a traditional `.csproj` themselves. The SDK generates the needed project configuration and compiles the code into an ordinary C# application; “script” describes the lightweight use, not a newly introduced C# interpreter. [S1, Introduction / Build applications; S2, Create a file-based app: https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps ; https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/file-based-programs]
+3. **FACT:** The current CLI reference documents `dotnet run --file file.cs`; it also describes `dotnet run file.cs` and `dotnet file.cs`. When a project exists in the working directory, the form without `--file` may start that project and pass the filename as an argument; `--file` explicitly selects the source file. Application arguments follow `--`. [S1, Run applications / Pass arguments: https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps]
+4. **FACT — illustrative example, not a measured product evaluation:** A small JSON pretty-printer can read a local file using `System.Text.Json` and write indented JSON to standard output. In the documented example command, `--file pretty.cs` selects the C# source and `fixture.json` after `--` is the program input. [S1, Pass arguments; S3, saved source, fixture, and output: https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps]
+5. **FACT — limited local check:** In an experiment using SDK 10.0.404 and a synthetic fixture (`service=orders`, `retries=3`), the first `pretty.cs` run stopped because writing to a local `ilcompiler` package cache was denied. A separately saved variant with `#:property PublishAot=false` then ran successfully and printed the fixture indented. This was an environmental failure followed by a successful run of a changed variant—not proof that the first variant or all environments work. No external package was installed and no performance was measured; this was not a test personally performed by the article’s author. [S3, saved source, fixture, metadata, and logs; no public URL supplied]
+6. **FACT:** The SDK can reuse suitable saved build results on later invocations, but the source bundle provides no speed benchmark. It also advises locating file-based apps outside an existing `.csproj` project’s directory structure because environment files such as `global.json` and `Directory.Build.props` can affect them. [S1, Build caching / Folder layout recommendations: https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps]
+
+### Interpretations
+- **INTERPRETATION:** “Less project work” is a meaning-preserving description of not having to create the traditional `.csproj` yourself; it does not mean that project configuration or compilation is absent (Facts 1–2).
+
+### Unknowns
+- The source establishes the SDK’s generation and compilation process, but does not provide a performance comparison with traditional project-based apps or establish that file-based apps are faster (Facts 2, 6).
+- The local check does not establish success across SDK versions, machines, or configurations; it covers one SDK version, one synthetic fixture, and a successful run of the variant with `PublishAot=false` (Fact 5).
+- The source does not support treating every documented directive or extension as available in every .NET 10 SDK; availability can vary by SDK version. [S1, directive version notes: https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps]
+
+### Development sequence
+- In the local experiment, the initial run stopped on a denied write to the local `ilcompiler` package cache; a separately saved `PublishAot=false` variant subsequently completed and printed the fixture. The source records this order but does not establish that disabling AOT generally resolves such failures. (Fact 5)
+
+### Editorial relevance
+- Core distinction and scope: Facts 1–2; Interpretation 1.
+- Practical command and example: Facts 3–4.
+- Limits on claims about demonstrated operation and performance: Facts 5–6; Unknowns.

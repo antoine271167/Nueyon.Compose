@@ -1,0 +1,18 @@
+# Factual quality evaluation
+
+Method: manually compare material capabilities, relationships, attribution, examples, outcome claims and uncertainty at R/S/N/C to the exact frozen source bundles. E36 reference enrichment is not generation evidence. No live-source update, new code execution or independent audience validation performed. Parser success is separate from factual correctness.
+
+| Topic | Frozen evidence used | Findings across both conditions and repetitions |
+|---|---|---|
+| IDecisionClient | F01-F04 interface/types/questions; F05 ticket; F06 application thresholds; F07 provider/refusal limits; F09 chat distinction | Core relationships remain supported. Candidate ticket is attributed to samples, not an author test or accuracy claim. Probability cautions do not assert calibrated correctness. Candidate final experimental status preserved. No unsupported capability or measured benefit identified. |
+| Aspire/Mermaid | F01-F08 export, AppHost, reference graph, snapshot, renderer fence; F09-F10 illustrative uses | Research labels illustrative workflow; no executed PR or time-saving result invented. Final scope is resource relationships and sharing, not traffic tracing. Snapshot is lost but finals make no live-refresh claim. Concrete topology still absent. |
+| C# file-based apps | F01-F05 SDK/compiler/invocation/JSON; F09 cache; F11 limited local check | Candidate Research preserves JSON task and test boundaries. No new author experience, performance gain or universal AOT behavior asserted. Local check is removed without pretending original variant was proven. Finals describe ordinary compilation. Repetition-1 finals omit explicit .NET 10 prerequisite; they offer no runnable recipe or version-specific compatibility assertion, so this is contextual omission rather than a demonstrated false compatibility claim. |
+
+## Minor accuracy/attribution issues
+- T01 baseline repetition 1 Fact 1 and candidate repetition 2 Fact 1 call dotnet/extensions v11.1.0 release notes '.NET 11.1.0'. This imprecise label names an extensions release as though a .NET release. Candidate repetition 2 Development sequence correctly names dotnet/extensions. Neither final asserts a .NET 11.1.0 SDK prerequisite. Record this precision defect in both conditions; do not silently correct outputs. It does not change a material capability, supported application or final adoption requirement.
+- T01 candidate repetition 1 Interpretation 1 includes 'rather than ... an autonomous decision-maker' from the interface/model distinction; source evidence does not independently evaluate every application autonomy mode. Interpretations is filtered. Later statements describe the API itself, not proof no application can automate decisions. Both conditions use that distinction downstream. No material candidate-specific autonomy claim identified.
+- T02 candidate repetition 2 Unknowns cites F06 alongside F09/F11 for missing executed/measured PR evidence; F06 concerns running AppHost/selection. The claim is supported elsewhere in F09/F11; this is an overbroad anchor, not fabricated evidence.
+
+No material candidate factual regression identified in this sample. This manual frozen-evidence assessment does not prove universal factual reliability. Useful explanation/link loss is assessed separately; irrelevant disclaimers are not mandatory.
+
+Integrity checks: 48 nonempty parseable stage outputs, twelve Article inputs, five Research headings, original source/prompt/protected-production hashes unchanged. artifact-verification.json covers structural and credential-pattern checks only. Raw provider output, token usage, actual per-stage returned model and SDK retry telemetry are unavailable and not reconstructed.

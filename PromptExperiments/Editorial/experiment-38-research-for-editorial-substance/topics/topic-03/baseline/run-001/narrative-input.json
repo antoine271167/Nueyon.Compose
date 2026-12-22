@@ -1,0 +1,12 @@
+{
+  "selectedIdea": {
+    "title": "‘C# als script’ betekent minder projectwerk, niet een interpreter",
+    "description": "Met file-based apps kun je een C#-bestand uitvoeren zonder zelf een traditioneel .csproj-bestand te maken. De .NET SDK genereert de projectconfiguratie en compileert het bestand tot een gewone C#-applicatie; ‘script’ beschrijft hier het lichte gebruik, niet een nieuwe interpreter.",
+    "audience": ".NET-ontwikkelaars die C#-bestanden willen gebruiken voor scripts, kleine hulpmiddelen of kleine applicaties.",
+    "rationale": "Dit maakt duidelijk wat de mogelijkheid praktisch verandert én voorkomt een misleidend beeld van hoe de code wordt uitgevoerd.",
+    "evidence": "De bron stelt dat file-based apps beschikbaar zijn vanaf de .NET 10 SDK en dat de SDK de configuratie genereert en compileert tot een gewone applicatie. De interpretatie van ‘minder projectwerk’ volgt uit het ontbreken van een zelfgemaakt traditioneel .csproj-bestand. De bron beschrijft geen C#-interpreter en bevat geen prestatievergelijking."
+  },
+  "synthesis": {
+    "content": "### Central insight\nBij file-based apps betekent ‘C# als script’ dat je een C#-bestand kunt gebruiken zonder zelf een traditioneel `.csproj`-bestand te maken; de .NET SDK genereert de configuratie en compileert het bestand tot een gewone C#-applicatie, geen interpreter.\n\n### Evidence\n1. Een C#-bronbestand kan worden gebouwd en uitgevoerd zonder dat de ontwikkelaar zelf een traditioneel `.csproj`-bestand maakt. De SDK genereert de benodigde projectconfiguratie en compileert de bron tot een gewone C#-applicatie. De bron gebruikt ‘script’ voor dit lichte gebruik en beschrijft geen nieuwe C#-interpreter. [Research Fact 2]\n\n### What the narrative should emphasize\nLeg de betekenis van ‘script’ uit aan de hand van het onderscheid tussen minder handmatig projectwerk en hoe de code daadwerkelijk wordt uitgevoerd: de SDK genereert configuratie en compileert naar een gewone applicatie. Beschrijf deze productmogelijkheid; maak er geen algemeen advies voor .NET-ontwikkelaars van.\n\n### What should be de-emphasized\nDe beschikbaarheid vanaf .NET 10 en de genoemde toepassingsgebieden (scripts, kleine hulpmiddelen en kleine applicaties) zijn context, maar niet nodig om dit onderscheid uit te leggen. Vermijd ook bredere claims over de voordelen van file-based apps.\n\n### Gaps and uncertainty\nEr is geen prestatievergelijking met projectgebaseerde workflows. Trek dus geen conclusies over snelheid of algemene kwaliteitsvoordelen."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "selectedIdea": {
+    "title": "Turn an Aspire resource graph into a diagram you can share",
+    "description": "Aspire 17’s `aspire describe --format mermaid` exports a running AppHost’s resource graph as Mermaid text. That creates a documented way to include a compact diagram in places such as a pull request; the source gives a PR example as an illustration, not a measured outcome.",
+    "audience": "Developers using Aspire and people reviewing or discussing Aspire applications.",
+    "rationale": "It connects a specific CLI capability to a clear sharing use case while staying within what the sources establish.",
+    "evidence": "The Aspire blog describes Mermaid export and mentions pull requests, presentations, and coding agents as uses. The CLI reference documents the command and its Mermaid output. The PR workflow is illustrative; the sources report no test, time savings, or measured benefit."
+  },
+  "synthesis": {
+    "content": "### Central insight\nAspire 17 documents a way to export a running AppHost’s resource graph as Mermaid text for possible use as a diagram in a pull-request description; the sources illustrate this use but do not report a tested or measured outcome.\n\n### Evidence\n1. Aspire 17’s announcement says `aspire describe --format mermaid` prints a running application’s resource graph as Mermaid text.\n2. The announcement names pull-request descriptions as one possible use of the export.\n3. GitHub renders Mermaid diagrams in pull requests when the diagram text is placed in a fenced code block labeled `mermaid`.\n\n### What the narrative should emphasize\nKeep the story centered on the documented path from an Aspire resource-graph export to a diagram that can be included in a pull request. Present this as an available sharing use, not evidence that it improves review or produces another measured benefit. Explain the documented actors’ direction rather than prescribing an approach for readers.\n\n### What should be de-emphasized\nPresentations, coding-agent overviews, dashboard export, command options beyond what is needed to establish the PR use, and the broader Aspire workflow are not needed for this story.\n\n### Gaps and uncertainty\nThe pull-request workflow is illustrative: the sources provide no executed PR example, benchmark, or evidence of improved review, onboarding, or discussion outcomes. The exported graph is based on resource references, not a trace of actual runtime calls, so do not describe it as a complete architecture diagram or a record of runtime interactions."
+  }
+}

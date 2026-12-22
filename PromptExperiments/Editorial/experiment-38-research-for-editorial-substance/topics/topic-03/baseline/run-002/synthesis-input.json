@@ -1,0 +1,12 @@
+{
+  "selectedIdea": {
+    "title": "‘C# als script’ betekent minder projectwerk, niet een interpreter",
+    "description": "Met file-based apps kun je een C#-bestand uitvoeren zonder zelf een traditioneel .csproj-bestand te maken. De .NET SDK genereert de projectconfiguratie en compileert het bestand tot een gewone C#-applicatie; ‘script’ beschrijft hier het lichte gebruik, niet een nieuwe interpreter.",
+    "audience": ".NET-ontwikkelaars die C#-bestanden willen gebruiken voor scripts, kleine hulpmiddelen of kleine applicaties.",
+    "rationale": "Dit maakt duidelijk wat de mogelijkheid praktisch verandert én voorkomt een misleidend beeld van hoe de code wordt uitgevoerd.",
+    "evidence": "De bron stelt dat file-based apps beschikbaar zijn vanaf de .NET 10 SDK en dat de SDK de configuratie genereert en compileert tot een gewone applicatie. De interpretatie van ‘minder projectwerk’ volgt uit het ontbreken van een zelfgemaakt traditioneel .csproj-bestand. De bron beschrijft geen C#-interpreter en bevat geen prestatievergelijking."
+  },
+  "research": {
+    "content": "### Facts\r\n\r\n1. File-based apps are a capability of the .NET 10 SDK and later; they let a developer build and run a C# source file without creating a traditional `.csproj` file themselves. Microsoft describes scripts, small tools, and small applications as suitable uses. [F01; S1, “Introduction”; S2, “Introduction and requirements”]\n2. The .NET SDK generates the required project configuration and compiles the source into an ordinary C# application. The source describes “C# as script” as informal wording for lightweight use; it does not introduce a C# interpreter. [F02; S1, “Introduction,” “Build applications”; S2, “Create a file-based app”]\n3. The source bundle reports no performance benchmark for file-based apps. [F09; S3]\r\n\r\n### Unknowns\r\n\r\n- The sources do not quantify how much project work is avoided or compare setup effort with another workflow. They also provide no performance comparison; the absence of a benchmark is not evidence of a performance difference or equivalence. [Facts 1, 3]"
+  }
+}

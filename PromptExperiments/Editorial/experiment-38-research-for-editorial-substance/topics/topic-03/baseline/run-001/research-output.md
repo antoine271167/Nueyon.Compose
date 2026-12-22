@@ -1,0 +1,13 @@
+### Facts
+1. File-based apps are available with the .NET 10 SDK and later; Microsoft describes scripts, small tools, and small applications as suitable uses. The source cautions against presenting the capability as necessarily a just-released feature. [F01; S1, “Introduction”; S2, “Introduction and requirements”]
+2. A C# source file can be built and run without the developer creating a traditional `.csproj` file. The SDK generates the needed project configuration, compiles the source, and produces an ordinary C# application; “script” refers to this lightweight use, not a newly introduced C# interpreter. [F01–F02; S1, “Introduction” and “Build applications”; S2, “Create a file-based app”]
+3. In a local check with SDK 10.0.404, the first run stopped after writing to a local ilcompiler-package cache was denied. A separately saved variant with `#:property PublishAot=false` then ran successfully and printed the synthetic JSON fixture indented. The source identifies this as one session check, not a general validation, and does not establish that the first failure was caused by AOT. [F11; S3]
+4. The source reports that no external package was installed and no performance was measured in that local check. It also says the SDK can reuse suitable cached build results, but supplies no speed benchmark. [F09, F11; S1, “Build caching”; S3]
+### Interpretations
+- “Less project work” is a meaning-preserving description of running without creating a traditional `.csproj`; it does not mean that configuration or compilation is absent. [Facts 2]
+### Unknowns
+- The source provides no performance comparison between file-based apps and project-based workflows, and the local check does not establish general reliability or performance. This limits performance or broad quality conclusions, not the documented ability to use file-based apps. [Facts 3–4]
+### Development sequence
+- The source establishes availability from the .NET 10 SDK onward, but gives no dated feature-release chronology. In the local check, the first run stopped at the cache-write error; a separately saved `PublishAot=false` variant subsequently succeeded. The source does not establish that disabling AOT caused the success. [Facts 1, 3]
+### Editorial relevance
+- Core claim and execution model: Facts 1–2; practical meaning of “less project work”: Interpretation 1; limits and local-check contrast: Facts 3–4 and Unknowns.
