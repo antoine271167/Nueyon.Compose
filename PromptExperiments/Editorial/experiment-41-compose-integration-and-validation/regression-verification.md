@@ -1,0 +1,4 @@
+# Regression verification
+Preflight solution build passed with warnings. Preflight solution tests: Application 240 passed/1 failed (ResearchAgentEvidenceTests.Experiment9_RawResponsesReplayExactlyThroughProductionParserAndFilter: expected CRLF vs actual LF); Host.Console 37 passed; Infrastructure 25 passed; Domain no tests discovered. Existing failure observed before experimental prompt change. Production source remains unchanged; external prompt trees only. LinkedIn template copies identical to production. Candidate shared system prompt is scoped to experimental Article runs; no LinkedIn quality validation claimed. Post-run verification pending.
+Post-run build succeeded (7 warnings NU1900, zero errors). ComposeAgent tests 9/9 passed; Host.Console tests 37/37 passed. Confirmed no tracked changes with git diff --stat. No production files or previous artifacts modified.
+Verified LinkedIn template SHA256 matches production for both conditions.
