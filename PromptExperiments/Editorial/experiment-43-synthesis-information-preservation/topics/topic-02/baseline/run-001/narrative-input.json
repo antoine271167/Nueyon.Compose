@@ -1,0 +1,12 @@
+{
+  "synthesis": {
+    "content": "### Central insight\nAspire 17 documents a way to export a running AppHost’s resource graph as Mermaid text, with pull-request descriptions named as one possible place to share the resulting diagram.\n\n### Evidence\n1. Aspire 17’s announcement says `aspire describe --format mermaid` prints a running application’s resource graph as Mermaid and names pull-request descriptions as a possible use; it reports no measured outcome. [S1]\n\n### What the narrative should emphasize\nKeep the story on the connection between the CLI export and the stated sharing use case. Describe Aspire’s documented capability and example, rather than recommending a workflow to readers or implying the approach is proven to help reviewers. The PR example is illustrative, not a reported test.\n\n### What should be de-emphasized\nPresentations and coding-agent overviews are other named use cases, but are unnecessary to this focused PR-sharing story. Detailed CLI options and the export’s implementation are also secondary.\n\n### Gaps and uncertainty\nThe sources do not report an executed PR workflow or any user evaluation or measured benefit. The export represents the AppHost resource graph based on resource references; it is not a trace of all actual runtime calls or proof of a complete architectural overview."
+  },
+  "selectedIdea": {
+    "title": "Turn an Aspire resource graph into a diagram you can share",
+    "description": "Aspire 17’s `aspire describe --format mermaid` exports a running AppHost’s resource graph as Mermaid text. That creates a documented way to include a compact diagram in places such as a pull request; the source gives a PR example as an illustration, not a measured outcome.",
+    "audience": "Developers using Aspire and people reviewing or discussing Aspire applications.",
+    "rationale": "It connects a specific CLI capability to a clear sharing use case while staying within what the sources establish.",
+    "evidence": "The Aspire blog describes Mermaid export and mentions pull requests, presentations, and coding agents as uses. The CLI reference documents the command and its Mermaid output. The PR workflow is illustrative; the sources report no test, time savings, or measured benefit."
+  }
+}

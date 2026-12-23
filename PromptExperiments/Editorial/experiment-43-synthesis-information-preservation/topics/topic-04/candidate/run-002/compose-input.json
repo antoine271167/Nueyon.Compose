@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nC# 14 adds extension blocks as another way to declare extensions, allowing methods and properties to be grouped for an existing type without changing its original declaration. The familiar static extension method form with a `this`-modified first parameter remains available, so the central point is that extension blocks expand the available syntax rather than replace the conventional form.\n\n### Story Progression\n- **Context:** Extension methods can be declared using the familiar static method form, with the receiver specified by a `this`-modified first parameter.\n- **Development:** C# 14 adds extension blocks, which can group methods and properties for an existing type; a `string` example with an `IsBlank` property and a `Trimmed()` method can make the grouping concrete if useful.\n- **Endpoint:** The new block form is additive: both it and the conventional extension method syntax remain available.\n\n### Critical Constraints\n- Do not recommend one form over the other or claim that either is better, more productive, or more performant."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "synthesis": {
+    "content": "### Central insight\nC# 14 adds extension blocks for declaring extension methods and properties, while keeping the conventional `this`-parameter extension method syntax available.\n\n### Evidence\n1. C# 14 adds extension blocks, and the conventional static extension method form with a `this`-modified first parameter remains available.\n2. Extension blocks can provide methods and properties as members of an existing type without changing that type’s original declaration.\n\n### What the narrative should emphasize\nKeep the story focused on the added declaration form and the retained method syntax: this is an expansion of what extension declarations can express, not a documented replacement. Explain the language change rather than recommending which form readers should use.\n\n### What should be de-emphasized\nThe static-class declaration requirements, support for static extensions and operators, namespace and member-resolution rules, and .NET 10 version context are not needed to establish this story. The whitespace example is illustrative and need not be included.\n\n### Gaps and uncertainty\nThe source does not establish which form developers should prefer, when one is preferable, or that either form provides a measured productivity or performance advantage."
+  },
+  "selectedIdea": {
+    "title": "C# 14 expands extension syntax without replacing the familiar method form",
+    "description": "C# 14 adds extension blocks that can group related members for a receiver type, including methods and properties. The conventional `this`-parameter extension method syntax remains available, so this is an added way to express extensions, not a stated replacement.",
+    "audience": "C# developers working with extension methods or evaluating C# 14 language features.",
+    "rationale": "The change is specific and practical: it broadens what extension declarations can express while preserving the existing syntax.",
+    "evidence": "The source states that C# 14 adds extension blocks and that conventional static extension methods remain available. It documents extension properties and methods, and gives a whitespace-handling example as illustrative syntax. The source does not establish which form developers should prefer."
+  }
+}

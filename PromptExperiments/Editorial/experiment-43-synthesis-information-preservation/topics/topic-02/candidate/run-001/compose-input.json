@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\nAspire 17’s `aspire describe --format mermaid` command turns the resource graph of a running AppHost into Mermaid text that can be shared in a pull request. The command’s output can be saved and, when wrapped in a Mermaid-labelled Markdown code fence, rendered by GitHub. The diagram represents resource references in the AppHost graph—not observed runtime network traffic—so the central point is a concrete way to share that graph, not a claim about review outcomes.\n\n### Story Progression\n- **Context:** Aspire’s resource graph describes the resources in a running AppHost and their reference-based connections.\n- **Development:** The command exports that graph as Mermaid text; the output can be saved and placed in a GitHub pull request inside a fenced code block labelled `mermaid`.\n- **Endpoint:** This provides a specific path for sharing an AppHost resource graph in a pull request, with the diagram understood as a representation of resource references rather than runtime traffic.\n\n### Critical Constraints\n- Do not claim the pull-request workflow has been tested or that it improves reviews, saves time, or provides another measured benefit.\n- Do not describe the graph as a trace of actual runtime network calls."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

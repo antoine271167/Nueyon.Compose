@@ -1,0 +1,11 @@
+# Experiment design
+- Remote main 58213c4840ba64c64fb80a8f7d549898f4186ba0; isolated sparse checkout C:\workspace\nueyon-e43; original local 72951433 and untracked E36–E39 preserved.
+- E38 candidate run-001 Research outputs used for 3 established subjects uniformly; exact frozen copies, incl. source bundles. E42 used E38 candidate outputs downstream; E43 fixes Research inputs, not testing Research.
+- Held-out C# 14 extension members was not found in prior Editorial artifacts using git grep. Source bundle frozen before Idea and Research; production Idea selection and Research executed once; held out from candidate development.
+- Baseline = production Synthesis; candidate = narrowly adjust evidence selection to retain practical, explanatory and source-grounded substance, preserving scope and all factual restrictions. Exact prompt diff included. Same production Narrative and E42 candidate Compose system and Article templates; E42 SHA256 matches. LinkedIn unchanged. No production code/architecture changes.
+- MAF application CLI, configured gpt-6-luna; fresh processes for independent generations. Two repetition runs per topic and variant. Repetition 1 for blinded participant review. CLI does not expose provider-returned model ID or tokens; captured parsed outputs and elapsed duration. No manual edits to articles.
+- Preflight build passed with 7 NU1900 warnings; tests 302 passed, 1 pre-existing CRLF/LF Research replay failure, Domain no tests discovered. Initial test on sparse checkout failed missing fixture and was rerun after sparse checkout expansion. No test code changed.
+- External Codex directory exists but is outside writable roots. Prompt and logs saved in experiment artifact directory per fallback instruction.
+- Measure retention of E/U, practical examples, code/commands, references, prerequisites, unsupported additions, redundant/irrelevant content, output length. Identify first material loss including deterministic Research filter of Facts/Unknowns only. Candidate frozen before comparative execution.
+- Environment disconnected 23 December after candidate freeze and held-out Research; resumed with verified unchanged Git baseline, all frozen prompt hashes matching and all four inputs present; no comparative calls had started.
+

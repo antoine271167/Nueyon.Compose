@@ -1,0 +1,8 @@
+{
+  "narrative": {
+    "content": "### Selected Story\n`IDecisionClient` is a .NET abstraction for asking a provider’s model questions with answers defined in advance, rather than an interface for general-purpose chat. Its typed definitions and responses make that bounded-question role concrete; the reader should understand that open-ended writing and summarization are separate tasks that Microsoft directs to chat models.\n\n### Story Progression\n- **Context:** Introduce `IDecisionClient` as an interface through which a .NET application calls a provider’s model, not a model or autonomous decision-maker itself.\n- **Development:** Explain how typed definitions and responses frame questions with predefined answers, such as binary choices, options, or ordered scales; responses can include probabilities for possible answers.\n- **Endpoint:** Clarify the task boundary: bounded questions are the decision-model use case, while open-ended writing and summarization belong to chat models.\n\n### Critical Constraints\n- Do not present returned probabilities as guaranteed measures of correctness or accuracy.\n- Do not imply the API is stable; it is experimental and its shape may change."
+  },
+  "composition": {
+    "format": "Article"
+  }
+}

@@ -1,0 +1,2 @@
+# Artifact delivery
+Experiment-only commit to main from isolated checkout. Original local C:\Workspaces\Nueyon.Compose was not changed; external C:\Workspaces\codex\Compose is outside writable roots, so the exact attached prompt and reconstructed execution log are present here instead. Remote baseline 58213c4840ba64c64fb80a8f7d549898f4186ba0 verified immediately before delivery. Commit and remote verification are to be reported separately after pushing; no production promotion.
