@@ -1,0 +1,2 @@
+# Topic 03 findings
+Refined candidate preferred, very strong with no corrections; baseline also very strong, unnecessary contrast at ending visibly AI-like. R2 candidate retains performance-boundary concern ("Er is hier geen reden om een prestatieverschil met conventionele projecten te veronderstellen."); not a measured equivalence assertion, but risks unsupported implication. Both repetitions preserve core mechanism; SDK version absent from R1 input and present in R2; concrete commands/examples and links lost upstream. No invented measurements or personal experience.

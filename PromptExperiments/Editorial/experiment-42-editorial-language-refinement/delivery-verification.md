@@ -1,0 +1,2 @@
+# Delivery verification
+Required files present; 12 original Compose articles and rendered-prompt hashes verified. Exact E41 candidate baseline hashes and six Narrative/source/Compose input hashes verified. Only Article user prompt differs between conditions; presentation matches original articles. No tracked modifications, other experiment directories and production source unchanged. Pattern scan for common credential formats found no matches in E42 text files; no credentials inspected. Review complete. Delivery limited to E42 directory.

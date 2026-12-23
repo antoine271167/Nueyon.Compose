@@ -1,0 +1,2 @@
+# Topic 01 findings
+Participant prefers refined candidate (Article 2), both good; baseline publishable after editing; candidate residual "gekalibreerde zekerheid" and redundant guarantee disclaimer. Baseline "begrensde beslissingen", "afgebakende vraag", "antwoordruimte", redundant qualifications. Candidate R2 practical categories and application threshold example; "abstraction" and "begrensde keuze" remain awkward. Core API boundaries preserved. No fabricated outcome. Source URLs upstream missing.

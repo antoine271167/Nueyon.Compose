@@ -1,0 +1,3 @@
+# Regression verification (preflight)
+Build passed (14 NU1900 warnings, zero errors). Full preflight test: Application 240 passed/1 failed; host CLI 37 passed; Infrastructure 25 passed; Domain no tests discovered. Existing ResearchAgentEvidenceTests.Experiment9_RawResponsesReplayExactlyThroughProductionParserAndFilter CRLF vs LF mismatch, reproduced before execution and previously observed in E41. No production changes. Post-run verification pending.
+Focused Compose 9/9 and CLI 37/37 passed during execution; final no-restore build passed, 7 NU1900 warnings and zero errors. No production prompt or code edits; both experimental LinkedIn templates and shared system prompt identical to frozen E41 candidate. All output results verified nonempty and article text exact.

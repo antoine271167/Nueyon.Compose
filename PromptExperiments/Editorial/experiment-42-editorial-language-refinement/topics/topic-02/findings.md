@@ -1,0 +1,2 @@
+# Topic 02 findings
+Participant considers both good, publishable after replacing placeholder with concrete example; no preference. Candidate R2 repeats scope, graph and discussion caveats. Both correctly preserve command, AppHost prerequisite and GitHub rendering. Source F10 contains illustrative topology not in Narrative; practical detail is an upstream preservation opportunity. No measured benefit claimed.
