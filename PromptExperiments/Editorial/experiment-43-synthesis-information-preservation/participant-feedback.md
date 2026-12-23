@@ -93,3 +93,10 @@ Article 1 explicitly publication-ready without changes, preferred; article 2 als
 ## Review complete
 All four responses above are actual participant responses. The review order was fixed by the recorded mapping; no variant information was intentionally shown in the article presentation. Tool output during execution included condition labels, so full concealment from a participant who examined tool logs cannot be assured.
 
+
+## Post-review general addendum — actual participant feedback
+
+Ik zou nog één algemene opmerking willen toevoegen dat eigenlijk van toepassing is voor alle artikelen. Ik miste bij alle artikelen bronverwijzingen. Ik kan mij herinneren dat ik die opmerking eerder gemaakt heb en ik was dat nu vergeten tijdens deze reviews maar bij deze dus alsnog.
+
+### Interpretation
+The participant explicitly confirms that missing source references are a recurring editorial deficiency in all reviewed articles. The original article-level preferences and judgments are preserved unchanged; this addendum introduces a common correction after the blind review, including the otherwise approved C# 14 article. Do not infer a new relative ranking or changed publication verdict without asking. All 16 generated articles contain zero URLs, corroborating the concern in the execution artifacts. Source references are an explicit evaluation criterion for the next experiment, not merely an optional stylistic improvement.

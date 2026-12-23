@@ -39,3 +39,6 @@ Keep candidate as experimental evidence, not production. Do not start experiment
 
 See information-preservation-analysis.md, factual-evaluation.md and editorial-evaluation.md for detail. The earlier Synthesis hypothesis is supported, while the article quality hypothesis is not established.
 
+
+## Participant addendum — sources
+After the blind review the participant explicitly identified missing source references as a deficiency shared by all reviewed articles, consistent with earlier editorial preferences. No model output contained original source URLs at Compose. This reinforces the PARTIAL SUCCESS decision and the priority of source traceability for the next experiment. The prior relative preferences and original publication assessments are kept intact; the general source-reference correction applies across the articles. No production prompt changes or promotion.
