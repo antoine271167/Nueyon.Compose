@@ -1,0 +1,27 @@
+{
+  "phase": "validation",
+  "topic": "topic-01",
+  "repetition": "run-002",
+  "stage": "synthesis",
+  "configuredModel": "gpt-6-luna",
+  "runtime": "production CLI/MAF standalone agent with production filter",
+  "providerReturnedModel": null,
+  "tokenUsage": null,
+  "startUtc": "2026-12-29T20:18:50.1121870+00:00",
+  "elapsedMs": 9993,
+  "exitCode": 0,
+  "valid": true,
+  "runnerRetries": 0,
+  "inputSha256": "BB5BFDE12CBF8D828BAFCEF02EF6B1299B69E6441979DAA11DD4F814799F04CD",
+  "outputSha256": "523C343F25F9DF6D6F49131C4313E70D76666B2666E8E96EEAD7C0DAC81DBD3D",
+  "prompts": [
+    {
+      "name": "Synthesis.system.prompt.md",
+      "sha256": "FC18D43634D4266F9A7D470A147E30A05924A197649224711F267CB1C1C9CB3F"
+    },
+    {
+      "name": "Synthesis.user.prompt.md",
+      "sha256": "392AC378EA4ABE56283A4D7BF76821ED894760A4F44463C387317AEB6126449E"
+    }
+  ]
+}

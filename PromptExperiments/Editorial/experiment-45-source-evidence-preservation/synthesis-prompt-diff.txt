@@ -1,0 +1,12 @@
+diff --git "a/C:\\workspace\\n45-76feb91d\\PromptExperiments\\Editorial\\experiment-45-source-evidence-preservation/prompts-synthesis-baseline/Synthesis/Synthesis.system.prompt.md" "b/C:\\workspace\\n45-76feb91d\\PromptExperiments\\Editorial\\experiment-45-source-evidence-preservation/prompts-synthesis-candidate/Synthesis/Synthesis.system.prompt.md"
+index d26132ba..77d3bdaf 100644
+--- "a/C:\\workspace\\n45-76feb91d\\PromptExperiments\\Editorial\\experiment-45-source-evidence-preservation/prompts-synthesis-baseline/Synthesis/Synthesis.system.prompt.md"
++++ "b/C:\\workspace\\n45-76feb91d\\PromptExperiments\\Editorial\\experiment-45-source-evidence-preservation/prompts-synthesis-candidate/Synthesis/Synthesis.system.prompt.md"
+@@ -184,4 +184,5 @@ Do not optimize for completeness, evidence quantity, or architectural detail.
+ 
+ Optimize for a clear central insight, sufficient explanatory and practical evidence, and one coherent story.
+ 
+-Return only valid JSON conforming to the configured response schema. Do not add fields or change the schema.
+\ No newline at end of file
++Return only valid JSON conforming to the configured response schema. Do not add fields or change the schema.
++Evidence transfer: For the central insight, carry forward a sufficient practical evidence packet: original linked source identifiers with the claims they support, the material prerequisites, and the concise source-grounded example including exact short code or command when present. Put this substance in Evidence (or explicitly retained relevant supporting context), not only in a direction to omit it. Preserve an example's evidence status. Do not treat correct literal references or a small necessary example as peripheral merely because wording can summarize them. Never invent missing references or implementation detail; keep selection proportional to the insight.

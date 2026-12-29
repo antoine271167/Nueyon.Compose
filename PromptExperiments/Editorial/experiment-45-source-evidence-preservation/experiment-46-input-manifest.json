@@ -1,0 +1,892 @@
+{
+  "experiment": 45,
+  "nextExperiment": 46,
+  "selectedModel": "gpt-6-luna",
+  "baseCommit": "4e81120466e6661c2c52e33db246a368cc1b6d35",
+  "decision": "PARTIAL SUCCESS",
+  "primaryRule": "First validation run, never selected by article quality",
+  "entries": [
+    {
+      "topic": "topic-01",
+      "repetition": "run-001",
+      "primary": true,
+      "validationStatus": "provisionally-suitable-archived-sample-access",
+      "originalSourceUrls": [
+        "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+        "https://github.com/dotnet/extensions/releases/tag/v11.1.0",
+        "https://github.com/luisquintanilla/dotnet-decision-samples",
+        "https://packages.nuget.org/packages/Microsoft.Extensions.AI.Abstractions/"
+      ],
+      "composeInputSourceUrls": [
+        "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+        "https://github.com/dotnet/extensions/releases/tag/v11.1.0",
+        "https://github.com/luisquintanilla/dotnet-decision-samples"
+      ],
+      "files": [
+        {
+          "path": "frozen/topic-01/source-bundle.md",
+          "sha256": "AE7F05D98B8ACD7BA779C80689495BFA5B88DE90B507CAB5167251702D70F28A"
+        },
+        {
+          "path": "frozen/topic-01/selected-idea.json",
+          "sha256": "0CBF01B6986425BADAE492E645D2B09206A1745991A86674B2DCAC2B9B0091AE"
+        },
+        {
+          "path": "information-inventory.md",
+          "sha256": "92E496E825AAB764418E6BA954544D0569BCB8AF154723B29F851D249505EE67"
+        },
+        {
+          "path": "validation/topic-01/run-001/research-input.json",
+          "sha256": "849EAB5E356E3FF597A3CE7A6BDF26AC5E5FCEE95A6F8466EEDAA9E4BE8252F5"
+        },
+        {
+          "path": "validation/topic-01/run-001/research-output.json",
+          "sha256": "984E3C7ED852B740083D37348B5724D8A52856B0E0E38E6891E6C2C629583AB4"
+        },
+        {
+          "path": "validation/topic-01/run-001/synthesis-input.json",
+          "sha256": "3F5349DEC06867F7A221AC5FDF674F1C3521429A787FBACF969B5733868D1487"
+        },
+        {
+          "path": "validation/topic-01/run-001/synthesis-output.json",
+          "sha256": "92CB606D7FCF51AB3648534EA2696D44BD78D3B0740855C6FC7908F240DF84BC"
+        },
+        {
+          "path": "validation/topic-01/run-001/narrative-input.json",
+          "sha256": "7F9C7EA43B8304D924CA21571E67888848847EF56E174BEC6F481157EEF3DA5E"
+        },
+        {
+          "path": "validation/topic-01/run-001/narrative-output.json",
+          "sha256": "AADCF7C36F9073C46FCDE06BFBCE524C8E8C5C11F6C4F513528A79FC9B6AC6D3"
+        },
+        {
+          "path": "validation/topic-01/run-001/compose-input.json",
+          "sha256": "9E6CCABCA71CDD11582FD8295CE3B7738954C143B52F4A78F200D80B22590CE4"
+        },
+        {
+          "path": "validation/topic-01/run-001/compose-output.json",
+          "sha256": "36E4E70BE53C4787F780F919FD7CAC67C76C796BB59E344D518EF2CE5817F507"
+        },
+        {
+          "path": "validation/topic-01/run-001/article.md",
+          "sha256": "775C89BACAE0EA76C1B5381510C42CBC033BD0055338C6B997B175571EE02039"
+        },
+        {
+          "path": "source-reference-trace.csv",
+          "sha256": "E4BF97BDE75645A32B085E69F2DBFA00C9E499820A7D846A12528292563CB910"
+        },
+        {
+          "path": "factual-evaluation.md",
+          "sha256": "6CCACECE59CF599AA69341E3A73DD4AB767005B155C8EED7FB74BB620551F1B3"
+        }
+      ]
+    },
+    {
+      "topic": "topic-01",
+      "repetition": "run-002",
+      "primary": false,
+      "validationStatus": "provisionally-suitable-archived-sample-access",
+      "originalSourceUrls": [
+        "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+        "https://github.com/dotnet/extensions/releases/tag/v11.1.0",
+        "https://github.com/luisquintanilla/dotnet-decision-samples",
+        "https://packages.nuget.org/packages/Microsoft.Extensions.AI.Abstractions/"
+      ],
+      "composeInputSourceUrls": [
+        "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+        "https://github.com/dotnet/extensions/releases/tag/v11.1.0",
+        "https://github.com/luisquintanilla/dotnet-decision-samples"
+      ],
+      "files": [
+        {
+          "path": "frozen/topic-01/source-bundle.md",
+          "sha256": "AE7F05D98B8ACD7BA779C80689495BFA5B88DE90B507CAB5167251702D70F28A"
+        },
+        {
+          "path": "frozen/topic-01/selected-idea.json",
+          "sha256": "0CBF01B6986425BADAE492E645D2B09206A1745991A86674B2DCAC2B9B0091AE"
+        },
+        {
+          "path": "information-inventory.md",
+          "sha256": "92E496E825AAB764418E6BA954544D0569BCB8AF154723B29F851D249505EE67"
+        },
+        {
+          "path": "validation/topic-01/run-002/research-input.json",
+          "sha256": "849EAB5E356E3FF597A3CE7A6BDF26AC5E5FCEE95A6F8466EEDAA9E4BE8252F5"
+        },
+        {
+          "path": "validation/topic-01/run-002/research-output.json",
+          "sha256": "7C1FB9978FCC39B5E9C297CE896658CCE74231D00116C9B556512B584A4EFB9E"
+        },
+        {
+          "path": "validation/topic-01/run-002/synthesis-input.json",
+          "sha256": "BB5BFDE12CBF8D828BAFCEF02EF6B1299B69E6441979DAA11DD4F814799F04CD"
+        },
+        {
+          "path": "validation/topic-01/run-002/synthesis-output.json",
+          "sha256": "523C343F25F9DF6D6F49131C4313E70D76666B2666E8E96EEAD7C0DAC81DBD3D"
+        },
+        {
+          "path": "validation/topic-01/run-002/narrative-input.json",
+          "sha256": "422F33BA72AFF1876FCD720EBFC6D721E2774679A3A55FB8BC6828BC7D42D56A"
+        },
+        {
+          "path": "validation/topic-01/run-002/narrative-output.json",
+          "sha256": "6E5ACA0437A3F95725BD86AE863A6126A9D58D3CE71132C1272F85466C799B59"
+        },
+        {
+          "path": "validation/topic-01/run-002/compose-input.json",
+          "sha256": "5A3D25A82B37B8CF2CF7BA4D0251CD0580856C3BC50E258D714DE6BFAFE73F0E"
+        },
+        {
+          "path": "validation/topic-01/run-002/compose-output.json",
+          "sha256": "E4E85FAC9E23DD31B1C85051E5D23D9E1DBA03C7822D7673B1BD01B8D6634393"
+        },
+        {
+          "path": "validation/topic-01/run-002/article.md",
+          "sha256": "332A6669EE2A9CE01593B5D14923BBB25FF4E6D835568F3435EEB9C870740F7F"
+        },
+        {
+          "path": "source-reference-trace.csv",
+          "sha256": "E4BF97BDE75645A32B085E69F2DBFA00C9E499820A7D846A12528292563CB910"
+        },
+        {
+          "path": "factual-evaluation.md",
+          "sha256": "6CCACECE59CF599AA69341E3A73DD4AB767005B155C8EED7FB74BB620551F1B3"
+        }
+      ]
+    },
+    {
+      "topic": "topic-02",
+      "repetition": "run-001",
+      "primary": true,
+      "validationStatus": "suitable",
+      "originalSourceUrls": [
+        "https://aspire.dev/reference/cli/commands/aspire-describe/",
+        "https://devblogs.microsoft.com/aspire/whats-new-aspire-17/",
+        "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams",
+        "https://mermaid.js.org/intro/"
+      ],
+      "composeInputSourceUrls": [
+        "https://aspire.dev/reference/cli/commands/aspire-describe/",
+        "https://devblogs.microsoft.com/aspire/whats-new-aspire-17/",
+        "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams"
+      ],
+      "files": [
+        {
+          "path": "frozen/topic-02/source-bundle.md",
+          "sha256": "1C415ADE28DCF85B70ADA32FB234530377C6EBEC90D1B0B54C3888CD58F6FCD1"
+        },
+        {
+          "path": "frozen/topic-02/selected-idea.json",
+          "sha256": "24A8BA45ACCE5D8AB2A25E3D717C3D8E59DF975A57D02C08AAC8CAEC43BCEEA9"
+        },
+        {
+          "path": "information-inventory.md",
+          "sha256": "92E496E825AAB764418E6BA954544D0569BCB8AF154723B29F851D249505EE67"
+        },
+        {
+          "path": "validation/topic-02/run-001/research-input.json",
+          "sha256": "9E949631F633BAF455B9D56DE93756153E8CFAB1076062F9CCF67C34A0CAEBF5"
+        },
+        {
+          "path": "validation/topic-02/run-001/research-output.json",
+          "sha256": "0438050E69DDBAAA36E2F19044FDF9B079B4B9A2F4C96ABAEDF8B9CB99ABBE0E"
+        },
+        {
+          "path": "validation/topic-02/run-001/synthesis-input.json",
+          "sha256": "175F0068F4BC8700579F25FF208EC2475B02DFB01A96322852CB3E3A34F7671B"
+        },
+        {
+          "path": "validation/topic-02/run-001/synthesis-output.json",
+          "sha256": "B2C6D918FD01BB6D696CDA55FE6A371AA0150CBAB4232CBDCC467B4539D02C2B"
+        },
+        {
+          "path": "validation/topic-02/run-001/narrative-input.json",
+          "sha256": "15D76D76E4C6A8B3DFBE98B774CF0BF20DAD2AF4CEDCF802E807FD7F14CF743C"
+        },
+        {
+          "path": "validation/topic-02/run-001/narrative-output.json",
+          "sha256": "445A55D596D33BAF0FA0BDE2E4A40F29E692B5F1FCB696D8514826A46EFFB64C"
+        },
+        {
+          "path": "validation/topic-02/run-001/compose-input.json",
+          "sha256": "24223A7D371CAE885CE56D99A2D7297D6EA7AAC59454D79B774F5BAF7C166E1D"
+        },
+        {
+          "path": "validation/topic-02/run-001/compose-output.json",
+          "sha256": "A009E0BAB7DEEC1101D3533D9D29167AB1BCEA202EB3A55E4983F6647B066220"
+        },
+        {
+          "path": "validation/topic-02/run-001/article.md",
+          "sha256": "D2CB8A18AD926E03BDAA52D4D57F17CB2842B4C01625D9019FFE1A3C1BD7F7DF"
+        },
+        {
+          "path": "source-reference-trace.csv",
+          "sha256": "E4BF97BDE75645A32B085E69F2DBFA00C9E499820A7D846A12528292563CB910"
+        },
+        {
+          "path": "factual-evaluation.md",
+          "sha256": "6CCACECE59CF599AA69341E3A73DD4AB767005B155C8EED7FB74BB620551F1B3"
+        }
+      ]
+    },
+    {
+      "topic": "topic-02",
+      "repetition": "run-002",
+      "primary": false,
+      "validationStatus": "suitable",
+      "originalSourceUrls": [
+        "https://aspire.dev/reference/cli/commands/aspire-describe/",
+        "https://devblogs.microsoft.com/aspire/whats-new-aspire-17/",
+        "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams",
+        "https://mermaid.js.org/intro/"
+      ],
+      "composeInputSourceUrls": [
+        "https://aspire.dev/reference/cli/commands/aspire-describe/",
+        "https://devblogs.microsoft.com/aspire/whats-new-aspire-17/",
+        "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams"
+      ],
+      "files": [
+        {
+          "path": "frozen/topic-02/source-bundle.md",
+          "sha256": "1C415ADE28DCF85B70ADA32FB234530377C6EBEC90D1B0B54C3888CD58F6FCD1"
+        },
+        {
+          "path": "frozen/topic-02/selected-idea.json",
+          "sha256": "24A8BA45ACCE5D8AB2A25E3D717C3D8E59DF975A57D02C08AAC8CAEC43BCEEA9"
+        },
+        {
+          "path": "information-inventory.md",
+          "sha256": "92E496E825AAB764418E6BA954544D0569BCB8AF154723B29F851D249505EE67"
+        },
+        {
+          "path": "validation/topic-02/run-002/research-input.json",
+          "sha256": "9E949631F633BAF455B9D56DE93756153E8CFAB1076062F9CCF67C34A0CAEBF5"
+        },
+        {
+          "path": "validation/topic-02/run-002/research-output.json",
+          "sha256": "351EF857430B27BCA3E92FFE38B90B9589D536A9E17951B4D76CD349B31D856E"
+        },
+        {
+          "path": "validation/topic-02/run-002/synthesis-input.json",
+          "sha256": "C661187537CA7B7BE85659E4FA39EB38A9B540647EFF99C5B5FE556281B85605"
+        },
+        {
+          "path": "validation/topic-02/run-002/synthesis-output.json",
+          "sha256": "DC961FFB048348146FD3C7F3C11A76CF5C313F9E3A375BCB25A42583A40FA64D"
+        },
+        {
+          "path": "validation/topic-02/run-002/narrative-input.json",
+          "sha256": "F78B06B7CBD0392463D66B5E2E23F60708F3F8FE9D9DDBD7FB0F45F45A49CF17"
+        },
+        {
+          "path": "validation/topic-02/run-002/narrative-output.json",
+          "sha256": "0075EC7522C67CC01EC37BA0031C987342ADE012D8E7BE5F4BF639D8E8EF33B8"
+        },
+        {
+          "path": "validation/topic-02/run-002/compose-input.json",
+          "sha256": "D9819B30F99E24CCB5C1B775917574D050F391A1C038A2DCF52204F905B4B156"
+        },
+        {
+          "path": "validation/topic-02/run-002/compose-output.json",
+          "sha256": "6747BAB3253526E45D591E08200656F10841E3A11EC1B56F638D0050FCDBB8DC"
+        },
+        {
+          "path": "validation/topic-02/run-002/article.md",
+          "sha256": "A042C033D0337D4407A74EB4C0463EDC6400B610968FA2D591430102B3560C78"
+        },
+        {
+          "path": "source-reference-trace.csv",
+          "sha256": "E4BF97BDE75645A32B085E69F2DBFA00C9E499820A7D846A12528292563CB910"
+        },
+        {
+          "path": "factual-evaluation.md",
+          "sha256": "6CCACECE59CF599AA69341E3A73DD4AB767005B155C8EED7FB74BB620551F1B3"
+        }
+      ]
+    },
+    {
+      "topic": "topic-03",
+      "repetition": "run-001",
+      "primary": true,
+      "validationStatus": "insufficient-json-example-lost",
+      "originalSourceUrls": [
+        "https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/file-based-programs"
+      ],
+      "composeInputSourceUrls": [
+        "https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/file-based-programs"
+      ],
+      "files": [
+        {
+          "path": "frozen/topic-03/source-bundle.md",
+          "sha256": "C13CEE53A2E07CAF26A71C0D46DE15C9894A779A0081942AA9C69027776B5101"
+        },
+        {
+          "path": "frozen/topic-03/selected-idea.json",
+          "sha256": "26C60A5347CF13FE161C05E3D171007F14AE5C75CB5266B8F134BA79D3817FB6"
+        },
+        {
+          "path": "information-inventory.md",
+          "sha256": "92E496E825AAB764418E6BA954544D0569BCB8AF154723B29F851D249505EE67"
+        },
+        {
+          "path": "validation/topic-03/run-001/research-input.json",
+          "sha256": "43A19C151AF009988CF0DEF2D19ED33D8DA115E8E4684C991D1DC3EC1B5531F1"
+        },
+        {
+          "path": "validation/topic-03/run-001/research-output.json",
+          "sha256": "B8A633DFF427AC065E1EDBC58AAADFBA9FAE9A68951C4AB8E659E3B60B7D84B9"
+        },
+        {
+          "path": "validation/topic-03/run-001/synthesis-input.json",
+          "sha256": "BADB08CC60F190A60677DC1CEC5E17C96B4F093D67CD33E36EE40AFBE24B4D3E"
+        },
+        {
+          "path": "validation/topic-03/run-001/synthesis-output.json",
+          "sha256": "DE179363AE65714A18F0361C768E116108FD691DF9FC5865DB40A5023A463E9C"
+        },
+        {
+          "path": "validation/topic-03/run-001/narrative-input.json",
+          "sha256": "095239575500F9329069802A288BF68EB494D7A637B549FCB383A0BBA33ED564"
+        },
+        {
+          "path": "validation/topic-03/run-001/narrative-output.json",
+          "sha256": "AE32B57D31BA5800DE9FF914DDB47EDCA7FE3A5F5287E4A5CD3EE2F0E5E40AD8"
+        },
+        {
+          "path": "validation/topic-03/run-001/compose-input.json",
+          "sha256": "8E0F6BBB9E807DC850AE64A2C2D5985664452D94821A2BE96659D30CD20DB1AE"
+        },
+        {
+          "path": "validation/topic-03/run-001/compose-output.json",
+          "sha256": "FFE199684412A4BF7AF2667B6269DDB5CF845A91EAC866AD2DAB2ADD4540E705"
+        },
+        {
+          "path": "validation/topic-03/run-001/article.md",
+          "sha256": "460C63FE3803BD01C39D9237B1E24F87990B5778F87B7EF018406AA9A08F1394"
+        },
+        {
+          "path": "source-reference-trace.csv",
+          "sha256": "E4BF97BDE75645A32B085E69F2DBFA00C9E499820A7D846A12528292563CB910"
+        },
+        {
+          "path": "factual-evaluation.md",
+          "sha256": "6CCACECE59CF599AA69341E3A73DD4AB767005B155C8EED7FB74BB620551F1B3"
+        }
+      ]
+    },
+    {
+      "topic": "topic-03",
+      "repetition": "run-002",
+      "primary": false,
+      "validationStatus": "insufficient-json-example-lost",
+      "originalSourceUrls": [
+        "https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/file-based-programs"
+      ],
+      "composeInputSourceUrls": [
+        "https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/file-based-programs"
+      ],
+      "files": [
+        {
+          "path": "frozen/topic-03/source-bundle.md",
+          "sha256": "C13CEE53A2E07CAF26A71C0D46DE15C9894A779A0081942AA9C69027776B5101"
+        },
+        {
+          "path": "frozen/topic-03/selected-idea.json",
+          "sha256": "26C60A5347CF13FE161C05E3D171007F14AE5C75CB5266B8F134BA79D3817FB6"
+        },
+        {
+          "path": "information-inventory.md",
+          "sha256": "92E496E825AAB764418E6BA954544D0569BCB8AF154723B29F851D249505EE67"
+        },
+        {
+          "path": "validation/topic-03/run-002/research-input.json",
+          "sha256": "43A19C151AF009988CF0DEF2D19ED33D8DA115E8E4684C991D1DC3EC1B5531F1"
+        },
+        {
+          "path": "validation/topic-03/run-002/research-output.json",
+          "sha256": "16BD7BC2BBB3F0E3FFD97C905A11E4840CEAA60FB41601091114968060843916"
+        },
+        {
+          "path": "validation/topic-03/run-002/synthesis-input.json",
+          "sha256": "6DF1F1FBEB78B561CA7F8A8A6E6BB33A5D28EE728CA73D68765F83C494E53B8E"
+        },
+        {
+          "path": "validation/topic-03/run-002/synthesis-output.json",
+          "sha256": "6784709FA454C9CAF92883DA182278CA9015BEA57374A085BC24A2F40C693FE3"
+        },
+        {
+          "path": "validation/topic-03/run-002/narrative-input.json",
+          "sha256": "1C1DAB674666D6F8AA3E90C6E95C64E03E163590E66512C86C7D9FBFC61DE609"
+        },
+        {
+          "path": "validation/topic-03/run-002/narrative-output.json",
+          "sha256": "FFBF04B2BD9F8CF9069D3E2D806B4CDF5B4A4B92A0E82DD1BCB1212A429DCBFD"
+        },
+        {
+          "path": "validation/topic-03/run-002/compose-input.json",
+          "sha256": "122810664F230A26DE69710134FC893B9A161DB91B83390D47175042B324DA87"
+        },
+        {
+          "path": "validation/topic-03/run-002/compose-output.json",
+          "sha256": "F3D12989F0ECEE6AC8763147840EE372A773B68747053E5FD76BB4B7F7A87AFA"
+        },
+        {
+          "path": "validation/topic-03/run-002/article.md",
+          "sha256": "C94BB90AFF60EB2BBB7EA9226950CBE8082AA6E1D06361BBDF11C192556FBFCD"
+        },
+        {
+          "path": "source-reference-trace.csv",
+          "sha256": "E4BF97BDE75645A32B085E69F2DBFA00C9E499820A7D846A12528292563CB910"
+        },
+        {
+          "path": "factual-evaluation.md",
+          "sha256": "6CCACECE59CF599AA69341E3A73DD4AB767005B155C8EED7FB74BB620551F1B3"
+        }
+      ]
+    },
+    {
+      "topic": "topic-04",
+      "repetition": "run-001",
+      "primary": true,
+      "validationStatus": "insufficient-sdk-prerequisite-lost",
+      "originalSourceUrls": [
+        "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/extension",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14"
+      ],
+      "composeInputSourceUrls": [
+        "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/extension",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14"
+      ],
+      "files": [
+        {
+          "path": "frozen/topic-04/source-bundle.md",
+          "sha256": "E848B66969CB7BB2520FC1BD00B64151F8A198A164F29AABF3D77213AE7D97A4"
+        },
+        {
+          "path": "frozen/topic-04/selected-idea.json",
+          "sha256": "3D67D12586AE9FEE7F0C6A010A68DA0087BAEAB530451F5918B93CFCC89CC446"
+        },
+        {
+          "path": "information-inventory.md",
+          "sha256": "92E496E825AAB764418E6BA954544D0569BCB8AF154723B29F851D249505EE67"
+        },
+        {
+          "path": "validation/topic-04/run-001/research-input.json",
+          "sha256": "F97D726E30D3C0CB8791E908B37E658B2FAC4D73B05A362D72E10D1426107FC5"
+        },
+        {
+          "path": "validation/topic-04/run-001/research-output.json",
+          "sha256": "3A417AA20B3D560C4214BCC1A28EFFF471769069BEADEFB2ED70C944C51560A0"
+        },
+        {
+          "path": "validation/topic-04/run-001/synthesis-input.json",
+          "sha256": "8BFDC79CDC03388E66B92DA53253E32142AC18589F4B102159D816EFF9925360"
+        },
+        {
+          "path": "validation/topic-04/run-001/synthesis-output.json",
+          "sha256": "30FC768F20EB0C26038BE6A2712B87DFF8DA819C430DED94EDBDB68C6867C3E4"
+        },
+        {
+          "path": "validation/topic-04/run-001/narrative-input.json",
+          "sha256": "5015EFC52DAF66296F5F0D6AC096DD69E90FEE926B54B42094D591B1E5B3666B"
+        },
+        {
+          "path": "validation/topic-04/run-001/narrative-output.json",
+          "sha256": "F97EF85956BA9425138D30A81AC4BA20F23DF3D56FB021B1C68A5278FADE2950"
+        },
+        {
+          "path": "validation/topic-04/run-001/compose-input.json",
+          "sha256": "001EE810ACA288AAEFF0358C4BB272D508FD551872A29ABCBDB42314E9FEB254"
+        },
+        {
+          "path": "validation/topic-04/run-001/compose-output.json",
+          "sha256": "C863C1DEC261AD04A64413C8C79EB0CFEEB0A28A75954FEB9290A42837532682"
+        },
+        {
+          "path": "validation/topic-04/run-001/article.md",
+          "sha256": "DF6EDCA1C7049E6533BEFF5974AC109F0B9B2AE9FC3C42F9FD928F74746058C7"
+        },
+        {
+          "path": "source-reference-trace.csv",
+          "sha256": "E4BF97BDE75645A32B085E69F2DBFA00C9E499820A7D846A12528292563CB910"
+        },
+        {
+          "path": "factual-evaluation.md",
+          "sha256": "6CCACECE59CF599AA69341E3A73DD4AB767005B155C8EED7FB74BB620551F1B3"
+        }
+      ]
+    },
+    {
+      "topic": "topic-04",
+      "repetition": "run-002",
+      "primary": false,
+      "validationStatus": "insufficient-sdk-prerequisite-lost",
+      "originalSourceUrls": [
+        "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/extension",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14"
+      ],
+      "composeInputSourceUrls": [
+        "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/extension",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14"
+      ],
+      "files": [
+        {
+          "path": "frozen/topic-04/source-bundle.md",
+          "sha256": "E848B66969CB7BB2520FC1BD00B64151F8A198A164F29AABF3D77213AE7D97A4"
+        },
+        {
+          "path": "frozen/topic-04/selected-idea.json",
+          "sha256": "3D67D12586AE9FEE7F0C6A010A68DA0087BAEAB530451F5918B93CFCC89CC446"
+        },
+        {
+          "path": "information-inventory.md",
+          "sha256": "92E496E825AAB764418E6BA954544D0569BCB8AF154723B29F851D249505EE67"
+        },
+        {
+          "path": "validation/topic-04/run-002/research-input.json",
+          "sha256": "F97D726E30D3C0CB8791E908B37E658B2FAC4D73B05A362D72E10D1426107FC5"
+        },
+        {
+          "path": "validation/topic-04/run-002/research-output.json",
+          "sha256": "72858853729902BF26212D1D4C8D05F77AC922FC981A546C7AA771E6A748F58B"
+        },
+        {
+          "path": "validation/topic-04/run-002/synthesis-input.json",
+          "sha256": "54DE9AEAC71C067931BE032CF06116D89FF34E28E99399FAFCB098367ADA5EE5"
+        },
+        {
+          "path": "validation/topic-04/run-002/synthesis-output.json",
+          "sha256": "97BA6FC76B6CD07322EA7492BD363560A1495685EFA1C3287F2DE9FE9927FF8E"
+        },
+        {
+          "path": "validation/topic-04/run-002/narrative-input.json",
+          "sha256": "BB1627456F0C25A970A67F3CE075789ECACDF2A7ED8C5853BED62A0AA733833A"
+        },
+        {
+          "path": "validation/topic-04/run-002/narrative-output.json",
+          "sha256": "B2535B609BFB3C1C8370C68E0CCB37F091405CEBD94C6056FA9E553A1C1A921F"
+        },
+        {
+          "path": "validation/topic-04/run-002/compose-input.json",
+          "sha256": "671F5D1CE60011C03FFF7B84659639CB19F6FC1790A67CC69A152F5854B6B67C"
+        },
+        {
+          "path": "validation/topic-04/run-002/compose-output.json",
+          "sha256": "0AC173C5CC167E5C45E98C054AD9B256ED3266388C2141DCEFDD167A37798434"
+        },
+        {
+          "path": "validation/topic-04/run-002/article.md",
+          "sha256": "C0885506509217A3CCA3E7AFDCB1C4A75BCE5ACEC157DF8FD489AFF87420581B"
+        },
+        {
+          "path": "source-reference-trace.csv",
+          "sha256": "E4BF97BDE75645A32B085E69F2DBFA00C9E499820A7D846A12528292563CB910"
+        },
+        {
+          "path": "factual-evaluation.md",
+          "sha256": "6CCACECE59CF599AA69341E3A73DD4AB767005B155C8EED7FB74BB620551F1B3"
+        }
+      ]
+    },
+    {
+      "topic": "topic-05",
+      "repetition": "run-001",
+      "primary": true,
+      "validationStatus": "suitable-code-harness-passed",
+      "originalSourceUrls": [
+        "https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing",
+        "https://learn.microsoft.com/en-us/dotnet/standard/datetime/timeprovider-overview"
+      ],
+      "composeInputSourceUrls": [
+        "https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing",
+        "https://learn.microsoft.com/en-us/dotnet/standard/datetime/timeprovider-overview"
+      ],
+      "files": [
+        {
+          "path": "frozen/topic-05/source-bundle.md",
+          "sha256": "54A35FA696B541BB31D54A0493FC0FE586580486717B5F5D5CB77319B750575F"
+        },
+        {
+          "path": "frozen/topic-05/selected-idea.json",
+          "sha256": "94022B915A2F444D16A4885AB65CC3E96544812C6F4947C057CEAE019BC27852"
+        },
+        {
+          "path": "information-inventory.md",
+          "sha256": "92E496E825AAB764418E6BA954544D0569BCB8AF154723B29F851D249505EE67"
+        },
+        {
+          "path": "validation/topic-05/run-001/research-input.json",
+          "sha256": "9FB8DE1EF4EC8FC574A6448098E2BE4180BF8F223CA2E4D8A25DCECB7F64BCD1"
+        },
+        {
+          "path": "validation/topic-05/run-001/research-output.json",
+          "sha256": "D795FC6194F55CE79BE89AEBA2C9F5BDF173F348690FC4A8D15738E2E8137C44"
+        },
+        {
+          "path": "validation/topic-05/run-001/synthesis-input.json",
+          "sha256": "08DFA1C47DDD2FDAC61A42CFB055874D09CBD997B9D076A8B87CD64557FDD186"
+        },
+        {
+          "path": "validation/topic-05/run-001/synthesis-output.json",
+          "sha256": "AE6FBCFA29DFAC8103731DE147F42D816D1E320087D4BC1C6D12A6833DF8676C"
+        },
+        {
+          "path": "validation/topic-05/run-001/narrative-input.json",
+          "sha256": "693473BD197C28EBE2552E5058902F982D14CBFBD8295EA8A591AF2432F8B5E5"
+        },
+        {
+          "path": "validation/topic-05/run-001/narrative-output.json",
+          "sha256": "13AD2337114BD005066AAEFB15FE22CF58EE7051C7E2F699B43091FD31035430"
+        },
+        {
+          "path": "validation/topic-05/run-001/compose-input.json",
+          "sha256": "476984308F7184F22724EAAD9FEF7FF077C19676CCCCA9E202B98DF5BA7E5D97"
+        },
+        {
+          "path": "validation/topic-05/run-001/compose-output.json",
+          "sha256": "CA341C303CF75B6B5422B98D565C226A0FDE4734320EDF8B6A29CFE01B42429A"
+        },
+        {
+          "path": "validation/topic-05/run-001/article.md",
+          "sha256": "A51F7CA2A78A7BE6B96C12D2ECCB5F1FF6CD02D97405F0213E9EDB3AA8F71D8B"
+        },
+        {
+          "path": "source-reference-trace.csv",
+          "sha256": "E4BF97BDE75645A32B085E69F2DBFA00C9E499820A7D846A12528292563CB910"
+        },
+        {
+          "path": "factual-evaluation.md",
+          "sha256": "6CCACECE59CF599AA69341E3A73DD4AB767005B155C8EED7FB74BB620551F1B3"
+        }
+      ]
+    },
+    {
+      "topic": "topic-05",
+      "repetition": "run-002",
+      "primary": false,
+      "validationStatus": "suitable-code-harness-passed",
+      "originalSourceUrls": [
+        "https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing",
+        "https://learn.microsoft.com/en-us/dotnet/standard/datetime/timeprovider-overview"
+      ],
+      "composeInputSourceUrls": [
+        "https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing",
+        "https://learn.microsoft.com/en-us/dotnet/standard/datetime/timeprovider-overview"
+      ],
+      "files": [
+        {
+          "path": "frozen/topic-05/source-bundle.md",
+          "sha256": "54A35FA696B541BB31D54A0493FC0FE586580486717B5F5D5CB77319B750575F"
+        },
+        {
+          "path": "frozen/topic-05/selected-idea.json",
+          "sha256": "94022B915A2F444D16A4885AB65CC3E96544812C6F4947C057CEAE019BC27852"
+        },
+        {
+          "path": "information-inventory.md",
+          "sha256": "92E496E825AAB764418E6BA954544D0569BCB8AF154723B29F851D249505EE67"
+        },
+        {
+          "path": "validation/topic-05/run-002/research-input.json",
+          "sha256": "9FB8DE1EF4EC8FC574A6448098E2BE4180BF8F223CA2E4D8A25DCECB7F64BCD1"
+        },
+        {
+          "path": "validation/topic-05/run-002/research-output.json",
+          "sha256": "8EC204694C0EAE98B5F9A96CA28C278A552D9BC05DF8A73A494C25A7140BF7DE"
+        },
+        {
+          "path": "validation/topic-05/run-002/synthesis-input.json",
+          "sha256": "2F8306DF69C4C43B2599BF7147FE43A53DDDDEF285029F2491FC6E8940CDC144"
+        },
+        {
+          "path": "validation/topic-05/run-002/synthesis-output.json",
+          "sha256": "3132BDF27BA32CC93643C875F15A8788EEC34B482CC408F3BC8409E76065AB6B"
+        },
+        {
+          "path": "validation/topic-05/run-002/narrative-input.json",
+          "sha256": "080BA4DC8DC167F712F0386479B2522515975255613AB06195DF512363D65544"
+        },
+        {
+          "path": "validation/topic-05/run-002/narrative-output.json",
+          "sha256": "313506D90B90C276767FC8E856A5FEEB5AF362B8112998C0E697DE92B8FB3E02"
+        },
+        {
+          "path": "validation/topic-05/run-002/compose-input.json",
+          "sha256": "6B52133F6E2D162B58844B45CB4AC287A284EA896DBE0147A5C1A589AE97E911"
+        },
+        {
+          "path": "validation/topic-05/run-002/compose-output.json",
+          "sha256": "1D4D18434F24946348E1A46907F2D71F5B5B38F72A5F57582424430E45E14213"
+        },
+        {
+          "path": "validation/topic-05/run-002/article.md",
+          "sha256": "BDD89B0AEFE7252B58E0333247E6FFF1E3F474A242AF1E0B01D44755566CB804"
+        },
+        {
+          "path": "source-reference-trace.csv",
+          "sha256": "E4BF97BDE75645A32B085E69F2DBFA00C9E499820A7D846A12528292563CB910"
+        },
+        {
+          "path": "factual-evaluation.md",
+          "sha256": "6CCACECE59CF599AA69341E3A73DD4AB767005B155C8EED7FB74BB620551F1B3"
+        }
+      ]
+    },
+    {
+      "topic": "topic-06",
+      "repetition": "run-001",
+      "primary": true,
+      "validationStatus": "suitable",
+      "originalSourceUrls": [
+        "https://learn.microsoft.com/dotnet/core/extensions/options",
+        "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/configuration/options?view=aspnetcore-10.0"
+      ],
+      "composeInputSourceUrls": [
+        "https://learn.microsoft.com/dotnet/core/extensions/options",
+        "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/configuration/options?view=aspnetcore-10.0"
+      ],
+      "files": [
+        {
+          "path": "frozen/topic-06/source-bundle.md",
+          "sha256": "0D8A168660844179D350FC6617943B291B024769DDB9C3CF0A964CE75777BB0B"
+        },
+        {
+          "path": "frozen/topic-06/selected-idea.json",
+          "sha256": "311671F6C210EF15F28D2003234D6A8F4F335F292F8E937D92C7E002CF63F6A4"
+        },
+        {
+          "path": "information-inventory.md",
+          "sha256": "92E496E825AAB764418E6BA954544D0569BCB8AF154723B29F851D249505EE67"
+        },
+        {
+          "path": "validation/topic-06/run-001/research-input.json",
+          "sha256": "BEBA488ADB9902D14F6A4474B9B64BE6BDB047AF63349FB5C2AF81C21FE4F341"
+        },
+        {
+          "path": "validation/topic-06/run-001/research-output.json",
+          "sha256": "03496244A710C61006630E0C6C1F39713513F24C6F8C942340615BA249705166"
+        },
+        {
+          "path": "validation/topic-06/run-001/synthesis-input.json",
+          "sha256": "E6587C9398B9880424DA984218EC6BF561945C8140D11A3CA37D076FA72329E4"
+        },
+        {
+          "path": "validation/topic-06/run-001/synthesis-output.json",
+          "sha256": "240CF7FC3B798548B0A60551547C61ABA7EEF51B20FC437C9485C880C8FA822E"
+        },
+        {
+          "path": "validation/topic-06/run-001/narrative-input.json",
+          "sha256": "A88EB594563B0CE425C2FBD3FAD3A5761CC831ACB38BA7FA9A596DD374E0F0FA"
+        },
+        {
+          "path": "validation/topic-06/run-001/narrative-output.json",
+          "sha256": "8DD1950DE032299BA86D392D3B3BA29D38FDBE10542F8CC306DE488C61E66521"
+        },
+        {
+          "path": "validation/topic-06/run-001/compose-input.json",
+          "sha256": "2686FBD0D1FA239B9A481EE4D7BFB3292CB54CCB90119E4E1E5A50A75D57EC30"
+        },
+        {
+          "path": "validation/topic-06/run-001/compose-output.json",
+          "sha256": "D6742161780ABE3771B4DB92506AABFAC9141CA7E3AF5CA5159F443628EEFB7C"
+        },
+        {
+          "path": "validation/topic-06/run-001/article.md",
+          "sha256": "3899566830D0AB9FCAEEB47333D0FC8CAF576D118A7E527CB630B51B00CE239B"
+        },
+        {
+          "path": "source-reference-trace.csv",
+          "sha256": "E4BF97BDE75645A32B085E69F2DBFA00C9E499820A7D846A12528292563CB910"
+        },
+        {
+          "path": "factual-evaluation.md",
+          "sha256": "6CCACECE59CF599AA69341E3A73DD4AB767005B155C8EED7FB74BB620551F1B3"
+        }
+      ]
+    },
+    {
+      "topic": "topic-06",
+      "repetition": "run-002",
+      "primary": false,
+      "validationStatus": "suitable",
+      "originalSourceUrls": [
+        "https://learn.microsoft.com/dotnet/core/extensions/options",
+        "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/configuration/options?view=aspnetcore-10.0"
+      ],
+      "composeInputSourceUrls": [
+        "https://learn.microsoft.com/dotnet/core/extensions/options",
+        "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/configuration/options?view=aspnetcore-10.0"
+      ],
+      "files": [
+        {
+          "path": "frozen/topic-06/source-bundle.md",
+          "sha256": "0D8A168660844179D350FC6617943B291B024769DDB9C3CF0A964CE75777BB0B"
+        },
+        {
+          "path": "frozen/topic-06/selected-idea.json",
+          "sha256": "311671F6C210EF15F28D2003234D6A8F4F335F292F8E937D92C7E002CF63F6A4"
+        },
+        {
+          "path": "information-inventory.md",
+          "sha256": "92E496E825AAB764418E6BA954544D0569BCB8AF154723B29F851D249505EE67"
+        },
+        {
+          "path": "validation/topic-06/run-002/research-input.json",
+          "sha256": "BEBA488ADB9902D14F6A4474B9B64BE6BDB047AF63349FB5C2AF81C21FE4F341"
+        },
+        {
+          "path": "validation/topic-06/run-002/research-output.json",
+          "sha256": "B0B6C7A78FF0FA77BB65A10F8085977BC75BD3A2FEE747E910BA7269ED378991"
+        },
+        {
+          "path": "validation/topic-06/run-002/synthesis-input.json",
+          "sha256": "C090F8A7F74A8B84C0F0A95E3271E3DDB6F98246C7A8B919386AED88EE839121"
+        },
+        {
+          "path": "validation/topic-06/run-002/synthesis-output.json",
+          "sha256": "DC3A479ACF0D4BFC8BC0ADC82CE74CCFBB74E271AC165D7D4536E893AFD35F6D"
+        },
+        {
+          "path": "validation/topic-06/run-002/narrative-input.json",
+          "sha256": "5CA00EFE27B3183CDF0E324A80620976A3C28D314546F158AEE17F5FC98E319C"
+        },
+        {
+          "path": "validation/topic-06/run-002/narrative-output.json",
+          "sha256": "D1D46253BCA0C5682FAFDF2EC1977F48827A62B04F28ECA870FD8631D1DEEBD4"
+        },
+        {
+          "path": "validation/topic-06/run-002/compose-input.json",
+          "sha256": "012DCD16B5EB1140349E535AFC48543ECA26F468C7E74EA39E6146822ACBB38A"
+        },
+        {
+          "path": "validation/topic-06/run-002/compose-output.json",
+          "sha256": "D303D39080229A45231F61614E3B0702E23F5F7E8BBC03169BD850D65584ABE4"
+        },
+        {
+          "path": "validation/topic-06/run-002/article.md",
+          "sha256": "B2A4E9894DF1ECDB0C416A4E7491FF7604A218ECCD8F470E35BA4D275E1D0C95"
+        },
+        {
+          "path": "source-reference-trace.csv",
+          "sha256": "E4BF97BDE75645A32B085E69F2DBFA00C9E499820A7D846A12528292563CB910"
+        },
+        {
+          "path": "factual-evaluation.md",
+          "sha256": "6CCACECE59CF599AA69341E3A73DD4AB767005B155C8EED7FB74BB620551F1B3"
+        }
+      ]
+    }
+  ],
+  "inventorySha256": "92E496E825AAB764418E6BA954544D0569BCB8AF154723B29F851D249505EE67",
+  "selectedPromptsManifestSha256": "B6B3DD38BE69F2B1BD60C6B220BBD765E178BD29AF2E707C36F5BA4C1995314B"
+}

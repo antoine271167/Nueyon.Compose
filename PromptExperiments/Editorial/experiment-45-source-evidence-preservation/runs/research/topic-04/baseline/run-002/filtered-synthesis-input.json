@@ -1,0 +1,12 @@
+{
+  "research": {
+    "content": "### Facts\r\n\r\n1. C# 14 adds extension blocks; the conventional extension-method form—a static method with a `this`-modified first parameter—remains available. [S1, S2]\n2. An extension block is declared in a non-nested, non-generic static class and can provide methods and properties as members of an existing type without changing that type’s original declaration. Instance and static extensions are supported; operator support is also documented. [S1, S2, S3]\n3. The supplied whitespace example groups an `IsBlank` extension property and a `Trimmed` extension method for `string`; it is explicitly illustrative, not a reported benchmark or user experience. [Example; syntax: S2, S3]\n4. Extensions are visible when the relevant namespace is in scope, and existing instance members take precedence. Extension methods remain static methods; instance-like invocation does not change the original type. [S2]\n5. The documentation establishes syntax and capabilities, not a measured productivity or performance advantage for an application. [Source summary]\r\n\r\n### Unknowns\r\n\r\n- The source does not establish which declaration form developers should prefer, or whether extension blocks improve productivity or performance in a particular application. The whitespace example demonstrates syntax only; no comparative evaluation is reported. [Facts 3, 5]"
+  },
+  "selectedIdea": {
+    "title": "C# 14 expands extension syntax without replacing the familiar method form",
+    "description": "C# 14 adds extension blocks that can group related members for a receiver type, including methods and properties. The conventional `this`-parameter extension method syntax remains available, so this is an added way to express extensions, not a stated replacement.",
+    "audience": "C# developers working with extension methods or evaluating C# 14 language features.",
+    "rationale": "The change is specific and practical: it broadens what extension declarations can express while preserving the existing syntax.",
+    "evidence": "The source states that C# 14 adds extension blocks and that conventional static extension methods remain available. It documents extension properties and methods, and gives a whitespace-handling example as illustrative syntax. The source does not establish which form developers should prefer."
+  }
+}

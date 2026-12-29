@@ -1,0 +1,14 @@
+{
+  "input": {
+    "content": "# TimeProvider and FakeTimeProvider\nSource snapshot paraphrased from official documentation, accessed 2026-12-29.\nS1 https://learn.microsoft.com/en-us/dotnet/standard/datetime/timeprovider-overview (availability, abstraction, fake implementation)\nS2 https://learn.microsoft.com/en-us/dotnet/core/extensions/timeprovider-testing (Testing with FakeTimeProvider, Test periodic operations, Test with delays).\n- System.TimeProvider abstracts time. Included in .NET 8+; earlier supported frameworks can use Microsoft.Bcl.TimeProvider. TimeProvider.System is the default real-time implementation; GetUtcNow provides the current UTC.\n- Microsoft.Extensions.TimeProvider.Testing package supplies FakeTimeProvider; test code explicitly controls simulated time with Advance rather than waiting for elapsed real time. Time-dependent production code must use the injected TimeProvider for relevant clock/timer operations.\n- S2 demonstrates PeriodicCounter(TimeProvider timeProvider), whose timer comes from timeProvider.CreateTimer. It increments Count every ten seconds. Test starts at zero, advances fake time ten seconds and asserts one, then advances twenty seconds more and asserts three. Dispose the timer at end. Relevant test fragment (adapted from documented example, assumes the described counter and xUnit):\n```csharp\nvar clock = new FakeTimeProvider();\nvar counter = new PeriodicCounter(clock);\ncounter.Start(TimeSpan.FromSeconds(10));\nAssert.Equal(0, counter.Count);\nclock.Advance(TimeSpan.FromSeconds(10));\nAssert.Equal(1, counter.Count);\nclock.Advance(TimeSpan.FromSeconds(20));\nAssert.Equal(3, counter.Count);\ncounter.Stop();\n```\n- The documented delayed operation uses await Task.Delay(delay, timeProvider); the test checks task incompletion, advances simulated time, and awaits the task. This demonstrates deterministically exercising clock-dependent operations without waiting for a real five-minute delay. No comparative benchmark or guarantee about unrelated code is supplied.\r\n"
+  },
+  "selectedIdea": {
+    "idea": {
+      "evidence": "Official documentation explains TimeProvider, FakeTimeProvider, package prerequisites and a periodic counter example.",
+      "rationale": "Makes time-based tests practical and deterministic for time operations controlled by the injected provider.",
+      "description": "Inject TimeProvider and use FakeTimeProvider to test timer and delay behavior without real-time waiting.",
+      "title": "Test time-dependent logic by advancing a fake clock",
+      "audience": ".NET C# developers writing automated tests"
+    }
+  }
+}

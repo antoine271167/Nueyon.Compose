@@ -1,0 +1,12 @@
+{
+  "research": {
+    "content": "### Facts\r\n\r\n1. .NET 8 and later include `System.TimeProvider`; earlier supported frameworks can use `Microsoft.Bcl.TimeProvider`. `TimeProvider.System` is the default real-time implementation, and `GetUtcNow` returns the current UTC. [S1, “availability, abstraction, fake implementation”]\n2. The `Microsoft.Extensions.TimeProvider.Testing` package supplies `FakeTimeProvider`. Tests control simulated time with `Advance` instead of waiting for elapsed real time; relevant production clock and timer operations must use the injected `TimeProvider`. [S1–S2]\n3. The documented `PeriodicCounter` receives a `TimeProvider` and creates its timer through `timeProvider.CreateTimer`. Its test starts with count 0, advances fake time by 10 seconds and observes 1, then advances 20 more seconds and observes 3; it stops the counter afterward. [S2, “Test periodic operations”]\n4. The documented delayed operation uses `await Task.Delay(delay, timeProvider)`. Its test checks that the task is incomplete, advances simulated time, then awaits the task, demonstrating a test without waiting for a real five-minute delay. [S2, “Test with delays”]\n5. The supplied documentation describes these examples but provides no comparative benchmark or guarantee for code whose time operations are not controlled by the injected provider. [S1–S2; scope of supplied documentation]\r\n\r\n### Unknowns\r\n\r\n- The source does not establish that fake time controls unrelated time APIs, real timers, or other code that does not use the injected `TimeProvider`; the demonstrated scope is provider-controlled operations. [Facts 2, 5]\n- The source gives no benchmark or broader guarantee that this approach makes all time-dependent tests deterministic or practical. [Fact 5]"
+  },
+  "selectedIdea": {
+    "evidence": "Official documentation explains TimeProvider, FakeTimeProvider, package prerequisites and a periodic counter example.",
+    "rationale": "Makes time-based tests practical and deterministic for time operations controlled by the injected provider.",
+    "description": "Inject TimeProvider and use FakeTimeProvider to test timer and delay behavior without real-time waiting.",
+    "title": "Test time-dependent logic by advancing a fake clock",
+    "audience": ".NET C# developers writing automated tests"
+  }
+}

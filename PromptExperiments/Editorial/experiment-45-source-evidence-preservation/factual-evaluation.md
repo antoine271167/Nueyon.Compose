@@ -1,0 +1,20 @@
+# Factual evaluation (manual article inspection)
+| Subject/Run | Factual scope and issue |
+|---|---|
+| D R1 | Correct core abstraction and support-ticket example, typed API, possible answers, expected score and experimental status. Probabilities not asserted to prove accuracy; no invented personal experience. Release link omitted. |
+| D R2 | Correct closed-answer/practical sample, model results, provider abstraction. Experimental status present, release link omitted. |
+| A R1 | Correct export and required running AppHost, redirection and GitHub mermaid fence. Placeholder in code fence is explanatory, not a valid diagram to run. No measured benefit. |
+| A R2 | Same, correct flowchart LR and case-insensitive format. Placeholder clearly marked. |
+| C R1 | Correct SDK prerequisite, CLI, project generation and compilation. Concrete JSON demonstration missing upstream. No benchmark or claimed faster execution. |
+| C R2 | Correct same core, but no concrete tool despite source; repeated explanation, not technical falsehood. |
+| X R1 | Exact illustrative extension code and usage. Intro phrasing "Dat kon al met extension methods voor methods" is confusing because conventional extension methods cannot introduce properties. Missing .NET 10 SDK prerequisite upstream; article not ready. |
+| X R2 | Correct conventional/additive distinction and working code; missing SDK prerequisite upstream. |
+| T R1 | Correct provider and fake clock distinction, example assumes counter implementation; drops Stop() cleanup present in Compose input. No blanket performance assertion, documented example bypasses real-time delay. |
+| T R2 | Correct provider-scoped timer test and delayed operation; separate fragments assume xUnit, provider injection; cleanup retained. Delay fragment is source-supported adaptation, not claimed executed. |
+| V R1 | Correct rule/startup behavior, exact example; imprecise claim about injecting RetryOptions directly: usual registration exposes options interfaces, not direct plain class injection unless separately registered. Compose wording defect; no false startup capability. |
+| V R2 | Correct fluent registration, hypothetical violation and failure, appropriately limited. |
+
+Factual risks are described, not silently corrected. No material unsupported performance claim (including parity concern E42) or invented personal experiences identified. All generated URLs are original source identities; D repository access issue documented. Code validation: C generic command tried with minimal file, X R1/R2 exact code and usages combined into a C# 14 net10 project, V R1/R2 exact registration/class in ASP.NET Core net10 harness. T R1/R2 fragments tested or attempted with explicit prerequisites, see individual logs. Tests use SDK 11.0.101 & runtime 10.0.16; not proof of all historical SDK configurations. Aspire commands checked against live CLI docs, not executed on running AppHost (no suitable AppHost set up). IDecisionClient example is described, no executable code offered in article.
+The comparative evidence scores are lexical screens, and the selected Research and Synthesis outputs manually inspected; no exhaustive claim-by-claim semantic adjudication of all 48 comparative outputs. All 12 validation articles read and reviewed, manual issues above.
+
+Code harness results (SDK 11.0.101, target net10.0): C exact generic file command passed using minimal console file; X R1/R2 both passed actual extension usage; V R1/R2 both caught OptionsValidationException for MaxRetries=20 and confirmed the expected range error; T article fragments passed using Microsoft.Extensions.TimeProvider.Testing 10.0.0, xUnit, and documented-behavior PeriodicCounter harness. T R1 missing cleanup was supplied by harness only; article unchanged. Harness package restore produced NU1900 vulnerability-audit warnings, not compile failure; nullable context warning in T harness. See code-*.cs/log and code-validation-results.csv. Aspire command verified in official CLI doc, not executed.

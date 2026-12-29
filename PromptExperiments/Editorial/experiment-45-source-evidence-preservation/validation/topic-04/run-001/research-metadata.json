@@ -1,0 +1,31 @@
+{
+  "phase": "validation",
+  "topic": "topic-04",
+  "repetition": "run-001",
+  "stage": "research",
+  "configuredModel": "gpt-6-luna",
+  "runtime": "production CLI/MAF standalone agent with production filter",
+  "providerReturnedModel": null,
+  "tokenUsage": null,
+  "startUtc": "2026-12-29T20:19:07.5483415+00:00",
+  "elapsedMs": 6323,
+  "exitCode": 0,
+  "valid": true,
+  "runnerRetries": 0,
+  "inputSha256": "F97D726E30D3C0CB8791E908B37E658B2FAC4D73B05A362D72E10D1426107FC5",
+  "outputSha256": "3A417AA20B3D560C4214BCC1A28EFFF471769069BEADEFB2ED70C944C51560A0",
+  "prompts": [
+    {
+      "name": "Research.system.prompt.md",
+      "sha256": "F0D12CF49585F2F3C732516AB99A81E8892A54D34F7EE14BBEF0A5A4596C09D1"
+    },
+    {
+      "name": "Research.user.prompt.md",
+      "sha256": "2373B036A4F538FB730589AAE47B06CF8FC26134A1ADB60C9E3597ECED96D3EC"
+    },
+    {
+      "name": "ResearchValidation.system.prompt.md",
+      "sha256": "DDF998500A4E093D7AC257A327126AF86CFB560FB3108D9FE88A46AF8A6A1E85"
+    }
+  ]
+}

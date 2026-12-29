@@ -1,0 +1,31 @@
+{
+  "phase": "validation",
+  "topic": "topic-03",
+  "repetition": "run-002",
+  "stage": "compose",
+  "configuredModel": "gpt-6-luna",
+  "runtime": "production CLI/MAF standalone agent with production filter",
+  "providerReturnedModel": null,
+  "tokenUsage": null,
+  "startUtc": "2026-12-29T20:19:03.8258282+00:00",
+  "elapsedMs": 9597,
+  "exitCode": 0,
+  "valid": true,
+  "runnerRetries": 0,
+  "inputSha256": "122810664F230A26DE69710134FC893B9A161DB91B83390D47175042B324DA87",
+  "outputSha256": "F3D12989F0ECEE6AC8763147840EE372A773B68747053E5FD76BB4B7F7A87AFA",
+  "prompts": [
+    {
+      "name": "Compose.article.user.prompt.md",
+      "sha256": "64714591C6516D01E52BA476ABA72505AD879DD8FD8AC30CE6E07AC6DCD4202B"
+    },
+    {
+      "name": "Compose.linkedin.user.prompt.md",
+      "sha256": "86F4EBE7FE5FF11155911519830609A2F52CB720D572CF71662F878E64B113DA"
+    },
+    {
+      "name": "Compose.system.prompt.md",
+      "sha256": "6B25BB9C19869A01682557EAE94353451A40A9F1D6361254CF69B8DF52BE0C57"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Source reference analysis
+Historical D/A were the only E44 frozen topics containing URLs; C lost both at Synthesis and X lost three at Research. New experimental Research comparison restores original references in 34/34 opportunities versus 0/34; Synthesis candidate 32/34 vs 28/34. Independent fresh pipeline: 33/34 Research, same after filtering, 30/34 Synthesis, Narrative and Compose input, 28/34 article. The four omitted among source-to-Compose represent the optional D package identity in both runs, optional A general Mermaid intro in both; D R2 already omitted package at Research. The two URL omissions at Compose are the IDecisionClient release reference in both runs; the related experimental-status fact still appears and intro blog also supports the status. No unknown URL identities flagged by exact comparison (unexpected-url-review.csv).
+| Topic | Compose input (R1/R2) | Article (R1/R2) | Placement notes |
+|---|---|---|---|
+| IDecisionClient | 3/3 | 2/2 | Near ticket sample, chat distinction, and final introduction; release link not used, experimental status could use nearby release source. Sample inaccessible via live tool but historically captured. |
+| Aspire | 3/3 | 3/3 | CLI + GitHub + announcement linked near export/PR details. Generic Mermaid intro unnecessary. |
+| File-based apps | 2/2 | 2/2 | Both relevant Learn links grouped at end, no references near technical clauses. |
+| Extensions | 3/3 | 3/3 | Links grouped at end, not by corresponding example / limitations. |
+| FakeTimeProvider | 2/2 | 2/2 | Links near framework/package details. Test example does not have repeated adjacent link. |
+| ValidateOnStart | 2/2 | 2/2 | Links grouped at end, delayed attribution of snippet. |
+
+All 12 articles carry at least two original authoritative source URLs. This resolves the prior missing-link problem for C/X. Link identity matching is not the same as actual relevance or public accessibility. Manually examined all 12 articles and reference contexts: no fabricated source found; V/C/X links support the described capability; Aspire commands are supported; T links support timer/delay examples; D intro and samples support central explanation in frozen evidence. Exact accessible checks see source-accessibility.md. Placement still differs from participant's preference in C/X/V, D may benefit from release link close to experimental status. Do not prescribe per-sentence citation. No Compose modification.

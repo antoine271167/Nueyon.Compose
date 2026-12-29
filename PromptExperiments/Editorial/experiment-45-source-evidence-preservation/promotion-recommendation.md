@@ -1,0 +1,2 @@
+# Promotion recommendation
+Do not promote. Research candidate materially improves original reference preservation and practical evidence completion, stable on held-out subjects. Synthesis refined candidate is also technically better, but the JSON example is still discarded reproducibly, and SDK prerequisite preservation is not stable. E44 Narrative drops a material prerequisite from valid Synthesis in the new X repetitions. Keep all experimental configurations frozen and available; no production prompts or architecture changed. A complete technical GO is not established.
