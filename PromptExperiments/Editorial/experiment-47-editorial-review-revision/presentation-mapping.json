@@ -1,0 +1,31 @@
+{
+  "algorithm": "Cryptographic Fisher-Yates of four topic IDs; first two receive revised first",
+  "permutation": [
+    "topic-05",
+    "topic-02",
+    "topic-01",
+    "topic-06"
+  ],
+  "mapping": [
+    {
+      "topic": "topic-01",
+      "article1": "original",
+      "article2": "revised"
+    },
+    {
+      "topic": "topic-02",
+      "article1": "revised",
+      "article2": "original"
+    },
+    {
+      "topic": "topic-05",
+      "article1": "revised",
+      "article2": "original"
+    },
+    {
+      "topic": "topic-06",
+      "article1": "original",
+      "article2": "revised"
+    }
+  ]
+}

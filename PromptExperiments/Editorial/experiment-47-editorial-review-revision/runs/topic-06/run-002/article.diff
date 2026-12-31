@@ -1,0 +1,20 @@
+diff --git a/original-article.md b/revised-article.md
+index a03d6ba..18b0889 100644
+--- a/original-article.md
++++ b/revised-article.md
+@@ -19,10 +19,8 @@ public class RetryOptions
+ }
+ ```
+ 
+-Het `Range`-attribuut maakt de regel concreet: `MaxRetries` moet tussen 0 en 10 liggen, inclusief de grenzen. Als `Retry:MaxRetries` in de configuratie op `20` staat, schendt die waarde de regel. De options-documentatie noemt `OptionsValidationException` als validatiefout voor ongeldige options.
++Het `Range`-attribuut maakt de regel concreet: `MaxRetries` moet tussen 0 en 10 liggen, inclusief de grenzen. Staat `Retry:MaxRetries` op `20`, dan voldoet die waarde niet aan de regel. De [options-documentatie](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/configuration/options?view=aspnetcore-10.0) noemt `OptionsValidationException` als validatiefout voor ongeldige options.
+ 
+-De volgorde in de registratie helpt de verschillende stappen uit elkaar te houden. `.Bind(...)` koppelt de `Retry`-sectie aan `RetryOptions`. `.ValidateDataAnnotations()` registreert de validatie op basis van de attributen. `.ValidateOnStart()` zorgt vervolgens dat de geregistreerde options-validatie tijdens het opstarten wordt uitgevoerd. De [beschrijving van `ValidateOnStart`](https://learn.microsoft.com/dotnet/core/extensions/options) legt die timing uit.
++De registratie laat zien waar de verschillende stappen zitten. `.Bind(...)` koppelt de `Retry`-sectie aan `RetryOptions`. `.ValidateDataAnnotations()` registreert de validatie op basis van de attributen. Daarna zorgt `.ValidateOnStart()` ervoor dat die geregistreerde options-validatie tijdens het opstarten wordt uitgevoerd. De [documentatie van `ValidateOnStart`](https://learn.microsoft.com/dotnet/core/extensions/options) beschrijft die timing.
+ 
+-Dat onderscheid is praktisch bij configuratie die belangrijk is voor het gedrag van je app. Een ongeldige waarde kan zo tijdens het opstarten een validatiefout opleveren, in plaats van pas wanneer de options-instantie voor het eerst wordt gemaakt of gebruikt. Het maakt `ValidateOnStart()` niet tot een algemene controle op alle mogelijke applicatiefouten. Het voert de options-validatie uit die je al hebt geregistreerd.
+-
+-Kortom: definieer eerst welke configuratiewaarden geldig zijn, en kies daarna wanneer je die regels wilt laten controleren. Voor instellingen die vanaf de start moeten kloppen, is `.ValidateOnStart()` een kleine toevoeging die dat moment expliciet maakt.
+\ No newline at end of file
++Voor deze retry-instelling betekent dat: als `MaxRetries` op `20` staat, komt de validatiefout bij het opstarten aan het licht, in plaats van wanneer de code de options voor het eerst nodig heeft.
+\ No newline at end of file

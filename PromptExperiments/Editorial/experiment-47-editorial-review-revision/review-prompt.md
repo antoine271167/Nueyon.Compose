@@ -1,0 +1,2 @@
+# Blind participant review
+Present one subject at a time in this order: IDecisionClient, Aspire/Mermaid, FakeTimeProvider, ValidateOnStart. Presentation files are neutral; do not read or reveal mapping until all four reviews and general feedback are completed. For each pair ask what reads best, which is preferred (or tied), publication readiness, needed corrections, and any lost technical or personal quality. Record actual responses verbatim and then interpretation separately. The participant may recognize earlier articles. No fabricated feedback, no additional model calls.

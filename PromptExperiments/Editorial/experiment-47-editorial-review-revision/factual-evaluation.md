@@ -1,0 +1,19 @@
+# Factual evaluation (all eight original/revised pairs)
+
+Compare both variants with exact frozen narrative, E46 archived source bundles (E45 verified evidence), and unchanged article code. No new external verification or claims about live API/SDK state. Source trace in source-reference-analysis.md.
+
+| Pair | Original / revised factual checks and conclusion |
+|---|---|
+| D R1 | Both correctly describe provider model interface, predefined answers, GetDecisionAsync, record/result and published category/refund/urgency example. Probability language does not claim calibrated accuracy; no guarantee introduced. Experimental API and diagnostic code accurate to archived evidence; code is unexplained, editorial rather than factual defect. No new unsupported capability, source or experience. |
+| D R2 | Both retain binary/options/scale and typed result, expected score, three fields, experimental status and probability boundary. B removes redundant intro wording but repeats model/interface boundary elsewhere. All links original; no scope regression. |
+| A R1 | Both describe running AppHost, exact export/redirect command, Mermaid text with manually added fences, PR use, snapshot scope, no evidence of improved reviews. No invented topology or new sources. |
+| A R2 | Both preserve exact command and wrapper placeholder; B adds exact GitHub URL from Narrative. Intro “Plak die in een GitHub-pull-request” potentially ambiguous without wrapper, clarified in body in both. Snapshot/runtimes distinction intact. |
+| T R1 | Both preserve required injected provider, .NET/package context, exact 0/1/3 assertions, delay technique and cleanup; B corrects overbroad “geen echte tijd te kosten” to no actual wait. B removes redundant ending but condition is explicit before code. No claim all time code deterministic. |
+| T R2 | Both preserve same provider dependency, code, timing and five-minute example. B explicitly recommends cleanup instead of optional wording, adds near-claim links. No invented observed experiment or comparative performance figures. |
+| V R1 | Both retain typed registration, range 0–10, configured invalid value 20, startup validation and exception. B removes explicit all-failures disclaimer but does not expand scope. No direct-options injection claim, no actual observed result stated. Some useful explanation removed but no material prerequisite or factual mechanism lost. |
+| V R2 | Both preserve typed options, exact code, breakdown and timing, exception. B removes broad disclaimer while stating registered scope; final example conditional, not observed. |
+
+No identified material factual regression in the eight revised articles, based on frozen evidence and excerpted code checks. No invented technical capability, source or personal experience. Generic lack of claims is not independent proof of universal factual accuracy. Source scope, API experimental status and provider-dependent operation must remain.
+
+## Executable validation
+Four FakeTimeProvider fragments (both drafts and both revisions) execute with exact article snippets using a separate harness-only PeriodicCounter implementation, xUnit, imports and Stop cleanup. First run resolved Microsoft.Extensions.TimeProvider.Testing 8.0.0 after erroneous requested package version 2.8.1; all assertions passed. The harness project is explicitly pinned to the actually resolved 8.0.0 and rerun. This is a validation harness, not article code. Exact four ValidateOnStart fragments byte-equivalent after trailing trim: a shared WebApplication harness initializes Retry:MaxRetries=20, verifies expected OptionsValidationException at StartAsync; passed. Aspire commands checked against frozen source; no live AppHost created. Decision article has no executable code. Logs and snippets saved in code-validation. No changes to generated articles.

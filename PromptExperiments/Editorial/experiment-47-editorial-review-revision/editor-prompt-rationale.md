@@ -1,0 +1,2 @@
+# Editor prompt rationale
+The prompt separates factual scope from explicit public caveats, uses authentic developer vocabulary, preserves supported personal voice, concrete examples, and source links, and requires minimal intervention. Unlike Compose, it sees the completed draft and can evaluate the full progression and conclusion. This is a separate experimental Markdown-returning MAF call; the production factory and model configuration are reused, but the Compose JSON response schema is not used. No production stage is introduced.

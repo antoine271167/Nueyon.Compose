@@ -1,0 +1,30 @@
+diff --git a/original-article.md b/revised-article.md
+index 35e41ee..c50e82f 100644
+--- a/original-article.md
++++ b/revised-article.md
+@@ -1,10 +1,8 @@
+ # Ongeldige options liever bij de start ontdekken
+ 
+-**Met `ValidateOnStart()` kun je geregistreerde options-validatie al tijdens het opstarten van een ASP.NET Core-app uitvoeren. Dat verandert niet welke waarden geldig zijn, maar wel wanneer je ontdekt dat configuratie daar niet aan voldoet.**
++**Met `ValidateOnStart()` kun je geregistreerde options-validatie al tijdens het opstarten van een ASP.NET Core-app uitvoeren. De regels blijven hetzelfde; je ontdekt alleen eerder dat de configuratie er niet aan voldoet.**
+ 
+-In .NET kun je een configuratiesectie binden aan een getypeerde options-class en die via dependency injection gebruiken. Validatieregels, bijvoorbeeld met DataAnnotations, beschrijven vervolgens welke waarden toegestaan zijn. Zonder expliciete startup-validatie worden die regels normaal gecontroleerd wanneer een options-instantie wordt aangemaakt of opgevraagd. Dat kan betekenen dat een configuratieprobleem pas aan het licht komt zodra de betreffende options nodig zijn.
+-
+-Met `.ValidateOnStart()` haal je de controle naar het moment waarop de app start. De opties-documentatie laat zien hoe je dat combineert met binden en DataAnnotations-validatie: [Options validation in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/configuration/options?view=aspnetcore-10.0) en de [algemene .NET-optionsdocumentatie](https://learn.microsoft.com/dotnet/core/extensions/options).
++In .NET kun je een configuratiesectie binden aan een getypeerde options-class en die via dependency injection gebruiken. Validatieregels, bijvoorbeeld met DataAnnotations, beschrijven welke waarden zijn toegestaan. Zonder startup-validatie worden die regels normaal gecontroleerd wanneer een options-instantie wordt aangemaakt of opgevraagd. Een configuratieprobleem kan daardoor pas opduiken wanneer de betreffende options nodig zijn. De documentatie beschrijft [options-validatie in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/configuration/options?view=aspnetcore-10.0) en de [algemene .NET-options](https://learn.microsoft.com/dotnet/core/extensions/options).
+ 
+ Neem instellingen voor retries. Als `MaxRetries` tussen 0 en 10 moet liggen, kun je dat zo vastleggen:
+ 
+@@ -21,8 +19,6 @@ public class RetryOptions
+ }
+ ```
+ 
+-De attributeregel bepaalt de geldige range, inclusief 0 en 10. Staat `Retry:MaxRetries` bijvoorbeeld op `20`, dan voldoet die waarde niet aan de regel. Met `.ValidateOnStart()` wordt de geregistreerde options-validatie bij het opstarten uitgevoerd; een ongeldige options-configuratie leidt tot een validatiefout, waarvoor .NET `OptionsValidationException` beschrijft.
+-
+-De nuttige scheiding is dus: eerst bepaal je met binding en validatieregels wat voor jouw options geldig is, daarna kies je wanneer die controles plaatsvinden. `.ValidateOnStart()` voegt geen regels toe en controleert ook niet op alle mogelijke problemen in je applicatie. Het zorgt ervoor dat de options-validatie die je al hebt geregistreerd vroeg wordt uitgevoerd.
++De `Range`-regel laat waarden van 0 tot en met 10 toe. Staat `Retry:MaxRetries` bijvoorbeeld op `20`, dan voldoet die waarde er niet aan. `.ValidateOnStart()` voert de geregistreerde options-validatie uit tijdens het opstarten. Bij ongeldige options-configuratie volgt een validatiefout, beschreven als `OptionsValidationException`.
+ 
+-Bij configuratie waarvan de app afhankelijk is, is dat een kleine, concrete keuze: zet `.ValidateOnStart()` erbij als je die geregistreerde controles liever tijdens startup laat lopen. Kijk voor de volledige options-validatiepatronen in de documentatie en pas ze toe op de configuratie die jouw app gebruikt.
+\ No newline at end of file
++De regel bepaalt dus welke waarden geldig zijn; `.ValidateOnStart()` bepaalt wanneer die regel wordt gecontroleerd. Voor je retry-instellingen kun je het erbij zetten als je de validatie liever tijdens startup uitvoert.
+\ No newline at end of file

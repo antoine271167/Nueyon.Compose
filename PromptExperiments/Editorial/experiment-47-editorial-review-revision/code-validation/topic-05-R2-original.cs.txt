@@ -1,0 +1,11 @@
+var clock = new FakeTimeProvider();
+var counter = new PeriodicCounter(clock);
+
+counter.Start(TimeSpan.FromSeconds(10));
+Assert.Equal(0, counter.Count);
+
+clock.Advance(TimeSpan.FromSeconds(10));
+Assert.Equal(1, counter.Count);
+
+clock.Advance(TimeSpan.FromSeconds(20));
+Assert.Equal(3, counter.Count);

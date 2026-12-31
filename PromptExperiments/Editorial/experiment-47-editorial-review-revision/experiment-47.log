@@ -1,0 +1,13 @@
+# Experiment 47 execution log
+- 2026-12-31: original local checkout at 72951433 and untracked E36-E39 artifacts; remote main 3961706b7bad0731a596a1cdeece0e426dd47bc8. Local checkout untouched. Isolated checkout C:\workspace\e47 at remote main. Initial temporary clone hit Windows path-length limit; alternate path with core.longpaths succeeded.
+- .NET SDK 11.0.101, runtime .NET 10.0.16 available. Production model gpt-6-luna; user-secret key present; model metadata endpoint returned HTTP 200 without exposing secret.
+- Verified all eight E46 candidate original articles against E46 artifact-manifest, extracted content from exact Compose output, input hashes against execution manifest and frozen files, output hashes, and all three candidate Compose prompt hashes for every run. Copied exact inputs and articles, extracted narrative, verified copied hashes and froze editor/calibration/profile.
+- First build failed with MSBuild server unavailable; retry in-process single-node build succeeded, 0 errors, NU1900 vulnerability audit path access warnings; confirmation build exit 0. No application changes.
+- Regression preflight: Application 240 pass / 1 fail (ResearchAgentEvidenceTests.Experiment9_RawResponsesReplayExactlyThroughProductionParserAndFilter, CRLF vs LF); Console 37 pass; Infrastructure 25 pass; Domain no tests discovered. Pre-existing in isolated checkout.
+- Isolated MAF runner compiled (0 errors, NU1900 warnings). Editor authored and frozen before calls. No target-specific feedback supplied. Exactly one planned call per draft.
+Eight independent successful editorial invocations recorded; no runner retries. Neutral review pairs prepared with balanced random order, mapping retained separately. Exact diffs created. External C:\Workspaces\codex\Compose write attempt denied; prompt and log retained in experimental repository artifact directory. Participant review pending.
+Participant review 1/4 completed; preference Artikel 2. Both publishable after changes. Condition withheld.
+Participant review 2/4 completed; very slight preference Artikel 1, explicitly publication-ready, Artikel 2 good. Condition withheld.
+Participant review 3/4 completed; Artikel 2 preferred; both publication-ready. Condition withheld.
+Participant review 4/4 completed; Artikel 1 preferred for informativeness; both publication-ready. General feedback invited before condition reveal.
+All four participant reviews and overall feedback complete; mapping revealed. Revised preferred 2/4, publication-ready 3/4, PARTIAL SUCCESS. Both validation harnesses pass; post-build 7 NU1900 warnings, 0 errors; post-test 302 passed, 1 same pre-existing LF/CRLF mismatch. All eight original/input/output/editor hashes revalidated. Production prompts and src unchanged.
