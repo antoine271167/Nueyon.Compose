@@ -1,0 +1,7 @@
+{
+  "evidence": "Official docs describe options binding, DataAnnotations, ValidateOnStart and the validation failure behavior.",
+  "rationale": "Detect configuration rule violations during startup rather than when options are first used.",
+  "description": "Use ValidateOnStart with bound typed options and registered validation rules to detect invalid configuration during app startup.",
+  "title": "Validate typed configuration as the app starts",
+  "audience": "ASP.NET Core developers"
+}

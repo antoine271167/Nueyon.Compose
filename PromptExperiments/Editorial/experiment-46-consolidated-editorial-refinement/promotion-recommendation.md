@@ -1,0 +1,2 @@
+# Promotion recommendation
+PARTIAL SUCCESS. No prompt promoted; no candidate ready for freezing as preferred for end-to-end validation. Existing E42 remains comparison baseline, E46 retained as experimental variant and editorial profile as a permanent project artifact. Candidate improved em dash compliance, concision, source placement but lost three primary preference comparisons; D historical deficiencies recur. Preserve candidate and outputs; do not tune them after feedback. Resolve the cause of noncompliance and confirm factual integrity before production authorization.

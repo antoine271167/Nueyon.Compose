@@ -1,0 +1,10 @@
+builder.Services.AddOptions<RetryOptions>()
+    .Bind(builder.Configuration.GetSection("Retry"))
+    .ValidateDataAnnotations()
+    .ValidateOnStart();
+
+public class RetryOptions
+{
+    [System.ComponentModel.DataAnnotations.Range(0, 10)]
+    public int MaxRetries { get; set; }
+}

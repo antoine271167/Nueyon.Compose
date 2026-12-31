@@ -1,0 +1,30 @@
+{
+  "topic": "topic-02",
+  "condition": "candidate",
+  "repetition": 1,
+  "configuredModel": "gpt-6-luna",
+  "runtime": "production CLI/MAF",
+  "providerReturnedModel": null,
+  "tokenUsage": null,
+  "startUtc": "2026-12-29T21:19:58.2467757+00:00",
+  "elapsedMs": 8280,
+  "exitCode": 0,
+  "valid": true,
+  "runnerRetries": 0,
+  "inputSha256": "24223A7D371CAE885CE56D99A2D7297D6EA7AAC59454D79B774F5BAF7C166E1D",
+  "outputSha256": "D6739B6D897DC976EA16A6805EDDA63CAFC680B26D8551B08C8FDEA707660060",
+  "prompts": [
+    {
+      "sha256": "CB4EDA003345B95AD1E09129A845F6656C06AF618FA5C2FB0BDC7573B0970F2B",
+      "name": "Compose.article.user.prompt.md"
+    },
+    {
+      "sha256": "86F4EBE7FE5FF11155911519830609A2F52CB720D572CF71662F878E64B113DA",
+      "name": "Compose.linkedin.user.prompt.md"
+    },
+    {
+      "sha256": "6B25BB9C19869A01682557EAE94353451A40A9F1D6361254CF69B8DF52BE0C57",
+      "name": "Compose.system.prompt.md"
+    }
+  ]
+}

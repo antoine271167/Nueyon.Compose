@@ -1,0 +1,6 @@
+var clock = new FakeTimeProvider();
+var task = Task.Delay(TimeSpan.FromMinutes(5), clock);
+
+Assert.False(task.IsCompleted);
+clock.Advance(TimeSpan.FromMinutes(5));
+await task;

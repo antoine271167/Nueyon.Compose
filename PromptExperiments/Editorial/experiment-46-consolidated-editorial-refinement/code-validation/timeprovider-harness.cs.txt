@@ -1,0 +1,92 @@
+using Microsoft.Extensions.Time.Testing;
+using Xunit;
+
+// Article fragment: topic-05-baseline-run-001-block-1
+{
+var clock = new FakeTimeProvider();
+var counter = new PeriodicCounter(clock);
+counter.Start(TimeSpan.FromSeconds(10));
+
+Assert.Equal(0, counter.Count);
+
+clock.Advance(TimeSpan.FromSeconds(10));
+Assert.Equal(1, counter.Count);
+
+clock.Advance(TimeSpan.FromSeconds(20));
+Assert.Equal(3, counter.Count);
+counter.Stop(); // Harness-only cleanup; absent in printed block.
+Console.WriteLine("PASS topic-05-baseline-run-001-block-1");
+}
+
+// Article fragment: topic-05-baseline-run-002-block-1
+{
+var clock = new FakeTimeProvider();
+var counter = new PeriodicCounter(clock);
+
+counter.Start(TimeSpan.FromSeconds(10));
+Assert.Equal(0, counter.Count);
+
+clock.Advance(TimeSpan.FromSeconds(10));
+Assert.Equal(1, counter.Count);
+
+clock.Advance(TimeSpan.FromSeconds(20));
+Assert.Equal(3, counter.Count);
+counter.Stop(); // Harness-only cleanup; absent in printed block.
+Console.WriteLine("PASS topic-05-baseline-run-002-block-1");
+}
+
+// Article fragment: topic-05-baseline-run-002-block-2
+{
+var clock = new FakeTimeProvider();
+var task = Task.Delay(TimeSpan.FromMinutes(5), clock);
+
+Assert.False(task.IsCompleted);
+clock.Advance(TimeSpan.FromMinutes(5));
+await task;
+Console.WriteLine("PASS topic-05-baseline-run-002-block-2");
+}
+
+// Article fragment: topic-05-candidate-run-001-block-1
+{
+var clock = new FakeTimeProvider();
+var counter = new PeriodicCounter(clock);
+counter.Start(TimeSpan.FromSeconds(10));
+
+Assert.Equal(0, counter.Count);
+
+clock.Advance(TimeSpan.FromSeconds(10));
+Assert.Equal(1, counter.Count);
+
+clock.Advance(TimeSpan.FromSeconds(20));
+Assert.Equal(3, counter.Count);
+counter.Stop(); // Harness-only cleanup; absent in printed block.
+Console.WriteLine("PASS topic-05-candidate-run-001-block-1");
+}
+
+// Article fragment: topic-05-candidate-run-002-block-1
+{
+var clock = new FakeTimeProvider();
+var counter = new PeriodicCounter(clock);
+
+counter.Start(TimeSpan.FromSeconds(10));
+Assert.Equal(0, counter.Count);
+
+clock.Advance(TimeSpan.FromSeconds(10));
+Assert.Equal(1, counter.Count);
+
+clock.Advance(TimeSpan.FromSeconds(20));
+Assert.Equal(3, counter.Count);
+counter.Stop(); // Harness-only cleanup; absent in printed block.
+Console.WriteLine("PASS topic-05-candidate-run-002-block-1");
+}
+
+public sealed class PeriodicCounter(TimeProvider provider)
+{
+    private ITimer? timer;
+    public int Count { get; private set; }
+    public void Start(TimeSpan interval)
+    {
+        timer = provider.CreateTimer(_ => Count++, null, interval, interval);
+    }
+    public void Stop() => timer?.Dispose();
+}

@@ -1,0 +1,7 @@
+{
+  "title": "A typed .NET interface for bounded decisions—not a general-purpose chatbot",
+  "description": "IDecisionClient gives .NET applications a shared way to ask models questions with predefined answers, using typed definitions and responses. It is an abstraction for calling a provider’s model, not a model or an autonomous decision-maker; open-ended writing and summarization remain chat-model tasks.",
+  "audience": " .NET developers and application architects evaluating Microsoft.Extensions.AI.",
+  "rationale": "This is the central distinction that explains what the API is for, and what it is not for.",
+  "evidence": "Microsoft describes binary, multiple-choice, and ordered-scale questions with probabilities for the possible answers, and provides types such as DecisionDefinition<T> and DecisionResponse<T>. The API connects a shared interface to providers. Microsoft directs open-ended generation to chat models. It remains experimental, so its API shape may change."
+}

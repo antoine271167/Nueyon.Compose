@@ -1,0 +1,2 @@
+# Blind review
+Use presentation/topic-01, topic-02, topic-05, topic-06 sequentially. Show both full articles labelled Artikel 1 and Artikel 2. Wait after each comparison. Ask preference (including equal), whether either can be published unchanged, needed edits, natural/personal voice, concrete useful examples, sufficient well-placed links. Do not expose mapping, prompt changes or analytic results. After all reviews request general feedback, then unblind. No article edits.
